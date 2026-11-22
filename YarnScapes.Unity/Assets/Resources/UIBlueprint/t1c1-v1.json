@@ -1,0 +1,2408 @@
+{
+  "schemaVersion": 1,
+  "id": "t1-c1-a-round7-v2",
+  "width": 941,
+  "height": 1672,
+  "coordinateSystem": "top-left-pixels",
+  "layoutStatus": "round7-remeasured-needs-visual-review",
+  "fontStatus": "candidate-not-approved",
+  "fitPolicy": "uniform-contain-safe-area-no-stretch",
+  "strictPixelTolerance": 0,
+  "assets": [
+    {
+      "id": "background",
+      "kind": "texture",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/background",
+      "notes": "Full-frame pale sky gradient/texture; no text or controls."
+    },
+    {
+      "id": "logo",
+      "kind": "sprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/logo",
+      "notes": "Exact yarn-ball wordmark, transparent, including outlines/shadow; never typeset approximation."
+    },
+    {
+      "id": "panel",
+      "kind": "slicedSprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/panel",
+      "notes": "Near-white panel with blue rim and soft shadow; transparent outside. Specify 9-slice border."
+    },
+    {
+      "id": "coral-button",
+      "kind": "slicedSprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/coral-button",
+      "notes": "Coral face, curved highlight, red thickness and contact shadow; no baked label/icon.",
+      "states": [
+        "normal",
+        "pressed",
+        "disabled"
+      ]
+    },
+    {
+      "id": "cyan-button",
+      "kind": "slicedSprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/cyan-button",
+      "notes": "Round-7 cyan selected face with blue lower edge. Production uses UIArtV2.Cyan procedural sliced skin; material review remains pending.",
+      "states": [
+        "normal",
+        "pressed",
+        "disabled"
+      ]
+    },
+    {
+      "id": "utility-button",
+      "kind": "slicedSprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/utility-button",
+      "notes": "White utility face + cyan contact edge; no label/icon.",
+      "states": [
+        "normal",
+        "pressed",
+        "disabled"
+      ]
+    },
+    {
+      "id": "nav-panel",
+      "kind": "slicedSprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/nav-panel",
+      "notes": "Shared bottom tray, dividers separate."
+    },
+    {
+      "id": "progress-track",
+      "kind": "slicedSprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/progress-track",
+      "notes": "White rim + blue track, no fill."
+    },
+    {
+      "id": "progress-fill",
+      "kind": "slicedSprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/progress-fill",
+      "notes": "Teal gradient rounded fill."
+    },
+    {
+      "id": "accent-sparks",
+      "kind": "atlas",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/accent-sparks",
+      "notes": "Transparent left/right golden decorative strokes: accent-sparks/left.png and right.png."
+    },
+    {
+      "id": "icons",
+      "kind": "atlas",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/icons",
+      "notes": "Gear/back/play/save/reset/fit/plus/minus/book/calendar/album/check/chevron, matched stroke and silhouette."
+    },
+    {
+      "id": "font-t1",
+      "kind": "font",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/font-t1",
+      "notes": "Exact T1 dynamic font/weight/metrics still needs identification. Fredoka is candidate only, not approved match."
+    },
+    {
+      "id": "card-forest",
+      "kind": "sprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/card-forest",
+      "notes": "Forest Song full knitted illustration without frame/text."
+    },
+    {
+      "id": "card-fox",
+      "kind": "sprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/card-fox",
+      "notes": "Cozy Fox full knitted illustration without frame/text."
+    },
+    {
+      "id": "card-cake",
+      "kind": "sprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/card-cake",
+      "notes": "Berry Cake full knitted illustration without frame/text."
+    },
+    {
+      "id": "card-bloom",
+      "kind": "sprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/card-bloom",
+      "notes": "Sunny Bloom full knitted illustration without frame/text."
+    },
+    {
+      "id": "card-moon",
+      "kind": "sprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/card-moon",
+      "notes": "Moon Garden full knitted illustration without frame/text."
+    },
+    {
+      "id": "card-home",
+      "kind": "sprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/card-home",
+      "notes": "Seaside Home full knitted illustration without frame/text."
+    },
+    {
+      "id": "ocean-preview",
+      "kind": "sprite",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/ocean-preview",
+      "notes": "Ocean Dream 68% preview; same deterministic state as live board."
+    },
+    {
+      "id": "ocean-board",
+      "kind": "runtimeRenderer",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/ocean-board",
+      "notes": "Whale level, color palette, knit material and precise filled-cell mask; NOT a screenshot."
+    },
+    {
+      "id": "spool",
+      "kind": "runtimeRenderer",
+      "status": "missing",
+      "resource": "UIBlueprint/Art/spool",
+      "notes": "Wood caps, winding yarn, hue variants and numbered labels; no baked numbers."
+    }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "referenceAsset": "Assets/Editor/UIFidelity/References/home.png",
+      "referenceSha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "referenceStatus": "locked",
+      "fixture": "ocean-dream-68-v1",
+      "nodes": [
+        {
+          "id": "background",
+          "kind": "image",
+          "rect": [
+            0,
+            0,
+            941,
+            1672
+          ],
+          "parent": "",
+          "asset": "background",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "brand",
+          "kind": "image",
+          "rect": [
+            224,
+            12,
+            469,
+            102
+          ],
+          "parent": "",
+          "asset": "logo",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "settings",
+          "kind": "button",
+          "rect": [
+            797,
+            22,
+            90,
+            86
+          ],
+          "parent": "",
+          "asset": "utility-button",
+          "text": "",
+          "fontSize": 36,
+          "action": "settings",
+          "style": "utility",
+          "align": "center"
+        },
+        {
+          "id": "settings-icon",
+          "kind": "image",
+          "rect": [
+            820,
+            40,
+            44,
+            44
+          ],
+          "parent": "settings",
+          "asset": "icons",
+          "text": "gear",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "heading",
+          "kind": "text",
+          "rect": [
+            300,
+            115,
+            343,
+            91
+          ],
+          "parent": "",
+          "asset": "font-t1",
+          "text": "Library",
+          "fontSize": 84,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "category-all",
+          "kind": "button",
+          "rect": [
+            49,
+            224,
+            201,
+            66
+          ],
+          "parent": "",
+          "asset": "cyan-button",
+          "text": "All",
+          "fontSize": 38,
+          "action": "category:all",
+          "style": "cyan",
+          "align": "center"
+        },
+        {
+          "id": "category-animals",
+          "kind": "button",
+          "rect": [
+            269,
+            224,
+            205,
+            66
+          ],
+          "parent": "",
+          "asset": "utility-button",
+          "text": "Animals",
+          "fontSize": 38,
+          "action": "category:animals",
+          "style": "utility",
+          "align": "center"
+        },
+        {
+          "id": "category-nature",
+          "kind": "button",
+          "rect": [
+            491,
+            224,
+            200,
+            66
+          ],
+          "parent": "",
+          "asset": "utility-button",
+          "text": "Nature",
+          "fontSize": 38,
+          "action": "category:nature",
+          "style": "utility",
+          "align": "center"
+        },
+        {
+          "id": "category-food",
+          "kind": "button",
+          "rect": [
+            710,
+            224,
+            184,
+            66
+          ],
+          "parent": "",
+          "asset": "utility-button",
+          "text": "Food",
+          "fontSize": 38,
+          "action": "category:food",
+          "style": "utility",
+          "align": "center"
+        },
+        {
+          "id": "resume-panel",
+          "kind": "panel",
+          "rect": [
+            39,
+            311,
+            862,
+            500
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "resume-heading",
+          "kind": "text",
+          "rect": [
+            214,
+            322,
+            512,
+            61
+          ],
+          "parent": "resume-panel",
+          "asset": "font-t1",
+          "text": "Continue weaving",
+          "fontSize": 52,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "resume-art-frame",
+          "kind": "panel",
+          "rect": [
+            87,
+            389,
+            322,
+            269
+          ],
+          "parent": "resume-panel",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "resume-art",
+          "kind": "image",
+          "rect": [
+            97,
+            398,
+            302,
+            248
+          ],
+          "parent": "resume-art-frame",
+          "asset": "ocean-preview",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "resume-title",
+          "kind": "text",
+          "rect": [
+            432,
+            444,
+            432,
+            66
+          ],
+          "parent": "resume-panel",
+          "asset": "font-t1",
+          "text": "Ocean Dream",
+          "fontSize": 58,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "resume-progress",
+          "kind": "progress",
+          "rect": [
+            434,
+            531,
+            321,
+            40
+          ],
+          "parent": "resume-panel",
+          "asset": "progress-track",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "resume-percent",
+          "kind": "text",
+          "rect": [
+            765,
+            522,
+            95,
+            55
+          ],
+          "parent": "resume-panel",
+          "asset": "font-t1",
+          "text": "68%",
+          "fontSize": 47,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "resume",
+          "kind": "button",
+          "rect": [
+            127,
+            669,
+            687,
+            122
+          ],
+          "parent": "resume-panel",
+          "asset": "coral-button",
+          "text": "KEEP WEAVING",
+          "fontSize": 59,
+          "action": "resume",
+          "style": "coral",
+          "align": "center",
+          "labelRect": [
+            300,
+            691,
+            460,
+            69
+          ]
+        },
+        {
+          "id": "resume-play",
+          "kind": "image",
+          "rect": [
+            229,
+            692,
+            53,
+            58
+          ],
+          "parent": "resume",
+          "asset": "icons",
+          "text": "play",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "gallery-heading",
+          "kind": "text",
+          "rect": [
+            190,
+            820,
+            574,
+            65
+          ],
+          "parent": "",
+          "asset": "font-t1",
+          "text": "Find your next piece",
+          "fontSize": 52,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "forest",
+          "kind": "button",
+          "rect": [
+            54,
+            898,
+            401,
+            290
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "art:forest",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "forest-art",
+          "kind": "image",
+          "rect": [
+            68,
+            910,
+            373,
+            218
+          ],
+          "parent": "forest",
+          "asset": "card-forest",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "forest-title",
+          "kind": "text",
+          "rect": [
+            64,
+            1131,
+            381,
+            48
+          ],
+          "parent": "forest",
+          "asset": "font-t1",
+          "text": "Forest Song",
+          "fontSize": 38,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "fox",
+          "kind": "button",
+          "rect": [
+            484,
+            898,
+            404,
+            290
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "art:fox",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "fox-art",
+          "kind": "image",
+          "rect": [
+            498,
+            910,
+            376,
+            218
+          ],
+          "parent": "fox",
+          "asset": "card-fox",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "fox-title",
+          "kind": "text",
+          "rect": [
+            494,
+            1131,
+            384,
+            48
+          ],
+          "parent": "fox",
+          "asset": "font-t1",
+          "text": "Cozy Fox",
+          "fontSize": 38,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "cake",
+          "kind": "button",
+          "rect": [
+            54,
+            1204,
+            401,
+            290
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "art:cake",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "cake-art",
+          "kind": "image",
+          "rect": [
+            68,
+            1216,
+            373,
+            218
+          ],
+          "parent": "cake",
+          "asset": "card-cake",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "cake-title",
+          "kind": "text",
+          "rect": [
+            64,
+            1437,
+            381,
+            48
+          ],
+          "parent": "cake",
+          "asset": "font-t1",
+          "text": "Berry Cake",
+          "fontSize": 38,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "bloom",
+          "kind": "button",
+          "rect": [
+            484,
+            1204,
+            404,
+            290
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "art:bloom",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "bloom-art",
+          "kind": "image",
+          "rect": [
+            498,
+            1216,
+            376,
+            218
+          ],
+          "parent": "bloom",
+          "asset": "card-bloom",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "bloom-title",
+          "kind": "text",
+          "rect": [
+            494,
+            1437,
+            384,
+            48
+          ],
+          "parent": "bloom",
+          "asset": "font-t1",
+          "text": "Sunny Bloom",
+          "fontSize": 38,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav",
+          "kind": "panel",
+          "rect": [
+            20,
+            1520,
+            901,
+            134
+          ],
+          "parent": "",
+          "asset": "nav-panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-home",
+          "kind": "button",
+          "rect": [
+            32,
+            1532,
+            286,
+            112
+          ],
+          "parent": "nav",
+          "asset": "cyan-button",
+          "text": "",
+          "fontSize": 36,
+          "action": "home",
+          "style": "cyan",
+          "align": "center"
+        },
+        {
+          "id": "nav-home-icon",
+          "kind": "image",
+          "rect": [
+            151,
+            1542,
+            62,
+            44
+          ],
+          "parent": "nav-home",
+          "asset": "icons",
+          "text": "book",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-home-label",
+          "kind": "text",
+          "rect": [
+            39,
+            1586,
+            272,
+            43
+          ],
+          "parent": "nav-home",
+          "asset": "font-t1",
+          "text": "Library",
+          "fontSize": 39,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-daily",
+          "kind": "button",
+          "rect": [
+            329,
+            1532,
+            286,
+            112
+          ],
+          "parent": "nav",
+          "asset": "",
+          "text": "",
+          "fontSize": 36,
+          "action": "daily",
+          "style": "bare",
+          "align": "center"
+        },
+        {
+          "id": "nav-daily-icon",
+          "kind": "image",
+          "rect": [
+            448,
+            1539,
+            54,
+            47
+          ],
+          "parent": "nav-daily",
+          "asset": "icons",
+          "text": "calendar",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-daily-label",
+          "kind": "text",
+          "rect": [
+            336,
+            1586,
+            272,
+            43
+          ],
+          "parent": "nav-daily",
+          "asset": "font-t1",
+          "text": "Daily",
+          "fontSize": 39,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-collection",
+          "kind": "button",
+          "rect": [
+            626,
+            1532,
+            286,
+            112
+          ],
+          "parent": "nav",
+          "asset": "",
+          "text": "",
+          "fontSize": 36,
+          "action": "collection",
+          "style": "bare",
+          "align": "center"
+        },
+        {
+          "id": "nav-collection-icon",
+          "kind": "image",
+          "rect": [
+            743,
+            1539,
+            55,
+            46
+          ],
+          "parent": "nav-collection",
+          "asset": "icons",
+          "text": "album",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-collection-label",
+          "kind": "text",
+          "rect": [
+            633,
+            1586,
+            272,
+            43
+          ],
+          "parent": "nav-collection",
+          "asset": "font-t1",
+          "text": "My",
+          "fontSize": 39,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "accent-1",
+          "kind": "image",
+          "rect": [
+            235,
+            139,
+            40,
+            42
+          ],
+          "parent": "",
+          "asset": "accent-sparks",
+          "text": "left",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "accent-2",
+          "kind": "image",
+          "rect": [
+            666,
+            139,
+            40,
+            42
+          ],
+          "parent": "",
+          "asset": "accent-sparks",
+          "text": "right",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "accent-3",
+          "kind": "image",
+          "rect": [
+            171,
+            329,
+            36,
+            38
+          ],
+          "parent": "",
+          "asset": "accent-sparks",
+          "text": "left",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "accent-4",
+          "kind": "image",
+          "rect": [
+            734,
+            329,
+            36,
+            38
+          ],
+          "parent": "",
+          "asset": "accent-sparks",
+          "text": "right",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "accent-5",
+          "kind": "image",
+          "rect": [
+            67,
+            688,
+            41,
+            69
+          ],
+          "parent": "",
+          "asset": "accent-sparks",
+          "text": "left",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "accent-6",
+          "kind": "image",
+          "rect": [
+            834,
+            688,
+            41,
+            69
+          ],
+          "parent": "",
+          "asset": "accent-sparks",
+          "text": "right",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "accent-7",
+          "kind": "image",
+          "rect": [
+            143,
+            833,
+            37,
+            38
+          ],
+          "parent": "",
+          "asset": "accent-sparks",
+          "text": "left",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "accent-8",
+          "kind": "image",
+          "rect": [
+            761,
+            833,
+            37,
+            38
+          ],
+          "parent": "",
+          "asset": "accent-sparks",
+          "text": "right",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-divider-1",
+          "kind": "line",
+          "rect": [
+            338,
+            1548,
+            4,
+            75
+          ],
+          "parent": "nav",
+          "asset": "",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "divider",
+          "align": "center"
+        },
+        {
+          "id": "nav-divider-2",
+          "kind": "line",
+          "rect": [
+            622,
+            1548,
+            4,
+            75
+          ],
+          "parent": "nav",
+          "asset": "",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "divider",
+          "align": "center"
+        }
+      ],
+      "sourceFile": "aigc/market-study-2026-11-17/round-7-selected-ui/01-home-library.png"
+    },
+    {
+      "id": "gameplay",
+      "referenceAsset": "Assets/Editor/UIFidelity/References/gameplay.png",
+      "referenceSha256": "0e06bc1b9e5307f97ee4e352d1a124c45f73409ac3fe4623957c72d99c04982e",
+      "referenceStatus": "locked",
+      "fixture": "ocean-dream-68-v1",
+      "nodes": [
+        {
+          "id": "background",
+          "kind": "image",
+          "rect": [
+            0,
+            0,
+            941,
+            1672
+          ],
+          "parent": "",
+          "asset": "background",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "back",
+          "kind": "button",
+          "rect": [
+            33,
+            34,
+            100,
+            92
+          ],
+          "parent": "",
+          "asset": "utility-button",
+          "text": "",
+          "fontSize": 36,
+          "action": "home",
+          "style": "utility",
+          "align": "center"
+        },
+        {
+          "id": "back-icon",
+          "kind": "image",
+          "rect": [
+            66,
+            55,
+            31,
+            48
+          ],
+          "parent": "back",
+          "asset": "icons",
+          "text": "back",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "heading",
+          "kind": "text",
+          "rect": [
+            220,
+            39,
+            502,
+            81
+          ],
+          "parent": "",
+          "asset": "font-t1",
+          "text": "Ocean Dream",
+          "fontSize": 66,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "settings",
+          "kind": "button",
+          "rect": [
+            806,
+            34,
+            102,
+            92
+          ],
+          "parent": "",
+          "asset": "utility-button",
+          "text": "",
+          "fontSize": 36,
+          "action": "settings",
+          "style": "utility",
+          "align": "center"
+        },
+        {
+          "id": "settings-icon",
+          "kind": "image",
+          "rect": [
+            835,
+            55,
+            45,
+            48
+          ],
+          "parent": "settings",
+          "asset": "icons",
+          "text": "gear",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "progress",
+          "kind": "progress",
+          "rect": [
+            48,
+            152,
+            729,
+            52
+          ],
+          "parent": "",
+          "asset": "progress-track",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "percent",
+          "kind": "text",
+          "rect": [
+            799,
+            150,
+            101,
+            57
+          ],
+          "parent": "",
+          "asset": "font-t1",
+          "text": "68%",
+          "fontSize": 47,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "board-mat",
+          "kind": "panel",
+          "rect": [
+            21,
+            234,
+            898,
+            808
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "board",
+          "kind": "board",
+          "rect": [
+            39,
+            252,
+            862,
+            774
+          ],
+          "parent": "board-mat",
+          "asset": "ocean-board",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "zoom-out",
+          "kind": "button",
+          "rect": [
+            192,
+            1063,
+            111,
+            78
+          ],
+          "parent": "",
+          "asset": "utility-button",
+          "text": "-",
+          "fontSize": 45,
+          "action": "zoom-out",
+          "style": "utility",
+          "align": "center"
+        },
+        {
+          "id": "fit",
+          "kind": "button",
+          "rect": [
+            348,
+            1063,
+            244,
+            78
+          ],
+          "parent": "",
+          "asset": "utility-button",
+          "text": "Fit",
+          "fontSize": 45,
+          "action": "fit",
+          "style": "utility",
+          "align": "center"
+        },
+        {
+          "id": "fit-icon",
+          "kind": "image",
+          "rect": [
+            413,
+            1077,
+            45,
+            45
+          ],
+          "parent": "fit",
+          "asset": "icons",
+          "text": "fit",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "zoom-in",
+          "kind": "button",
+          "rect": [
+            637,
+            1063,
+            111,
+            78
+          ],
+          "parent": "",
+          "asset": "utility-button",
+          "text": "+",
+          "fontSize": 45,
+          "action": "zoom-in",
+          "style": "utility",
+          "align": "center"
+        },
+        {
+          "id": "palette",
+          "kind": "panel",
+          "rect": [
+            21,
+            1163,
+            898,
+            238
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "spool-1",
+          "kind": "spool",
+          "rect": [
+            59.0,
+            1187,
+            113,
+            181
+          ],
+          "parent": "palette",
+          "asset": "spool",
+          "text": "1",
+          "fontSize": 43,
+          "action": "color:1",
+          "style": "coral-selection",
+          "align": "center"
+        },
+        {
+          "id": "spool-2",
+          "kind": "spool",
+          "rect": [
+            195.2,
+            1187,
+            113,
+            181
+          ],
+          "parent": "palette",
+          "asset": "spool",
+          "text": "2",
+          "fontSize": 43,
+          "action": "color:2",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "spool-3",
+          "kind": "spool",
+          "rect": [
+            331.4,
+            1187,
+            113,
+            181
+          ],
+          "parent": "palette",
+          "asset": "spool",
+          "text": "3",
+          "fontSize": 43,
+          "action": "color:3",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "spool-4",
+          "kind": "spool",
+          "rect": [
+            467.6,
+            1187,
+            113,
+            181
+          ],
+          "parent": "palette",
+          "asset": "spool",
+          "text": "4",
+          "fontSize": 43,
+          "action": "color:4",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "spool-5",
+          "kind": "spool",
+          "rect": [
+            603.8,
+            1187,
+            113,
+            181
+          ],
+          "parent": "palette",
+          "asset": "spool",
+          "text": "5",
+          "fontSize": 43,
+          "action": "color:5",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "spool-6",
+          "kind": "spool",
+          "rect": [
+            740.0,
+            1187,
+            113,
+            181
+          ],
+          "parent": "palette",
+          "asset": "spool",
+          "text": "6",
+          "fontSize": 43,
+          "action": "color:6",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "instruction",
+          "kind": "text",
+          "rect": [
+            140,
+            1417,
+            661,
+            63
+          ],
+          "parent": "",
+          "asset": "font-t1",
+          "text": "Choose a color, tap its number",
+          "fontSize": 43,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "reset",
+          "kind": "button",
+          "rect": [
+            33,
+            1505,
+            281,
+            124
+          ],
+          "parent": "",
+          "asset": "utility-button",
+          "text": "Reset",
+          "fontSize": 49,
+          "action": "reset",
+          "style": "utility",
+          "align": "center",
+          "labelRect": [
+            163,
+            1533,
+            128,
+            67
+          ]
+        },
+        {
+          "id": "reset-icon",
+          "kind": "image",
+          "rect": [
+            77,
+            1533,
+            66,
+            62
+          ],
+          "parent": "reset",
+          "asset": "icons",
+          "text": "reset",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "save",
+          "kind": "button",
+          "rect": [
+            337,
+            1498,
+            573,
+            139
+          ],
+          "parent": "",
+          "asset": "coral-button",
+          "text": "SAVE",
+          "fontSize": 74,
+          "action": "save",
+          "style": "coral",
+          "align": "center",
+          "labelRect": [
+            578,
+            1518,
+            234,
+            91
+          ]
+        },
+        {
+          "id": "save-icon",
+          "kind": "image",
+          "rect": [
+            483,
+            1522,
+            80,
+            75
+          ],
+          "parent": "save",
+          "asset": "icons",
+          "text": "save",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        }
+      ],
+      "sourceFile": "aigc/market-study-2026-11-17/round-7-selected-ui/02-gameplay-ocean-dream.png"
+    },
+    {
+      "id": "collection",
+      "referenceAsset": "Assets/Editor/UIFidelity/References/collection.png",
+      "referenceSha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "referenceStatus": "locked",
+      "fixture": "six-artworks-completed-v1",
+      "nodes": [
+        {
+          "id": "background",
+          "kind": "image",
+          "rect": [
+            0,
+            0,
+            941,
+            1672
+          ],
+          "parent": "",
+          "asset": "background",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "brand",
+          "kind": "image",
+          "rect": [
+            205,
+            12,
+            488,
+            104
+          ],
+          "parent": "",
+          "asset": "logo",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "settings",
+          "kind": "button",
+          "rect": [
+            807,
+            20,
+            91,
+            89
+          ],
+          "parent": "",
+          "asset": "utility-button",
+          "text": "",
+          "fontSize": 36,
+          "action": "settings",
+          "style": "utility",
+          "align": "center"
+        },
+        {
+          "id": "settings-icon",
+          "kind": "image",
+          "rect": [
+            830,
+            44,
+            45,
+            45
+          ],
+          "parent": "settings",
+          "asset": "icons",
+          "text": "gear",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "album-panel",
+          "kind": "panel",
+          "rect": [
+            28,
+            133,
+            885,
+            1520
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "heading",
+          "kind": "text",
+          "rect": [
+            172,
+            144,
+            605,
+            87
+          ],
+          "parent": "album-panel",
+          "asset": "font-t1",
+          "text": "My Collection",
+          "fontSize": 78,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "summary",
+          "kind": "text",
+          "rect": [
+            181,
+            235,
+            581,
+            49
+          ],
+          "parent": "album-panel",
+          "asset": "font-t1",
+          "text": "12 completed • 3 in progress",
+          "fontSize": 38,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "in-progress",
+          "kind": "button",
+          "rect": [
+            70,
+            302,
+            399,
+            77
+          ],
+          "parent": "album-panel",
+          "asset": "utility-button",
+          "text": "In Progress",
+          "fontSize": 42,
+          "action": "filter:progress",
+          "style": "utility",
+          "align": "center"
+        },
+        {
+          "id": "completed",
+          "kind": "button",
+          "rect": [
+            475,
+            301,
+            398,
+            78
+          ],
+          "parent": "album-panel",
+          "asset": "cyan-button",
+          "text": "Completed",
+          "fontSize": 42,
+          "action": "filter:completed",
+          "style": "cyan",
+          "align": "center"
+        },
+        {
+          "id": "forest",
+          "kind": "button",
+          "rect": [
+            64,
+            402,
+            396,
+            298
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "art:forest",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "forest-art",
+          "kind": "image",
+          "rect": [
+            78,
+            414,
+            368,
+            226
+          ],
+          "parent": "forest",
+          "asset": "card-forest",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "forest-title",
+          "kind": "text",
+          "rect": [
+            74,
+            643,
+            376,
+            48
+          ],
+          "parent": "forest",
+          "asset": "font-t1",
+          "text": "Forest Song",
+          "fontSize": 38,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "forest-check",
+          "kind": "image",
+          "rect": [
+            390,
+            649,
+            41,
+            33
+          ],
+          "parent": "forest",
+          "asset": "icons",
+          "text": "check",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "fox",
+          "kind": "button",
+          "rect": [
+            481,
+            402,
+            397,
+            298
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "art:fox",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "fox-art",
+          "kind": "image",
+          "rect": [
+            495,
+            414,
+            369,
+            226
+          ],
+          "parent": "fox",
+          "asset": "card-fox",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "fox-title",
+          "kind": "text",
+          "rect": [
+            491,
+            643,
+            377,
+            48
+          ],
+          "parent": "fox",
+          "asset": "font-t1",
+          "text": "Cozy Fox",
+          "fontSize": 38,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "fox-check",
+          "kind": "image",
+          "rect": [
+            809,
+            649,
+            41,
+            33
+          ],
+          "parent": "fox",
+          "asset": "icons",
+          "text": "check",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "cake",
+          "kind": "button",
+          "rect": [
+            64,
+            717,
+            396,
+            292
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "art:cake",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "cake-art",
+          "kind": "image",
+          "rect": [
+            78,
+            729,
+            368,
+            220
+          ],
+          "parent": "cake",
+          "asset": "card-cake",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "cake-title",
+          "kind": "text",
+          "rect": [
+            74,
+            952,
+            376,
+            48
+          ],
+          "parent": "cake",
+          "asset": "font-t1",
+          "text": "Berry Cake",
+          "fontSize": 38,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "cake-check",
+          "kind": "image",
+          "rect": [
+            390,
+            958,
+            41,
+            33
+          ],
+          "parent": "cake",
+          "asset": "icons",
+          "text": "check",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "bloom",
+          "kind": "button",
+          "rect": [
+            481,
+            717,
+            397,
+            292
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "art:bloom",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "bloom-art",
+          "kind": "image",
+          "rect": [
+            495,
+            729,
+            369,
+            220
+          ],
+          "parent": "bloom",
+          "asset": "card-bloom",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "bloom-title",
+          "kind": "text",
+          "rect": [
+            491,
+            952,
+            377,
+            48
+          ],
+          "parent": "bloom",
+          "asset": "font-t1",
+          "text": "Sunny Bloom",
+          "fontSize": 38,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "bloom-check",
+          "kind": "image",
+          "rect": [
+            811,
+            959,
+            41,
+            32
+          ],
+          "parent": "bloom",
+          "asset": "icons",
+          "text": "check",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "moon",
+          "kind": "button",
+          "rect": [
+            64,
+            1027,
+            396,
+            294
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "art:moon",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "moon-art",
+          "kind": "image",
+          "rect": [
+            78,
+            1039,
+            368,
+            222
+          ],
+          "parent": "moon",
+          "asset": "card-moon",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "moon-title",
+          "kind": "text",
+          "rect": [
+            74,
+            1264,
+            376,
+            48
+          ],
+          "parent": "moon",
+          "asset": "font-t1",
+          "text": "Moon Garden",
+          "fontSize": 38,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "moon-check",
+          "kind": "image",
+          "rect": [
+            391,
+            1269,
+            41,
+            33
+          ],
+          "parent": "moon",
+          "asset": "icons",
+          "text": "check",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "cottage",
+          "kind": "button",
+          "rect": [
+            481,
+            1027,
+            397,
+            294
+          ],
+          "parent": "",
+          "asset": "panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "art:cottage",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "cottage-art",
+          "kind": "image",
+          "rect": [
+            495,
+            1039,
+            369,
+            222
+          ],
+          "parent": "cottage",
+          "asset": "card-home",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "cottage-title",
+          "kind": "text",
+          "rect": [
+            491,
+            1264,
+            377,
+            48
+          ],
+          "parent": "cottage",
+          "asset": "font-t1",
+          "text": "Seaside Home",
+          "fontSize": 38,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "cottage-check",
+          "kind": "image",
+          "rect": [
+            811,
+            1269,
+            41,
+            33
+          ],
+          "parent": "cottage",
+          "asset": "icons",
+          "text": "check",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "resume",
+          "kind": "button",
+          "rect": [
+            128,
+            1348,
+            688,
+            135
+          ],
+          "parent": "album-panel",
+          "asset": "coral-button",
+          "text": "KEEP WEAVING",
+          "fontSize": 60,
+          "action": "resume",
+          "style": "coral",
+          "align": "center",
+          "labelRect": [
+            300,
+            1373,
+            465,
+            74
+          ]
+        },
+        {
+          "id": "resume-play",
+          "kind": "image",
+          "rect": [
+            217,
+            1376,
+            58,
+            62
+          ],
+          "parent": "resume",
+          "asset": "icons",
+          "text": "play",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav",
+          "kind": "panel",
+          "rect": [
+            45,
+            1505,
+            852,
+            129
+          ],
+          "parent": "",
+          "asset": "nav-panel",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-home",
+          "kind": "button",
+          "rect": [
+            55,
+            1515,
+            276,
+            109
+          ],
+          "parent": "nav",
+          "asset": "",
+          "text": "",
+          "fontSize": 36,
+          "action": "home",
+          "style": "bare",
+          "align": "center"
+        },
+        {
+          "id": "nav-home-icon",
+          "kind": "image",
+          "rect": [
+            159,
+            1521,
+            66,
+            48
+          ],
+          "parent": "nav-home",
+          "asset": "icons",
+          "text": "book",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-home-label",
+          "kind": "text",
+          "rect": [
+            39,
+            1571,
+            272,
+            43
+          ],
+          "parent": "nav-home",
+          "asset": "font-t1",
+          "text": "Library",
+          "fontSize": 39,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-daily",
+          "kind": "button",
+          "rect": [
+            339,
+            1515,
+            276,
+            109
+          ],
+          "parent": "nav",
+          "asset": "",
+          "text": "",
+          "fontSize": 36,
+          "action": "daily",
+          "style": "bare",
+          "align": "center"
+        },
+        {
+          "id": "nav-daily-icon",
+          "kind": "image",
+          "rect": [
+            444,
+            1520,
+            53,
+            48
+          ],
+          "parent": "nav-daily",
+          "asset": "icons",
+          "text": "calendar",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-daily-label",
+          "kind": "text",
+          "rect": [
+            336,
+            1571,
+            272,
+            43
+          ],
+          "parent": "nav-daily",
+          "asset": "font-t1",
+          "text": "Daily",
+          "fontSize": 39,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-collection",
+          "kind": "button",
+          "rect": [
+            623,
+            1515,
+            264,
+            109
+          ],
+          "parent": "nav",
+          "asset": "cyan-button",
+          "text": "",
+          "fontSize": 36,
+          "action": "collection",
+          "style": "cyan",
+          "align": "center"
+        },
+        {
+          "id": "nav-collection-icon",
+          "kind": "image",
+          "rect": [
+            727,
+            1521,
+            54,
+            45
+          ],
+          "parent": "nav-collection",
+          "asset": "icons",
+          "text": "album",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-collection-label",
+          "kind": "text",
+          "rect": [
+            633,
+            1571,
+            272,
+            43
+          ],
+          "parent": "nav-collection",
+          "asset": "font-t1",
+          "text": "My",
+          "fontSize": 39,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "accent-1",
+          "kind": "image",
+          "rect": [
+            107,
+            155,
+            50,
+            50
+          ],
+          "parent": "",
+          "asset": "accent-sparks",
+          "text": "left",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "accent-2",
+          "kind": "image",
+          "rect": [
+            784,
+            155,
+            51,
+            50
+          ],
+          "parent": "",
+          "asset": "accent-sparks",
+          "text": "right",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "accent-3",
+          "kind": "image",
+          "rect": [
+            61,
+            1367,
+            48,
+            75
+          ],
+          "parent": "",
+          "asset": "accent-sparks",
+          "text": "left",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "accent-4",
+          "kind": "image",
+          "rect": [
+            832,
+            1366,
+            48,
+            71
+          ],
+          "parent": "",
+          "asset": "accent-sparks",
+          "text": "right",
+          "fontSize": 0,
+          "action": "",
+          "style": "",
+          "align": "center"
+        },
+        {
+          "id": "nav-divider-1",
+          "kind": "line",
+          "rect": [
+            331,
+            1534,
+            4,
+            73
+          ],
+          "parent": "nav",
+          "asset": "",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "divider",
+          "align": "center"
+        },
+        {
+          "id": "nav-divider-2",
+          "kind": "line",
+          "rect": [
+            615,
+            1534,
+            4,
+            73
+          ],
+          "parent": "nav",
+          "asset": "",
+          "text": "",
+          "fontSize": 0,
+          "action": "",
+          "style": "divider",
+          "align": "center"
+        }
+      ],
+      "sourceFile": "aigc/market-study-2026-11-17/round-7-selected-ui/03-my-collection.png"
+    }
+  ],
+  "sourceDirectory": "aigc/market-study-2026-11-17/round-7-selected-ui"
+}

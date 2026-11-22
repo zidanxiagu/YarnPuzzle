@@ -1,0 +1,43 @@
+{
+  "mode": "built-in image_gen",
+  "approvedBase": "A3 UI + A / CORAL TOY button",
+  "outputs": [
+    {
+      "id": "type",
+      "file": "a-type-directions-4.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-68c5f2cd-467b-4be0-a8a0-a13b7d2d7429.png"
+    },
+    {
+      "id": "text-colors",
+      "file": "a-text-color-palettes-4.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-cae1ee8b-d4fa-4e3f-b9d2-94dadd25b026.png"
+    },
+    {
+      "id": "context",
+      "file": "a-typography-in-context-3.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-fe7a0ae7-f529-46ec-be32-097d3f69cb65.png"
+    }
+  ],
+  "promptFiles": [
+    "prompts-and-design-notes.json",
+    "context-comparison-prompt.json"
+  ],
+  "visualReview": {
+    "type": "Four directions are distinct at title/CTA scale: rounded bold, geometric, soft slab, handcraft.",
+    "colors": "Four palettes show navy/ivory, cocoa/white, plum/butter and navy-on-coral.",
+    "context": "Three full home screens retain the selected coral button and A3 layout while showing the selected text combinations."
+  },
+  "fontStatus": "Visual lettering directions only; no exact font family, font files or production typography implementation selected."
+}

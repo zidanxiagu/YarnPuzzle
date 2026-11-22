@@ -1,0 +1,33 @@
+{
+  "mode": "built-in image_gen",
+  "file": "selected-state-colors-6.png",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-ee934166-f0f8-4829-9c6b-5eb16037f369.png",
+  "promptFile": "prompts-and-design-notes.json",
+  "variants": [
+    "S1 Aqua",
+    "S2 Blue",
+    "S3 Jade",
+    "S4 Lilac",
+    "S5 Honey",
+    "S6 Peach"
+  ],
+  "controls": [
+    "Selected category chip",
+    "Selected segmented tab",
+    "Selected bottom navigation item",
+    "Selected spool outline/check",
+    "Selected numbered-cell focus outline"
+  ],
+  "preserved": [
+    "Coral plastic main action",
+    "T1/C1 typography direction",
+    "Sky background and near-white unselected controls",
+    "Actual blue yarn on the sample spool"
+  ],
+  "visualReview": "Six visibly different selection palettes, consistent component arrangement and fixed coral CTA. Light honey/peach control fills use navy lettering. Selected spool and grid retain redundant outline and check/dot cues.",
+  "scope": "Visual concept comparison; no Unity changes."
+}

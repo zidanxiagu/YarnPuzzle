@@ -1,0 +1,783 @@
+{
+    "page": "collection",
+    "source": "production Bootstrap; native camera capture; no reference compositing",
+    "width": 941,
+    "height": 1672,
+    "elements": [
+        {
+            "id": "album-panel",
+            "text": "6 completed • 1 in progress",
+            "displayText": "6 completed • 1 in progress",
+            "fontSize": 38,
+            "rect": [
+                28.0,
+                133.0,
+                885.0,
+                1520.0
+            ],
+            "glyphRect": [
+                193.23504638671876,
+                240.156005859375,
+                555.5299072265625,
+                35.0302734375
+            ]
+        },
+        {
+            "id": "summary",
+            "text": "6 completed • 1 in progress",
+            "displayText": "6 completed • 1 in progress",
+            "fontSize": 38,
+            "rect": [
+                181.0,
+                235.0,
+                581.0,
+                49.0
+            ],
+            "glyphRect": [
+                193.23504638671876,
+                240.156005859375,
+                555.5299072265625,
+                35.0302734375
+            ]
+        },
+        {
+            "id": "in-progress",
+            "text": "In Progress",
+            "displayText": "In Progress",
+            "fontSize": 42,
+            "rect": [
+                70.0,
+                302.0,
+                399.0,
+                77.0
+            ],
+            "glyphRect": [
+                164.24761962890626,
+                324.2781982421875,
+                220.5047607421875,
+                33.74285888671875
+            ]
+        },
+        {
+            "id": "completed",
+            "text": "Completed",
+            "displayText": "Completed",
+            "fontSize": 42,
+            "rect": [
+                475.0,
+                301.0,
+                398.0,
+                78.0
+            ],
+            "glyphRect": [
+                556.4077758789063,
+                319.751953125,
+                243.1844482421875,
+                36.06475830078125
+            ]
+        },
+        {
+            "id": "brand",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                220.0,
+                8.0,
+                480.0,
+                112.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "settings",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                797.0,
+                22.0,
+                90.0,
+                86.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "settings-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                820.0,
+                41.0,
+                44.0,
+                44.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "heading",
+            "text": "My Collection",
+            "displayText": "My Collecti…",
+            "fontSize": 78,
+            "rect": [
+                172.0,
+                144.0,
+                605.0,
+                87.0
+            ],
+            "glyphRect": [
+                177.60806274414063,
+                156.69140625,
+                585.783935546875,
+                74.92584228515625
+            ]
+        },
+        {
+            "id": "nav",
+            "text": "Library",
+            "displayText": "Library",
+            "fontSize": 39,
+            "rect": [
+                20.0,
+                1505.0,
+                901.0,
+                134.0
+            ],
+            "glyphRect": [
+                122.90911865234375,
+                1578.59765625,
+                144.18174743652345,
+                42.3507080078125
+            ]
+        },
+        {
+            "id": "nav-home",
+            "text": "Library",
+            "displayText": "Library",
+            "fontSize": 39,
+            "rect": [
+                32.0,
+                1517.0,
+                286.0,
+                112.0
+            ],
+            "glyphRect": [
+                122.90911865234375,
+                1578.59765625,
+                144.18174743652345,
+                42.3507080078125
+            ]
+        },
+        {
+            "id": "nav-home-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                147.0,
+                1525.0,
+                58.0,
+                48.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "nav-home-label",
+            "text": "Library",
+            "displayText": "Library",
+            "fontSize": 39,
+            "rect": [
+                39.0,
+                1571.0,
+                272.0,
+                43.0
+            ],
+            "glyphRect": [
+                122.90911865234375,
+                1578.59765625,
+                144.18174743652345,
+                42.3507080078125
+            ]
+        },
+        {
+            "id": "nav-daily",
+            "text": "Daily",
+            "displayText": "Daily",
+            "fontSize": 39,
+            "rect": [
+                329.0,
+                1517.0,
+                286.0,
+                112.0
+            ],
+            "glyphRect": [
+                416.426025390625,
+                1578.59765625,
+                113.14794921875,
+                42.3507080078125
+            ]
+        },
+        {
+            "id": "nav-daily-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                444.0,
+                1525.0,
+                58.0,
+                48.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "nav-daily-label",
+            "text": "Daily",
+            "displayText": "Daily",
+            "fontSize": 39,
+            "rect": [
+                336.0,
+                1571.0,
+                272.0,
+                43.0
+            ],
+            "glyphRect": [
+                416.426025390625,
+                1578.59765625,
+                113.14794921875,
+                42.3507080078125
+            ]
+        },
+        {
+            "id": "nav-collection",
+            "text": "My",
+            "displayText": "My",
+            "fontSize": 39,
+            "rect": [
+                626.0,
+                1517.0,
+                286.0,
+                112.0
+            ],
+            "glyphRect": [
+                710.009521484375,
+                1579.7630615234375,
+                89.98095703125,
+                38.871337890625
+            ]
+        },
+        {
+            "id": "nav-collection-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                741.0,
+                1525.0,
+                58.0,
+                48.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "nav-collection-label",
+            "text": "My",
+            "displayText": "My",
+            "fontSize": 39,
+            "rect": [
+                633.0,
+                1571.0,
+                272.0,
+                43.0
+            ],
+            "glyphRect": [
+                710.009521484375,
+                1579.7630615234375,
+                89.98095703125,
+                38.871337890625
+            ]
+        },
+        {
+            "id": "nav-divider-1",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                338.0,
+                1535.0,
+                4.0,
+                75.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "nav-divider-2",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                622.0,
+                1535.0,
+                4.0,
+                75.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "forest",
+            "text": "Autumn Harvest",
+            "displayText": "Autumn Har…",
+            "fontSize": 38,
+            "rect": [
+                64.0,
+                402.0,
+                396.0,
+                298.0
+            ],
+            "glyphRect": [
+                104.0,
+                652.3950805664063,
+                275.1268310546875,
+                32.51861572265625
+            ]
+        },
+        {
+            "id": "forest-art",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                78.0,
+                414.0,
+                368.0,
+                226.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "forest-title",
+            "text": "Autumn Harvest",
+            "displayText": "Autumn Har…",
+            "fontSize": 38,
+            "rect": [
+                74.0,
+                643.0,
+                376.0,
+                48.0
+            ],
+            "glyphRect": [
+                104.0,
+                652.3950805664063,
+                275.1268310546875,
+                32.51861572265625
+            ]
+        },
+        {
+            "id": "forest-check",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                390.0,
+                645.0,
+                45.0,
+                38.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "fox",
+            "text": "Toy Basket",
+            "displayText": "Toy Basket",
+            "fontSize": 38,
+            "rect": [
+                481.0,
+                402.0,
+                397.0,
+                298.0
+            ],
+            "glyphRect": [
+                516.0,
+                651.2545776367188,
+                222.65673828125,
+                34.58796691894531
+            ]
+        },
+        {
+            "id": "fox-art",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                495.0,
+                414.0,
+                369.0,
+                226.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "fox-title",
+            "text": "Toy Basket",
+            "displayText": "Toy Basket",
+            "fontSize": 38,
+            "rect": [
+                491.0,
+                643.0,
+                377.0,
+                48.0
+            ],
+            "glyphRect": [
+                516.0,
+                651.2545776367188,
+                222.65673828125,
+                34.58796691894531
+            ]
+        },
+        {
+            "id": "fox-check",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                808.0,
+                645.0,
+                45.0,
+                38.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "cake",
+            "text": "Wild Spirit",
+            "displayText": "Wild Spirit",
+            "fontSize": 38,
+            "rect": [
+                64.0,
+                717.0,
+                396.0,
+                292.0
+            ],
+            "glyphRect": [
+                104.0,
+                959.7723999023438,
+                216.62237548828126,
+                34.05718994140625
+            ]
+        },
+        {
+            "id": "cake-art",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                78.0,
+                729.0,
+                368.0,
+                220.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "cake-title",
+            "text": "Wild Spirit",
+            "displayText": "Wild Spirit",
+            "fontSize": 38,
+            "rect": [
+                74.0,
+                952.0,
+                376.0,
+                48.0
+            ],
+            "glyphRect": [
+                104.0,
+                959.7723999023438,
+                216.62237548828126,
+                34.05718994140625
+            ]
+        },
+        {
+            "id": "cake-check",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                390.0,
+                954.0,
+                45.0,
+                38.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "bloom",
+            "text": "Little Garden",
+            "displayText": "Little Gard…",
+            "fontSize": 38,
+            "rect": [
+                481.0,
+                717.0,
+                397.0,
+                292.0
+            ],
+            "glyphRect": [
+                516.0,
+                959.7723999023438,
+                270.93902587890627,
+                27.07110595703125
+            ]
+        },
+        {
+            "id": "bloom-art",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                495.0,
+                729.0,
+                369.0,
+                220.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "bloom-title",
+            "text": "Little Garden",
+            "displayText": "Little Gard…",
+            "fontSize": 38,
+            "rect": [
+                491.0,
+                952.0,
+                377.0,
+                48.0
+            ],
+            "glyphRect": [
+                516.0,
+                959.7723999023438,
+                270.93902587890627,
+                27.07110595703125
+            ]
+        },
+        {
+            "id": "bloom-check",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                808.0,
+                954.0,
+                45.0,
+                38.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "moon",
+            "text": "Candy Circle",
+            "displayText": "Candy Circle",
+            "fontSize": 38,
+            "rect": [
+                64.0,
+                1027.0,
+                396.0,
+                294.0
+            ],
+            "glyphRect": [
+                103.0,
+                1269.7164306640625,
+                253.72219848632813,
+                32.981719970703128
+            ]
+        },
+        {
+            "id": "moon-art",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                78.0,
+                1039.0,
+                368.0,
+                222.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "moon-title",
+            "text": "Candy Circle",
+            "displayText": "Candy Circle",
+            "fontSize": 38,
+            "rect": [
+                74.0,
+                1264.0,
+                376.0,
+                48.0
+            ],
+            "glyphRect": [
+                103.0,
+                1269.7164306640625,
+                253.72219848632813,
+                32.981719970703128
+            ]
+        },
+        {
+            "id": "moon-check",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                390.0,
+                1266.0,
+                45.0,
+                38.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "cottage",
+            "text": "Pop Party",
+            "displayText": "Pop Party",
+            "fontSize": 38,
+            "rect": [
+                481.0,
+                1027.0,
+                397.0,
+                294.0
+            ],
+            "glyphRect": [
+                516.0,
+                1268.653564453125,
+                201.80970764160157,
+                33.283721923828128
+            ]
+        },
+        {
+            "id": "cottage-art",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                495.0,
+                1039.0,
+                369.0,
+                222.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "cottage-title",
+            "text": "Pop Party",
+            "displayText": "Pop Party",
+            "fontSize": 38,
+            "rect": [
+                491.0,
+                1264.0,
+                377.0,
+                48.0
+            ],
+            "glyphRect": [
+                516.0,
+                1268.653564453125,
+                201.80970764160157,
+                33.283721923828128
+            ]
+        },
+        {
+            "id": "cottage-check",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                808.0,
+                1266.0,
+                45.0,
+                38.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "resume",
+            "text": "KEEP WEAVING",
+            "displayText": "KEEP WEAVI…",
+            "fontSize": 60,
+            "rect": [
+                128.0,
+                1348.0,
+                688.0,
+                135.0
+            ],
+            "glyphRect": [
+                301.0174255371094,
+                1381.3609619140625,
+                458.9651184082031,
+                43.9532470703125
+            ]
+        },
+        {
+            "id": "resume-play",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                217.0,
+                1374.0,
+                63.0,
+                65.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "accent-1",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                105.0,
+                151.0,
+                57.0,
+                57.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "accent-2",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                776.0,
+                151.0,
+                52.0,
+                54.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "accent-3",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                64.0,
+                1365.0,
+                50.0,
+                70.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "accent-4",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                830.0,
+                1366.0,
+                50.0,
+                70.0
+            ],
+            "glyphRect": []
+        }
+    ]
+}

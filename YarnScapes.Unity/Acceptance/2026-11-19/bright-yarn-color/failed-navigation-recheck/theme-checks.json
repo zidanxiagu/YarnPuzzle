@@ -1,0 +1,25 @@
+{
+    "method": "Isolated visual fixtures + actual UGUI raycast controls; separate framework test covers natural weaving and restart.",
+    "checks": [
+        "home_loaded",
+        "bundled_rounded_font",
+        "selected_library_is_round7_cyan",
+        "selected_library_label_is_white",
+        "resume_action_is_coral",
+        "action_text_is_ivory",
+        "production_uses_reference_cta_geometry",
+        "reference_coral_surface_loaded",
+        "reference_logo_loaded",
+        "home_and_action_glyphs_rendered",
+        "home_uses_plush_overview_with_synced_masks",
+        "category_buttons_use_reference_surfaces",
+        "category_filter_keeps_real_items",
+        "visible_category_row_does_not_jump",
+        "button_press_feedback",
+        "normal_user_save_unchanged"
+    ],
+    "failures": [
+        "saved_board_restored",
+        "System.Exception: Failed: saved_board_restored\n  at YarnScapes.Presentation.ThemeAcceptanceCapture.Require (System.String name, System.Boolean ok) [0x00016] in <b983ce5ad0e846999a89aa7b7b07a229>:0 \n  at YarnScapes.Presentation.ThemeAcceptanceCapture+<Run>d__8.MoveNext () [0x0053c] in <b983ce5ad0e846999a89aa7b7b07a229>:0 \n  at YarnScapes.Presentation.ThemeAcceptanceCapture+<Start>d__7.MoveNext () [0x00076] in <b983ce5ad0e846999a89aa7b7b07a229>:0 "
+    ]
+}

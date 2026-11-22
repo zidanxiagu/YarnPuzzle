@@ -1,0 +1,26 @@
+{
+  "prompt_record": "../aigc/ui-integration-2026-11-18/asset-prompts.json",
+  "assets": [
+    {
+      "resource": "UIArtV2/coral-button-v1",
+      "path": "Assets/Resources/UIArtV2/coral-button-v1.png",
+      "sha256": "f429b4d3bee518e68d58e2cb5c5bea5dd6913fd7139fa4a20d129a7d3c137244",
+      "method": "OpenAI built-in imagegen; original transparent PNG copied unchanged",
+      "status": "generated candidate, not exact source export"
+    },
+    {
+      "resource": "UIArtV2/honey-button-v1",
+      "path": "Assets/Resources/UIArtV2/honey-button-v1.png",
+      "sha256": "cc1b8ff298c25b9a44941e637ec67de7ff5c91982bcf84653e79f3b85c8f06d0",
+      "method": "OpenAI built-in imagegen; original transparent PNG copied unchanged",
+      "status": "generated candidate, not exact source export"
+    },
+    {
+      "resource": "UIArtV2/logo-v1",
+      "path": "Assets/Resources/UIArtV2/logo-v1.png",
+      "sha256": "2725cf58948bc3769faf44e66b1157b1df9d80c5215a5841aa09aa607cb38227",
+      "method": "OpenAI built-in imagegen; original transparent PNG copied unchanged",
+      "status": "generated candidate, not exact source export"
+    }
+  ]
+}

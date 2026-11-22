@@ -1,0 +1,22 @@
+{
+  "mode": "built-in image_gen",
+  "edits": [
+    {
+      "id": "home-final",
+      "file": "01-home-library.png",
+      "referenced_image_paths": [
+        "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-7ed1e1d3-0f07-41b2-98d4-ba630eb7b453.png",
+        "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-a7aa3b34-ba1f-4f5f-b898-9d73de42ebe9.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Image 1 is the home screen edit target. Image 2 is ONLY a reference for the bottom-right My tab's album icon.\nMake ONE tiny targeted consistency correction to image1: replace the human-profile outline icon above \"My\" in the bottom-right tab with a simple navy photo-album icon, a rounded rectangular outline with a small circle and mountain outline, matching the same icon in image2 but rendered NAVY on the unselected near-white home tab. Keep the My label unchanged. Keep Library active cyan and the other tabs white.\nPreserve EVERYTHING else in image1 exactly: full portrait dimensions, text, typography, logo, artwork, positions, all colors, progress68%, coral toy-plastic KEEP WEAVING button, cards, spacing and layout. Do not add a second icon or change the My tab to blue. The result is the same single full home screen with this one icon correction. No annotations or surrounding frame."
+    },
+    {
+      "id": "gameplay-final",
+      "file": "02-gameplay-ocean-dream.png",
+      "referenced_image_paths": [
+        "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-ef147d1a-1c88-4d10-a48b-93f9fe0a0261.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Image1 is the full game screen edit target. Preserve the entire interface, screen size, typography, palette, header, progress68%, toolbar, spools, coral SAVE button and geometry EXACTLY.\nMake one localized improvement INSIDE THE SQUARE WHALE BOARD ONLY: clarify that it is an unfinished color-by-number knitting picture. The existing white patches with a few giant number labels look like pasted tiles over already-knitted yarn. Replace those with a coherent, finer light ivory UNKNITTED FABRIC CELL GRID covering approximately the rightmost quarter to third of the board, with stepped/jagged boundaries following the whale and wave contours. Extend these unfilled patches enough that approximately 30% of the artwork is unfilled, concentrated upper-right and right/lower-right edge; preserve the left crescent, face, front body and most of the smiling blue whale clearly visible in filled yarn.\nUnfilled cells must be small and consistent in scale, matte flat fabric with fine subtle grid lines, each with one centered small navy number, not a glossy raised button. Use repeated numbers 1,2,3,4,5,6 across the blank pattern according to intended future color regions, not a single solid number. Show several cells numbered1 with a light blue interior focus tint to match selected blue spool1. Keep this highlight localized. They are genuine unfilled cells, so NO knitted V loops inside the numbered blank regions. At the boundary, finished blue/navy/cyan knit stitches transition into this flat numbered grid. Dense finished yarn stays tactile and matte, not plastic.\nThe change should feel like the same Ocean Dream artwork at the displayed 68% progress, not an overlay or an additional panel. No numbers on the filled whale's face. Do not change any text or buttons outside the canvas. No phone hardware, no legend, no new screen framing."
+    }
+  ]
+}

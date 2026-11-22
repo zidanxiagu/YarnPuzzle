@@ -1,0 +1,16 @@
+{
+  "approvedArtworkCount": 103,
+  "sourceMatchFailures": [],
+  "logicalDataFilesChecked": 107,
+  "changedLogicalDataFiles": [],
+  "runtimeChecks": {
+    "artwork": 215,
+    "theme": 30,
+    "gameplay": 22,
+    "restart": 6,
+    "weavekitCore": 31
+  },
+  "build": "Succeeded",
+  "completedShaderPixelMaxError": 0,
+  "platform": "macOS / Metal / Unity 2022.3.62f2"
+}

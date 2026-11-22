@@ -1,0 +1,20 @@
+{
+    "method": "Isolated visual fixtures + actual UGUI raycast controls; separate framework test covers natural weaving and restart.",
+    "checks": [
+        "home_loaded",
+        "bundled_rounded_font",
+        "selected_library_is_honey",
+        "resume_action_is_coral",
+        "action_text_is_ivory",
+        "button_press_feedback",
+        "saved_board_restored",
+        "spool_selection_is_honey",
+        "save_control_persists",
+        "game_settings_open",
+        "completed_tab_is_honey",
+        "six_completed_cards",
+        "settings_back_navigation",
+        "normal_user_save_unchanged"
+    ],
+    "failures": []
+}

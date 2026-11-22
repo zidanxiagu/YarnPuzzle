@@ -1,0 +1,606 @@
+{
+  "page": "collection",
+  "accepted": false,
+  "strict_pixel_tolerance": 0,
+  "native_size": [
+    941,
+    1672
+  ],
+  "actual_size": [
+    941,
+    1672
+  ],
+  "resized_for_diagnosis": false,
+  "mae_255": 53.386,
+  "changed_percent": 99.963,
+  "blockers": [
+    "reference_version_unresolved: needs-s5-selected-state-reference",
+    "layout_not_approved",
+    "font_not_approved",
+    "art_not_approved_or_missing: background, logo, panel, coral-button, honey-button, utility-button, nav-panel, progress-fill, accent-sparks, icons, font-t1, card-forest, card-fox, card-cake, card-bloom, card-moon, card-home",
+    "capture_metadata_mismatch: renderSource",
+    "pixel_mismatch: 1572775"
+  ],
+  "missing_art": [
+    "background",
+    "logo",
+    "panel",
+    "coral-button",
+    "honey-button",
+    "utility-button",
+    "nav-panel",
+    "progress-fill",
+    "accent-sparks",
+    "icons",
+    "font-t1",
+    "card-forest",
+    "card-fox",
+    "card-cake",
+    "card-bloom",
+    "card-moon",
+    "card-home"
+  ],
+  "regions": [
+    {
+      "id": "background",
+      "rect": [
+        0,
+        0,
+        941,
+        1672
+      ],
+      "mae_255": 53.386,
+      "changed_percent": 99.963
+    },
+    {
+      "id": "brand",
+      "rect": [
+        220,
+        8,
+        480,
+        112
+      ],
+      "mae_255": 60.718,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "settings",
+      "rect": [
+        797,
+        22,
+        90,
+        86
+      ],
+      "mae_255": 40.923,
+      "changed_percent": 99.871
+    },
+    {
+      "id": "settings-icon",
+      "rect": [
+        820,
+        41,
+        44,
+        44
+      ],
+      "mae_255": 92.051,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "album-panel",
+      "rect": [
+        28,
+        133,
+        885,
+        1520
+      ],
+      "mae_255": 58.824,
+      "changed_percent": 99.958
+    },
+    {
+      "id": "heading",
+      "rect": [
+        172,
+        144,
+        605,
+        87
+      ],
+      "mae_255": 57.083,
+      "changed_percent": 99.987
+    },
+    {
+      "id": "summary",
+      "rect": [
+        181,
+        235,
+        581,
+        49
+      ],
+      "mae_255": 61.168,
+      "changed_percent": 99.975
+    },
+    {
+      "id": "in-progress",
+      "rect": [
+        70,
+        302,
+        399,
+        77
+      ],
+      "mae_255": 30.272,
+      "changed_percent": 99.99
+    },
+    {
+      "id": "completed",
+      "rect": [
+        475,
+        301,
+        398,
+        78
+      ],
+      "mae_255": 134.406,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "forest",
+      "rect": [
+        64,
+        402,
+        396,
+        298
+      ],
+      "mae_255": 104.203,
+      "changed_percent": 99.972
+    },
+    {
+      "id": "forest-art",
+      "rect": [
+        78,
+        414,
+        368,
+        226
+      ],
+      "mae_255": 135.098,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "forest-title",
+      "rect": [
+        74,
+        643,
+        376,
+        48
+      ],
+      "mae_255": 49.709,
+      "changed_percent": 99.873
+    },
+    {
+      "id": "forest-check",
+      "rect": [
+        390,
+        645,
+        45,
+        38
+      ],
+      "mae_255": 51.143,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "fox",
+      "rect": [
+        481,
+        402,
+        397,
+        298
+      ],
+      "mae_255": 77.575,
+      "changed_percent": 99.937
+    },
+    {
+      "id": "fox-art",
+      "rect": [
+        495,
+        414,
+        369,
+        226
+      ],
+      "mae_255": 98.059,
+      "changed_percent": 99.999
+    },
+    {
+      "id": "fox-title",
+      "rect": [
+        491,
+        643,
+        377,
+        48
+      ],
+      "mae_255": 46.3,
+      "changed_percent": 99.95
+    },
+    {
+      "id": "fox-check",
+      "rect": [
+        808,
+        645,
+        45,
+        38
+      ],
+      "mae_255": 50.873,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "cake",
+      "rect": [
+        64,
+        717,
+        396,
+        292
+      ],
+      "mae_255": 65.672,
+      "changed_percent": 99.917
+    },
+    {
+      "id": "cake-art",
+      "rect": [
+        78,
+        729,
+        368,
+        220
+      ],
+      "mae_255": 80.616,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "cake-title",
+      "rect": [
+        74,
+        952,
+        376,
+        48
+      ],
+      "mae_255": 51.814,
+      "changed_percent": 99.906
+    },
+    {
+      "id": "cake-check",
+      "rect": [
+        390,
+        954,
+        45,
+        38
+      ],
+      "mae_255": 51.283,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "bloom",
+      "rect": [
+        481,
+        717,
+        397,
+        292
+      ],
+      "mae_255": 81.747,
+      "changed_percent": 99.931
+    },
+    {
+      "id": "bloom-art",
+      "rect": [
+        495,
+        729,
+        369,
+        220
+      ],
+      "mae_255": 103.317,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "bloom-title",
+      "rect": [
+        491,
+        952,
+        377,
+        48
+      ],
+      "mae_255": 52.062,
+      "changed_percent": 99.928
+    },
+    {
+      "id": "bloom-check",
+      "rect": [
+        808,
+        954,
+        45,
+        38
+      ],
+      "mae_255": 49.68,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "moon",
+      "rect": [
+        64,
+        1027,
+        396,
+        294
+      ],
+      "mae_255": 83.93,
+      "changed_percent": 99.951
+    },
+    {
+      "id": "moon-art",
+      "rect": [
+        78,
+        1039,
+        368,
+        222
+      ],
+      "mae_255": 105.494,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "moon-title",
+      "rect": [
+        74,
+        1264,
+        376,
+        48
+      ],
+      "mae_255": 55.016,
+      "changed_percent": 99.906
+    },
+    {
+      "id": "moon-check",
+      "rect": [
+        390,
+        1266,
+        45,
+        38
+      ],
+      "mae_255": 50.597,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "cottage",
+      "rect": [
+        481,
+        1027,
+        397,
+        294
+      ],
+      "mae_255": 66.271,
+      "changed_percent": 99.903
+    },
+    {
+      "id": "cottage-art",
+      "rect": [
+        495,
+        1039,
+        369,
+        222
+      ],
+      "mae_255": 79.531,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "cottage-title",
+      "rect": [
+        491,
+        1264,
+        377,
+        48
+      ],
+      "mae_255": 57.195,
+      "changed_percent": 99.928
+    },
+    {
+      "id": "cottage-check",
+      "rect": [
+        808,
+        1266,
+        45,
+        38
+      ],
+      "mae_255": 49.295,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "resume",
+      "rect": [
+        128,
+        1348,
+        688,
+        135
+      ],
+      "mae_255": 41.69,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "resume-play",
+      "rect": [
+        217,
+        1374,
+        63,
+        65
+      ],
+      "mae_255": 78.704,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "nav",
+      "rect": [
+        20,
+        1505,
+        901,
+        134
+      ],
+      "mae_255": 48.825,
+      "changed_percent": 99.969
+    },
+    {
+      "id": "nav-home",
+      "rect": [
+        32,
+        1517,
+        286,
+        112
+      ],
+      "mae_255": 25.848,
+      "changed_percent": 99.984
+    },
+    {
+      "id": "nav-home-icon",
+      "rect": [
+        147,
+        1525,
+        58,
+        48
+      ],
+      "mae_255": 71.209,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "nav-home-label",
+      "rect": [
+        39,
+        1571,
+        272,
+        43
+      ],
+      "mae_255": 39.22,
+      "changed_percent": 99.983
+    },
+    {
+      "id": "nav-daily",
+      "rect": [
+        329,
+        1517,
+        286,
+        112
+      ],
+      "mae_255": 19.378,
+      "changed_percent": 99.984
+    },
+    {
+      "id": "nav-daily-icon",
+      "rect": [
+        444,
+        1525,
+        58,
+        48
+      ],
+      "mae_255": 86.319,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "nav-daily-label",
+      "rect": [
+        336,
+        1571,
+        272,
+        43
+      ],
+      "mae_255": 19.766,
+      "changed_percent": 99.991
+    },
+    {
+      "id": "nav-collection",
+      "rect": [
+        626,
+        1517,
+        286,
+        112
+      ],
+      "mae_255": 124.856,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "nav-collection-icon",
+      "rect": [
+        741,
+        1525,
+        58,
+        48
+      ],
+      "mae_255": 76.165,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "nav-collection-label",
+      "rect": [
+        633,
+        1571,
+        272,
+        43
+      ],
+      "mae_255": 134.98,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "accent-1",
+      "rect": [
+        105,
+        151,
+        57,
+        57
+      ],
+      "mae_255": 60.321,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "accent-2",
+      "rect": [
+        776,
+        151,
+        52,
+        54
+      ],
+      "mae_255": 59.53,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "accent-3",
+      "rect": [
+        64,
+        1365,
+        50,
+        70
+      ],
+      "mae_255": 48.726,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "accent-4",
+      "rect": [
+        830,
+        1366,
+        50,
+        70
+      ],
+      "mae_255": 48.565,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "nav-divider-1",
+      "rect": [
+        338,
+        1535,
+        4,
+        75
+      ],
+      "mae_255": 34.509,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "nav-divider-2",
+      "rect": [
+        622,
+        1535,
+        4,
+        75
+      ],
+      "mae_255": 32.122,
+      "changed_percent": 100.0
+    }
+  ]
+}

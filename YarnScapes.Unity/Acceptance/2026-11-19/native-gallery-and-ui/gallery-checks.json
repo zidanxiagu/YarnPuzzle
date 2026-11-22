@@ -1,0 +1,1036 @@
+{
+  "scope": "Cache/source integrity, alpha coverage at original paintable cell centers, native dimensions. Texture beauty remains a visual review.",
+  "entries": [
+    {
+      "level": "level_374992",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_305683",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_338372",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_325102",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_374985",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_332201",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_334497",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_375000",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_332207",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_329239",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_374987",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_375006",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_374961",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_374967",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_366408",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_335868",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_374964",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_374960",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_374966",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_356382",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_366413",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_366411",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_366407",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_339695",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_356377",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_356389",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_335856",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_331866",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_356380",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_356384",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_339696",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_366393",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_332542",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_341538",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_350979",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_314787",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_340340",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_356394",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_356393",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_356378",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_356385",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_356396",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326863",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326861",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326859",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326844",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326928",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_61636",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_61539",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326837",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_207686",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326943",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326867",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_61545",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_62445",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326873",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326834",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326839",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326865",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326880",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326866",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326929",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_315757",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_338632",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_324618",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_338639",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326874",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326848",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326862",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326840",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326835",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326845",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326877",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326876",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_327005",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_337743",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326925",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326855",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326983",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326860",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326946",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326878",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_314544",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_314646",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326879",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326927",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326858",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326872",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326852",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326963",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_325092",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_328574",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_331919",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326933",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_324615",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_322381",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326920",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326921",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326932",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326850",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326944",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_326853",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    },
+    {
+      "level": "level_314809",
+      "size": [
+        1536,
+        1536
+      ],
+      "source_sha256_matches": true,
+      "render_sha256_matches": true,
+      "paintable_center_coverage": 1.0
+    }
+  ],
+  "failures": []
+}

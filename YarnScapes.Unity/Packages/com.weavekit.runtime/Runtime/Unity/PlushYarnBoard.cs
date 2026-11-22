@@ -13,15 +13,15 @@ namespace WeaveKit.Unity
         private int renderLayer;
         private int geometrySeed;
         private Color[] palette;
-        private const int StitchesAcross = 3;
-        private const int StitchRows = 4;
+        private const int StitchesAcross = 1;
+        private const int StitchRows = 1;
         private const float StitchPitch = 1f / StitchesAcross;
         private const float RowPitch = 1f / StitchRows;
         private const float StitchScale = 2f / StitchesAcross;
         // Keep every mesh below the 16-bit index limit even at isolated cells.
         private const int CellsPerChunk = 16;
         private const int Steps = 16;
-        private const int Sides = 6;
+        private const int Sides = 10;
         private GridDefinition level;
         private GameObject stage;
         private Camera yarnCamera;
@@ -35,6 +35,8 @@ namespace WeaveKit.Unity
         private Shader heightShader;
         private RenderTexture heightTarget;
         private static int stageSerial;
+        private static readonly Stack<int> freeStageSlots=new Stack<int>();
+        private int stageSlot=-1;
         public bool HasContactShadows => heightTarget != null && heightShader != null;
         private readonly List<Chunk> chunks = new List<Chunk>();
         private readonly HashSet<int> filled = new HashSet<int>();
@@ -104,12 +106,15 @@ namespace WeaveKit.Unity
             fiberMaterial.SetVector("_BoardSize",new Vector4(level.Width,level.Height,0,0));
             compositeMaterial = new Material(uiShader);
             stage = new GameObject("PlushYarn3DStage");
-            stage.transform.position = new Vector3(2000+1000*stageSerial++, 0, 0);
+            UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(stage,gameObject.scene);
+            stageSlot=freeStageSlots.Count>0?freeStageSlots.Pop():stageSerial++;
+            stage.transform.position = new Vector3(2000+1000*stageSlot, 0, 0);
             var cameraObject = new GameObject("YarnCamera", typeof(Camera));
             cameraObject.transform.SetParent(stage.transform, false);
             cameraObject.transform.localPosition = new Vector3(0, 0, -6);
             yarnCamera = cameraObject.GetComponent<Camera>();
             yarnCamera.enabled = false;
+            yarnCamera.scene=gameObject.scene;
             yarnCamera.orthographic = true;
             yarnCamera.orthographicSize = level.Height * .5f;
             yarnCamera.nearClipPlane = .1f; yarnCamera.farClipPlane = 20;
@@ -121,7 +126,7 @@ namespace WeaveKit.Unity
             var heightObject=new GameObject("WoolHeightCamera",typeof(Camera));
             heightObject.transform.SetParent(stage.transform,false);
             heightCamera=heightObject.GetComponent<Camera>();
-            heightCamera.CopyFrom(yarnCamera);heightCamera.enabled=false;
+            heightCamera.CopyFrom(yarnCamera);heightCamera.enabled=false;heightCamera.scene=gameObject.scene;
             heightCamera.transform.localPosition=new Vector3(0,0,-6);
             heightCamera.allowMSAA=false;
             foreach(var material in new[]{strandMaterial,pileMaterial,bedMaterial,fiberMaterial})
@@ -186,7 +191,7 @@ namespace WeaveKit.Unity
                 // Neighboring courses relax sideways by different amounts.
                 // This is a small nonperiodic drift, not alternating brick rows.
                 var courseRng=new System.Random(unchecked(course*83492791+72931));
-                var courseDrift=(Next(courseRng)-.5f)*StitchPitch*.28f;
+                var courseDrift=(Next(courseRng)-.5f)*StitchPitch*.12f;
                 var shiftX=(a-.5f)*.042f+courseDrift+(Next(shapeRng)-.5f)*.027f;
                 if((col==0&&(edges&1)!=0&&shiftX<0)||(col==StitchesAcross-1&&(edges&2)!=0&&shiftX>0))shiftX*=.3f;
                 var above=index-level.Width;
@@ -201,7 +206,7 @@ namespace WeaveKit.Unity
                     crossing=.012f+Next(shapeRng)*.010f,
                     tuckedCrown=row<StitchRows-1||(above>=0&&level.Cells[above]==level.Cells[index])};
                 MaxStitchVariation=Mathf.Max(MaxStitchVariation,shape.shift.magnitude);
-                var radius = .093f * StitchScale * (.94f+c*.09f+Next(shapeRng)*.08f);
+                var radius = .128f * StitchScale * (.94f+c*.09f+Next(shapeRng)*.08f);
                 Strand(chunk, shape, false, radius, baseColor, meta, rng);
                 Strand(chunk, shape, true, radius, baseColor, meta, rng);
                 if(col==0 && (edges&1)!=0) BoundaryFringe(chunk,shape,false,radius,baseColor,meta,1,rng);
@@ -218,6 +223,19 @@ namespace WeaveKit.Unity
             dirty = true;
             if (animate) animateUntil = Time.unscaledTime + .23f;
             GenerationMilliseconds+=(System.Diagnostics.Stopwatch.GetTimestamp()-generationStart)*1000.0/System.Diagnostics.Stopwatch.Frequency;
+        }
+
+        // Editor thumbnail baking uses exactly the live board geometry and lighting.
+        public Texture2D CaptureTexture(int width)
+        {
+            if(!Ready) throw new InvalidOperationException("Wool is not initialized.");
+            if(gridDirty){weaveGrid.SetPixels32(weavePixels);weaveGrid.Apply(false,false);gridDirty=false;}
+            foreach(var chunk in chunks) if(chunk.needsUpload){chunk.Upload();chunk.needsUpload=false;}
+            AllocateTarget(width);RenderHeightField();yarnCamera.Render();
+            var previous=RenderTexture.active;RenderTexture.active=target;
+            var texture=new Texture2D(target.width,target.height,TextureFormat.RGBA32,false);
+            texture.ReadPixels(new Rect(0,0,target.width,target.height),0,0);texture.Apply();
+            RenderTexture.active=previous;return texture;
         }
 
         private static float Next(System.Random rng) => (float)rng.NextDouble();
@@ -333,7 +351,7 @@ namespace WeaveKit.Unity
             }
             // Attach flyaways to the actual tube frame. A screen-space radial
             // offset can bury hairs inside the curve, making them invisible.
-            for (var h=0; h<6; h++)
+            for (var h=0; h<32; h++)
             {
                 var t=.115f+Next(rng)*.77f;
                 var c=Curve(shape,mirror,t);
@@ -350,8 +368,8 @@ namespace WeaveKit.Unity
                 var end=root+direction*length;
                 var middle=root+direction*length*.5f+new Vector3(-direction.y,direction.x,0)*length*.28f;
                 var tint=Color.Lerp(color,new Color(.93f,.9f,.84f),.035f)*( .88f+Next(rng)*.10f);
-                tint.a=.30f+Next(rng)*.22f;
-                Hair(chunk.hair,root,middle,end,(.0060f+Next(rng)*.0060f)*StitchScale,tint,meta);
+                tint.a=.44f+Next(rng)*.25f;
+                Hair(chunk.hair,root,middle,end,(.0035f+Next(rng)*.0045f)*StitchScale,tint,meta);
             }
         }
         private static void Hair(Geometry mesh, Vector3 a, Vector3 control, Vector3 b, float width, Color color, Vector4 meta)
@@ -425,13 +443,13 @@ namespace WeaveKit.Unity
         }
         private void AllocateTarget(int width)
         {
-            if(target!=null) { target.Release();Destroy(target); }
+            if(target!=null) { target.Release();ReleaseOwned(target); }
             target=new RenderTexture(width,Mathf.RoundToInt(width*level.Height/(float)level.Width),24,RenderTextureFormat.ARGB32);
             target.name="PlushYarnRender";target.antiAliasing=2;
             target.filterMode=FilterMode.Bilinear;target.wrapMode=TextureWrapMode.Clamp;
             target.Create();yarnCamera.targetTexture=target;display.texture=target;
             yarnCamera.aspect=level.Width/(float)level.Height;dirty=true;
-            if(heightTarget!=null){heightTarget.Release();Destroy(heightTarget);}
+            if(heightTarget!=null){heightTarget.Release();ReleaseOwned(heightTarget);}
             heightTarget=new RenderTexture(width,target.height,24,RenderTextureFormat.ARGBHalf,RenderTextureReadWrite.Linear);
             heightTarget.name="ActualYarnHeight";heightTarget.filterMode=FilterMode.Bilinear;
             heightTarget.wrapMode=TextureWrapMode.Clamp;heightTarget.Create();
@@ -455,7 +473,7 @@ namespace WeaveKit.Unity
             RenderHeightField();yarnCamera.Render();
             SaveRenderTexture(proof,path);
             yarnCamera.targetTexture=oldTarget;yarnCamera.orthographicSize=oldSize;yarnCamera.aspect=oldAspect;
-            proof.Release();Destroy(proof);dirty=true;
+            proof.Release();ReleaseOwned(proof);dirty=true;
         }
         public void SaveHeightDiagnostic(string path)
         {
@@ -491,19 +509,25 @@ namespace WeaveKit.Unity
             var old=RenderTexture.active;RenderTexture.active=texture;
             var copy=new Texture2D(texture.width,texture.height,TextureFormat.RGBA32,false);
             copy.ReadPixels(new Rect(0,0,texture.width,texture.height),0,0);copy.Apply();
-            System.IO.File.WriteAllBytes(path,copy.EncodeToPNG());Destroy(copy);RenderTexture.active=old;
+            System.IO.File.WriteAllBytes(path,copy.EncodeToPNG());ReleaseOwned(copy);RenderTexture.active=old;
+        }
+        private static void ReleaseOwned(UnityEngine.Object value)
+        {
+            if(value==null)return;
+            if(Application.isPlaying)UnityEngine.Object.Destroy(value);else UnityEngine.Object.DestroyImmediate(value);
         }
         private void OnDestroy()
         {
-            Clear();if(stage!=null)Destroy(stage);
-            if(display!=null)Destroy(display.gameObject);
-            if(target!=null){target.Release();Destroy(target);}
-            if(heightTarget!=null){heightTarget.Release();Destroy(heightTarget);}
-            if(strandMaterial!=null)Destroy(strandMaterial);if(fiberMaterial!=null)Destroy(fiberMaterial);
-            if(pileMaterial!=null)Destroy(pileMaterial);
-            if(bedMaterial!=null)Destroy(bedMaterial);if(weaveGrid!=null)Destroy(weaveGrid);
-            if(bedPalette!=null)Destroy(bedPalette);
-            if(compositeMaterial!=null)Destroy(compositeMaterial);
+            Clear();if(stage!=null)ReleaseOwned(stage);
+            if(stageSlot>=0){freeStageSlots.Push(stageSlot);stageSlot=-1;}
+            if(display!=null)ReleaseOwned(display.gameObject);
+            if(target!=null){target.Release();ReleaseOwned(target);}
+            if(heightTarget!=null){heightTarget.Release();ReleaseOwned(heightTarget);}
+            if(strandMaterial!=null)ReleaseOwned(strandMaterial);if(fiberMaterial!=null)ReleaseOwned(fiberMaterial);
+            if(pileMaterial!=null)ReleaseOwned(pileMaterial);
+            if(bedMaterial!=null)ReleaseOwned(bedMaterial);if(weaveGrid!=null)ReleaseOwned(weaveGrid);
+            if(bedPalette!=null)ReleaseOwned(bedPalette);
+            if(compositeMaterial!=null)ReleaseOwned(compositeMaterial);
         }
         private sealed class Chunk
         {
@@ -526,7 +550,7 @@ namespace WeaveKit.Unity
                 // their GPU buffers instead of retaining two CPU copies too.
                 if(cellCount==CellsPerChunk) {body.Seal();hair.Seal();bed.Seal();}
             }
-            public void Dispose(){if(root!=null)root.SetActive(false);body.Dispose();hair.Dispose();bed.Dispose();Destroy(root);}
+            public void Dispose(){if(root!=null)root.SetActive(false);body.Dispose();hair.Dispose();bed.Dispose();ReleaseOwned(root);}
         }
         private sealed class Geometry
         {
@@ -567,7 +591,7 @@ namespace WeaveKit.Unity
                 colors.Clear();colors.TrimExcess();uv.Clear();uv.TrimExcess();
                 cells.Clear();cells.TrimExcess();triangles.Clear();triangles.TrimExcess();
             }
-            public void Dispose(){Destroy(mesh);}
+            public void Dispose(){ReleaseOwned(mesh);}
         }
     }
 }

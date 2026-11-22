@@ -1,0 +1,36 @@
+{
+    "method": "Unity Editor-only native material render. Same point-sampled level texture, cell grid, alpha mask, fit and placement in every column. No AI redraw or source image editing. No production material changes.",
+    "levelIds": [
+        "level_332201",
+        "level_374985",
+        "level_325102",
+        "level_338372",
+        "level_305683",
+        "level_374992"
+    ],
+    "sourceHashes": [
+        "d7d6d0f11094a345a51a376b5fc2f25950a0a51d9d8342f44d9cb68dce292bf7",
+        "a29b0a4b509bf1a9838d0c1fad3503666578cac0b1d838c72e897507d909ba71",
+        "c62d231d4ebcb635c36e94d538220a7623482e0a601b024570ff24833f8f06d4",
+        "2c4c93a8e276e710dc987a20c5f3db92581f08ec3527f58f747adad57aa25451",
+        "37baeb5c3fffe53569b171d7a8b569b162ba69a1b861de6f430dca6c01443447",
+        "1d5a2e842ac18512d698212f25cd5fea82b5b0b34e1b6ef647ed6d61adaff735"
+    ],
+    "widths": [
+        106,
+        108,
+        78,
+        85,
+        73,
+        106
+    ],
+    "heights": [
+        106,
+        108,
+        78,
+        85,
+        73,
+        106
+    ],
+    "sourceFilesUnchanged": true
+}

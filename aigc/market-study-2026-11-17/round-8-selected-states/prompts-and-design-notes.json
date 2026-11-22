@@ -1,0 +1,68 @@
+{
+  "mode": "built-in image_gen",
+  "request": "控件选中状态的颜色再对比几种",
+  "lockedStyle": "T1 + C1, A coral toy-plastic main action, approved sky/near-white surfaces",
+  "scope": "Selected category chips, segmented controls, bottom navigation, spool outline/check and number-cell focus outline only.",
+  "invariants": [
+    "Primary CTA coral unchanged",
+    "Actual yarn colors unchanged",
+    "Progress bars and completion status colors unchanged",
+    "Unselected controls unchanged"
+  ],
+  "palettes": [
+    {
+      "id": "S1",
+      "name": "AQUA",
+      "nameZh": "青蓝",
+      "fill": "#09B4D3",
+      "ink": "#FFF7E6",
+      "edge": "#078DA9"
+    },
+    {
+      "id": "S2",
+      "name": "BLUE",
+      "nameZh": "宝蓝",
+      "fill": "#397BDA",
+      "ink": "#FFF7E6",
+      "edge": "#265EA9"
+    },
+    {
+      "id": "S3",
+      "name": "JADE",
+      "nameZh": "翡翠绿",
+      "fill": "#199D85",
+      "ink": "#FFF7E6",
+      "edge": "#127562"
+    },
+    {
+      "id": "S4",
+      "name": "LILAC",
+      "nameZh": "淡紫",
+      "fill": "#906BD8",
+      "ink": "#FFF7E6",
+      "edge": "#6949AE"
+    },
+    {
+      "id": "S5",
+      "name": "HONEY",
+      "nameZh": "蜂蜜黄",
+      "fill": "#FFC847",
+      "ink": "#17345C",
+      "edge": "#D39218"
+    },
+    {
+      "id": "S6",
+      "name": "PEACH",
+      "nameZh": "蜜桃",
+      "fill": "#FFBD9C",
+      "ink": "#17345C",
+      "edge": "#E7835A"
+    }
+  ],
+  "referenceImages": [
+    "/Users/lmgzsPro01/Nexis/YarnPuzzle/aigc/market-study-2026-11-17/round-7-selected-ui/01-home-library.png",
+    "/Users/lmgzsPro01/Nexis/YarnPuzzle/aigc/market-study-2026-11-17/round-7-selected-ui/03-my-collection.png",
+    "/Users/lmgzsPro01/Nexis/YarnPuzzle/aigc/market-study-2026-11-17/round-7-selected-ui/02-gameplay-ocean-dream.png"
+  ],
+  "comparisonPrompt": "Use case: ui-mockup.\nAsset type: a focused SELECTED-CONTROL COLOR comparison board for the approved YarnScapes UI.\nInput image1 is the approved HOME, image2 the COLLECTION, image3 the GAME. These are visual/component references. Keep T1 friendly rounded bold lettering, C1 navy and ivory typography, pale sky background, near-white rounded surfaces, soft blue panel borders and the EXACT APPROVED coral toy-plastic main action. User asks ONLY to explore the colors of SELECTED STATES.\nOutput one high-resolution landscape 3:2 graphic, ideally 2048x1365-like proportions, straight-on polished design board. Title exactly \"SELECTED STATES / 6 COLORS\". Subtitle \"SAME UI / SAME CORAL ACTION\".\nLAYOUT: a precise 3-column by 2-row grid of six equally sized white softly rounded comparison tiles on a pale sky blue background. Each tile is an identical compact control-specimen layout with comfortable spacing and legible labels. This is not six mini full phones: remove unnecessary artwork and page headers so the controls are sufficiently LARGE to compare. No device hardware or perspective. Use short plain navy tile labels S1 AQUA, S2 BLUE, S3 JADE, S4 LILAC, S5 HONEY, S6 PEACH, each with one small swatch.\nEvery tile contains these SAME component specimens in this order:\n1. Category chips \"All\" and \"Animals\": All is selected in the candidate color, Animals unselected near-white/navy.\n2. Segmented selector \"In Progress\" and \"Completed\": only Completed selected in candidate color, In Progress near-white/navy. Both labels must fit.\n3. A rounded white bottom-nav specimen with three icons and labels \"Library\", \"Daily\", \"My\". Only My selected with candidate-colored rounded fill; Library and Daily white/navy. Use book, calendar and framed-picture icons respectively. Same geometry as reference.\n4. A compact two-item gameplay row: on LEFT one small blue-yarn wooden spool with number1, outlined with a candidate-color selected ring and a small check badge. The blue yarn and wooden spool are identical in ALL six tiles, never recolor the yarn to the candidate hue. On RIGHT a small 2x3 ivory number grid containing 1,2,3 / 1,2,3. Only the two number1 cells get a clear candidate-colored outline and a tiny matching corner-dot; their interior remains the SAME pale blue tint in all candidates, navy number1 visible. Thus the selection stroke is the theme color while the cell's fill still represents the actual blue yarn. Other cells stay ivory/navy. Keep the ring and check redundant selection cues, no additional card art.\n5. A small yet legible coral toy-plastic button \"PLAY\" with ivory play triangle. This is a FIXED comparison anchor, not a selected toggle, and must be IDENTICAL warm coral #F66B55, deeper coral lower edge, restrained top-left glint, ivory label in all SIX tiles. Do not recolor it to the candidate hue.\nCOLOR VARIANTS read left to right, top to bottom:\nS1 AQUA: saturated bright aqua #09B4D3, darker edge #078DA9, selected text/icons warm ivory #FFF7E6.\nS2 BLUE: bright cornflower/royal blue #397BDA, edge #265EA9, selected text/icons ivory.\nS3 JADE: fresh saturated jade green #199D85, edge #127562, selected text/icons ivory.\nS4 LILAC: cheerful medium lilac purple #906BD8, edge #6949AE, selected text/icons ivory.\nS5 HONEY: sunny golden yellow #FFC847, edge #D39218, selected text/icons DARK NAVY #17345C for clear legibility, not white.\nS6 PEACH: luminous warm peach #FFBD9C, edge #E7835A, selected text/icons DARK NAVY #17345C, not white.\nSelected controls all share the same shallow rounded toy-plastic material, same sizes and depth. Material does not vary. Unselected controls always near-white navy, with subtle blue edges. Candidate theme affects ONLY selected fills, selected outline and check badge. No tinted whole panels, no colored backgrounds per tile. Main CTA coral and pale sky surround are fixed across every tile. Progress bars and completion status are not part of this experiment and need not be shown. Color palettes must be distinctly different, not variations of blue. Keep small grid and number examples crisp, not doodles. No hexadecimal text printed inside the design."
+}

@@ -1,0 +1,20 @@
+{
+  "mode": "built-in image_gen",
+  "request": "s5出一个首页看下",
+  "variant": "S5 HONEY selected states",
+  "changes": [
+    "All category selected fill + label",
+    "Library bottom navigation selected fill + icon/label"
+  ],
+  "preserved": [
+    "A coral toy-plastic main button",
+    "T1 rounded bold / C1 typography",
+    "Teal progress indicator",
+    "All page structure and artwork"
+  ],
+  "references": [
+    "/Users/lmgzsPro01/Nexis/YarnPuzzle/aigc/market-study-2026-11-17/round-7-selected-ui/01-home-library.png",
+    "/Users/lmgzsPro01/Nexis/YarnPuzzle/aigc/market-study-2026-11-17/round-8-selected-states/selected-state-colors-6.png"
+  ],
+  "prompt": "Use case: precise-object-edit.\nImage 1 is the approved full YarnScapes HOME screen and is the edit target.\nImage 2 is a supporting color reference: use ONLY the S5 HONEY tile in the bottom center, ignore every other candidate.\nMake this exact targeted color edit to image1:\n1. The SELECTED \"All\" category chip near the top: replace its cyan fill with the bright S5 honey yellow #FFC847, with a slightly deeper golden lower edge #D39218 and a restrained light top highlight. Change the All label to dark navy #17345C.\n2. The SELECTED \"Library\" item at bottom-left in the bottom navigation bar: replace its cyan fill with the SAME bright honey yellow, same soft shallow depth. Change the open-book icon and Library label to dark navy #17345C, matching the S5 example.\nDo not change any other component or color. In particular KEEP the teal/cyan 68% progress bar exactly as it is: progress is not selected state. Keep the large KEEP WEAVING primary button CORAL toy plastic #F66B55 with warm ivory text and play icon, not yellow. Preserve T1 rounded bold type, the pale sky background, near-white cards, logo, all artwork, all labels, sizes, positions, shadows and spacing. Other category chips remain near-white/navy. Daily and My stay unselected near-white/navy. The My icon remains the framed-picture/album icon. Do not tint the full UI yellow or add new text.\nOutput ONLY the edited single complete portrait home screen, same aspect and framing as image1, all top and bottom elements fully visible. No comparison board, no phone hardware, no caption saying S5, no extra decorative honey/bees. This is the approved A / T1+C1 home with S5 selected-control colors applied in precisely the two existing selected locations."
+}

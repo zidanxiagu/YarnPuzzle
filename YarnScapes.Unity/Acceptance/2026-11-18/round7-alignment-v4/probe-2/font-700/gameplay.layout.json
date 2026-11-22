@@ -1,0 +1,372 @@
+{
+    "page": "gameplay",
+    "source": "production Bootstrap; native camera capture; no reference compositing",
+    "width": 941,
+    "height": 1672,
+    "elements": [
+        {
+            "id": "back",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                33.0,
+                34.0,
+                100.0,
+                92.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "back-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                68.0,
+                55.0,
+                36.0,
+                50.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "heading",
+            "text": "Rainbow Star",
+            "displayText": "Rainbow Star",
+            "fontSize": 66,
+            "rect": [
+                220.0,
+                39.0,
+                502.0,
+                81.0
+            ],
+            "glyphRect": [
+                247.24813842773438,
+                48.92156982421875,
+                448.50372314453127,
+                55.07843017578125
+            ]
+        },
+        {
+            "id": "settings",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                806.0,
+                34.0,
+                102.0,
+                92.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "settings-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                834.0,
+                54.0,
+                48.0,
+                48.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "progress",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                48.0,
+                152.0,
+                729.0,
+                52.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "percent",
+            "text": "68%",
+            "displayText": "68%",
+            "fontSize": 47,
+            "rect": [
+                799.0,
+                150.0,
+                101.0,
+                57.0
+            ],
+            "glyphRect": [
+                801.0,
+                158.0,
+                95.0,
+                38.0
+            ]
+        },
+        {
+            "id": "board-mat",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                21.0,
+                234.0,
+                898.0,
+                808.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "board",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                39.0,
+                252.0,
+                862.0,
+                774.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "palette",
+            "text": "1",
+            "displayText": "1",
+            "fontSize": 49,
+            "rect": [
+                21.0,
+                1163.0,
+                898.0,
+                238.0
+            ],
+            "glyphRect": [
+                59.0,
+                1189.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "id": "spool-1",
+            "text": "1",
+            "displayText": "1",
+            "fontSize": 49,
+            "rect": [
+                59.0,
+                1188.0,
+                113.0,
+                177.0
+            ],
+            "glyphRect": [
+                59.0,
+                1189.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "id": "spool-2",
+            "text": "2",
+            "displayText": "2",
+            "fontSize": 49,
+            "rect": [
+                198.0,
+                1188.0,
+                113.0,
+                177.0
+            ],
+            "glyphRect": [
+                198.0,
+                1189.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "id": "spool-3",
+            "text": "3",
+            "displayText": "3",
+            "fontSize": 49,
+            "rect": [
+                337.0,
+                1188.0,
+                113.0,
+                177.0
+            ],
+            "glyphRect": [
+                337.0,
+                1189.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "id": "spool-4",
+            "text": "4",
+            "displayText": "4",
+            "fontSize": 49,
+            "rect": [
+                476.0,
+                1188.0,
+                113.0,
+                177.0
+            ],
+            "glyphRect": [
+                476.0,
+                1189.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "id": "spool-5",
+            "text": "5",
+            "displayText": "5",
+            "fontSize": 49,
+            "rect": [
+                615.0,
+                1188.0,
+                113.0,
+                177.0
+            ],
+            "glyphRect": [
+                615.0,
+                1189.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "id": "spool-6",
+            "text": "6",
+            "displayText": "6",
+            "fontSize": 49,
+            "rect": [
+                754.0,
+                1188.0,
+                113.0,
+                177.0
+            ],
+            "glyphRect": [
+                754.0,
+                1189.0,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "id": "instruction",
+            "text": "Choose a color, tap its number",
+            "displayText": "Choose a color, tap its number",
+            "fontSize": 43,
+            "rect": [
+                140.0,
+                1417.0,
+                661.0,
+                63.0
+            ],
+            "glyphRect": [
+                172.0,
+                1422.0,
+                598.0,
+                43.0
+            ]
+        },
+        {
+            "id": "reset",
+            "text": "Reset",
+            "displayText": "Reset",
+            "fontSize": 49,
+            "rect": [
+                33.0,
+                1505.0,
+                281.0,
+                124.0
+            ],
+            "glyphRect": [
+                168.0,
+                1546.0,
+                109.0,
+                32.0
+            ]
+        },
+        {
+            "id": "save",
+            "text": "SAVE",
+            "displayText": "SAVE",
+            "fontSize": 74,
+            "rect": [
+                337.0,
+                1498.0,
+                573.0,
+                139.0
+            ],
+            "glyphRect": [
+                594.0,
+                1532.0,
+                186.0,
+                57.0
+            ]
+        },
+        {
+            "id": "save-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                480.0,
+                1521.0,
+                83.0,
+                82.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "zoom-out",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                192.0,
+                1063.0,
+                111.0,
+                78.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "fit",
+            "text": "Fit",
+            "displayText": "Fit",
+            "fontSize": 45,
+            "rect": [
+                348.0,
+                1063.0,
+                244.0,
+                78.0
+            ],
+            "glyphRect": [
+                488.0,
+                1084.0,
+                45.0,
+                30.0
+            ]
+        },
+        {
+            "id": "zoom-in",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                637.0,
+                1063.0,
+                111.0,
+                78.0
+            ],
+            "glyphRect": []
+        }
+    ]
+}

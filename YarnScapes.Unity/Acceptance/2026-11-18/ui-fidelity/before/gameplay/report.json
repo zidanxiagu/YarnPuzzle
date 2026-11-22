@@ -1,0 +1,303 @@
+{
+  "page": "gameplay",
+  "accepted": false,
+  "strict_pixel_tolerance": 0,
+  "native_size": [
+    941,
+    1672
+  ],
+  "actual_size": [
+    540,
+    960
+  ],
+  "resized_for_diagnosis": true,
+  "mae_255": 60.577,
+  "changed_percent": 99.993,
+  "blockers": [
+    "capture_resolution_not_native: diagnostic resizing is NOT acceptance",
+    "reference_version_unresolved: needs-s5-selected-state-reference",
+    "layout_not_approved",
+    "font_not_approved",
+    "art_not_approved_or_missing: background, panel, coral-button, utility-button, progress-track, progress-fill, icons, font-t1, ocean-board, spool",
+    "capture_provenance_missing",
+    "pixel_mismatch: 1573237"
+  ],
+  "missing_art": [
+    "background",
+    "panel",
+    "coral-button",
+    "utility-button",
+    "progress-track",
+    "progress-fill",
+    "icons",
+    "font-t1",
+    "ocean-board",
+    "spool"
+  ],
+  "regions": [
+    {
+      "id": "background",
+      "rect": [
+        0,
+        0,
+        941,
+        1672
+      ],
+      "mae_255": 60.577,
+      "changed_percent": 99.993
+    },
+    {
+      "id": "back",
+      "rect": [
+        33,
+        34,
+        100,
+        92
+      ],
+      "mae_255": 22.507,
+      "changed_percent": 99.891
+    },
+    {
+      "id": "back-icon",
+      "rect": [
+        68,
+        55,
+        36,
+        50
+      ],
+      "mae_255": 66.514,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "heading",
+      "rect": [
+        220,
+        39,
+        502,
+        81
+      ],
+      "mae_255": 51.407,
+      "changed_percent": 99.998
+    },
+    {
+      "id": "settings",
+      "rect": [
+        806,
+        34,
+        102,
+        92
+      ],
+      "mae_255": 29.448,
+      "changed_percent": 99.883
+    },
+    {
+      "id": "settings-icon",
+      "rect": [
+        834,
+        54,
+        48,
+        48
+      ],
+      "mae_255": 78.072,
+      "changed_percent": 99.653
+    },
+    {
+      "id": "progress",
+      "rect": [
+        48,
+        152,
+        729,
+        52
+      ],
+      "mae_255": 25.068,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "percent",
+      "rect": [
+        799,
+        150,
+        101,
+        57
+      ],
+      "mae_255": 52.311,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "board-mat",
+      "rect": [
+        21,
+        234,
+        898,
+        808
+      ],
+      "mae_255": 95.05,
+      "changed_percent": 99.998
+    },
+    {
+      "id": "board",
+      "rect": [
+        39,
+        252,
+        862,
+        774
+      ],
+      "mae_255": 102.104,
+      "changed_percent": 99.999
+    },
+    {
+      "id": "zoom-out",
+      "rect": [
+        192,
+        1063,
+        111,
+        78
+      ],
+      "mae_255": 23.745,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "fit",
+      "rect": [
+        348,
+        1063,
+        244,
+        78
+      ],
+      "mae_255": 32.935,
+      "changed_percent": 99.916
+    },
+    {
+      "id": "zoom-in",
+      "rect": [
+        637,
+        1063,
+        111,
+        78
+      ],
+      "mae_255": 29.938,
+      "changed_percent": 99.965
+    },
+    {
+      "id": "palette",
+      "rect": [
+        21,
+        1163,
+        898,
+        238
+      ],
+      "mae_255": 56.01,
+      "changed_percent": 99.982
+    },
+    {
+      "id": "spool-1",
+      "rect": [
+        59,
+        1188,
+        113,
+        177
+      ],
+      "mae_255": 84.657,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "spool-2",
+      "rect": [
+        198,
+        1188,
+        113,
+        177
+      ],
+      "mae_255": 78.38,
+      "changed_percent": 99.985
+    },
+    {
+      "id": "spool-3",
+      "rect": [
+        337,
+        1188,
+        113,
+        177
+      ],
+      "mae_255": 44.339,
+      "changed_percent": 99.975
+    },
+    {
+      "id": "spool-4",
+      "rect": [
+        476,
+        1188,
+        113,
+        177
+      ],
+      "mae_255": 110.02,
+      "changed_percent": 99.99
+    },
+    {
+      "id": "spool-5",
+      "rect": [
+        615,
+        1188,
+        113,
+        177
+      ],
+      "mae_255": 75.716,
+      "changed_percent": 99.97
+    },
+    {
+      "id": "spool-6",
+      "rect": [
+        754,
+        1188,
+        113,
+        177
+      ],
+      "mae_255": 72.687,
+      "changed_percent": 99.995
+    },
+    {
+      "id": "instruction",
+      "rect": [
+        140,
+        1417,
+        661,
+        63
+      ],
+      "mae_255": 41.052,
+      "changed_percent": 99.981
+    },
+    {
+      "id": "reset",
+      "rect": [
+        33,
+        1505,
+        281,
+        124
+      ],
+      "mae_255": 35.389,
+      "changed_percent": 99.968
+    },
+    {
+      "id": "save",
+      "rect": [
+        337,
+        1498,
+        573,
+        139
+      ],
+      "mae_255": 53.825,
+      "changed_percent": 100.0
+    },
+    {
+      "id": "save-icon",
+      "rect": [
+        480,
+        1521,
+        83,
+        82
+      ],
+      "mae_255": 57.536,
+      "changed_percent": 100.0
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+    "method": "Isolated visual fixtures + actual UGUI raycast controls; separate framework test covers natural weaving and restart.",
+    "checks": [
+        "home_loaded",
+        "bundled_rounded_font",
+        "selected_library_is_round7_cyan",
+        "selected_library_label_is_white",
+        "resume_action_is_coral",
+        "action_text_is_ivory",
+        "production_uses_reference_cta_geometry",
+        "generated_coral_skin_loaded",
+        "generated_logo_loaded",
+        "home_and_action_glyphs_rendered",
+        "category_filter_keeps_real_items",
+        "visible_category_row_does_not_jump",
+        "button_press_feedback",
+        "saved_board_restored",
+        "spool_selection_is_round7_coral_ring",
+        "palette_next_control_scrolls",
+        "save_control_persists",
+        "game_settings_open",
+        "completed_tab_is_round7_cyan",
+        "six_completed_cards",
+        "collection_heading_glyphs_rendered",
+        "collection_heading_matches_reference",
+        "settings_back_navigation",
+        "normal_user_save_unchanged"
+    ],
+    "failures": [
+        "ArgumentException: Mesh can not have more than 65000 vertices",
+        "ArgumentException: Mesh can not have more than 65000 vertices",
+        "ArgumentException: Mesh can not have more than 65000 vertices",
+        "ArgumentException: Mesh can not have more than 65000 vertices",
+        "ArgumentException: Mesh can not have more than 65000 vertices",
+        "ArgumentException: Mesh can not have more than 65000 vertices",
+        "ArgumentException: Mesh can not have more than 65000 vertices",
+        "ArgumentException: Mesh can not have more than 65000 vertices",
+        "ArgumentException: Mesh can not have more than 65000 vertices",
+        "ArgumentException: Mesh can not have more than 65000 vertices",
+        "ArgumentException: Mesh can not have more than 65000 vertices",
+        "ArgumentException: Mesh can not have more than 65000 vertices"
+    ]
+}

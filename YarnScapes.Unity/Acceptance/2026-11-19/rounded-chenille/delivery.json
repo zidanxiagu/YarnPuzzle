@@ -1,0 +1,59 @@
+{
+  "status": "applied-and-runtime-verified; compare actual captures for material approval",
+  "date": "2026-11-19T14:51:12.101595",
+  "reference": "../../../Design/References/2026-11-19/rounded-chenille/collection-material-reference.png",
+  "scope": "Home, resume and collection thumbnails; original playable board renderer retained.",
+  "changes": [
+    "Neutral rounded chenille bitmap replaces pointed diagonal knit relief",
+    "Source colors and silhouette retained from original level cells",
+    "Continuous fabric across subject and background with no sticker shadow",
+    "Six-pair/eight-row material aspect preserved; two repeats across source image width",
+    "Background relief contrast reduced; highlight range retains white-yarn volume"
+  ],
+  "invariants": {
+    "unchanged_input_files": 108,
+    "changed": [],
+    "source_maps_redrawn": false,
+    "level_subjects_replaced": false
+  },
+  "provenance": "../../../Design/References/2026-11-19/rounded-chenille/generation.json",
+  "asset_generation": "Built-in image_gen generated only a neutral material swatch. Original level maps provide all subject shapes and colors.",
+  "build": {
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 0,
+    "bytes": 2430257188
+  },
+  "checks": {
+    "final": {
+      "screen": [
+        540,
+        960
+      ],
+      "interaction_checks": 28,
+      "rects": 125,
+      "shared_captions": 24,
+      "failures": []
+    },
+    "tall": {
+      "screen": [
+        390,
+        844
+      ],
+      "interaction_checks": 28,
+      "rects": 125,
+      "shared_captions": 24,
+      "failures": []
+    }
+  },
+  "source_sha256": {
+    "Assets/Resources/UIArtV2/rounded-chenille-v1.png": "123984e0bf6b9d18846b1609686c05d1a0c9e8074c8bca44546c084b4525ee7a",
+    "Assets/Resources/UIArtV2/GalleryPlush.shader": "95e81fa12865b535ed526c03c7146816cd55b9abe974ef4ccd62fa06fcae4008",
+    "Assets/Scripts/Presentation/KnitGalleryPreview.cs": "09c1bb21a446167153c5b13588b3b32db15428541e0ca69260790f8bbfcbaf4d",
+    "Assets/Scripts/Presentation/GalleryYarnDye.cs": "4a2345605dc4976aa6591bcb6c19650e5f971f9077d907002c2e34b1c9dc8a8e",
+    "Assets/Editor/UIArtV2Import.cs": "af944e277962b0b41296caf12eaefcc4b5ac7190b9f546c1a138070f7c621c2b",
+    "Assets/Editor/ThemeVerification.cs": "7db9f88a7f9e4ae1516cb94ab7de3463304852c2713ac36778eaf644249f4e2e",
+    "Assets/Scripts/Presentation/ThemeAcceptanceCapture.cs": "69a46885e6559c5bea4191d08879e8594f5f2079f7aaae75d1ffd08c4a6e6959"
+  },
+  "visual_limits": "Existing original compositions differ from the reference examples; this is a material transfer, not replacement with fox/bird/cake. No pixel-identical visual fidelity is claimed."
+}

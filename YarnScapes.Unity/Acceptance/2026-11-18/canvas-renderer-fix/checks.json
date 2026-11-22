@@ -1,0 +1,13 @@
+{
+    "scope": "Real Unity Editor CanvasRenderer creation and RectMask2D/ScrollRect clipping. Does not alter scenes or user saves.",
+    "checks": [
+        "ToySurface adds CanvasRenderer without factory",
+        "YarnIcon adds CanvasRenderer without factory",
+        "direct mask clipping supports both custom graphics",
+        "factory Surface owns CanvasRenderer",
+        "factory icon owns CanvasRenderer",
+        "horizontalNormalizedPosition forces clipping without exceptions",
+        "reactivated graphics remain valid clip targets"
+    ],
+    "failures": []
+}

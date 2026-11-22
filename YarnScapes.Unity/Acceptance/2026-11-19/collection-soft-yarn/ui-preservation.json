@@ -1,0 +1,36 @@
+[
+  {
+    "page": "home",
+    "excluded_art_windows": [
+      "resume-art",
+      "forest-art",
+      "fox-art",
+      "cake-art",
+      "bloom-art"
+    ],
+    "outside_art_changed_pixels": 0,
+    "outside_art_max_channel_delta": 0,
+    "inside_art_changed_pixels": 398648
+  },
+  {
+    "page": "gameplay",
+    "excluded_art_windows": [],
+    "outside_art_changed_pixels": 0,
+    "outside_art_max_channel_delta": 0,
+    "inside_art_changed_pixels": 0
+  },
+  {
+    "page": "collection",
+    "excluded_art_windows": [
+      "forest-art",
+      "fox-art",
+      "cake-art",
+      "bloom-art",
+      "moon-art",
+      "cottage-art"
+    ],
+    "outside_art_changed_pixels": 0,
+    "outside_art_max_channel_delta": 0,
+    "inside_art_changed_pixels": 489215
+  }
+]

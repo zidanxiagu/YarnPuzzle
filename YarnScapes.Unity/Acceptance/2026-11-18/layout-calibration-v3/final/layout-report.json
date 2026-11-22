@@ -1,0 +1,2928 @@
+{
+  "scope": "Measured layout, coral body bounds and shared-caption glyph bounds only; NOT overall 1:1 artwork/shape/font approval.",
+  "typography_sha256": "c0d3f71593772dab06c939bab4701f06e7e14e52f7a15291fe0c5cd5a12e4b6a",
+  "pages": [
+    {
+      "page": "home",
+      "actual_sha256": "3da3ed56490c8d55ca5c081d67c66be60d5eb6cd14c4dd86f7e0c261489fe468",
+      "reference_sha256": "05954d987d0cf00f0a2bddd9e8db8baa58794fdb247fb0e7b19b0221a79a8bbd",
+      "rects": [
+        {
+          "id": "brand",
+          "expected": [
+            220,
+            8,
+            480,
+            112
+          ],
+          "actual": [
+            220.0,
+            8.0,
+            480.0,
+            112.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "settings",
+          "expected": [
+            797,
+            22,
+            90,
+            86
+          ],
+          "actual": [
+            797.0,
+            22.0,
+            90.0,
+            86.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "settings-icon",
+          "expected": [
+            820,
+            41,
+            44,
+            44
+          ],
+          "actual": [
+            820.0,
+            41.0,
+            44.0,
+            44.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "heading",
+          "expected": [
+            300,
+            115,
+            343,
+            91
+          ],
+          "actual": [
+            300.0,
+            115.0,
+            343.0,
+            91.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "category-all",
+          "expected": [
+            49,
+            224,
+            201,
+            66
+          ],
+          "actual": [
+            49.0,
+            224.0,
+            201.0,
+            66.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "category-animals",
+          "expected": [
+            269,
+            224,
+            205,
+            66
+          ],
+          "actual": [
+            269.0,
+            224.0,
+            205.0,
+            66.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "category-nature",
+          "expected": [
+            491,
+            224,
+            200,
+            66
+          ],
+          "actual": [
+            491.0,
+            224.0,
+            200.0,
+            66.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "category-food",
+          "expected": [
+            710,
+            224,
+            184,
+            66
+          ],
+          "actual": [
+            710.0,
+            224.0,
+            184.0,
+            66.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "resume-panel",
+          "expected": [
+            39,
+            311,
+            862,
+            500
+          ],
+          "actual": [
+            39.0,
+            311.0,
+            862.0,
+            500.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "resume-heading",
+          "expected": [
+            214,
+            322,
+            512,
+            61
+          ],
+          "actual": [
+            214.0,
+            322.0,
+            512.0,
+            61.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "resume-art-frame",
+          "expected": [
+            87,
+            389,
+            322,
+            269
+          ],
+          "actual": [
+            87.0,
+            389.0,
+            322.0,
+            269.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "resume-art",
+          "expected": [
+            97,
+            398,
+            302,
+            248
+          ],
+          "actual": [
+            97.0,
+            398.0,
+            302.0,
+            248.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "resume-title",
+          "expected": [
+            432,
+            444,
+            432,
+            66
+          ],
+          "actual": [
+            432.0,
+            444.0,
+            432.0,
+            66.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "resume-progress",
+          "expected": [
+            434,
+            531,
+            321,
+            40
+          ],
+          "actual": [
+            434.0,
+            531.0,
+            321.0,
+            40.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "resume-percent",
+          "expected": [
+            765,
+            522,
+            95,
+            55
+          ],
+          "actual": [
+            765.0,
+            522.0,
+            95.0,
+            55.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "resume",
+          "expected": [
+            127,
+            669,
+            687,
+            122
+          ],
+          "actual": [
+            127.0,
+            669.0,
+            687.0,
+            122.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "resume-play",
+          "expected": [
+            227,
+            692,
+            56,
+            63
+          ],
+          "actual": [
+            227.0,
+            692.0,
+            56.0,
+            63.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "gallery-heading",
+          "expected": [
+            190,
+            820,
+            574,
+            65
+          ],
+          "actual": [
+            190.0,
+            820.0,
+            574.0,
+            65.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "forest",
+          "expected": [
+            54,
+            898,
+            401,
+            290
+          ],
+          "actual": [
+            54.0,
+            898.0,
+            401.0,
+            290.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "forest-art",
+          "expected": [
+            68,
+            910,
+            373,
+            218
+          ],
+          "actual": [
+            68.0,
+            910.0,
+            373.0,
+            218.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "forest-title",
+          "expected": [
+            64,
+            1131,
+            381,
+            48
+          ],
+          "actual": [
+            64.0,
+            1131.0,
+            381.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "fox",
+          "expected": [
+            484,
+            898,
+            404,
+            290
+          ],
+          "actual": [
+            484.0,
+            898.0,
+            404.0,
+            290.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "fox-art",
+          "expected": [
+            498,
+            910,
+            376,
+            218
+          ],
+          "actual": [
+            498.0,
+            910.0,
+            376.0,
+            218.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "fox-title",
+          "expected": [
+            494,
+            1131,
+            384,
+            48
+          ],
+          "actual": [
+            494.0,
+            1131.0,
+            384.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "cake",
+          "expected": [
+            54,
+            1204,
+            401,
+            290
+          ],
+          "actual": [
+            54.0,
+            1204.0,
+            401.0,
+            290.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "cake-art",
+          "expected": [
+            68,
+            1216,
+            373,
+            218
+          ],
+          "actual": [
+            68.0,
+            1216.0,
+            373.0,
+            218.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "cake-title",
+          "expected": [
+            64,
+            1437,
+            381,
+            48
+          ],
+          "actual": [
+            64.0,
+            1437.0,
+            381.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "bloom",
+          "expected": [
+            484,
+            1204,
+            404,
+            290
+          ],
+          "actual": [
+            484.0,
+            1204.0,
+            404.0,
+            290.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "bloom-art",
+          "expected": [
+            498,
+            1216,
+            376,
+            218
+          ],
+          "actual": [
+            498.0,
+            1216.0,
+            376.0,
+            218.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "bloom-title",
+          "expected": [
+            494,
+            1437,
+            384,
+            48
+          ],
+          "actual": [
+            494.0,
+            1437.0,
+            384.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav",
+          "expected": [
+            20,
+            1520,
+            901,
+            134
+          ],
+          "actual": [
+            20.0,
+            1520.0,
+            901.0,
+            134.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-home",
+          "expected": [
+            32,
+            1532,
+            286,
+            112
+          ],
+          "actual": [
+            32.0,
+            1532.0,
+            286.0,
+            112.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-home-icon",
+          "expected": [
+            147,
+            1540,
+            58,
+            48
+          ],
+          "actual": [
+            147.0,
+            1540.0,
+            58.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-home-label",
+          "expected": [
+            39,
+            1586,
+            272,
+            43
+          ],
+          "actual": [
+            39.0,
+            1586.0,
+            272.0,
+            43.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-daily",
+          "expected": [
+            329,
+            1532,
+            286,
+            112
+          ],
+          "actual": [
+            329.0,
+            1532.0,
+            286.0,
+            112.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-daily-icon",
+          "expected": [
+            444,
+            1540,
+            58,
+            48
+          ],
+          "actual": [
+            444.0,
+            1540.0,
+            58.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-daily-label",
+          "expected": [
+            336,
+            1586,
+            272,
+            43
+          ],
+          "actual": [
+            336.0,
+            1586.0,
+            272.0,
+            43.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-collection",
+          "expected": [
+            626,
+            1532,
+            286,
+            112
+          ],
+          "actual": [
+            626.0,
+            1532.0,
+            286.0,
+            112.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-collection-icon",
+          "expected": [
+            741,
+            1540,
+            58,
+            48
+          ],
+          "actual": [
+            741.0,
+            1540.0,
+            58.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-collection-label",
+          "expected": [
+            633,
+            1586,
+            272,
+            43
+          ],
+          "actual": [
+            633.0,
+            1586.0,
+            272.0,
+            43.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "accent-1",
+          "expected": [
+            237,
+            136,
+            40,
+            45
+          ],
+          "actual": [
+            237.0,
+            136.0,
+            40.0,
+            45.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "accent-2",
+          "expected": [
+            667,
+            147,
+            40,
+            35
+          ],
+          "actual": [
+            667.0,
+            147.0,
+            40.0,
+            35.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "accent-3",
+          "expected": [
+            170,
+            324,
+            48,
+            52
+          ],
+          "actual": [
+            170.0,
+            324.0,
+            48.0,
+            52.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "accent-4",
+          "expected": [
+            737,
+            322,
+            40,
+            50
+          ],
+          "actual": [
+            737.0,
+            322.0,
+            40.0,
+            50.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "accent-5",
+          "expected": [
+            65,
+            687,
+            48,
+            70
+          ],
+          "actual": [
+            65.0,
+            687.0,
+            48.0,
+            70.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "accent-6",
+          "expected": [
+            832,
+            685,
+            45,
+            70
+          ],
+          "actual": [
+            832.0,
+            685.0,
+            45.0,
+            70.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "accent-7",
+          "expected": [
+            141,
+            829,
+            43,
+            53
+          ],
+          "actual": [
+            141.0,
+            829.0,
+            43.0,
+            53.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "accent-8",
+          "expected": [
+            758,
+            834,
+            42,
+            48
+          ],
+          "actual": [
+            758.0,
+            834.0,
+            42.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-divider-1",
+          "expected": [
+            338,
+            1548,
+            4,
+            75
+          ],
+          "actual": [
+            338.0,
+            1548.0,
+            4.0,
+            75.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-divider-2",
+          "expected": [
+            622,
+            1548,
+            4,
+            75
+          ],
+          "actual": [
+            622.0,
+            1548.0,
+            4.0,
+            75.0
+          ],
+          "max_delta": 0.0
+        }
+      ],
+      "text": [
+        {
+          "id": "heading",
+          "reference_text": "Library",
+          "expected": [
+            316,
+            127,
+            313,
+            79
+          ],
+          "actual_text": "Library",
+          "display_text": "Library",
+          "glyph_quad": [
+            315.0,
+            125.0,
+            317.0,
+            83.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            316,
+            127,
+            313,
+            79
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "category-all",
+          "reference_text": "All",
+          "expected": [
+            129,
+            240,
+            43,
+            27
+          ],
+          "actual_text": "All",
+          "display_text": "All",
+          "glyph_quad": [
+            128.0,
+            239.0,
+            46.0,
+            30.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            129,
+            241,
+            43,
+            26
+          ],
+          "max_pixel_delta": 1
+        },
+        {
+          "id": "category-animals",
+          "reference_text": "Animals",
+          "expected": [
+            309,
+            240,
+            125,
+            26
+          ],
+          "actual_text": "Animals",
+          "display_text": "Animals",
+          "glyph_quad": [
+            308.0,
+            239.0,
+            127.0,
+            28.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            309,
+            240,
+            125,
+            25
+          ],
+          "max_pixel_delta": 1
+        },
+        {
+          "id": "category-nature",
+          "reference_text": "Nature",
+          "expected": [
+            538,
+            241,
+            110,
+            25
+          ],
+          "actual_text": "Nature",
+          "display_text": "Nature",
+          "glyph_quad": [
+            537.0,
+            239.0,
+            112.0,
+            28.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            538,
+            241,
+            110,
+            25
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "category-food",
+          "reference_text": "Food",
+          "expected": [
+            763,
+            240,
+            80,
+            26
+          ],
+          "actual_text": "Food",
+          "display_text": "Food",
+          "glyph_quad": [
+            761.0,
+            239.0,
+            83.0,
+            28.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            763,
+            241,
+            80,
+            25
+          ],
+          "max_pixel_delta": 1
+        },
+        {
+          "id": "resume-heading",
+          "reference_text": "Continue weaving",
+          "expected": [
+            232,
+            328,
+            480,
+            50
+          ],
+          "actual_text": "Continue weaving",
+          "display_text": "Continue weaving",
+          "glyph_quad": [
+            230.00001525878906,
+            327.0,
+            484.0,
+            53.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            232,
+            328,
+            480,
+            50
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "resume-title",
+          "reference_text": "Ocean Dream",
+          "expected": [
+            438,
+            456,
+            374,
+            41
+          ],
+          "actual_text": "Rainbow Star",
+          "display_text": "Rainbow Star",
+          "glyph_quad": [
+            436.0,
+            452.0,
+            372.6610107421875,
+            47.0
+          ],
+          "same_caption": false
+        },
+        {
+          "id": "resume-percent",
+          "reference_text": "68%",
+          "expected": [
+            772,
+            533,
+            84,
+            31
+          ],
+          "actual_text": "68%",
+          "display_text": "68%",
+          "glyph_quad": [
+            770.0,
+            531.0,
+            88.0,
+            35.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            772,
+            533,
+            84,
+            31
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "resume",
+          "reference_text": "KEEP WEAVING",
+          "expected": [
+            311,
+            700,
+            440,
+            41
+          ],
+          "actual_text": "KEEP WEAVING",
+          "display_text": "KEEP WEAVING",
+          "glyph_quad": [
+            310.0,
+            698.0,
+            442.0,
+            45.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            311,
+            700,
+            440,
+            41
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "gallery-heading",
+          "reference_text": "Find your next piece",
+          "expected": [
+            210,
+            832,
+            528,
+            50
+          ],
+          "actual_text": "Find your next piece",
+          "display_text": "Find your next piece",
+          "glyph_quad": [
+            208.0,
+            831.0,
+            532.0,
+            53.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            210,
+            832,
+            528,
+            50
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "forest-title",
+          "reference_text": "Forest Song",
+          "expected": [
+            149,
+            1137,
+            212,
+            35
+          ],
+          "actual_text": "Rainbow Star",
+          "display_text": "Rainbow Star",
+          "glyph_quad": [
+            134.478271484375,
+            1133.9736328125,
+            241.04345703125,
+            31.8157958984375
+          ],
+          "same_caption": false
+        },
+        {
+          "id": "fox-title",
+          "reference_text": "Cozy Fox",
+          "expected": [
+            605,
+            1137,
+            161,
+            35
+          ],
+          "actual_text": "Cozy Cat",
+          "display_text": "Cozy Cat",
+          "glyph_quad": [
+            605.01220703125,
+            1135.0,
+            160.97560119628906,
+            39.0
+          ],
+          "same_caption": false
+        },
+        {
+          "id": "cake-title",
+          "reference_text": "Berry Cake",
+          "expected": [
+            158,
+            1441,
+            194,
+            36
+          ],
+          "actual_text": "Berry Scoop",
+          "display_text": "Berry Scoop",
+          "glyph_quad": [
+            146.15182495117188,
+            1440.025634765625,
+            217.69635009765625,
+            38.974365234375
+          ],
+          "same_caption": false
+        },
+        {
+          "id": "bloom-title",
+          "reference_text": "Sunny Bloom",
+          "expected": [
+            569,
+            1441,
+            236,
+            36
+          ],
+          "actual_text": "Purple Bloom",
+          "display_text": "Purple Bloom",
+          "glyph_quad": [
+            564.8854370117188,
+            1439.0,
+            244.22906494140625,
+            40.0
+          ],
+          "same_caption": false
+        },
+        {
+          "id": "nav-home-label",
+          "reference_text": "Library",
+          "expected": [
+            124,
+            1594,
+            122,
+            34
+          ],
+          "actual_text": "Library",
+          "display_text": "Library",
+          "glyph_quad": [
+            122.0,
+            1592.0,
+            126.0,
+            38.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            124,
+            1594,
+            122,
+            34
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "nav-daily-label",
+          "reference_text": "Daily",
+          "expected": [
+            432,
+            1594,
+            86,
+            35
+          ],
+          "actual_text": "Daily",
+          "display_text": "Daily",
+          "glyph_quad": [
+            431.0,
+            1592.0,
+            89.0,
+            39.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            432,
+            1594,
+            86,
+            35
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "nav-collection-label",
+          "reference_text": "My",
+          "expected": [
+            745,
+            1596,
+            52,
+            33
+          ],
+          "actual_text": "My",
+          "display_text": "My",
+          "glyph_quad": [
+            744.0,
+            1595.0,
+            55.0,
+            36.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            745,
+            1596,
+            52,
+            33
+          ],
+          "max_pixel_delta": 0
+        }
+      ],
+      "button_bodies": [
+        {
+          "id": "resume",
+          "expected": [
+            127,
+            669,
+            687,
+            121
+          ],
+          "actual": [
+            127,
+            669,
+            687,
+            122
+          ],
+          "max_delta": 1
+        }
+      ]
+    },
+    {
+      "page": "gameplay",
+      "actual_sha256": "8fb14ca1737f0ebccef596b70fd0aadfabfc2ec4d3aa057680a32bbd773cdbe5",
+      "reference_sha256": "0e06bc1b9e5307f97ee4e352d1a124c45f73409ac3fe4623957c72d99c04982e",
+      "rects": [
+        {
+          "id": "back",
+          "expected": [
+            33,
+            34,
+            100,
+            92
+          ],
+          "actual": [
+            33.0,
+            34.0,
+            100.0,
+            92.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "back-icon",
+          "expected": [
+            68,
+            55,
+            36,
+            50
+          ],
+          "actual": [
+            68.0,
+            55.0,
+            36.0,
+            50.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "heading",
+          "expected": [
+            220,
+            39,
+            502,
+            81
+          ],
+          "actual": [
+            220.0,
+            39.0,
+            502.0,
+            81.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "settings",
+          "expected": [
+            806,
+            34,
+            102,
+            92
+          ],
+          "actual": [
+            806.0,
+            34.0,
+            102.0,
+            92.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "settings-icon",
+          "expected": [
+            834,
+            54,
+            48,
+            48
+          ],
+          "actual": [
+            834.0,
+            54.0,
+            48.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "progress",
+          "expected": [
+            48,
+            152,
+            729,
+            52
+          ],
+          "actual": [
+            48.0,
+            152.0,
+            729.0,
+            52.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "percent",
+          "expected": [
+            799,
+            150,
+            101,
+            57
+          ],
+          "actual": [
+            799.0,
+            150.0,
+            101.0,
+            57.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "board-mat",
+          "expected": [
+            21,
+            234,
+            898,
+            808
+          ],
+          "actual": [
+            21.0,
+            234.0,
+            898.0,
+            808.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "board",
+          "expected": [
+            39,
+            252,
+            862,
+            774
+          ],
+          "actual": [
+            39.0,
+            252.0,
+            862.0,
+            774.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "zoom-out",
+          "expected": [
+            192,
+            1063,
+            111,
+            78
+          ],
+          "actual": [
+            192.0,
+            1063.0,
+            111.0,
+            78.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "fit",
+          "expected": [
+            348,
+            1063,
+            244,
+            78
+          ],
+          "actual": [
+            348.0,
+            1063.0,
+            244.0,
+            78.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "zoom-in",
+          "expected": [
+            637,
+            1063,
+            111,
+            78
+          ],
+          "actual": [
+            637.0,
+            1063.0,
+            111.0,
+            78.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "palette",
+          "expected": [
+            21,
+            1163,
+            898,
+            238
+          ],
+          "actual": [
+            21.0,
+            1163.0,
+            898.0,
+            238.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "spool-1",
+          "expected": [
+            59,
+            1188,
+            113,
+            177
+          ],
+          "actual": [
+            59.0,
+            1188.0,
+            113.0,
+            177.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "spool-2",
+          "expected": [
+            198,
+            1188,
+            113,
+            177
+          ],
+          "actual": [
+            198.0,
+            1188.0,
+            113.0,
+            177.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "spool-3",
+          "expected": [
+            337,
+            1188,
+            113,
+            177
+          ],
+          "actual": [
+            337.0,
+            1188.0,
+            113.0,
+            177.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "spool-4",
+          "expected": [
+            476,
+            1188,
+            113,
+            177
+          ],
+          "actual": [
+            476.0,
+            1188.0,
+            113.0,
+            177.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "spool-5",
+          "expected": [
+            615,
+            1188,
+            113,
+            177
+          ],
+          "actual": [
+            615.0,
+            1188.0,
+            113.0,
+            177.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "spool-6",
+          "expected": [
+            754,
+            1188,
+            113,
+            177
+          ],
+          "actual": [
+            754.0,
+            1188.0,
+            113.0,
+            177.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "instruction",
+          "expected": [
+            140,
+            1417,
+            661,
+            63
+          ],
+          "actual": [
+            140.0,
+            1417.0,
+            661.0,
+            63.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "reset",
+          "expected": [
+            33,
+            1505,
+            281,
+            124
+          ],
+          "actual": [
+            33.0,
+            1505.0,
+            281.0,
+            124.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "save",
+          "expected": [
+            337,
+            1498,
+            573,
+            139
+          ],
+          "actual": [
+            337.0,
+            1498.0,
+            573.0,
+            139.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "save-icon",
+          "expected": [
+            480,
+            1521,
+            83,
+            82
+          ],
+          "actual": [
+            480.0,
+            1521.0,
+            83.0,
+            82.0
+          ],
+          "max_delta": 0.0
+        }
+      ],
+      "text": [
+        {
+          "id": "heading",
+          "reference_text": "Ocean Dream",
+          "expected": [
+            247,
+            53,
+            449,
+            49
+          ],
+          "actual_text": "Rainbow Star",
+          "display_text": "Rainbow Star",
+          "glyph_quad": [
+            247.24813842773438,
+            48.92156982421875,
+            448.50372314453125,
+            55.07843017578125
+          ],
+          "same_caption": false
+        },
+        {
+          "id": "percent",
+          "reference_text": "68%",
+          "expected": [
+            803,
+            160,
+            91,
+            34
+          ],
+          "actual_text": "68%",
+          "display_text": "68%",
+          "glyph_quad": [
+            801.0,
+            158.0,
+            95.0,
+            38.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            803,
+            160,
+            91,
+            34
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "fit",
+          "reference_text": "Fit",
+          "expected": [
+            489,
+            1083,
+            44,
+            34
+          ],
+          "actual_text": "Fit",
+          "display_text": "Fit",
+          "glyph_quad": [
+            487.0,
+            1082.0,
+            47.0,
+            37.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            489,
+            1084,
+            44,
+            33
+          ],
+          "max_pixel_delta": 1
+        },
+        {
+          "id": "instruction",
+          "reference_text": "Choose a color, tap its number",
+          "expected": [
+            174,
+            1424,
+            594,
+            39
+          ],
+          "actual_text": "Choose a color, tap its number",
+          "display_text": "Choose a color, tap its number",
+          "glyph_quad": [
+            172.0,
+            1422.0,
+            598.0,
+            43.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            174,
+            1424,
+            594,
+            39
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "reset",
+          "reference_text": "Reset",
+          "expected": [
+            170,
+            1547,
+            105,
+            30
+          ],
+          "actual_text": "Reset",
+          "display_text": "Reset",
+          "glyph_quad": [
+            168.0,
+            1546.0,
+            109.0,
+            32.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            170,
+            1547,
+            105,
+            30
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "save",
+          "reference_text": "SAVE",
+          "expected": [
+            596,
+            1533,
+            182,
+            54
+          ],
+          "actual_text": "SAVE",
+          "display_text": "SAVE",
+          "glyph_quad": [
+            594.0,
+            1532.0,
+            186.0,
+            57.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            596,
+            1533,
+            182,
+            54
+          ],
+          "max_pixel_delta": 0
+        }
+      ],
+      "button_bodies": [
+        {
+          "id": "save",
+          "expected": [
+            337,
+            1498,
+            571,
+            137
+          ],
+          "actual": [
+            337,
+            1498,
+            573,
+            139
+          ],
+          "max_delta": 2
+        }
+      ]
+    },
+    {
+      "page": "collection",
+      "actual_sha256": "e14098063feaa740cad1d2beaaa60a05e4f095dd0895d98ad0f27e15c7b318ff",
+      "reference_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "rects": [
+        {
+          "id": "brand",
+          "expected": [
+            220,
+            8,
+            480,
+            112
+          ],
+          "actual": [
+            220.0,
+            8.0,
+            480.0,
+            112.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "settings",
+          "expected": [
+            797,
+            22,
+            90,
+            86
+          ],
+          "actual": [
+            797.0,
+            22.0,
+            90.0,
+            86.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "settings-icon",
+          "expected": [
+            820,
+            41,
+            44,
+            44
+          ],
+          "actual": [
+            820.0,
+            41.0,
+            44.0,
+            44.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "album-panel",
+          "expected": [
+            28,
+            133,
+            885,
+            1520
+          ],
+          "actual": [
+            28.0,
+            133.0,
+            885.0,
+            1520.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "heading",
+          "expected": [
+            172,
+            144,
+            605,
+            87
+          ],
+          "actual": [
+            172.0,
+            144.0,
+            605.0,
+            87.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "summary",
+          "expected": [
+            181,
+            235,
+            581,
+            49
+          ],
+          "actual": [
+            181.0,
+            235.0,
+            581.0,
+            49.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "in-progress",
+          "expected": [
+            70,
+            302,
+            399,
+            77
+          ],
+          "actual": [
+            70.0,
+            302.0,
+            399.0,
+            77.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "completed",
+          "expected": [
+            475,
+            301,
+            398,
+            78
+          ],
+          "actual": [
+            475.0,
+            301.0,
+            398.0,
+            78.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "forest",
+          "expected": [
+            64,
+            402,
+            396,
+            298
+          ],
+          "actual": [
+            64.0,
+            402.0,
+            396.0,
+            298.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "forest-art",
+          "expected": [
+            78,
+            414,
+            368,
+            226
+          ],
+          "actual": [
+            78.0,
+            414.0,
+            368.0,
+            226.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "forest-title",
+          "expected": [
+            74,
+            643,
+            376,
+            48
+          ],
+          "actual": [
+            74.0,
+            643.0,
+            376.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "forest-check",
+          "expected": [
+            390,
+            645,
+            45,
+            38
+          ],
+          "actual": [
+            390.0,
+            645.0,
+            45.0,
+            38.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "fox",
+          "expected": [
+            481,
+            402,
+            397,
+            298
+          ],
+          "actual": [
+            481.0,
+            402.0,
+            397.0,
+            298.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "fox-art",
+          "expected": [
+            495,
+            414,
+            369,
+            226
+          ],
+          "actual": [
+            495.0,
+            414.0,
+            369.0,
+            226.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "fox-title",
+          "expected": [
+            491,
+            643,
+            377,
+            48
+          ],
+          "actual": [
+            491.0,
+            643.0,
+            377.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "fox-check",
+          "expected": [
+            808,
+            645,
+            45,
+            38
+          ],
+          "actual": [
+            808.0,
+            645.0,
+            45.0,
+            38.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "cake",
+          "expected": [
+            64,
+            717,
+            396,
+            292
+          ],
+          "actual": [
+            64.0,
+            717.0,
+            396.0,
+            292.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "cake-art",
+          "expected": [
+            78,
+            729,
+            368,
+            220
+          ],
+          "actual": [
+            78.0,
+            729.0,
+            368.0,
+            220.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "cake-title",
+          "expected": [
+            74,
+            952,
+            376,
+            48
+          ],
+          "actual": [
+            74.0,
+            952.0,
+            376.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "cake-check",
+          "expected": [
+            390,
+            954,
+            45,
+            38
+          ],
+          "actual": [
+            390.0,
+            954.0,
+            45.0,
+            38.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "bloom",
+          "expected": [
+            481,
+            717,
+            397,
+            292
+          ],
+          "actual": [
+            481.0,
+            717.0,
+            397.0,
+            292.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "bloom-art",
+          "expected": [
+            495,
+            729,
+            369,
+            220
+          ],
+          "actual": [
+            495.0,
+            729.0,
+            369.0,
+            220.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "bloom-title",
+          "expected": [
+            491,
+            952,
+            377,
+            48
+          ],
+          "actual": [
+            491.0,
+            952.0,
+            377.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "bloom-check",
+          "expected": [
+            808,
+            954,
+            45,
+            38
+          ],
+          "actual": [
+            808.0,
+            954.0,
+            45.0,
+            38.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "moon",
+          "expected": [
+            64,
+            1027,
+            396,
+            294
+          ],
+          "actual": [
+            64.0,
+            1027.0,
+            396.0,
+            294.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "moon-art",
+          "expected": [
+            78,
+            1039,
+            368,
+            222
+          ],
+          "actual": [
+            78.0,
+            1039.0,
+            368.0,
+            222.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "moon-title",
+          "expected": [
+            74,
+            1264,
+            376,
+            48
+          ],
+          "actual": [
+            74.0,
+            1264.0,
+            376.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "moon-check",
+          "expected": [
+            390,
+            1266,
+            45,
+            38
+          ],
+          "actual": [
+            390.0,
+            1266.0,
+            45.0,
+            38.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "cottage",
+          "expected": [
+            481,
+            1027,
+            397,
+            294
+          ],
+          "actual": [
+            481.0,
+            1027.0,
+            397.0,
+            294.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "cottage-art",
+          "expected": [
+            495,
+            1039,
+            369,
+            222
+          ],
+          "actual": [
+            495.0,
+            1039.0,
+            369.0,
+            222.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "cottage-title",
+          "expected": [
+            491,
+            1264,
+            377,
+            48
+          ],
+          "actual": [
+            491.0,
+            1264.0,
+            377.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "cottage-check",
+          "expected": [
+            808,
+            1266,
+            45,
+            38
+          ],
+          "actual": [
+            808.0,
+            1266.0,
+            45.0,
+            38.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "resume",
+          "expected": [
+            128,
+            1348,
+            688,
+            135
+          ],
+          "actual": [
+            128.0,
+            1348.0,
+            688.0,
+            135.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "resume-play",
+          "expected": [
+            217,
+            1374,
+            63,
+            65
+          ],
+          "actual": [
+            217.0,
+            1374.0,
+            63.0,
+            65.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav",
+          "expected": [
+            20,
+            1505,
+            901,
+            134
+          ],
+          "actual": [
+            20.0,
+            1505.0,
+            901.0,
+            134.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-home",
+          "expected": [
+            32,
+            1517,
+            286,
+            112
+          ],
+          "actual": [
+            32.0,
+            1517.0,
+            286.0,
+            112.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-home-icon",
+          "expected": [
+            147,
+            1525,
+            58,
+            48
+          ],
+          "actual": [
+            147.0,
+            1525.0,
+            58.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-home-label",
+          "expected": [
+            39,
+            1571,
+            272,
+            43
+          ],
+          "actual": [
+            39.0,
+            1571.0,
+            272.0,
+            43.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-daily",
+          "expected": [
+            329,
+            1517,
+            286,
+            112
+          ],
+          "actual": [
+            329.0,
+            1517.0,
+            286.0,
+            112.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-daily-icon",
+          "expected": [
+            444,
+            1525,
+            58,
+            48
+          ],
+          "actual": [
+            444.0,
+            1525.0,
+            58.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-daily-label",
+          "expected": [
+            336,
+            1571,
+            272,
+            43
+          ],
+          "actual": [
+            336.0,
+            1571.0,
+            272.0,
+            43.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-collection",
+          "expected": [
+            626,
+            1517,
+            286,
+            112
+          ],
+          "actual": [
+            626.0,
+            1517.0,
+            286.0,
+            112.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-collection-icon",
+          "expected": [
+            741,
+            1525,
+            58,
+            48
+          ],
+          "actual": [
+            741.0,
+            1525.0,
+            58.0,
+            48.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-collection-label",
+          "expected": [
+            633,
+            1571,
+            272,
+            43
+          ],
+          "actual": [
+            633.0,
+            1571.0,
+            272.0,
+            43.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "accent-1",
+          "expected": [
+            105,
+            151,
+            57,
+            57
+          ],
+          "actual": [
+            105.0,
+            151.0,
+            57.0,
+            57.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "accent-2",
+          "expected": [
+            776,
+            151,
+            52,
+            54
+          ],
+          "actual": [
+            776.0,
+            151.0,
+            52.0,
+            54.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "accent-3",
+          "expected": [
+            64,
+            1365,
+            50,
+            70
+          ],
+          "actual": [
+            64.0,
+            1365.0,
+            50.0,
+            70.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "accent-4",
+          "expected": [
+            830,
+            1366,
+            50,
+            70
+          ],
+          "actual": [
+            830.0,
+            1366.0,
+            50.0,
+            70.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-divider-1",
+          "expected": [
+            338,
+            1535,
+            4,
+            75
+          ],
+          "actual": [
+            338.0,
+            1535.0,
+            4.0,
+            75.0
+          ],
+          "max_delta": 0.0
+        },
+        {
+          "id": "nav-divider-2",
+          "expected": [
+            622,
+            1535,
+            4,
+            75
+          ],
+          "actual": [
+            622.0,
+            1535.0,
+            4.0,
+            75.0
+          ],
+          "max_delta": 0.0
+        }
+      ],
+      "text": [
+        {
+          "id": "heading",
+          "reference_text": "My Collection",
+          "expected": [
+            191,
+            154,
+            559,
+            77
+          ],
+          "actual_text": "My Collection",
+          "display_text": "My Collection",
+          "glyph_quad": [
+            189.0,
+            153.0,
+            562.0,
+            80.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            191,
+            154,
+            559,
+            77
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "summary",
+          "reference_text": "12 completed • 3 in progress",
+          "expected": [
+            197,
+            239,
+            548,
+            36
+          ],
+          "actual_text": "6 completed • 1 in progress",
+          "display_text": "6 completed • 1 in progress",
+          "glyph_quad": [
+            208.30816650390625,
+            237.0,
+            525.3836669921875,
+            40.0
+          ],
+          "same_caption": false
+        },
+        {
+          "id": "in-progress",
+          "reference_text": "In Progress",
+          "expected": [
+            173,
+            324,
+            203,
+            35
+          ],
+          "actual_text": "In Progress",
+          "display_text": "In Progress",
+          "glyph_quad": [
+            172.0,
+            322.0,
+            206.0,
+            39.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            173,
+            324,
+            203,
+            35
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "completed",
+          "reference_text": "Completed",
+          "expected": [
+            570,
+            318,
+            216,
+            38
+          ],
+          "actual_text": "Completed",
+          "display_text": "Completed",
+          "glyph_quad": [
+            568.0,
+            316.0,
+            220.0,
+            42.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            570,
+            318,
+            216,
+            38
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "forest-title",
+          "reference_text": "Forest Song",
+          "expected": [
+            104,
+            651,
+            210,
+            34
+          ],
+          "actual_text": "Autumn Harvest",
+          "display_text": "Autumn Harv…",
+          "glyph_quad": [
+            102.0,
+            649.0,
+            272.92755126953125,
+            30.0
+          ],
+          "same_caption": false
+        },
+        {
+          "id": "fox-title",
+          "reference_text": "Cozy Fox",
+          "expected": [
+            516,
+            651,
+            160,
+            34
+          ],
+          "actual_text": "Toy Basket",
+          "display_text": "Toy Basket",
+          "glyph_quad": [
+            514.0,
+            648.0,
+            194.0,
+            39.0
+          ],
+          "same_caption": false
+        },
+        {
+          "id": "cake-title",
+          "reference_text": "Berry Cake",
+          "expected": [
+            104,
+            958,
+            199,
+            35
+          ],
+          "actual_text": "Wild Spirit",
+          "display_text": "Wild Spirit",
+          "glyph_quad": [
+            102.0,
+            956.0,
+            195.56021118164062,
+            39.0
+          ],
+          "same_caption": false
+        },
+        {
+          "id": "bloom-title",
+          "reference_text": "Sunny Bloom",
+          "expected": [
+            516,
+            958,
+            235,
+            35
+          ],
+          "actual_text": "Little Garden",
+          "display_text": "Little Garden",
+          "glyph_quad": [
+            514.0,
+            956.0,
+            244.26431274414062,
+            31.0
+          ],
+          "same_caption": false
+        },
+        {
+          "id": "moon-title",
+          "reference_text": "Moon Garden",
+          "expected": [
+            103,
+            1268,
+            237,
+            28
+          ],
+          "actual_text": "Candy Circle",
+          "display_text": "Candy Circle",
+          "glyph_quad": [
+            101.0,
+            1266.0,
+            231.61038208007812,
+            40.258056640625
+          ],
+          "same_caption": false
+        },
+        {
+          "id": "cottage-title",
+          "reference_text": "Seaside Home",
+          "expected": [
+            516,
+            1266,
+            248,
+            29
+          ],
+          "actual_text": "Pop Party",
+          "display_text": "Pop Party",
+          "glyph_quad": [
+            514.0,
+            1265.064453125,
+            183.94937133789062,
+            40.45159912109375
+          ],
+          "same_caption": false
+        },
+        {
+          "id": "resume",
+          "reference_text": "KEEP WEAVING",
+          "expected": [
+            307,
+            1382,
+            447,
+            44
+          ],
+          "actual_text": "KEEP WEAVING",
+          "display_text": "KEEP WEAVING",
+          "glyph_quad": [
+            305.0,
+            1380.0,
+            451.0,
+            48.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            307,
+            1382,
+            447,
+            44
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "nav-home-label",
+          "reference_text": "Library",
+          "expected": [
+            135,
+            1576,
+            120,
+            36
+          ],
+          "actual_text": "Library",
+          "display_text": "Library",
+          "glyph_quad": [
+            133.0,
+            1574.0,
+            124.0,
+            40.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            135,
+            1576,
+            120,
+            36
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "nav-daily-label",
+          "reference_text": "Daily",
+          "expected": [
+            430,
+            1576,
+            86,
+            36
+          ],
+          "actual_text": "Daily",
+          "display_text": "Daily",
+          "glyph_quad": [
+            429.0,
+            1574.0,
+            89.0,
+            40.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            430,
+            1576,
+            86,
+            36
+          ],
+          "max_pixel_delta": 0
+        },
+        {
+          "id": "nav-collection-label",
+          "reference_text": "My",
+          "expected": [
+            727,
+            1577,
+            56,
+            33
+          ],
+          "actual_text": "My",
+          "display_text": "My",
+          "glyph_quad": [
+            726.0,
+            1576.0,
+            59.0,
+            36.0
+          ],
+          "same_caption": true,
+          "pixels": [
+            727,
+            1577,
+            56,
+            33
+          ],
+          "max_pixel_delta": 0
+        }
+      ],
+      "button_bodies": [
+        {
+          "id": "resume",
+          "expected": [
+            124,
+            1348,
+            692,
+            132
+          ],
+          "actual": [
+            128,
+            1348,
+            688,
+            135
+          ],
+          "max_delta": 4
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "layout_and_shared_type_pass": true
+}

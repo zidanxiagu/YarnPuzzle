@@ -1,0 +1,8 @@
+{
+  "approved_reference": "aigc/collection-soft-yarn-2026-11-19/round2-locked-art",
+  "texture_sha256": "9337733aae553451fe743f4e645d28d2332cf1450ca4b5eff71896e2935e92d9",
+  "generation": "Existing approved neutral material tile, originally generated with built-in image_gen; no new generation in this integration.",
+  "scope": "All artwork previews using KnitGalleryPreview (library, featured, collection, daily/result where present). Level cells, palette source files, board rendering and UI layout are unchanged.",
+  "shared_lighting": "Assets/Resources/UIArtV2/SoftYarnLighting.cginc",
+  "texture_settings": "same as approved study: sRGB, uncompressed, NPOT unchanged, Repeat, mipmaps, Trilinear, max 2048"
+}

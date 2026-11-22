@@ -1,0 +1,43 @@
+{
+  "mode": "built-in image_gen",
+  "approvedBase": "A3 / CORAL & SKY",
+  "outputs": [
+    {
+      "id": "colors",
+      "file": "a3-button-colors-6.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-e37dd9a4-0799-435b-83eb-cbb55cc6b1a0.png"
+    },
+    {
+      "id": "materials",
+      "file": "a3-button-materials-6.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-886d3bca-10c3-42c5-a665-f9e2582ac274.png"
+    },
+    {
+      "id": "context",
+      "file": "a3-buttons-in-context-3.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-b7aa4094-559d-491c-ad9e-b357a81a95a3.png"
+    }
+  ],
+  "promptFiles": [
+    "prompts-and-design-notes.json",
+    "context-comparison-prompt.json"
+  ],
+  "visualReview": {
+    "colors": "Six colors shown with consistent button geometry and medium-gloss finish.",
+    "materials": "Six distinct coral finishes; felt, jelly, matte, rubber and hard-rim finishes visually differentiated.",
+    "context": "Three A3 home screens retain the original palette, collection layout and navigation; main CTA varies.",
+    "limitation": "Raster concept comparison, not exported production UI assets or a measured interaction test."
+  }
+}

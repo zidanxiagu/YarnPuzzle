@@ -1,0 +1,69 @@
+{
+  "status": "applied; final runtime and layout checks passed",
+  "date": "2026-11-19T15:54:10.457654",
+  "reference": "../../../Design/References/2026-11-19/bright-yarn-color/target.png",
+  "scope": "Display palette for gallery, live wool and spools; independent gallery textile backdrops; same original level maps, UI geometry and neutral chenille swatch.",
+  "causes": [
+    "Dusty hard-coded gallery backgrounds",
+    "Shared palette reduced saturation to 84%",
+    "Gallery material applied a further 0.93 brightness multiplier and achromatic additive highlight"
+  ],
+  "changes": [
+    "Bright subject-aware sky/candy/apricot/spring backdrops with category fallbacks",
+    "Hue-preserving chroma and midtone lift; charcoal outlines and warm whites",
+    "Original loop illumination curve retained; extra exposure reduction removed; highlights use available color headroom"
+  ],
+  "invariants": {
+    "source_files_checked": 108,
+    "changed": [],
+    "neutral_chenille_asset_unchanged": true
+  },
+  "build": {
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 0,
+    "bytes": 2430258788
+  },
+  "verification": {
+    "final": {
+      "screen": [
+        540,
+        960
+      ],
+      "interaction_checks": 28,
+      "resume": "screen=Playing; level=level_326863; actual=907; expected=907",
+      "rects": 125,
+      "shared_captions": 24,
+      "failures": []
+    },
+    "tall": {
+      "screen": [
+        390,
+        844
+      ],
+      "interaction_checks": 28,
+      "resume": "screen=Playing; level=level_326863; actual=907; expected=907",
+      "rects": 125,
+      "shared_captions": 24,
+      "failures": []
+    }
+  },
+  "color_readback": "color-readback.json",
+  "source_sha256": {
+    "Assets/Scripts/Presentation/CozyYarnPalette.cs": "a54d3b053a125f136b9135a21700881872626a1199123b216fd5e82241672b45",
+    "Assets/Scripts/Presentation/KnitGalleryPreview.cs": "dfc2eaff889334b2690c5dc2898dfe31e133d22a6451eef393e0a802caa0f918",
+    "Assets/Resources/UIArtV2/GalleryPlush.shader": "ce0e2fbbbe636769081b3af8aea12ccf9db8129369d29c3dd36ea969d2cd580c",
+    "Assets/Resources/UIArtV2/rounded-chenille-v1.png": "123984e0bf6b9d18846b1609686c05d1a0c9e8074c8bca44546c084b4525ee7a",
+    "Assets/Scripts/Presentation/ThemeAcceptanceCapture.cs": "5703647853ce9db65570d8f32988051fd8e406b0274babb8fc9924f783b1f7d5",
+    "Assets/Editor/ThemeVerification.cs": "2637511adf4d816f8b5499c3ec952f37d8ac74d49e7bdf646d870d68468988fd"
+  },
+  "earlier_attempts": {
+    "directories": [
+      "failed-navigation-attempt",
+      "failed-navigation-recheck"
+    ],
+    "failure": "saved_board_restored during the automated navigation sequence",
+    "followup": "Added actual raycast handler validation plus resume diagnostics and a failure screenshot. Both subsequent final-size runs passed, with 907 of 907 saved cells restored. No production navigation code changed; the earlier failure cause was not reproduced."
+  },
+  "visual_limits": "Color readbacks describe brighter, more saturated rendered colors; they do not certify pixel-identical appearance against different reference subjects."
+}

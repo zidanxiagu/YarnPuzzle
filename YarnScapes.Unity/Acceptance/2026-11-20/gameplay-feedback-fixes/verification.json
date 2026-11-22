@@ -1,0 +1,33 @@
+{
+  "build": {
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 0
+  },
+  "ui_checks": 36,
+  "gameplay_checks": 36,
+  "failures": [],
+  "validation": "macOS standalone Unity player; real region playback, UGUI navigation, isolated saves. AudioSource lifecycle checked at runtime.",
+  "fixes": [
+    "Cylinder-projected continuous winding, flange occlusion, side outlet and outward exit curve.",
+    "One owned weaving audio voice; short release on completion and immediate stop on cancel/mute/exit.",
+    "Center target cells including board edges, preserve focus on resize, retain bounded manual pan and Fit."
+  ],
+  "evidence": [
+    "runtime-framework/04b_active_weave.png",
+    "runtime-theme/03-gameplay.png",
+    "runtime-theme/03a-focused-cell.png",
+    "runtime-theme/theme-checks.json",
+    "runtime-framework/runtime_checks.json"
+  ],
+  "source_sha256_lf": {
+    "Assets/Scripts/YarnScapesRuntime.cs": "665aeef28257f701ecf61aa44f174792853d72d05329e67c81268070ad80749f",
+    "Assets/Scripts/Presentation/WeavingAudio.cs": "ea829151c0446eca2e350319af11e6775ddf06718aff58556fe7dc1bf84a953c",
+    "Assets/Scripts/Presentation/WoundSpoolGraphic.cs": "996c25630325a3b5708b757e187b75116a3b7319084d98887dc2f7856133f6a2",
+    "Assets/Scripts/Presentation/Round7Surface.cs": "86e2c7c39bf6c3593d6bb58ec8240615bcf6e9b3bc87e80735b6af00c684af92",
+    "Assets/Resources/UIArtV2/WoundSpool.shader": "9bffedee7915c0de34b54b6eef3866cbd75b452a4354b5935fb557c523217474",
+    "Packages/com.weavekit.runtime/Runtime/Unity/BoardViewportInput.cs": "8cb64332aee678c35160b7ba67189073ccf9ef07e7cafc931ee3f0613a5b4ea1",
+    "Packages/com.weavekit.runtime/Runtime/Unity/YarnThreadGraphic.cs": "5789ec6df657e9129fc7e6ebb5722d55af2e028f1a4a96882b882e7db2e17202",
+    "Packages/com.weavekit.runtime/Runtime/Unity/PresentationSettings.cs": "d733ecf24a92ec5aea38663b2082ee6f81d32a011b7939c419df76c26b56bd84"
+  }
+}

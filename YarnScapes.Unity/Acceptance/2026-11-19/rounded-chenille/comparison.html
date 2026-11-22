@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>参考圆绒材质 · 原关卡实机对比</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff8ee;color:#302837;font:16px/1.6 system-ui,sans-serif}main{max-width:1160px;margin:28px auto;padding:0 20px}h1{font-size:27px;margin:0 0 8px}p{max-width:880px}nav{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}button{font:inherit;border:1px solid #d8bba6;border-radius:24px;padding:9px 20px;background:white;color:inherit;cursor:pointer}button[aria-pressed=true]{background:#e85c45;color:white;border-color:#e85c45}button:focus-visible,a:focus-visible{outline:3px solid #1684ab;outline-offset:3px}.scroll{overflow-x:auto;padding-bottom:16px}.pair{display:flex;gap:20px;width:max-content}figure{margin:0}figcaption{font-weight:700;margin-bottom:10px}.crop{width:540px;height:540px;overflow:hidden;border-radius:16px;background:#d5f0fa}.crop img{width:540px;height:960px;max-width:none;display:block;transform:translateY(-230px)}.reference{max-width:540px;width:100%;display:block;border-radius:16px}details{margin:24px 0}summary{cursor:pointer;font-weight:700}.note{font-size:14px;color:#6d5e59}a{color:#a63d2b}
+</style><main>
+<h1>原关卡 · 圆绒材质实机对比</h1>
+<p>参考最新收藏页中的短、圆、饱满绒线线圈。采用中性毛线材质，由原关卡数据着色；背景和主体是连续织物。没有替换为参考图里的狐狸、小鸟或蛋糕，也没有重新生成关卡图案。</p>
+<nav aria-label="页面"><button id="collection" aria-pressed="true">收藏页</button><button id="home" aria-pressed="false">首页</button></nav>
+<p class="note">两侧均为 Unity 540 × 960 实机截图的局部，按原截图像素大小展示；窄屏可横向滚动。截图未经补绘或锐化。</p>
+<div class="scroll"><div class="pair">
+<figure><figcaption>上一版</figcaption><div class="crop"><img id="before" src="../plush-thumbnail-scale/final/05-collection.png" alt="上一版收藏页"></div></figure>
+<figure><figcaption>本次圆绒材质</figcaption><div class="crop"><img id="after" src="final/05-collection.png" alt="本次收藏页"></div></figure>
+</div></div>
+<p><a href="final/01-home.png">完整首页</a> · <a href="final/05-collection.png">完整收藏页</a> · <a href="tall/05-collection.png">小屏收藏页</a> · <a href="delivery.json">验证记录</a></p>
+<details><summary>展开本次用户指定的材质参考</summary><p class="note">以线圈体积、短绒、织物连续性为参考，现有关卡的题材和构图保留。</p><img class="reference" src="../../../Design/References/2026-11-19/rounded-chenille/collection-material-reference.png" alt="用户指定的收藏页毛线材质参考"></details>
+<details><summary>材质来源与范围</summary><p>内置 image_gen 只生成灰色毛线样本。shader 从原关卡格子读取颜色及轮廓，在这块中性材质上着色。游戏内的可玩棋盘仍使用已有逐格毛线几何，本次修改覆盖首页、继续游玩卡片和收藏缩略图。</p><p><a href="../../../Design/References/2026-11-19/rounded-chenille/generation.json">完整生成提示词及来源记录</a> · <a href="../../../Assets/Resources/UIArtV2/rounded-chenille-v1.png">中性圆绒材质</a></p><p class="note">交互和布局检查不代表材质与参考逐像素一致，视觉结果以这里的实机截图为准。</p></details>
+</main><script>
+function show(page){const home=page==='home',file=home?'01-home.png':'05-collection.png';document.getElementById('before').src='../plush-thumbnail-scale/final/'+file;document.getElementById('after').src='final/'+file;document.querySelectorAll('.crop').forEach(el=>el.style.height=home?'394px':'540px');document.querySelectorAll('.crop img').forEach(el=>{el.style.transform='translateY(-'+(home?472:230)+'px)';el.alt=(el.id==='before'?'上一版':'本次')+(home?'首页':'收藏页');});['home','collection'].forEach(id=>document.getElementById(id).setAttribute('aria-pressed',id===page));}
+document.getElementById('home').onclick=()=>show('home');document.getElementById('collection').onclick=()=>show('collection');
+</script></html>

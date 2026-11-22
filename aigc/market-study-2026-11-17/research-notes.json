@@ -1,0 +1,146 @@
+{
+  "studyDate": "2026-11-17",
+  "market": "Global, focus US and Europe (confirmed by user)",
+  "scope": "Public store listings, visible qualitative reviews, adjacent puzzle/coloring research, and original art concepts. Download bands are Google Play cumulative downloads, not MAU or revenue. No competitor-specific age/gender dataset was accessed.",
+  "competitors": [
+    {
+      "name": "Yarn Fever! Unravel Puzzle",
+      "publisher": "Brave HK Limited",
+      "googlePlayDownloadBand": "10M+",
+      "url": "https://play.google.com/store/apps/details?id=puzzle.yarn.fever.unravel.puzzle&hl=en_US",
+      "observation": "Thread sorting, limited temporary slots, knitted objects, relaxation and strategy positioning; public card-album event."
+    },
+    {
+      "name": "Wool Puzzle 3D",
+      "publisher": "XGame VN",
+      "googlePlayDownloadBand": "10M+",
+      "url": "https://play.google.com/store/apps/details?id=com.wool.puzzle.game3d&hl=en_US",
+      "observation": "3D wool sorting, single-tap interactions, offline support, seasonal events. A visible review reports dim/similar colors and small targets."
+    },
+    {
+      "name": "Wool Sort",
+      "publisher": "BLANKZONET PTE. LTD.",
+      "googlePlayDownloadBand": "5M+",
+      "url": "https://play.google.com/store/apps/details?id=wool.sort.jam.color.painting&hl=en_US",
+      "observation": "Sorting/unscrewing mechanics feed pixel-art completion; collectible gallery positioning."
+    },
+    {
+      "name": "Yarn Loop",
+      "publisher": "Combo Game",
+      "googlePlayDownloadBand": "1M+",
+      "url": "https://play.google.com/store/apps/details?id=com.combo.yarnflow&hl=en_US",
+      "observation": "Conveyor bobbins collect matching stitches; capacity and rack management. Similar mechanism family to the supplied image; exact image identity not established."
+    },
+    {
+      "name": "Knit Out",
+      "publisher": "Rollic Games",
+      "googlePlayDownloadBand": "1M+",
+      "url": "https://play.google.com/store/apps/details?id=com.sbg.knitout&hl=en_US",
+      "observation": "Match released threads to bobbins, no timers advertised; visible reviews complain about reward scarcity and difficulty/ads."
+    },
+    {
+      "name": "Happy Color",
+      "publisher": "X-FLOW",
+      "relationship": "Adjacent coloring and collection benchmark, not a yarn sorting competitor",
+      "googlePlayDownloadBand": "100M+",
+      "url": "https://play.google.com/store/apps/details?id=com.pixel.art.coloring.color.number&hl=en_US",
+      "observation": "Personal studio, organized albums, varied artwork categories. Visible review mentions nature, birds, butterflies, art and mystery."
+    }
+  ],
+  "audienceEvidence": {
+    "url": "https://business.mistplay.com/resources/puzzle-game-trends",
+    "publicationDate": "2025-07-02",
+    "surveyDate": "2025-01",
+    "sample": "4500+ iOS and Android puzzle gamers",
+    "reportedFemaleShare": 0.81,
+    "reportedRelaxationMotivation": 0.84,
+    "caveat": "Broad puzzle survey, sampling/provider bias possible; do not treat as a census or as yarn-game demographics. Age ranges below are design/recruitment hypotheses."
+  },
+  "personas": [
+    {
+      "name": "Relaxation and completion",
+      "recruitmentHypothesis": "Adults 30-55, prioritize female recruitment while retaining other genders",
+      "motivation": "A predictable relaxing session and a beautiful completed work",
+      "design": "Readable colors, matte yarn, pause/resume, quiet UI, achievable progress",
+      "priority": "Core fit for existing fill gameplay"
+    },
+    {
+      "name": "Collecting and self-expression",
+      "recruitmentHypothesis": "Adults 25-54, cross-gender",
+      "motivation": "Curate a recognizable personal album and finish themed sets",
+      "design": "Consistent series, original recurring characters, attractive frames, collection display",
+      "priority": "Retention and content meta"
+    },
+    {
+      "name": "Light puzzle mastery",
+      "recruitmentHypothesis": "Adults 25-44, broader gender mix",
+      "motivation": "Clear choices and fair light challenge",
+      "design": "Bold contrast, responsive animation, understandable constraints",
+      "priority": "Secondary; current connected-region filling does not implement sorting strategy"
+    }
+  ],
+  "artConcepts": [
+    {
+      "id": "A",
+      "title": "Bright Cozy / 鲜彩奶油手作",
+      "file": "a-bright-cozy.png",
+      "recommendation": "Main candidate for current product",
+      "ui": "Ivory, coral, turquoise; soft clear controls",
+      "material": "Dense matte cotton knit with controlled fine fibers",
+      "cards": "Stitched textile postcards"
+    },
+    {
+      "id": "B",
+      "title": "Jewel Blue / 宝石蓝鲜彩",
+      "file": "b-jewel-blue.png",
+      "recommendation": "Closest contrast treatment to user reference; comparison candidate",
+      "ui": "Deep blue, ivory rim, orange controls",
+      "material": "Dense colorful fine knit",
+      "cards": "Bright blue-edged textile collectibles"
+    },
+    {
+      "id": "C",
+      "title": "Garden Album / 花园收藏册",
+      "file": "c-garden-album.png",
+      "recommendation": "Collection-led candidate",
+      "ui": "White, emerald, marigold; airy album layout",
+      "material": "Fine orderly cotton knit and botanical details",
+      "cards": "Botanical textile specimen postcards"
+    }
+  ],
+  "cardEvidence": [
+    {
+      "url": "https://apps.apple.com/jp/app/yarn-fever-%E6%AF%9B%E7%B3%B8%E3%82%92%E5%A4%96%E3%81%99%E3%83%91%E3%82%BA%E3%83%AB%E3%82%B2%E3%83%BC%E3%83%A0/id6747875092",
+      "observation": "Official public event describes beating levels/challenges to collect cards, fill an album and unlock rewards."
+    },
+    {
+      "url": "https://play.google.com/store/apps/eventdetails/4829792679998050021",
+      "observation": "Official Wool Puzzle 3D seasonal event uses cats, autumn, decorations and rewards. Content supply evidence, not measured category preference."
+    },
+    {
+      "url": "https://www.gamerefinery.com/attracting-and-retaining-players-with-collection-systems/",
+      "observation": "Industry framework for set-completion and decoration collections; historical qualitative context, not current yarn demographic measurement."
+    }
+  ],
+  "cardRecommendations": {
+    "definition": "Persistent artwork cards earned by completing artworks, organized into themed albums",
+    "priorityThemes": [
+      "Original pets in everyday cozy scenes",
+      "Flowers, birds, butterflies and gardens",
+      "Tea, desserts and cozy interiors",
+      "Regional seasonal celebrations"
+    ],
+    "style": "Knitted artwork plus a restrained stitched card frame; clear silhouette, rich color, limited tiny detail; unified original characters and set identity.",
+    "progression": "Earn the completed artwork directly, show set progress, finish a set to unlock a frame/album-cover option. Prefer deterministic earned collection for the base system; a random seasonal card pack is a distinct optional design requiring separate validation.",
+    "prototype": "48-card test content plan: 4 themes x 12 cards, split into 6-card pages. This is a proposed production/test allocation, not a measured preference distribution."
+  },
+  "validation": {
+    "qualitative": "Recruit 30-45 target participants, counterbalance the order of A/B/C, show matched subject matter, ask first impression/material appeal/readability/comfort and forced-choice card selections. Directional findings only, not market-size estimates.",
+    "behavioral": "After implementation, compare first-artwork completion, collection-page opening, next-artwork start, and D1/D7 retention; do not infer retention from image preference or ad CTR alone."
+  },
+  "limitations": [
+    "Generated boards are concept art, not Unity screenshots or finished interactive UI.",
+    "Only locally generated PNGs and study JSON files were added; no gameplay changes.",
+    "All three concepts retain the existing project's color selection and connected-region filling instead of introducing conveyor gameplay."
+  ]
+}

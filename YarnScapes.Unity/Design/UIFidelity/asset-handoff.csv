@@ -1,0 +1,22 @@
+asset_id,type,status,resource_path,used_in,largest_slot_px,states,delivery_notes
+background,texture,missing,UIBlueprint/Art/background,"collection,gameplay,home","[941, 1672]",,Full-frame pale sky gradient/texture; no text or controls.
+logo,sprite,missing,UIBlueprint/Art/logo,"collection,home","[480, 112]",,"Exact yarn-ball wordmark, transparent, including outlines/shadow; never typeset approximation."
+panel,slicedSprite,missing,UIBlueprint/Art/panel,"collection,gameplay,home","[885, 1520]",,Near-white panel with blue rim and soft shadow; transparent outside. Specify 9-slice border.
+coral-button,slicedSprite,missing,UIBlueprint/Art/coral-button,"collection,gameplay,home","[688, 135]","normal,pressed,disabled","Coral face, curved highlight, red thickness and contact shadow; no baked label/icon."
+cyan-button,slicedSprite,missing,UIBlueprint/Art/cyan-button,"collection,home","[286, 112]","normal,pressed,disabled",Round-7 cyan selected face and blue lower edge; no label/icon.
+utility-button,slicedSprite,missing,UIBlueprint/Art/utility-button,"collection,gameplay,home","[281, 124]","normal,pressed,disabled",White utility face + cyan contact edge; no label/icon.
+nav-panel,slicedSprite,missing,UIBlueprint/Art/nav-panel,"collection,home","[901, 134]",,"Shared bottom tray, dividers separate."
+progress-track,slicedSprite,missing,UIBlueprint/Art/progress-track,"gameplay,home","[729, 52]",,"White rim + blue track, no fill."
+progress-fill,slicedSprite,missing,UIBlueprint/Art/progress-fill,,[],,Teal gradient rounded fill.
+accent-sparks,atlas,missing,UIBlueprint/Art/accent-sparks,"collection,home","[50, 70]",,Transparent left/right golden decorative strokes: accent-sparks/left.png and right.png.
+icons,atlas,missing,UIBlueprint/Art/icons,"collection,gameplay,home","[83, 82]",,"Gear/back/play/save/reset/fit/plus/minus/book/calendar/album/check/chevron, matched stroke and silhouette."
+font-t1,font,missing,UIBlueprint/Art/font-t1,"collection,gameplay,home","[605, 87]",,"Exact T1 dynamic font/weight/metrics still needs identification. Fredoka is candidate only, not approved match."
+card-forest,sprite,missing,UIBlueprint/Art/card-forest,"collection,home","[368, 226]",,Forest Song full knitted illustration without frame/text.
+card-fox,sprite,missing,UIBlueprint/Art/card-fox,"collection,home","[369, 226]",,Cozy Fox full knitted illustration without frame/text.
+card-cake,sprite,missing,UIBlueprint/Art/card-cake,"collection,home","[373, 218]",,Berry Cake full knitted illustration without frame/text.
+card-bloom,sprite,missing,UIBlueprint/Art/card-bloom,"collection,home","[376, 218]",,Sunny Bloom full knitted illustration without frame/text.
+card-moon,sprite,missing,UIBlueprint/Art/card-moon,collection,"[368, 222]",,Moon Garden full knitted illustration without frame/text.
+card-home,sprite,missing,UIBlueprint/Art/card-home,collection,"[369, 222]",,Seaside Home full knitted illustration without frame/text.
+ocean-preview,sprite,missing,UIBlueprint/Art/ocean-preview,home,"[302, 248]",,Ocean Dream 68% preview; same deterministic state as live board.
+ocean-board,runtimeRenderer,missing,UIBlueprint/Art/ocean-board,gameplay,"[862, 774]",,"Whale level, color palette, knit material and precise filled-cell mask; NOT a screenshot."
+spool,runtimeRenderer,missing,UIBlueprint/Art/spool,gameplay,"[113, 177]",,"Wood caps, winding yarn, hue variants and numbered labels; no baked numbers."

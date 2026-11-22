@@ -67,9 +67,15 @@ namespace YarnScapes.Presentation
                 Require("completion_survives_process_restart",app.Progress.Records.Any(x=>x.completed));
                 yield break;
             }
-            yield return new WaitForEndOfFrame(); Capture("01_library.png");
-            Click("NextPage"); yield return new WaitForEndOfFrame(); Require("pagination_changes_items",GameObject.Find("LevelCard_level_326863")==null);
-            Click("PreviousPage"); yield return new WaitForEndOfFrame();
+            yield return new WaitForEndOfFrame();
+            var featuredHeading=GameObject.Find("resume-heading").GetComponent<ReferenceLabel>();
+            var featuredAction=GameObject.Find("StartFeatured").GetComponentInChildren<ReferenceLabel>();
+            Require("fresh_home_heading_not_truncated",featuredHeading.DisplayText==featuredHeading.text);
+            Require("fresh_home_action_not_truncated",featuredAction.DisplayText==featuredAction.text);
+            Require("fresh_thumbnail_is_not_started",GameObject.Find("LevelCard_level_326863").GetComponentInChildren<ArtworkStatusBadge>().State==ArtworkProgressState.NotStarted);
+            Capture("01_library.png");
+            SwipeGallery(-1); yield return new WaitForEndOfFrame(); Require("gallery_swipe_changes_items",GameObject.Find("LevelCard_level_326863")==null);
+            SwipeGallery(1); yield return new WaitForEndOfFrame();Require("gallery_reverse_swipe_restores_items",GameObject.Find("LevelCard_level_326863")!=null);
             Click("TabDaily"); yield return new WaitForEndOfFrame(); Require("daily_tab",app.Tab==HomeTab.Daily);
             yield return new WaitForEndOfFrame(); Capture("02_daily.png");
             Click("TabMy"); yield return new WaitForEndOfFrame(); Require("my_tab",app.Tab==HomeTab.My);
@@ -83,14 +89,52 @@ namespace YarnScapes.Presentation
             Require("card_opens_correct_level",app.CurrentLevelId=="level_326863"&&app.Game!=null);
             var board=FindObjectOfType<PixelBoardRenderer>(); var viewport=FindObjectOfType<BoardViewportInput>();
             Require("music_setting_applied",!app.Game.GetComponent<AudioSource>().isPlaying);
+            yield return VerifyFocusBounds();
+            var colors=new ResourcesLevelRepository().Load(app.CurrentLevelId).palette.Length;
+            var allCentered=true;
+            for(var color=0;color<colors;color++)
+            {
+                if(board.Remaining(color)==0)continue;
+                GameObject.Find("Color_"+(color+1)).GetComponent<Button>().onClick.Invoke();
+                yield return new WaitForEndOfFrame();
+                var target=(Vector2)viewport.transform.InverseTransformPoint(board.CellWorldPosition(board.FindUnfilled(color)));
+                allCentered &= Vector2.Distance(target,((RectTransform)viewport.transform).rect.center)<.1f;
+            }
+            Require("all_spool_selections_center_their_target_cell",allCentered);
+            GameObject.Find("Color_1").GetComponent<Button>().onClick.Invoke();
+            yield return new WaitForEndOfFrame();Capture("04a_selected_cell_centered.png");
             viewport.Fit(); Canvas.ForceUpdateCanvases();
             var seed=board.FindUnfilled(board.SelectedColor);
             ClickAt(RectTransformUtility.WorldToScreenPoint(null,board.CellWorldPosition(seed)));
             yield return new WaitForSecondsRealtime(.25f);
             Require("pointer_starts_weaving",board.FilledCount>0);
+            var motion=app.Game.GetComponentInChildren<WeavingAudio>();
+            Require("weaving_sound_starts_with_region",board.IsFilling&&motion.IsPlaying);
+            yield return new WaitForEndOfFrame();Capture("04b_active_weave.png");
+            var soundDeadline=Time.realtimeSinceStartup+90;
+            while(board.IsFilling&&Time.realtimeSinceStartup<soundDeadline)yield return null;
+            Require("test_region_finishes",!board.IsFilling);
+            yield return new WaitForSecondsRealtime(.4f);
+            Require("weaving_sound_stops_after_region_without_tail",!motion.IsPlaying);
+            Require("weaving_sound_has_one_owned_voice",motion.GetComponents<AudioSource>().Length==1);
+            // Exercise mute and cancellation on a fresh real region.
+            var remainingColor=Enumerable.Range(0,colors).First(x=>board.Remaining(x)>0);
+            GameObject.Find("Color_"+(remainingColor+1)).GetComponent<Button>().onClick.Invoke();
+            board.TryFill(board.FindUnfilled(remainingColor),remainingColor);
+            yield return null;yield return null;
+            Click("GameSettings");yield return new WaitForEndOfFrame();
+            Click("GameMusic");yield return new WaitForEndOfFrame();
+            Click("GameSound");yield return new WaitForEndOfFrame();
+            Require("muting_weave_stops_motion_without_stopping_music",!motion.IsPlaying&&app.Game.GetComponent<AudioSource>().isPlaying);
+            Click("GameSound");yield return new WaitForEndOfFrame();
+            Require("unmuting_resumes_only_active_motion",motion.IsPlaying==board.IsFilling);
+            Click("GameMusic");yield return new WaitForEndOfFrame();
+            Click("GameSettingsBack");yield return new WaitForEndOfFrame();
             yield return new WaitForEndOfFrame(); Capture("04_playing.png");
             var count=board.FilledCount; Click("BackHome"); yield return new WaitForEndOfFrame();
+            Require("leaving_level_stops_motion_immediately",motion==null||!motion.IsPlaying);
             Require("back_saves_partial_and_stops_game",app.ScreenState==AppScreen.Home&&app.Game==null&&app.Progress.Get("level_326863").filledCells>=count);
+            Require("thumbnail_updates_after_first_weaving",GameObject.Find("LevelCard_level_326863").GetComponentInChildren<ArtworkStatusBadge>().State==ArtworkProgressState.InProgress);
             var saved=app.Progress.Get("level_326863").filledCells;
             Click("ContinueLast"); yield return new WaitForSecondsRealtime(1);
             board=FindObjectOfType<PixelBoardRenderer>(); Require("continue_restores_exact_progress",board.FilledCount==saved);
@@ -115,9 +159,14 @@ namespace YarnScapes.Presentation
                 yield return new WaitForEndOfFrame();
             }
             yield return new WaitForSecondsRealtime(1);
+            if(app.ScreenState!=AppScreen.Complete)
+                report.failures.Add("Completion diagnostic: screen="+app.ScreenState+", saved="+(app.Progress.Get(smallest.levelId)?.filledCells??0)+"/"+smallest.paintableCells);
             Require("natural_completion_routes_to_result",app.ScreenState==AppScreen.Complete&&app.Progress.Get(smallest.levelId).completed);
             yield return new WaitForEndOfFrame(); Capture("06_complete.png");
             Click("CompleteHome"); yield return new WaitForEndOfFrame();
+            Click("TabMy");yield return new WaitForEndOfFrame();Click("MyCompleted");yield return new WaitForEndOfFrame();
+            Require("thumbnail_updates_after_natural_completion",GameObject.Find("LevelCard_"+smallest.levelId).GetComponentInChildren<ArtworkStatusBadge>().State==ArtworkProgressState.Completed);
+            Capture("06b_completed_status.png");
             app.OpenLevel(smallest.levelId); yield return new WaitForEndOfFrame();
             Require("completed_art_opens_result_directly",app.ScreenState==AppScreen.Complete&&app.Game==null);
             Click("ReplayArtwork"); yield return new WaitForEndOfFrame(); Click("DialogCancel"); yield return new WaitForEndOfFrame();
@@ -129,8 +178,62 @@ namespace YarnScapes.Presentation
             Click("DialogCancel"); yield return new WaitForEndOfFrame();
             Check("no_duplicate_sessions",FindObjectsOfType<PixelBoardRenderer>().Length==0);
         }
+        private IEnumerator VerifyFocusBounds()
+        {
+            var host=new GameObject("FocusRegressionFixture",typeof(RectTransform),typeof(BoardViewportInput));
+            var view=host.GetComponent<RectTransform>();view.sizeDelta=new Vector2(600,800);
+            var child=new GameObject("Board",typeof(RectTransform));child.transform.SetParent(view,false);
+            var rect=child.GetComponent<RectTransform>();rect.sizeDelta=new Vector2(960,640);
+            var target=new FocusTarget(rect);var input=host.GetComponent<BoardViewportInput>();input.Initialize(target);
+            var centered=true;
+            foreach(var size in new[]{new Vector2(600,800),new Vector2(900,420)})
+            {
+                view.sizeDelta=size;yield return null;
+                for(var corner=0;corner<9;corner++)
+                {
+                    input.FocusColor(corner);yield return null;
+                    centered &= Vector2.Distance(view.InverseTransformPoint(target.CellWorldPosition(corner)),view.rect.center)<.1f;
+                }
+            }
+            // Resize while still focused: LateUpdate must not push the target back to an edge.
+            view.sizeDelta=new Vector2(420,1000);yield return null;yield return null;
+            centered &= Vector2.Distance(view.InverseTransformPoint(target.CellWorldPosition(8)),view.rect.center)<.1f;
+            Require("corner_edge_and_center_focus_survive_resize",centered);
+            input.OnDrag(new PointerEventData(EventSystem.current){position=new Vector2(100000,100000),delta=new Vector2(100000,100000)});
+            var half=rect.rect.size*(float)rect.localScale.x*.5f;
+            Require("manual_pan_keeps_board_reachable",Mathf.Abs(input.Pan.x)<=half.x+.1f&&Mathf.Abs(input.Pan.y)<=half.y+.1f);
+            input.Fit();Require("fit_clears_focus_and_restores_full_board",input.Zoom==1&&input.Pan.sqrMagnitude<.01f);
+            Destroy(host);yield return null;
+        }
+        private sealed class FocusTarget : IBoardViewportTarget
+        {
+            public RectTransform Rect { get; private set; }
+            public FocusTarget(RectTransform rect) { Rect=rect; }
+            public int FindUnfilled(int color) => color;
+            public void SetNumberVisibility(bool visible) { }
+            public void ClickScreenPoint(Vector2 point,Camera camera) { }
+            public Vector3 CellWorldPosition(int index) => Rect.TransformPoint(new Vector3((index%3-1)*470,(index/3-1)*310));
+        }
+        private void SwipeGallery(int direction)
+        {
+            Canvas.ForceUpdateCanvases();var pager=FindObjectOfType<GallerySwipePager>();
+            var rect=(RectTransform)pager.transform;var from=new Vector2(direction<0?650:250,1100);
+            var start=RectTransformUtility.WorldToScreenPoint(null,rect.TransformPoint(new Vector2(rect.rect.xMin+from.x,rect.rect.yMax-from.y)));
+            var end=RectTransformUtility.WorldToScreenPoint(null,rect.TransformPoint(new Vector2(rect.rect.xMin+from.x+direction*240,rect.rect.yMax-from.y)));
+            var data=new PointerEventData(EventSystem.current){position=start,pressPosition=start,button=PointerEventData.InputButton.Left};
+            var hits=new List<RaycastResult>();EventSystem.current.RaycastAll(data,hits);
+            if(hits.Count==0)throw new Exception("No gallery raycast");
+            data.pointerPressRaycast=data.pointerCurrentRaycast=hits[0];
+            var target=ExecuteEvents.GetEventHandler<IDragHandler>(hits[0].gameObject);
+            if(target!=pager.gameObject)throw new Exception("Gallery does not receive card drags");
+            ExecuteEvents.Execute(target,data,ExecuteEvents.beginDragHandler);data.position=end;
+            ExecuteEvents.Execute(target,data,ExecuteEvents.dragHandler);ExecuteEvents.Execute(target,data,ExecuteEvents.endDragHandler);
+        }
         private void Capture(string name)
         {
+            // Functional batch runs have no native drawable. Visual evidence
+            // is captured separately by ThemeAcceptanceCapture in windowed mode.
+            if(Application.isBatchMode)return;
             var texture=ScreenCapture.CaptureScreenshotAsTexture(); File.WriteAllBytes(Path.Combine(OutputDirectory,name),texture.EncodeToPNG()); Destroy(texture);
         }
         private void Click(string name)

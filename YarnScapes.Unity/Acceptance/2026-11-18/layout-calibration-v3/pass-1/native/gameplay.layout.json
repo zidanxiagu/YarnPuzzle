@@ -1,0 +1,251 @@
+{
+    "page": "gameplay",
+    "source": "production Bootstrap; native camera capture; no reference compositing",
+    "width": 941,
+    "height": 1672,
+    "elements": [
+        {
+            "id": "back",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                33.0,
+                34.0,
+                100.0,
+                92.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "back-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                68.0,
+                55.0,
+                36.0,
+                50.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "heading",
+            "text": "Rainbow Star",
+            "displayText": "Rainbow St…",
+            "fontSize": 66,
+            "rect": [
+                220.0,
+                39.0,
+                502.0,
+                81.0
+            ],
+            "glyphRect": [
+                223.9085693359375,
+                51.07843017578125,
+                495.182861328125,
+                50.92156982421875
+            ]
+        },
+        {
+            "id": "settings",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                806.0,
+                34.0,
+                102.0,
+                92.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "settings-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                834.0,
+                54.0,
+                48.0,
+                48.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "progress",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                48.0,
+                152.0,
+                729.0,
+                52.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "percent",
+            "text": "68%",
+            "displayText": "6…",
+            "fontSize": 47,
+            "rect": [
+                799.0,
+                150.0,
+                101.0,
+                57.0
+            ],
+            "glyphRect": [
+                792.2941284179688,
+                160.89471435546876,
+                112.4117431640625,
+                32.2105712890625
+            ]
+        },
+        {
+            "id": "board-mat",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                21.0,
+                234.0,
+                898.0,
+                808.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "palette",
+            "text": "1",
+            "displayText": "1",
+            "fontSize": 43,
+            "rect": [
+                21.0,
+                1163.0,
+                898.0,
+                238.0
+            ],
+            "glyphRect": [
+                114.5,
+                1205.3499755859375,
+                0.0,
+                0.0
+            ]
+        },
+        {
+            "id": "instruction",
+            "text": "Choose a color, tap its number",
+            "displayText": "Choose a color, tap its number",
+            "fontSize": 43,
+            "rect": [
+                140.0,
+                1417.0,
+                661.0,
+                63.0
+            ],
+            "glyphRect": [
+                164.70260620117188,
+                1424.0,
+                612.5948486328125,
+                39.0
+            ]
+        },
+        {
+            "id": "reset",
+            "text": "Reset",
+            "displayText": "Reset",
+            "fontSize": 49,
+            "rect": [
+                33.0,
+                1505.0,
+                281.0,
+                124.0
+            ],
+            "glyphRect": [
+                159.5,
+                1547.0,
+                126.0,
+                30.0
+            ]
+        },
+        {
+            "id": "save",
+            "text": "SAVE",
+            "displayText": "SA…",
+            "fontSize": 74,
+            "rect": [
+                337.0,
+                1498.0,
+                573.0,
+                139.0
+            ],
+            "glyphRect": [
+                592.9256591796875,
+                1533.0,
+                188.14866638183595,
+                54.0
+            ]
+        },
+        {
+            "id": "save-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                480.0,
+                1521.0,
+                83.0,
+                82.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "zoom-out",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                192.0,
+                1063.0,
+                111.0,
+                78.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "fit",
+            "text": "Fit",
+            "displayText": "Fit",
+            "fontSize": 45,
+            "rect": [
+                348.0,
+                1063.0,
+                244.0,
+                78.0
+            ],
+            "glyphRect": [
+                477.71795654296877,
+                1083.0,
+                66.56410217285156,
+                34.0
+            ]
+        },
+        {
+            "id": "zoom-in",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                637.0,
+                1063.0,
+                111.0,
+                78.0
+            ],
+            "glyphRect": []
+        }
+    ]
+}

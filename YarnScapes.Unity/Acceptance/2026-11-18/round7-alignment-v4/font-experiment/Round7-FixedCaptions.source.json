@@ -1,0 +1,486 @@
+{
+  "method": "Vector glyph silhouettes traced from fixed captions in the user-selected round-7 PNGs. No panel, button, artwork or background pixels are contained in this font. Dynamic values use Fredoka.",
+  "glyphs": [
+    {
+      "page": "home",
+      "id": "heading",
+      "text": "Library",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        316,
+        127,
+        313,
+        78
+      ],
+      "codepoint": "0xe000"
+    },
+    {
+      "page": "home",
+      "id": "category-all",
+      "text": "All",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        129,
+        239,
+        42,
+        27
+      ],
+      "codepoint": "0xe001"
+    },
+    {
+      "page": "home",
+      "id": "category-animals",
+      "text": "Animals",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        308,
+        240,
+        126,
+        26
+      ],
+      "codepoint": "0xe002"
+    },
+    {
+      "page": "home",
+      "id": "category-nature",
+      "text": "Nature",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        538,
+        241,
+        110,
+        25
+      ],
+      "codepoint": "0xe003"
+    },
+    {
+      "page": "home",
+      "id": "category-food",
+      "text": "Food",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        763,
+        239,
+        80,
+        27
+      ],
+      "codepoint": "0xe004"
+    },
+    {
+      "page": "home",
+      "id": "resume-heading",
+      "text": "Continue weaving",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        232,
+        328,
+        480,
+        50
+      ],
+      "codepoint": "0xe005"
+    },
+    {
+      "page": "home",
+      "id": "resume-title",
+      "text": "Ocean Dream",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        438,
+        455,
+        374,
+        42
+      ],
+      "codepoint": "0xe006"
+    },
+    {
+      "page": "home",
+      "id": "resume-percent",
+      "text": "68%",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        773,
+        533,
+        83,
+        31
+      ],
+      "codepoint": "0xe007"
+    },
+    {
+      "page": "home",
+      "id": "resume",
+      "text": "KEEP WEAVING",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        311,
+        699,
+        440,
+        42
+      ],
+      "codepoint": "0xe008"
+    },
+    {
+      "page": "home",
+      "id": "gallery-heading",
+      "text": "Find your next piece",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        210,
+        832,
+        528,
+        50
+      ],
+      "codepoint": "0xe009"
+    },
+    {
+      "page": "home",
+      "id": "forest-title",
+      "text": "Forest Song",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        149,
+        1137,
+        212,
+        34
+      ],
+      "codepoint": "0xe00a"
+    },
+    {
+      "page": "home",
+      "id": "fox-title",
+      "text": "Cozy Fox",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        606,
+        1137,
+        160,
+        34
+      ],
+      "codepoint": "0xe00b"
+    },
+    {
+      "page": "home",
+      "id": "cake-title",
+      "text": "Berry Cake",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        158,
+        1441,
+        194,
+        36
+      ],
+      "codepoint": "0xe00c"
+    },
+    {
+      "page": "home",
+      "id": "bloom-title",
+      "text": "Sunny Bloom",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        569,
+        1441,
+        236,
+        36
+      ],
+      "codepoint": "0xe00d"
+    },
+    {
+      "page": "home",
+      "id": "nav-home-label",
+      "text": "Library",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        124,
+        1594,
+        122,
+        34
+      ],
+      "codepoint": "0xe00e"
+    },
+    {
+      "page": "home",
+      "id": "nav-daily-label",
+      "text": "Daily",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        432,
+        1594,
+        86,
+        35
+      ],
+      "codepoint": "0xe00f"
+    },
+    {
+      "page": "home",
+      "id": "nav-collection-label",
+      "text": "My",
+      "source_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976",
+      "ink_rect": [
+        745,
+        1596,
+        52,
+        33
+      ],
+      "codepoint": "0xe010"
+    },
+    {
+      "page": "gameplay",
+      "id": "heading",
+      "text": "Ocean Dream",
+      "source_sha256": "0e06bc1b9e5307f97ee4e352d1a124c45f73409ac3fe4623957c72d99c04982e",
+      "ink_rect": [
+        247,
+        53,
+        449,
+        49
+      ],
+      "codepoint": "0xe011"
+    },
+    {
+      "page": "gameplay",
+      "id": "percent",
+      "text": "68%",
+      "source_sha256": "0e06bc1b9e5307f97ee4e352d1a124c45f73409ac3fe4623957c72d99c04982e",
+      "ink_rect": [
+        803,
+        160,
+        91,
+        34
+      ],
+      "codepoint": "0xe012"
+    },
+    {
+      "page": "gameplay",
+      "id": "fit",
+      "text": "Fit",
+      "source_sha256": "0e06bc1b9e5307f97ee4e352d1a124c45f73409ac3fe4623957c72d99c04982e",
+      "ink_rect": [
+        490,
+        1085,
+        42,
+        27
+      ],
+      "codepoint": "0xe013"
+    },
+    {
+      "page": "gameplay",
+      "id": "instruction",
+      "text": "Choose a color, tap its number",
+      "source_sha256": "0e06bc1b9e5307f97ee4e352d1a124c45f73409ac3fe4623957c72d99c04982e",
+      "ink_rect": [
+        174,
+        1424,
+        594,
+        39
+      ],
+      "codepoint": "0xe014"
+    },
+    {
+      "page": "gameplay",
+      "id": "reset",
+      "text": "Reset",
+      "source_sha256": "0e06bc1b9e5307f97ee4e352d1a124c45f73409ac3fe4623957c72d99c04982e",
+      "ink_rect": [
+        170,
+        1547,
+        105,
+        30
+      ],
+      "codepoint": "0xe015"
+    },
+    {
+      "page": "gameplay",
+      "id": "save",
+      "text": "SAVE",
+      "source_sha256": "0e06bc1b9e5307f97ee4e352d1a124c45f73409ac3fe4623957c72d99c04982e",
+      "ink_rect": [
+        596,
+        1533,
+        182,
+        54
+      ],
+      "codepoint": "0xe016"
+    },
+    {
+      "page": "collection",
+      "id": "heading",
+      "text": "My Collection",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        191,
+        154,
+        559,
+        77
+      ],
+      "codepoint": "0xe017"
+    },
+    {
+      "page": "collection",
+      "id": "summary",
+      "text": "12 completed • 3 in progress",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        197,
+        239,
+        548,
+        36
+      ],
+      "codepoint": "0xe018"
+    },
+    {
+      "page": "collection",
+      "id": "in-progress",
+      "text": "In Progress",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        173,
+        324,
+        203,
+        35
+      ],
+      "codepoint": "0xe019"
+    },
+    {
+      "page": "collection",
+      "id": "completed",
+      "text": "Completed",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        570,
+        318,
+        216,
+        38
+      ],
+      "codepoint": "0xe01a"
+    },
+    {
+      "page": "collection",
+      "id": "forest-title",
+      "text": "Forest Song",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        104,
+        651,
+        210,
+        34
+      ],
+      "codepoint": "0xe01b"
+    },
+    {
+      "page": "collection",
+      "id": "fox-title",
+      "text": "Cozy Fox",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        516,
+        651,
+        160,
+        34
+      ],
+      "codepoint": "0xe01c"
+    },
+    {
+      "page": "collection",
+      "id": "cake-title",
+      "text": "Berry Cake",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        104,
+        958,
+        199,
+        35
+      ],
+      "codepoint": "0xe01d"
+    },
+    {
+      "page": "collection",
+      "id": "bloom-title",
+      "text": "Sunny Bloom",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        516,
+        958,
+        235,
+        35
+      ],
+      "codepoint": "0xe01e"
+    },
+    {
+      "page": "collection",
+      "id": "moon-title",
+      "text": "Moon Garden",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        103,
+        1268,
+        237,
+        28
+      ],
+      "codepoint": "0xe01f"
+    },
+    {
+      "page": "collection",
+      "id": "cottage-title",
+      "text": "Seaside Home",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        516,
+        1266,
+        248,
+        29
+      ],
+      "codepoint": "0xe020"
+    },
+    {
+      "page": "collection",
+      "id": "resume",
+      "text": "KEEP WEAVING",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        307,
+        1382,
+        447,
+        44
+      ],
+      "codepoint": "0xe021"
+    },
+    {
+      "page": "collection",
+      "id": "nav-home-label",
+      "text": "Library",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        135,
+        1576,
+        120,
+        36
+      ],
+      "codepoint": "0xe022"
+    },
+    {
+      "page": "collection",
+      "id": "nav-daily-label",
+      "text": "Daily",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        430,
+        1576,
+        86,
+        36
+      ],
+      "codepoint": "0xe023"
+    },
+    {
+      "page": "collection",
+      "id": "nav-collection-label",
+      "text": "My",
+      "source_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1",
+      "ink_rect": [
+        727,
+        1577,
+        56,
+        33
+      ],
+      "codepoint": "0xe024"
+    }
+  ]
+}

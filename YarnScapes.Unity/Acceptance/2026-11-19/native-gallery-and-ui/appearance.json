@@ -1,0 +1,67 @@
+{
+  "metric": "Mean absolute RGB channel difference on a 0–255 scale",
+  "interpretation": "Lower is closer. This is not a similarity percentage or visual approval.",
+  "pages": [
+    {
+      "page": "home",
+      "excluded": [
+        "resume-art",
+        "resume-title",
+        "forest-art",
+        "forest-title",
+        "fox-art",
+        "fox-title",
+        "cake-art",
+        "cake-title",
+        "bloom-art",
+        "bloom-title"
+      ],
+      "compared_pixels": 1043306,
+      "before_rgb_mae": 3.806622090418982,
+      "after_rgb_mae": 0.49150329177952906,
+      "after_exact_pixel_fraction": 0.8079527962074405,
+      "reference_sha256": "efe4dd07ad71d56a22571db2116154fe088b399b9f58ae56455ceb3ded3c2976"
+    },
+    {
+      "page": "gameplay",
+      "excluded": [
+        "heading",
+        "board",
+        "spool-1 yarn dye",
+        "spool-2 yarn dye",
+        "spool-3 yarn dye",
+        "spool-4 yarn dye",
+        "spool-5 yarn dye",
+        "spool-6 yarn dye"
+      ],
+      "compared_pixels": 765722,
+      "before_rgb_mae": 6.349949459464401,
+      "after_rgb_mae": 1.8037612432014056,
+      "after_exact_pixel_fraction": 0.7718506194154015,
+      "reference_sha256": "0e06bc1b9e5307f97ee4e352d1a124c45f73409ac3fe4623957c72d99c04982e"
+    },
+    {
+      "page": "collection",
+      "excluded": [
+        "summary",
+        "forest-art",
+        "forest-title",
+        "fox-art",
+        "fox-title",
+        "cake-art",
+        "cake-title",
+        "bloom-art",
+        "bloom-title",
+        "moon-art",
+        "moon-title",
+        "cottage-art",
+        "cottage-title"
+      ],
+      "compared_pixels": 910064,
+      "before_rgb_mae": 4.526721563904663,
+      "after_rgb_mae": 0.2837478096778542,
+      "after_exact_pixel_fraction": 0.8396618259814694,
+      "reference_sha256": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1"
+    }
+  ]
+}

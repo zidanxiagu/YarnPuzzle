@@ -1,0 +1,15 @@
+{
+  "build": {
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 0
+  },
+  "theme": {
+    "checks": 34,
+    "failures": []
+  },
+  "stateTransitions": {
+    "checks": 25,
+    "failures": []
+  }
+}

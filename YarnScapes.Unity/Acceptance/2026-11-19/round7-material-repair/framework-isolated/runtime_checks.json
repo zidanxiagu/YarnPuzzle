@@ -1,0 +1,13 @@
+{
+    "method": "UGUI raycast navigation, real region playback for one recovered level; isolated progress + separate process resume",
+    "checks": [
+        "boot_to_library",
+        "fresh_home_heading_not_truncated",
+        "fresh_home_action_not_truncated",
+        "user_progress_untouched"
+    ],
+    "failures": [
+        "CaptureScreenshotAsTexture() failed to generate texture! Was method called before the 'end of frame' state was reached?",
+        "System.ArgumentException: Passed in texture is invalid (null).\n  at (wrapper managed-to-native) UnityEngine.ImageConversion.EncodeToPNG(UnityEngine.Texture2D)\n  at YarnScapes.Presentation.FrameworkAcceptanceCapture.Capture (System.String name) [0x00011] in <45b0b81eb19e4909be116d8b11af1770>:0 \n  at YarnScapes.Presentation.FrameworkAcceptanceCapture+<Run>d__7.MoveNext () [0x002df] in <45b0b81eb19e4909be116d8b11af1770>:0 \n  at YarnScapes.Presentation.FrameworkAcceptanceCapture+<Start>d__6.MoveNext () [0x00081] in <45b0b81eb19e4909be116d8b11af1770>:0 "
+    ]
+}

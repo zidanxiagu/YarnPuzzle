@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-19",
+  "generation_mode": "built-in image_gen",
+  "status": "superseded: level art was redrawn; use round2-locked-art/delivery.json",
+  "scope": "Keep approved UI and existing six artwork subjects. Explore fuzzy yarn and softer bright palettes. AI previews are not pixel-exact editable source assets.",
+  "prompt_files": [
+    "prompts.json",
+    "material-closeup-prompt.txt"
+  ],
+  "deliverables": [
+    {
+      "file": "A-fine-fuzzy-knit.png",
+      "title": "A 细绒针织",
+      "role": "collection-page-concept",
+      "size": [
+        941,
+        1672
+      ],
+      "sha256": "deb69c8107b4e7a169a524164fe12bea4c3519c67c1aa61ac914944055956abe"
+    },
+    {
+      "file": "B-plush-chenille.png",
+      "title": "B 蓬松雪尼尔",
+      "role": "collection-page-concept",
+      "size": [
+        941,
+        1672
+      ],
+      "sha256": "49e3eb043636558a8dfd4ac2224016fde14d8f07db473eb59cc91f54b222e9be"
+    },
+    {
+      "file": "AB-material-closeup.png",
+      "title": "A/B 材质近景",
+      "role": "independently-generated-material-study-not-a-literal-crop",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "5c92a5b17f7d8bf7fcd208319484498f721c835f3ebf33ff0951f1c0125b2d91"
+    }
+  ],
+  "current_delivery": "round2-locked-art/delivery.json"
+}

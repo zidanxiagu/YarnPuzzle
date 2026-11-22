@@ -1,0 +1,23 @@
+{
+    "method": "Isolated visual fixtures + actual UGUI raycast controls; separate framework test covers natural weaving and restart.",
+    "checks": [
+        "home_loaded",
+        "bundled_rounded_font",
+        "selected_library_is_round7_cyan",
+        "selected_library_label_is_white",
+        "resume_action_is_coral",
+        "action_text_is_ivory",
+        "production_uses_reference_cta_geometry",
+        "generated_coral_skin_loaded",
+        "generated_logo_loaded",
+        "normal_user_save_unchanged"
+    ],
+    "failures": [
+        "Failed to update dynamic font (Round7-FixedCaptions) texture; all the needed characters do not fit onto a single texture (max size 4096). Try using less text or a smaller font size.",
+        "Failed to update dynamic font (Round7-FixedCaptions) texture; all the needed characters do not fit onto a single texture (max size 4096). Try using less text or a smaller font size.",
+        "Failed to update dynamic font (Round7-FixedCaptions) texture; all the needed characters do not fit onto a single texture (max size 4096). Try using less text or a smaller font size.",
+        "Failed to update dynamic font (Round7-FixedCaptions) texture; all the needed characters do not fit onto a single texture (max size 4096). Try using less text or a smaller font size.",
+        "home_and_action_glyphs_rendered",
+        "System.Exception: Failed: home_and_action_glyphs_rendered\n  at YarnScapes.Presentation.ThemeAcceptanceCapture.Require (System.String name, System.Boolean ok) [0x00016] in <956ced3fba21484e9f9f5b9fb185cbcd>:0 \n  at YarnScapes.Presentation.ThemeAcceptanceCapture+<Run>d__8.MoveNext () [0x002b4] in <956ced3fba21484e9f9f5b9fb185cbcd>:0 \n  at YarnScapes.Presentation.ThemeAcceptanceCapture+<Start>d__7.MoveNext () [0x00076] in <956ced3fba21484e9f9f5b9fb185cbcd>:0 "
+    ]
+}

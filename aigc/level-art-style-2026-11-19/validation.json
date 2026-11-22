@@ -1,0 +1,16 @@
+{
+  "expected": 103,
+  "generated": 103,
+  "unique_outputs": 103,
+  "dimensions": {
+    "(1254, 1254)": 103
+  },
+  "originals_unchanged": true,
+  "unity_snapshot_files": 4125,
+  "unity_changed_files": [],
+  "unity_added_files": [],
+  "gallery_local_links": "passed",
+  "gallery_data_entries": 103,
+  "gallery_js_syntax": "passed",
+  "gallery_browser_review": "Not performed: browser URL policy blocks file: navigation; no workaround attempted."
+}

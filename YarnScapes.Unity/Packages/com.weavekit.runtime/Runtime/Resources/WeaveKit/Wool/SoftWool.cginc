@@ -36,7 +36,7 @@ WoolVarying WoolVertex(WoolInput v, float lift)
 }
 float3 WoolDiffuse(WoolVarying i, float pile)
 {
-    float2 uv=i.uv*float2(.76,.88);
+    float2 uv=i.uv*float2(.18,.10);
     float4 fiber = tex2D(_FiberTex,uv);
     float3 n = normalize(i.normal);
     float hu=tex2D(_FiberTex,uv+float2(.003,0)).r-tex2D(_FiberTex,uv-float2(.003,0)).r;
@@ -46,13 +46,13 @@ float3 WoolDiffuse(WoolVarying i, float pile)
     float determinant=du1.x*du2.y-du1.y*du2.x;
     float3 along=normalize((dp1*du2.y-dp2*du1.y)*sign(determinant)+float3(.00001,0,0));
     float3 across=normalize(cross(n,along));
-    n=normalize(n-(along*hu+across*hv)*1.05*step(.6,i.color.a));
+    n=normalize(n-(along*hu+across*hv)*1.65*step(.6,i.color.a));
     float wrapped = saturate((dot(n,normalize(_LightDirection.xyz))+.5)/1.5);
     // Broad diffuse light and same-color fiber scattering. No specular lobe.
     float2 occ=WoolVisibility(i.local);
     float oldLight=(.80+.22*wrapped)*lerp(1,occ.y,.70);
     float directional=saturate((dot(n,normalize(_LightDirection.xyz))+.20)/1.20);
-    float volumeLight=.57+.45*directional*occ.y;
+    float volumeLight=.77+.28*directional*occ.y;
     float light=lerp(oldLight,volumeLight,_VolumeLighting);
     // Curved, same-color filaments remain visible on the strand itself. This
     // is fine fiber scattering, with no continuous polished highlight.
@@ -62,7 +62,8 @@ float3 WoolDiffuse(WoolVarying i, float pile)
     float phase = i.uv.y*62.83+i.uv.x*27+sin(i.uv.x*13)*.7;
     float filamentAA = 1-smoothstep(.7,2.8,fwidth(phase));
     float fine = sin(phase)*filamentAA*.010;
-    float grain = .95 + ((fiber.r-.5)*lerp(.64,.75,_VolumeLighting) + (fiber.b-.5)*.30 + filaments*.07+fine)*step(.6,i.color.a);
+    float4 closeFiber=tex2D(_FiberTex,uv*float2(2.1,1.7));
+    float grain = .98 + ((fiber.r-.5)*.34 + (fiber.b-.5)*.18 + (closeFiber.r-.5)*.17 + filaments*.065+fine)*step(.6,i.color.a);
     float cavity = lerp(lerp(.95,1,i.color.a),1,_VolumeLighting);
     float sheen = pow(1-saturate(abs(n.z)),1.6)*.018;
     float3 woolColor=lerp(i.color.rgb,float3(.52,.52,.52),_NeutralGray);

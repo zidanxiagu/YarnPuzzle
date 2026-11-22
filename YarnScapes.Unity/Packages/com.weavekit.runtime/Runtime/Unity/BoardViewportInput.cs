@@ -14,6 +14,7 @@ namespace WeaveKit.Unity
         private float fitScale = 1, zoom = 1;
         private bool dragged, pinching;
         private Vector2 lastSize;
+        private int focusedCell = -1;
         private bool HasTarget => board != null && !(board is Object native && native == null) && board.Rect != null;
         public float Zoom => zoom;
         public Vector2 Pan => HasTarget ? board.Rect.anchoredPosition : Vector2.zero;
@@ -48,11 +49,13 @@ namespace WeaveKit.Unity
             lastSize = viewport.rect.size;
             fitScale = Mathf.Max(.01f, Mathf.Min((lastSize.x - settings.Padding) / board.Rect.rect.width, (lastSize.y - settings.Padding) / board.Rect.rect.height));
             ApplyScale();
+            if (focusedCell >= 0) CenterFocusedCell();
         }
 
         public void Fit()
         {
             if (!HasTarget) return;
+            focusedCell = -1;
             zoom = 1; board.Rect.anchoredPosition = Vector2.zero;
             RecalculateFit();
         }
@@ -61,6 +64,7 @@ namespace WeaveKit.Unity
         public void ZoomAt(float value, Vector2 screenPoint)
         {
             if (!HasTarget) return;
+            focusedCell = -1;
             Vector2 local;
             RectTransformUtility.ScreenPointToLocalPointInRectangle(viewport, screenPoint, eventCamera, out local);
             var old = zoom; zoom = Mathf.Clamp(value, 1, Mathf.Max(1, settings.MaxZoom));
@@ -72,16 +76,25 @@ namespace WeaveKit.Unity
             if (!HasTarget) return;
             var index = board.FindUnfilled(color);
             if (index < 0) return;
+            focusedCell = index;
             zoom = Mathf.Clamp(Mathf.Max(zoom, settings.FocusZoom), 1, Mathf.Max(1, settings.MaxZoom));
             board.Rect.localScale = Vector3.one * (fitScale * zoom);
-            var target = (Vector2)viewport.InverseTransformPoint(board.CellWorldPosition(index));
-            board.Rect.anchoredPosition -= target;
+            CenterFocusedCell();
+        }
+        private void CenterFocusedCell()
+        {
+            var target = viewport.InverseTransformPoint(board.CellWorldPosition(focusedCell));
+            var displacement = viewport.TransformVector((Vector3)viewport.rect.center - target);
+            board.Rect.anchoredPosition += (Vector2)board.Rect.parent.InverseTransformVector(displacement);
             ApplyScale();
         }
         private void ApplyScale()
         {
             board.Rect.localScale = Vector3.one * (fitScale * zoom);
-            var half = (board.Rect.rect.size * (fitScale * zoom) - viewport.rect.size) * .5f;
+            // At zoom, permit the outermost cells to reach the viewport center.
+            // Interpolate the extra room near Fit to avoid a snap when zooming out.
+            var overscroll = Mathf.Clamp01((zoom - 1) / .25f);
+            var half = (board.Rect.rect.size * (fitScale * zoom) - viewport.rect.size * (1 - overscroll)) * .5f;
             var p = board.Rect.anchoredPosition;
             p.x = Mathf.Clamp(p.x, -Mathf.Max(0, half.x), Mathf.Max(0, half.x));
             p.y = Mathf.Clamp(p.y, -Mathf.Max(0, half.y), Mathf.Max(0, half.y));
@@ -93,6 +106,7 @@ namespace WeaveKit.Unity
         public void OnDrag(PointerEventData e)
         {
             if (!HasTarget || Input.touchCount > 1 || pinching) return;
+            focusedCell = -1;
             Vector2 now, before;
             RectTransformUtility.ScreenPointToLocalPointInRectangle(viewport, e.position, e.pressEventCamera, out now);
             RectTransformUtility.ScreenPointToLocalPointInRectangle(viewport, e.position - e.delta, e.pressEventCamera, out before);

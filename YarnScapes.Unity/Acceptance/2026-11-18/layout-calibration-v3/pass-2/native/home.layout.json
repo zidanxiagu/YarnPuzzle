@@ -1,0 +1,788 @@
+{
+    "page": "home",
+    "source": "production Bootstrap; native camera capture; no reference compositing",
+    "width": 941,
+    "height": 1672,
+    "elements": [
+        {
+            "id": "brand",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                220.0,
+                8.0,
+                480.0,
+                112.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "settings",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                797.0,
+                22.0,
+                90.0,
+                86.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "settings-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                820.0,
+                41.0,
+                44.0,
+                44.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "heading",
+            "text": "Library",
+            "displayText": "Library",
+            "fontSize": 84,
+            "rect": [
+                300.0,
+                115.0,
+                343.0,
+                91.0
+            ],
+            "glyphRect": [
+                316.0,
+                127.0,
+                313.0,
+                79.0
+            ]
+        },
+        {
+            "id": "nav",
+            "text": "Library",
+            "displayText": "Library",
+            "fontSize": 39,
+            "rect": [
+                20.0,
+                1520.0,
+                901.0,
+                134.0
+            ],
+            "glyphRect": [
+                124.0,
+                1594.0,
+                122.0,
+                34.0
+            ]
+        },
+        {
+            "id": "nav-home",
+            "text": "Library",
+            "displayText": "Library",
+            "fontSize": 39,
+            "rect": [
+                32.0,
+                1532.0,
+                286.0,
+                112.0
+            ],
+            "glyphRect": [
+                124.0,
+                1594.0,
+                122.0,
+                34.0
+            ]
+        },
+        {
+            "id": "nav-home-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                147.0,
+                1540.0,
+                58.0,
+                48.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "nav-home-label",
+            "text": "Library",
+            "displayText": "Library",
+            "fontSize": 39,
+            "rect": [
+                39.0,
+                1586.0,
+                272.0,
+                43.0
+            ],
+            "glyphRect": [
+                124.0,
+                1594.0,
+                122.0,
+                34.0
+            ]
+        },
+        {
+            "id": "nav-daily",
+            "text": "Daily",
+            "displayText": "Daily",
+            "fontSize": 39,
+            "rect": [
+                329.0,
+                1532.0,
+                286.0,
+                112.0
+            ],
+            "glyphRect": [
+                432.0,
+                1594.0,
+                86.0,
+                35.0
+            ]
+        },
+        {
+            "id": "nav-daily-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                444.0,
+                1540.0,
+                58.0,
+                48.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "nav-daily-label",
+            "text": "Daily",
+            "displayText": "Daily",
+            "fontSize": 39,
+            "rect": [
+                336.0,
+                1586.0,
+                272.0,
+                43.0
+            ],
+            "glyphRect": [
+                432.0,
+                1594.0,
+                86.0,
+                35.0
+            ]
+        },
+        {
+            "id": "nav-collection",
+            "text": "My",
+            "displayText": "My",
+            "fontSize": 39,
+            "rect": [
+                626.0,
+                1532.0,
+                286.0,
+                112.0
+            ],
+            "glyphRect": [
+                745.0,
+                1596.0,
+                52.0,
+                33.0
+            ]
+        },
+        {
+            "id": "nav-collection-icon",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                741.0,
+                1540.0,
+                58.0,
+                48.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "nav-collection-label",
+            "text": "My",
+            "displayText": "My",
+            "fontSize": 39,
+            "rect": [
+                633.0,
+                1586.0,
+                272.0,
+                43.0
+            ],
+            "glyphRect": [
+                745.0,
+                1596.0,
+                52.0,
+                33.0
+            ]
+        },
+        {
+            "id": "nav-divider-1",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                338.0,
+                1548.0,
+                4.0,
+                75.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "nav-divider-2",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                622.0,
+                1548.0,
+                4.0,
+                75.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "category-all",
+            "text": "All",
+            "displayText": "All",
+            "fontSize": 38,
+            "rect": [
+                49.0,
+                224.0,
+                201.0,
+                66.0
+            ],
+            "glyphRect": [
+                129.0,
+                240.0,
+                43.0,
+                27.0
+            ]
+        },
+        {
+            "id": "category-animals",
+            "text": "Animals",
+            "displayText": "Animals",
+            "fontSize": 38,
+            "rect": [
+                269.0,
+                224.0,
+                205.0,
+                66.0
+            ],
+            "glyphRect": [
+                309.0,
+                240.0,
+                125.0,
+                26.0
+            ]
+        },
+        {
+            "id": "category-nature",
+            "text": "Nature",
+            "displayText": "Nature",
+            "fontSize": 38,
+            "rect": [
+                491.0,
+                224.0,
+                200.0,
+                66.0
+            ],
+            "glyphRect": [
+                538.0,
+                241.0,
+                110.0,
+                25.0
+            ]
+        },
+        {
+            "id": "category-food",
+            "text": "Food",
+            "displayText": "Food",
+            "fontSize": 38,
+            "rect": [
+                710.0,
+                224.0,
+                184.0,
+                66.0
+            ],
+            "glyphRect": [
+                763.0,
+                240.0,
+                80.0,
+                26.0
+            ]
+        },
+        {
+            "id": "resume-panel",
+            "text": "Continue weaving",
+            "displayText": "Continue weaving",
+            "fontSize": 52,
+            "rect": [
+                39.0,
+                311.0,
+                862.0,
+                500.0
+            ],
+            "glyphRect": [
+                231.99998474121095,
+                328.0,
+                480.0,
+                50.0
+            ]
+        },
+        {
+            "id": "resume-heading",
+            "text": "Continue weaving",
+            "displayText": "Continue weaving",
+            "fontSize": 52,
+            "rect": [
+                214.0,
+                322.0,
+                512.0,
+                61.0
+            ],
+            "glyphRect": [
+                231.99998474121095,
+                328.0,
+                480.0,
+                50.0
+            ]
+        },
+        {
+            "id": "resume-art-frame",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                87.0,
+                389.0,
+                322.0,
+                269.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "resume-art",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                97.0,
+                398.0,
+                302.0,
+                248.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "resume-title",
+            "text": "Rainbow Star",
+            "displayText": "Rainbow Star",
+            "fontSize": 58,
+            "rect": [
+                432.0,
+                444.0,
+                432.0,
+                66.0
+            ],
+            "glyphRect": [
+                438.0,
+                454.17779541015627,
+                368.717529296875,
+                42.82220458984375
+            ]
+        },
+        {
+            "id": "resume-progress",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                434.0,
+                531.0,
+                321.0,
+                40.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "resume-percent",
+            "text": "68%",
+            "displayText": "68%",
+            "fontSize": 47,
+            "rect": [
+                765.0,
+                522.0,
+                95.0,
+                55.0
+            ],
+            "glyphRect": [
+                772.0,
+                533.0,
+                84.0,
+                31.0
+            ]
+        },
+        {
+            "id": "resume",
+            "text": "KEEP WEAVING",
+            "displayText": "KEEP WEAVING",
+            "fontSize": 59,
+            "rect": [
+                127.0,
+                669.0,
+                687.0,
+                122.0
+            ],
+            "glyphRect": [
+                311.0,
+                700.0,
+                440.0,
+                41.0
+            ]
+        },
+        {
+            "id": "resume-play",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                227.0,
+                692.0,
+                56.0,
+                63.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "gallery-heading",
+            "text": "Find your next piece",
+            "displayText": "Find your next piece",
+            "fontSize": 52,
+            "rect": [
+                190.0,
+                820.0,
+                574.0,
+                65.0
+            ],
+            "glyphRect": [
+                210.0,
+                832.0,
+                528.0,
+                50.0
+            ]
+        },
+        {
+            "id": "accent-1",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                237.0,
+                136.0,
+                40.0,
+                45.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "accent-2",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                667.0,
+                147.0,
+                40.0,
+                35.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "accent-3",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                170.0,
+                324.0,
+                48.0,
+                52.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "accent-4",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                737.0,
+                322.0,
+                40.0,
+                50.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "accent-5",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                65.0,
+                687.0,
+                48.0,
+                70.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "accent-6",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                832.0,
+                685.0,
+                45.0,
+                70.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "accent-7",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                141.0,
+                829.0,
+                43.0,
+                53.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "accent-8",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                758.0,
+                834.0,
+                42.0,
+                48.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "forest",
+            "text": "Rainbow Star",
+            "displayText": "Rainbow Star",
+            "fontSize": 38,
+            "rect": [
+                54.0,
+                898.0,
+                401.0,
+                290.0
+            ],
+            "glyphRect": [
+                136.71014404296876,
+                1136.0789794921875,
+                236.5797119140625,
+                28.552642822265626
+            ]
+        },
+        {
+            "id": "forest-art",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                68.0,
+                910.0,
+                373.0,
+                218.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "forest-title",
+            "text": "Rainbow Star",
+            "displayText": "Rainbow Star",
+            "fontSize": 38,
+            "rect": [
+                64.0,
+                1131.0,
+                381.0,
+                48.0
+            ],
+            "glyphRect": [
+                136.71014404296876,
+                1136.0789794921875,
+                236.5797119140625,
+                28.552642822265626
+            ]
+        },
+        {
+            "id": "fox",
+            "text": "Cozy Cat",
+            "displayText": "Cozy Cat",
+            "fontSize": 38,
+            "rect": [
+                484.0,
+                898.0,
+                404.0,
+                290.0
+            ],
+            "glyphRect": [
+                606.96337890625,
+                1137.0,
+                157.07318115234376,
+                35.0
+            ]
+        },
+        {
+            "id": "fox-art",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                498.0,
+                910.0,
+                376.0,
+                218.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "fox-title",
+            "text": "Cozy Cat",
+            "displayText": "Cozy Cat",
+            "fontSize": 38,
+            "rect": [
+                494.0,
+                1131.0,
+                384.0,
+                48.0
+            ],
+            "glyphRect": [
+                606.96337890625,
+                1137.0,
+                157.07318115234376,
+                35.0
+            ]
+        },
+        {
+            "id": "cake",
+            "text": "Berry Scoop",
+            "displayText": "Berry Scoop",
+            "fontSize": 38,
+            "rect": [
+                54.0,
+                1204.0,
+                401.0,
+                290.0
+            ],
+            "glyphRect": [
+                148.35079956054688,
+                1441.923095703125,
+                213.29840087890626,
+                35.076904296875
+            ]
+        },
+        {
+            "id": "cake-art",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                68.0,
+                1216.0,
+                373.0,
+                218.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "cake-title",
+            "text": "Berry Scoop",
+            "displayText": "Berry Scoop",
+            "fontSize": 38,
+            "rect": [
+                64.0,
+                1437.0,
+                381.0,
+                48.0
+            ],
+            "glyphRect": [
+                148.35079956054688,
+                1441.923095703125,
+                213.29840087890626,
+                35.076904296875
+            ]
+        },
+        {
+            "id": "bloom",
+            "text": "Purple Bloom",
+            "displayText": "Purple Bloom",
+            "fontSize": 38,
+            "rect": [
+                484.0,
+                1204.0,
+                404.0,
+                290.0
+            ],
+            "glyphRect": [
+                566.9207153320313,
+                1441.0,
+                240.1585693359375,
+                36.0
+            ]
+        },
+        {
+            "id": "bloom-art",
+            "text": "",
+            "displayText": "",
+            "fontSize": 0,
+            "rect": [
+                498.0,
+                1216.0,
+                376.0,
+                218.0
+            ],
+            "glyphRect": []
+        },
+        {
+            "id": "bloom-title",
+            "text": "Purple Bloom",
+            "displayText": "Purple Bloom",
+            "fontSize": 38,
+            "rect": [
+                494.0,
+                1437.0,
+                384.0,
+                48.0
+            ],
+            "glyphRect": [
+                566.9207153320313,
+                1441.0,
+                240.1585693359375,
+                36.0
+            ]
+        }
+    ]
+}

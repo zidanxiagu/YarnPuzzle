@@ -1,0 +1,624 @@
+{
+  "source": "aigc/level-art-style-2026-11-19",
+  "count": 103,
+  "levels": [
+    {
+      "levelId": "level_326863",
+      "sha256": "90e9e1b23af4b796b2ff62b8a6001d1a4b3529bb42c8ad7323d91e8ecc561217",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326861",
+      "sha256": "19ac8a107e8604ab9de67cf198bab5f37749e808f93f8144007bbf8091130496",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326859",
+      "sha256": "fb2154e3ed23052466654343d94cd2e4fc554986c8d9fadc03b06d8f4f4176b4",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326844",
+      "sha256": "59f251fbc87cf3e2412f605c43fe9493ef9b987555b133f68ccfb76e6b1068cb",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326928",
+      "sha256": "f05b81d0be723182ce879e69166863f483152fa597ff0f467b1d187b4ba39f45",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_61636",
+      "sha256": "b716e284c92f3b8f006c2c1f2c5bc3a9e26a6d07c15574cf9612ea44385db0ea",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_61539",
+      "sha256": "132f507280bf6383eafc38cbdbefa3fdd36366cd83a381e9a2ebda5cc802d069",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326837",
+      "sha256": "f764bd2fca80f6155d743ba378f2fd3259840d85af064cdfb5ba2a816964a2b0",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_207686",
+      "sha256": "787f36f65cb30a44675c07778a7832dd0b07e03f0a426f87e9fc00c58908e730",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326943",
+      "sha256": "344668599ca8aa85cee3594bdf25894b1e9b89041034618f8c11d324fbb96560",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326867",
+      "sha256": "d39143d11f2067383d7b7860293c96e903d863ae32f9c254b27efe65f3c76088",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_61545",
+      "sha256": "783cd8784b804b3e1ea2e2cd0b06ddc19cc1490aef44e3c0ba74e84f95158d86",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_62445",
+      "sha256": "f72fe44446a994a21e30dcbb8844356ac2c92538a958a87025bb807d6252aefe",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326873",
+      "sha256": "a475bccbeac2c943fa1d7800fa06bec633db8647580c456d03158516f6b23c05",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326834",
+      "sha256": "2f886d0ff88dc797f4aab3c03b1abfccce567ebc4491301da1a85a9c7cd86aaf",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326839",
+      "sha256": "68ba0adea2859ba1d196a2e315fe1e2f2e9dd881a8daa05c2df90b9e786ba9b4",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326865",
+      "sha256": "01a4d7e76c2140359687999c0a1779b92baac6b84599ff4fa425928194202375",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326880",
+      "sha256": "33b0a35d35fc3d79f1d8f337f462d5a0e2521a4242252f96209b102cc85b44c1",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326866",
+      "sha256": "aa584abc2a7a386c13669215ae37c0167ef024922343324811244719dd3d8dc1",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326929",
+      "sha256": "f98f31cf97bc8ea105246ee574b3010d60b7635fa7c02e15bf5ab2d3297868e6",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_315757",
+      "sha256": "40e4816f9350df4496b59ddff676c3d9bfabd3c3f0d9b60c000254f2025666c7",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_338632",
+      "sha256": "840a93adb6fa6251f70f0014f92eb078f206ade28f427f5bc3d8db657f4e7ae1",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_324618",
+      "sha256": "047fda956a8e971bbdbd7c9e952e04ed8924d816ce783aeb76886554aa0bf628",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_338639",
+      "sha256": "e472015cfa9a85bfeb1329e12ee53b902896232f998f7b110e4f3bcad9fe1cbf",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326874",
+      "sha256": "aa09b5fd571f90ecc4273b190a895f9f7e29af2f848c65d6c914ae141760ec38",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326848",
+      "sha256": "b91d130e3b9b252231d120907acbeccbbf4b30315aef1cc6ab2a202d42db3bf7",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326862",
+      "sha256": "0282f5acbbf7627a914c46c050842113b8afdfcf86a69f980e5059f390cb5fce",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326840",
+      "sha256": "25d914dd9e575457b7053e94c0a0c94869979a02a21d14cfda34d52db49c47ee",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326835",
+      "sha256": "efb3d588b1ac8d56f1434401ac1c415047c1690f7e774413e10eb33bdb633ca2",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326845",
+      "sha256": "f28c9d3c8e073819fd8249b73cbdeb004043fce03c81b39d859d0fe1c61634e3",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326877",
+      "sha256": "5438a5d7c3797762f4390d97ef260e3d6f58cc68845a81fba903505a8aae1b17",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326876",
+      "sha256": "ed212436f02d19e44feed686dde7c89ab3e48c1d51fd2d615bcc4255d22789aa",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_327005",
+      "sha256": "28cb5fbd2a0bde43684d77df38e64e24aa8c1d63d30324952e9f82af00a45ddf",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_337743",
+      "sha256": "027543bb507ac94aeb4bd15d07f19cf5c5cf7ac4c283d5ed8da0f69ed49d601d",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326925",
+      "sha256": "cb3ca9f07d35a36ea765b87dbd6217308e7d7bf430b0ac475fc5abc4839be043",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326855",
+      "sha256": "562398a6ced5c4c0e298193131256d8218d26bd78b2d8544d8957c596d2c6b31",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326983",
+      "sha256": "6460e30306eb57df04127f581252b3884642cd0c1208ffe4f12ccc7a73ff0337",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326860",
+      "sha256": "6a59b76ca384499fd9de2057033d93a6863fe387f02e000406085f8caba3a993",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326946",
+      "sha256": "1f572660fb5a9bcc800e43f0210dff0a9624b6da1263b18bae81b9c58b51a581",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326878",
+      "sha256": "bcb317dcbc04c014f154f2a23a3e09ccb841f0bfc2ad67c6045356862bd7a8f5",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_314544",
+      "sha256": "82d3901875096a140c811be0170aa4f922d475cfc7ff2807c1f7df247ffccdb5",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_314646",
+      "sha256": "0b22afd736f29992f40091207171d22961b850a6af72ccdc6ec50452a69bad0f",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326879",
+      "sha256": "1b07d285079018de39d56b70b47a664ddb073f04b8fab5b31cf2068f59f6f880",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326927",
+      "sha256": "528f7badac976b8008929c57e63bd2625b4624a13f09bf5d0163666323201f56",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326858",
+      "sha256": "08407e39362d8ead68647bdf523b397a8f50951e293c2ddcfeee4e3c170690d2",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326872",
+      "sha256": "cc2efae7179fe778d29fdeadde227c65f690f126e798500c65f51d5194279c91",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326852",
+      "sha256": "3724d97b9094c5a11186ed3c55d75c4f8b9947a4a7a2aa06c25d22690bc4cc86",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326963",
+      "sha256": "c376201b3576939cd413a50f98eb082d62d0b7f698eee3771d9e590a1093fa9a",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_325092",
+      "sha256": "94ec9e23151eff09778c0f61772d24cd75e521e541d20c880e377641ea5148ff",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_328574",
+      "sha256": "a42c226824d63add1fc92621fce5766ce4698ddbd61db8922fd452742205413f",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_331919",
+      "sha256": "a496c5abf37258678fe9e34f980894938ed035023ceb157110700f07b89b8d10",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326933",
+      "sha256": "b9ffda6884fd56599a7aab4e392b8bf63a554defb65f40bbbedfd10d2d59ff47",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_324615",
+      "sha256": "ac11a5506ad39fc15cb89a657776e221cc71bd79240ba809d3cd191844439127",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_322381",
+      "sha256": "972b84cdbbca0edb12fa5af4f6102db5be1ed76dc9ab6cdd3d873aa4ce744163",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326920",
+      "sha256": "3a14d4b051997db35abb7e1d4898101fa207cd8b3f7cdc7ebb65cf581464200d",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326921",
+      "sha256": "541319976ec2c7240d5da6a31dc99d3ae10b2960a885fad11598c0f92b6413d9",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326932",
+      "sha256": "d92c608b227c7af90236160c6b3ddda3a717dfdb945ab407b92945aaf223b836",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326850",
+      "sha256": "77505d7f9fcb94185359319073485c243f9b5208728a12793d612518db047656",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326944",
+      "sha256": "dfdb7b4e3a20835c15fcb0a203b75ee00637f3c305feee604259bd1b94b5a193",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_326853",
+      "sha256": "3e7ff76d40bd2fafac49c5b47c33ec88c8bd3a132b4c4ffc2e8fb26efbe5f5f8",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_374987",
+      "sha256": "1f9fbdad8014a8d8eb9d45ba50b67b9d1ae60e0658a260de57e00138697f185d",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_366393",
+      "sha256": "67b327c811c093067e0990ccc23eca9c9d83e9d86b5bf0701a50794d8dc17fb9",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_331866",
+      "sha256": "bba1c0907d35da145173c564a5182996c6df059a1a288299c07a21c369504d56",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_374964",
+      "sha256": "5385065bb774ef96395382b1474715d1223460e5ff9d19193d47de87ac96b210",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_356385",
+      "sha256": "6aeee92ed67bc38d6dcb69b37a6dd6b927a3ca0c484f0e3d826faf46d79920d3",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_335856",
+      "sha256": "3e4dccc6a6ae50e7bc13943ac7b9000b1dc38df663d07d744f8cae5c556d3d58",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_332201",
+      "sha256": "ff823ae014300e04107d853d2bfa496eaa48e38ef2f919bab9f5851537ba17d6",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_356393",
+      "sha256": "f01bc883a3dadeb6931253361700181e826d4a1e82b3955ec832b275d18f7676",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_356382",
+      "sha256": "019890564df32429ceff5ec702fd9a29dd63663e405ab317234c8c510dda29ac",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_356377",
+      "sha256": "1a0bb172aac2f4d5358b1ac88081190be7c19035cda9ef555a26b53f46b50872",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_325102",
+      "sha256": "9f7bb1df1154f70653c5376d2e14e1766a0857f33d32affd4f043aed8ea778c3",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_366411",
+      "sha256": "afd386ee661c1952353b43ac660b07e70a51a1c9f25cfc7ad8d19eaacb5d3944",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_334497",
+      "sha256": "1381e31db6c6870b680397bd1202e602d07508dcb4edcc0ece4f85fab4b1e1e9",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_375000",
+      "sha256": "adde7da7b0e95b0ea3309511bfe88f71b2ac87419311dbe27f31ef97299b7285",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_374960",
+      "sha256": "a41c4df1528ab6b914ac81dc83fe410d550f97c3240def75347c79c7bb13e3c8",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_374961",
+      "sha256": "99023df2fd0ac71fc67eb0467b4c74802752ae09a7b720691c789697e14beb1e",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_350979",
+      "sha256": "5f466387860d8340109712076f6bbcad82c4c3d84e2e246b87343546ebd11e26",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_329239",
+      "sha256": "39d620cc68eddd63d6dcbefecf3c5a89dd1a1d3564b7444a263c6846e944b87c",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_374985",
+      "sha256": "010c11c0ee50ff2fed18cbaf2ad36b8840bccfaea497827f7f76b3ec1f2e4c6b",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_374966",
+      "sha256": "0d875d1b1d5c12b8538f0bd558a44323bcbe4e582d6156acada4148d0d6fe62f",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_340340",
+      "sha256": "f39a40f50350256545e195fb6e4d518080eefc59edf243675c587ac42c36c869",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_314809",
+      "sha256": "ed62e0d07dec3fdb45f05568416c332d094f015d950b63343d051519cb995e8b",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_314787",
+      "sha256": "a9c365fcc7adcbed2c43ec21744c17366feb90e524c5c4a52c1ce2666c7a8eed",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_374992",
+      "sha256": "27417323f91dbef4ab739eb3013a88249d6ce0afc20715011fa0908be7801559",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_305683",
+      "sha256": "971c98183b3543364a1b8313c065faaa4b0e413f0905dd5960a2b8bc1ca69a0e",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_338372",
+      "sha256": "ac834f9b042b0787e7861e057cb309908d0a510de52c975743f13cb8042ff168",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_332207",
+      "sha256": "2bc8ae2d669633142cfb110956f102d2556d1c1ee660f3bcfbd21c1c7aadc9de",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_375006",
+      "sha256": "c4c5dce639a5d400577258831f7c1468d0afa1c0259ae8d3a9848510efa546fa",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_374967",
+      "sha256": "3c40ae7bb2cb7eb7cf3fc30961810cab9a0ecdea0078c7f43606e9c2107c80f5",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_366408",
+      "sha256": "449ea907a59930ec396ca05216280f400c66cdba5886972f4d9a20a089e8a485",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_335868",
+      "sha256": "dace21b3bc7dd616e89e00d7049277a6f4ecc834c8c3174156335b3b180bd6ab",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_366413",
+      "sha256": "379cb8395c3ba246b94d5d505870f129b585d7be4ea5979b9ec9fe5ad4a2ac40",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_366407",
+      "sha256": "fe83275da365fd0fc7218758622650786cba861f2930f59d1f72ba59ab816d6a",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_339695",
+      "sha256": "57a6f6ee68cf4522caa1c097211b3ee3610fbb6641e1e89fd0fa719b34a4694b",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_356389",
+      "sha256": "8ffd6eab41de9340933ffdb61658cbd4790726ecd160587dbb907a500da26634",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_356380",
+      "sha256": "3bd348bd709afc68d529ea4414213527ac241a4a20ddcb0db8c87a19f7852424",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_356384",
+      "sha256": "b202560e9da8cf3a7e26081b7471bebaa3ad3cac560036d0e9357a64b68d40fc",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_339696",
+      "sha256": "2cb253ecf94ce8a6d097ccc80a5b2d45fd0e8d3d1b1027281e8e84c7b7f173a9",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_332542",
+      "sha256": "d7c547dd995070bc7b9135fe15c25a67ed17764bef3ddb07a85aa17489e2a896",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_341538",
+      "sha256": "b885b7c504fdf408f918ea1b6ac52c6a9b95cb6d18e914a2652a3a70c5ad49c5",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_356394",
+      "sha256": "4d54905e16fe7ce1093a22ed28a05e3aa7e873356e220b45359fc9c269929a67",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_356378",
+      "sha256": "6725f3be2a5a32db0c7db9603d71c4a89aeb0ef97471386013d5f5646ec68d13",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "levelId": "level_356396",
+      "sha256": "7098be470addcb3e2ea0ead4496a7bc55f5730dc5ac5a1bc36a965a187417c58",
+      "width": 1254,
+      "height": 1254
+    }
+  ]
+}

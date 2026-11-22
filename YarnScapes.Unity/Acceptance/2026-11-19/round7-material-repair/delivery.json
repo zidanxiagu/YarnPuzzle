@@ -1,0 +1,66 @@
+{
+  "status": "implemented-not-pixel-identical",
+  "reference": "aigc/market-study-2026-11-17/round-7-selected-ui",
+  "changes": [
+    "Reference-sampled logo, control rims, coral highlights and spool appearance",
+    "One plump 3D stitch per original color cell instead of 12 tiny stitches",
+    "Gallery relief baked from the same 3D geometry, with thumbnail material LOD",
+    "Shared display-only softened colors, original palettes and cell maps unchanged",
+    "Cream unfilled number tiles"
+  ],
+  "remaining_visual_differences": [
+    "Dynamic type is Fredoka rather than a recovered original T1 font",
+    "Control interiors and transparent mattes are reconstructed; some lighting and shadows differ",
+    "Wool shape/fuzz is a native approximation; original high-resolution level art has finer color detail than the reference illustrations"
+  ],
+  "checks": {
+    "final": {
+      "interaction_checks": 27,
+      "failures": [],
+      "layout_failures": []
+    },
+    "tall": {
+      "interaction_checks": 27,
+      "failures": [],
+      "layout_failures": []
+    },
+    "build": {
+      "result": "Succeeded",
+      "errors": 0,
+      "warnings": 0,
+      "bytes": 1127843948
+    },
+    "original_input_integrity": {
+      "checked_inputs": 107,
+      "changed_inputs": [],
+      "scope": "Original level JSON, catalog and measured UI blueprint"
+    },
+    "framework_runtime": {
+      "passed": 22,
+      "failures": [],
+      "mode": "isolated batch, real UGUI callbacks and region playback"
+    },
+    "framework_resume": {
+      "passed": 6,
+      "failures": [],
+      "mode": "isolated batch, real UGUI callbacks and region playback"
+    },
+    "historical_attempts": [
+      {
+        "directory": "framework",
+        "result": "windowed completion stopped at 441/594; cause not established; 22 checks passed on isolated re-run"
+      },
+      {
+        "directory": "framework-isolated",
+        "result": "initial batch harness tried to capture a nonexistent window; fixed by separating windowed visual captures from batch functional checks"
+      }
+    ]
+  },
+  "artifacts": {
+    "comparison": "compare.html",
+    "native_pages": "final/native/",
+    "appearance_metrics": "appearance.json",
+    "input_integrity": "input-integrity.json"
+  },
+  "material_tile_sha256": "276243cb58308a0ad4bd9a2ef4410cc2aaeae014768b93511cf4d9e477428561"
+}

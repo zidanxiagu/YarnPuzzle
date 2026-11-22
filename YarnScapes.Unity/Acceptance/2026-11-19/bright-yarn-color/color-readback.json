@@ -1,0 +1,82 @@
+{
+  "scope": "Identical background-only patches in unaltered 540x960 captures. HSV saturation/value describes color vividness, not whole-image visual similarity.",
+  "samples": [
+    {
+      "name": "Rainbow Star",
+      "rect": [
+        44,
+        540,
+        68,
+        620
+      ],
+      "before": {
+        "hex": "#4670A1",
+        "median_saturation": 0.561,
+        "median_value": 0.631
+      },
+      "after": {
+        "hex": "#39B5F5",
+        "median_saturation": 0.765,
+        "median_value": 0.961
+      }
+    },
+    {
+      "name": "Cozy Cat",
+      "rect": [
+        293,
+        535,
+        315,
+        630
+      ],
+      "before": {
+        "hex": "#D8B48C",
+        "median_saturation": 0.349,
+        "median_value": 0.847
+      },
+      "after": {
+        "hex": "#FFC056",
+        "median_saturation": 0.663,
+        "median_value": 1.0
+      }
+    },
+    {
+      "name": "Berry Scoop",
+      "rect": [
+        45,
+        718,
+        69,
+        793
+      ],
+      "before": {
+        "hex": "#D594AA",
+        "median_saturation": 0.306,
+        "median_value": 0.835
+      },
+      "after": {
+        "hex": "#FF77B9",
+        "median_saturation": 0.533,
+        "median_value": 1.0
+      }
+    },
+    {
+      "name": "Purple Bloom",
+      "rect": [
+        294,
+        718,
+        316,
+        793
+      ],
+      "before": {
+        "hex": "#85AA6A",
+        "median_saturation": 0.373,
+        "median_value": 0.667
+      },
+      "after": {
+        "hex": "#84DD31",
+        "median_saturation": 0.776,
+        "median_value": 0.867
+      }
+    }
+  ],
+  "failures": []
+}

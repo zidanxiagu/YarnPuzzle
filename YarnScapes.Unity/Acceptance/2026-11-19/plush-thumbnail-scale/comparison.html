@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>缩略图毛线材质 · 实机对比</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff8ef;color:#32273a;font:16px/1.6 system-ui,sans-serif}
+main{max-width:1160px;margin:32px auto;padding:0 20px}h1{font-size:28px;margin:0 0 8px}p{max-width:850px;margin:8px 0 20px}
+nav{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}button{border:1px solid #dbbba5;background:#fff;padding:10px 20px;border-radius:20px;font:inherit;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:#e75b45;color:#fff;border-color:#e75b45}button:focus-visible,a:focus-visible{outline:3px solid #197e9d;outline-offset:3px}
+.scroll{overflow-x:auto;padding-bottom:15px}.pair{display:flex;gap:20px;width:max-content}figure{margin:0}figcaption{font-weight:700;margin:0 0 12px}
+.crop{width:540px;height:394px;overflow:hidden;border-radius:16px;box-shadow:0 4px 20px #503d3020;background:#d6f0fa}
+.crop img{display:block;width:540px;height:960px;max-width:none;transform:translateY(-472px)}a{color:#a73d2d}.note{font-size:14px;color:#6c5c58}
+</style>
+<main>
+<h1>缩略图毛线材质 · 实机对比</h1>
+<p>保持原关卡图案、色块和布局。缩略图采用可见针织密度、柔和的立体明暗和短绒边缘；浅背景降低纹理对比。</p>
+<nav aria-label="对比页面"><button id="home" aria-pressed="true">首页卡片</button><button id="collection" aria-pressed="false">收藏卡片</button></nav>
+<p class="note">两侧均为 540 × 960 Unity 实机截图的局部，按 1 个截图像素对应 1 个 CSS 像素展示。窄屏可横向滚动，未对截图做锐化或补绘。</p>
+<div class="scroll"><div class="pair">
+<figure><figcaption>修改前：全板针目缩小后丢失</figcaption><div class="crop"><img id="before" src="../native-gallery-and-ui/verified/01-home.png" alt="修改前的首页卡片实机截图"></div></figure>
+<figure><figcaption>本次：缩略图专用针织与短绒</figcaption><div class="crop"><img id="after" src="final/01-home.png" alt="本次首页卡片实机截图"></div></figure>
+</div></div>
+<p><a href="final/01-home.png">完整首页</a> · <a href="final/05-collection.png">完整收藏页</a> · <a href="tall/01-home.png">390 × 844 小屏首页</a> · <a href="delivery.json">验证记录</a></p>
+<p class="note">针目密度只调整缩略图显示。可玩关卡仍为每个源格一针；关卡数据、配色映射和进度机制未改。交互与排版检查通过不代表材质已达到参考图的全部细节。</p>
+</main>
+<script>
+function show(page){
+  const home=page==='home',file=home?'01-home.png':'05-collection.png';
+  document.getElementById('before').src='../native-gallery-and-ui/verified/'+file;
+  document.getElementById('after').src='final/'+file;
+  document.querySelectorAll('.crop').forEach(x=>x.style.height=home?'394px':'540px');
+  document.querySelectorAll('.crop img').forEach(x=>{x.style.transform='translateY(-'+(home?472:230)+'px)';x.alt=(x.id==='before'?'修改前':'本次')+(home?'首页':'收藏页')+'卡片实机截图';});
+  ['home','collection'].forEach(id=>document.getElementById(id).setAttribute('aria-pressed',id===page));
+}
+document.getElementById('home').onclick=()=>show('home');
+document.getElementById('collection').onclick=()=>show('collection');
+</script>
+</html>

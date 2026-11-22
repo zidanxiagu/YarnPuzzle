@@ -17,14 +17,21 @@ namespace WeaveKit.Unity
         private RegionPlayback playback;
         private Color[] palette;
         private PixelCellView[] cells;
+        private BatchedBoardGraphic[] unfilledBatches, restoredBatches, numberBatches;
+        private bool[] geometryReady;
+        private readonly Queue<int> pendingGeometry = new Queue<int>();
+        public bool IsRestoringGeometry => pendingGeometry.Count > 0;
         private Sprite[] artSprites, unfilledSprites;
         private Sprite shadowSprite;
-        private GameObject shadowObject;
+        private GameObject shadowObject, gridSurface;
         private Sprite fallback;
         private int selectedColor = -1;
         private bool showNumbers;
         private Action<int> cellClicked;
         private PlushYarnBoard plushBoard;
+        private ArtworkReveal artworkReveal;
+        public bool UsesArtworkReveal => artworkReveal != null;
+        public ArtworkReveal ArtworkView => artworkReveal;
         public event Action<int> StitchStarted;
         public event Action<int> StitchReached;
         public event Action FillEnded;
@@ -59,10 +66,7 @@ namespace WeaveKit.Unity
             playback.CellFilled += index => FillVisual(index, true);
             playback.Completed += () => FillEnded?.Invoke();
             playback.Cancelled += () => FillCancelled?.Invoke();
-            cells = new PixelCellView[level.Cells.Count];
             UsesReferenceYarnMaterial = settings.SmoothFilledTexture;
-            artSprites = BuildSprites(settings.FilledTexture, settings.SmoothFilledTexture);
-            unfilledSprites = BuildSprites(settings.UnfilledTexture, settings.SmoothUnfilledTexture);
             Rect.anchorMin = Rect.anchorMax = Rect.pivot = new Vector2(.5f, .5f);
             Rect.sizeDelta = new Vector2(settings.Width, settings.Width * level.Height / level.Width);
             Rect.anchoredPosition = Vector2.zero;
@@ -78,12 +82,74 @@ namespace WeaveKit.Unity
                 shadowSprite = Sprite.Create(shadowTexture, new Rect(0, 0, shadowTexture.width, shadowTexture.height), new Vector2(.5f, .5f), 100);
                 image.sprite = shadowSprite; image.raycastTarget = false;
             }
+            // Put all grid layers below the raised wool, including the temporary restored artwork.
+            var surface = gridSurface = new GameObject("GridSurface", typeof(RectTransform));
+            surface.transform.SetParent(transform, false);
+            var surfaceRect = (RectTransform)surface.transform;
+            surfaceRect.anchorMin = Vector2.zero; surfaceRect.anchorMax = Vector2.one;
+            surfaceRect.offsetMin = surfaceRect.offsetMax = Vector2.zero;
+            if (!settings.RevealFilledArtwork && settings.Wool != null)
+            {
+                plushBoard = gameObject.AddComponent<PlushYarnBoard>();
+                if (!plushBoard.Initialize(level, palette, settings.Wool)) { Destroy(plushBoard); plushBoard = null; }
+            }
+            if (settings.RevealFilledArtwork)
+            {
+                if (settings.FilledTexture == null) throw new ArgumentException("Artwork reveal requires a texture.", nameof(viewSettings));
+                var artwork = new GameObject("ApprovedArtwork", typeof(RectTransform), typeof(CanvasRenderer), typeof(RawImage), typeof(ArtworkReveal));
+                artwork.transform.SetParent(surface.transform, false);
+                var artRect = (RectTransform)artwork.transform;
+                artRect.anchorMin = Vector2.zero; artRect.anchorMax = Vector2.one;
+                artRect.offsetMin = artRect.offsetMax = Vector2.zero;
+                artworkReveal = artwork.GetComponent<ArtworkReveal>();
+                artworkReveal.Initialize(level, state, settings);
+                numberBatches = BuildBatches(surface.transform, BatchedBoardGraphic.Layer.Numbers);
+                foreach (var batch in numberBatches) batch.enabled = false;
+            }
+            else if (UsesPlushGeometry)
+            {
+                geometryReady = new bool[level.Cells.Count];
+                unfilledBatches = BuildBatches(surface.transform, BatchedBoardGraphic.Layer.Unfilled);
+                restoredBatches = BuildBatches(surface.transform, BatchedBoardGraphic.Layer.Restored);
+                numberBatches = BuildBatches(surface.transform, BatchedBoardGraphic.Layer.Numbers);
+                foreach (var batch in numberBatches) batch.enabled = false;
+            }
+            else
+            {
+                // Keep the standalone flat renderer and its per-cell pulse/flash behavior.
+                cells = new PixelCellView[level.Cells.Count];
+                artSprites = BuildSprites(settings.FilledTexture, settings.SmoothFilledTexture);
+                unfilledSprites = BuildSprites(settings.UnfilledTexture, settings.SmoothUnfilledTexture, settings.UnfilledTextureIsCellTile);
+                BuildFlatCells(surface.transform);
+            }
+            RefreshUnfilled();
+        }
+        private BatchedBoardGraphic[] BuildBatches(Transform parent, BatchedBoardGraphic.Layer layer)
+        {
+            var count = (level.Cells.Count + BatchedBoardGraphic.CellsPerBatch - 1) / BatchedBoardGraphic.CellsPerBatch;
+            var result = new BatchedBoardGraphic[count];
+            for (var i = 0; i < count; i++)
+            {
+                var go = new GameObject(layer + "_" + i, typeof(RectTransform), typeof(BatchedBoardGraphic));
+                go.transform.SetParent(parent, false);
+                var graphic = go.GetComponent<BatchedBoardGraphic>();
+                graphic.rectTransform.anchorMin = Vector2.zero; graphic.rectTransform.anchorMax = Vector2.one;
+                graphic.rectTransform.offsetMin = graphic.rectTransform.offsetMax = Vector2.zero;
+                graphic.Initialize(level, state, geometryReady, settings, layer, i * BatchedBoardGraphic.CellsPerBatch);
+                result[i] = graphic;
+            }
+            return result;
+        }
+        private void BuildFlatCells(Transform parent)
+        {
             var size = settings.Width / level.Width;
             var font = settings.Font;
             for (var i = 0; i < cells.Length; i++)
             {
+                // Transparent cells still have grid coordinates, but need no UI objects.
+                if (!Paintable(i)) continue;
                 var go = new GameObject("Cell_" + i, typeof(RectTransform), typeof(Image), typeof(PixelCellView));
-                go.transform.SetParent(transform, false);
+                go.transform.SetParent(parent, false);
                 var rect = (RectTransform)go.transform;
                 rect.anchorMin = rect.anchorMax = new Vector2(0, 1);
                 rect.sizeDelta = Vector2.one * size;
@@ -105,13 +171,8 @@ namespace WeaveKit.Unity
                 cells[i] = go.GetComponent<PixelCellView>();
                 cells[i].Initialize(i, image, label, null, null);
             }
-            RefreshUnfilled();
-            if (settings.Wool != null)
-            {
-                plushBoard = gameObject.AddComponent<PlushYarnBoard>();
-                if (!plushBoard.Initialize(level, palette, settings.Wool)) { Destroy(plushBoard); plushBoard = null; }
-            }
         }
+
         public void ClickScreenPoint(Vector2 point, Camera camera)
         {
             Vector2 local;
@@ -125,18 +186,48 @@ namespace WeaveKit.Unity
         public bool TryFill(int index, int color) => playback.TryPlay(index, color);
         public int FindUnfilled(int color) => state.FindUnfilled(color);
         public int Remaining(int color) => state.Remaining(color);
-        public Vector3 CellWorldPosition(int index) => cells[index].transform.position;
-        public int[] GetFilledIndices() => state.GetFilledIndices();
-        public void RestoreProgress(int[] indices)
+        public Vector3 CellWorldPosition(int index)
         {
-            foreach (var index in session.Restore(indices)) FillVisual(index, false);
+            if (index < 0 || index >= level.Cells.Count) throw new ArgumentOutOfRangeException(nameof(index));
+            var rect = Rect.rect;
+            return Rect.TransformPoint(new Vector3(
+                rect.xMin + (index % level.Width + .5f) * rect.width / level.Width,
+                rect.yMax - (index / level.Width + .5f) * rect.height / level.Height, 0));
+        }
+        public int[] GetFilledIndices() => state.GetFilledIndices();
+        public void RestoreProgress(int[] indices) => RestoreProgress(indices, false);
+        public void RestoreProgress(int[] indices, bool deferGeometry)
+        {
+            foreach (var index in session.Restore(indices))
+            {
+                if (deferGeometry && UsesPlushGeometry) pendingGeometry.Enqueue(index);
+                else FillVisual(index, false);
+            }
+            RefreshUnfilled();
+        }
+        private void Update()
+        {
+            if (pendingGeometry.Count == 0) return;
+            var started = System.Diagnostics.Stopwatch.GetTimestamp();
+            var budget = System.Diagnostics.Stopwatch.Frequency * .004;
+            do { FillVisual(pendingGeometry.Dequeue(), false); }
+            while (pendingGeometry.Count > 0 && System.Diagnostics.Stopwatch.GetTimestamp() - started < budget);
         }
         private void FillVisual(int index, bool animate)
         {
-            if (UsesPlushGeometry)
+            if (UsesArtworkReveal)
             {
-                cells[index].SetFilledGeometry();
+                artworkReveal.RevealCell(index);
+                numberBatches[index / BatchedBoardGraphic.CellsPerBatch].SetVerticesDirty();
+            }
+            else if (UsesPlushGeometry)
+            {
                 plushBoard.Fill(index, animate);
+                geometryReady[index] = true;
+                var batch = index / BatchedBoardGraphic.CellsPerBatch;
+                unfilledBatches[batch].SetVerticesDirty();
+                restoredBatches[batch].SetVerticesDirty();
+                numberBatches[batch].SetVerticesDirty();
             }
             else
             {
@@ -147,8 +238,9 @@ namespace WeaveKit.Unity
         public void ResetBoard()
         {
             playback.Cancel(); session.Reset();
-            if (UsesPlushGeometry) plushBoard.Clear();
-            foreach (var cell in cells) cell.ResetAnimation();
+            pendingGeometry.Clear();
+            if (UsesPlushGeometry) { plushBoard.Clear(); Array.Clear(geometryReady, 0, geometryReady.Length); }
+            if (cells != null) foreach (var cell in cells) if (cell != null) cell.ResetAnimation();
             RefreshUnfilled();
         }
         public void SelectColor(int color)
@@ -163,17 +255,29 @@ namespace WeaveKit.Unity
         private bool Paintable(int i) => level.IsPaintable(i);
         private void RefreshUnfilled()
         {
+            if (UsesArtworkReveal)
+            {
+                artworkReveal.Refresh(selectedColor);
+                foreach (var batch in numberBatches) { batch.enabled = showNumbers; batch.Refresh(selectedColor); }
+                return;
+            }
+            if (unfilledBatches != null)
+            {
+                foreach (var batch in unfilledBatches) batch.Refresh(selectedColor);
+                foreach (var batch in restoredBatches) batch.Refresh(selectedColor);
+                foreach (var batch in numberBatches) { batch.enabled = showNumbers; batch.Refresh(selectedColor); }
+                return;
+            }
             for (var i = 0; i < cells.Length; i++)
             {
-                if (state.IsFilled(i)) continue;
-                if (!Paintable(i)) { cells[i].SetEmpty(null); continue; }
+                if (!Paintable(i) || state.IsFilled(i)) continue;
                 var selected = level.Cells[i] == selectedColor;
-                cells[i].SetUnfilled(SpriteAt(unfilledSprites, i), selected ? new Color(.67f, .67f, .67f) : Color.white, showNumbers ? (level.Cells[i] + 1).ToString() : "");
-                cells[i].SetLabelColor(selected ? new Color(.08f, .09f, .1f) : new Color(.58f, .59f, .6f));
+                cells[i].SetUnfilled(SpriteAt(unfilledSprites, i), selected ? settings.SelectedCellTint : Color.white, showNumbers ? (level.Cells[i] + 1).ToString() : "");
+                cells[i].SetLabelColor(selected ? settings.SelectedNumberColor : settings.NumberColor);
             }
         }
         private Sprite SpriteAt(Sprite[] sprites, int i) => sprites == null ? fallback : sprites[i];
-        private Sprite[] BuildSprites(Texture2D texture, bool smooth = false)
+        private Sprite[] BuildSprites(Texture2D texture, bool smooth = false, bool singleTile = false)
         {
             if (texture == null) return null;
             texture.filterMode = smooth ? FilterMode.Trilinear : FilterMode.Point;
@@ -182,24 +286,32 @@ namespace WeaveKit.Unity
             for (var y = 0; y < level.Height; y++)
             for (var x = 0; x < level.Width; x++)
             {
+                if (!Paintable(y * level.Width + x)) continue;
                 var left = Mathf.RoundToInt(x * texture.width / (float)level.Width);
                 var right = Mathf.RoundToInt((x + 1) * texture.width / (float)level.Width);
                 var top = Mathf.RoundToInt(y * texture.height / (float)level.Height);
                 var bottom = Mathf.RoundToInt((y + 1) * texture.height / (float)level.Height);
-                result[y * level.Width + x] = Sprite.Create(texture, new Rect(left, texture.height - bottom, right - left, bottom - top), new Vector2(.5f, .5f), 100);
+                if(singleTile){left=top=0;right=texture.width;bottom=texture.height;}
+                result[y * level.Width + x] = Sprite.Create(texture, new Rect(left, texture.height - bottom, right - left, bottom - top), new Vector2(.5f, .5f), 100, 0, SpriteMeshType.FullRect);
             }
             return result;
         }
         private void OnDisable() { if (playback != null) playback.Cancel(); }
         private void OnDestroy()
         {
-            if (playback != null) { playback.Cancel(); Destroy(playback); }
-            if (plushBoard != null) Destroy(plushBoard);
-            if (cells != null) foreach (var cell in cells) if (cell != null) Destroy(cell.gameObject);
-            if (shadowObject != null) Destroy(shadowObject);
-            if (artSprites != null) foreach (var sprite in artSprites) Destroy(sprite);
-            if (unfilledSprites != null) foreach (var sprite in unfilledSprites) Destroy(sprite);
-            if (shadowSprite != null) Destroy(shadowSprite);
+            if (playback != null) { playback.Cancel(); DestroyOwned(playback); }
+            if (plushBoard != null) DestroyOwned(plushBoard);
+            pendingGeometry.Clear();
+            if (gridSurface != null) DestroyOwned(gridSurface);
+            if (shadowObject != null) DestroyOwned(shadowObject);
+            if (artSprites != null) foreach (var sprite in artSprites) DestroyOwned(sprite);
+            if (unfilledSprites != null) foreach (var sprite in unfilledSprites) DestroyOwned(sprite);
+            if (shadowSprite != null) DestroyOwned(shadowSprite);
+        }
+        private static void DestroyOwned(UnityEngine.Object value)
+        {
+            if (value == null) return;
+            if (Application.isPlaying) Destroy(value); else DestroyImmediate(value);
         }
     }
 }

@@ -1,0 +1,33 @@
+{
+  "build": {
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 0,
+    "bytes": 1083312458
+  },
+  "passed": 39,
+  "failures": [],
+  "runs": [
+    {
+      "run": "visual-final",
+      "exitCode": 0,
+      "report": "visual-final/theme-checks.json",
+      "passed": 14,
+      "failures": []
+    },
+    {
+      "run": "runtime",
+      "exitCode": 0,
+      "report": "runtime/runtime_checks.json",
+      "passed": 19,
+      "failures": []
+    },
+    {
+      "run": "resume",
+      "exitCode": 0,
+      "report": "runtime/resume_checks.json",
+      "passed": 6,
+      "failures": []
+    }
+  ]
+}

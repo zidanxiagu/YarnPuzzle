@@ -1,0 +1,44 @@
+{
+  "mode": "built-in image_gen",
+  "selectedStyle": "A coral toy-plastic button + T1 rounded bold + C1 navy/ivory",
+  "outputs": [
+    {
+      "id": "home",
+      "file": "01-home-library.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-6b297030-1c85-4891-8723-815281e68cbe.png"
+    },
+    {
+      "id": "gameplay",
+      "file": "02-gameplay-ocean-dream.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-17400a94-34b1-495f-90ca-26d2910e2198.png"
+    },
+    {
+      "id": "collection",
+      "file": "03-my-collection.png",
+      "dimensions": [
+        941,
+        1672
+      ],
+      "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-a7aa3b34-ba1f-4f5f-b898-9d73de42ebe9.png"
+    }
+  ],
+  "promptFiles": [
+    "prompts-and-design-notes.json",
+    "refinement-prompts.json"
+  ],
+  "visualReview": {
+    "home": "Complete discovery screen with category tabs, progress/resume card, four artwork suggestions and Library active. My icon standardized to match collection.",
+    "gameplay": "Complete play screen with readable numbered unfilled areas, yarn board, selected spool, progress, zoom/fit and reset/save.",
+    "collection": "Completed-work album with six visible examples, In Progress/Completed tabs and My active.",
+    "consistency": "Shared navy rounded lettering, coral plastic primary buttons, ivory CTA labels, sky/near-white surfaces and common navigation icons."
+  },
+  "limitations": "Concept artwork, not implemented Unity UI. Collection counts and progress are illustrative; rendered lettering is a style direction rather than an exact selected font file."
+}

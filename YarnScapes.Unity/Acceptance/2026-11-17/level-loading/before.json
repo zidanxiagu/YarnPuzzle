@@ -1,0 +1,34 @@
+{
+    "samples": [
+        {
+            "level": "level_326863",
+            "resourcesMs": 20.5485,
+            "buildMs": 7188.317300000001,
+            "firstFrameMs": 7550.3706,
+            "restoreMs": 2953.751,
+            "cellObjects": 3600,
+            "sprites": 1335,
+            "restoredCells": 1334
+        },
+        {
+            "level": "level_375006",
+            "resourcesMs": 5.904,
+            "buildMs": 2914.0994,
+            "firstFrameMs": 3353.0991000000004,
+            "restoreMs": 0.0,
+            "cellObjects": 14400,
+            "sprites": 14400,
+            "restoredCells": 0
+        },
+        {
+            "level": "level_326946",
+            "resourcesMs": 6.5638000000000009,
+            "buildMs": 2569.6091,
+            "firstFrameMs": 2961.5857,
+            "restoreMs": 0.0,
+            "cellObjects": 12996,
+            "sprites": 6610,
+            "restoredCells": 0
+        }
+    ]
+}

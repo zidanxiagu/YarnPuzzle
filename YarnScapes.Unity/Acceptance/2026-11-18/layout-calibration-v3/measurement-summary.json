@@ -1,0 +1,32 @@
+{
+  "scope": "Geometry and shared-caption raster metrics, not overall visual acceptance",
+  "reference_size": [
+    941,
+    1672
+  ],
+  "rect_count": 123,
+  "max_rect_delta": 0.0,
+  "same_caption_count": 24,
+  "max_shared_glyph_delta": 1,
+  "coral_body_delta": {
+    "home": 1,
+    "gameplay": 2,
+    "collection": 4
+  },
+  "screens": [
+    {
+      "size": [
+        540,
+        960
+      ],
+      "capture": "final"
+    },
+    {
+      "size": [
+        390,
+        844
+      ],
+      "capture": "final-tall"
+    }
+  ]
+}

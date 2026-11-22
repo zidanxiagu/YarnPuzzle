@@ -1,0 +1,19 @@
+{
+  "source": "https://github.com/google/fonts/tree/main/ofl/fredoka",
+  "sha256": "2ba02e68b152868aef9ba28e24b3648c7d457fe6f25c761f2c2c53fb61a73fc8",
+  "license": "Fredoka-OFL.txt",
+  "instances": {
+    "Fredoka-Medium.ttf": {
+      "wdth": 100,
+      "wght": 500
+    },
+    "Fredoka-Bold.ttf": {
+      "wdth": 100,
+      "wght": 700
+    },
+    "Fredoka-SemiBold.ttf": {
+      "wdth": 100,
+      "wght": 600
+    }
+  }
+}

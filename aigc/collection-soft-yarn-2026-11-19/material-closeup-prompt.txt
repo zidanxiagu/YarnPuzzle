@@ -1,0 +1,11 @@
+Use case: stylized-concept.
+Asset type: close-up material development comparison for YarnScapes collection artwork. This is a NEW MACRO MATERIAL STUDY, not a pixel crop or a gameplay screenshot.
+Input 1: style reference A, the fine fuzzy-knit collection concept.
+Input 2: style reference B, the plush chenille collection concept.
+Create ONE elegant wide landscape comparison sheet with TWO equal columns separated by a narrow white gutter. Neutral very pale blue-white page background. Large simple navy label "A" over the left column and "B" over the right column, no other text.
+Both columns show the SAME close-up composition of the purple/lavender knitted flower with a small coral ladybug from the fourth collection card, occupying the top two thirds of its column. Keep the flower composition identical across columns to compare the material, with lavender petals, fresh mint-green leaves and pale cool mint knitted ground, and soft diffused daylight.
+Bottom third of EACH column: a very close oblique macro strip of three adjacent knit-color areas, apricot, lilac and mint. Each loop is easy to inspect; a shallow crisp-focus perspective reveals the threads and hairs, but avoid deep bokeh.
+A material: fine twisted wool forming clear plush V stitches, many very fine SHORT individual wool fibers visible along the edges, gentle soft halo, matte warm fiber highlights, a dense knit plane. Keep recognizable stitch geometry and illustration edges; fiber halo 5–10 percent of stitch width.
+B material: soft chenille yarn, rounder slightly thicker knitted V loops coated in dense velvety fine pile, clearly more fluffy and touchably soft than A. Show individual short fibers catching grazing light, halo 15–20 percent of stitch width. Not long animal fur, not felt, not smooth molded plastic or shiny rope.
+Both columns: the subject must be a FLAT knitted picture constructed from a regular repeated stitch grid, with only shallow yarn relief. No separately attached crocheted flower sculpture or 3D figurine. High clarity of microfibers, bright but soft colors, no gray grading, no glitter. No extra objects, diagrams, arrows, logos, device frames, UI buttons, palette circles or watermark.
+The important difference is the yarn microstructure and fuzz, NOT a different illustration or composition.

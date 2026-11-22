@@ -1,0 +1,18 @@
+{
+  "method": "built-in image_gen",
+  "reference": "/Users/lmgzsPro01/Nexis/YarnPuzzle/aigc/market-study-2026-11-17/round-9-s5-home/home-s5-honey.png",
+  "assets": [
+    {
+      "id": "logo-v1",
+      "prompt": "Use case: background-extraction. Asset type: a single transparent RGBA Unity UI logo sprite.\nThe supplied image is the approved reference, NOT an output screen. Extract/recreate ONLY the YarnScapes logo at the very top: red coral yarn ball on the left with its curved loose strand below the word, warm ivory \"Yarn\" letters with coral-red thick outlines and subtle extruded red edge, bright blue \"Scapes\" letters with ivory interiors/outlines and a navy lower extrusion, two small golden accent drops at top right. Text exactly \"YarnScapes\". Match the reference silhouette, colors, proportions and cheerful toy dimensional quality extremely closely.\nShow the entire logo centered large in a wide canvas, horizontal logo ratio approximately 4.4:1, leave just enough fully transparent padding for the soft shadow. No Library heading, no settings gear, no panel or background, no other text, no extra logo variations. True alpha transparency around the lettering, yarn ball and strand. Preserve the reference identity; do not redesign it."
+    },
+    {
+      "id": "coral-button-v1",
+      "prompt": "Use case: background-extraction. Asset type: one transparent Unity UI button skin with NO text and NO icon.\nReference is the supplied approved YarnScapes screen. Recreate ONLY the large coral KEEP WEAVING button body from that image, REMOVE its lettering and play triangle completely and fill those areas with continuous matching coral material. Preserve its precise toy-plastic styling: long horizontal pill body about 5.6:1 width/height, saturated coral-red slightly domed smooth face, lighter coral top bevel, rich red visible thick bottom edge, dark red lower contact edge, softly fading drop shadow, curved creamy upper-left reflective glint. Use the reference's actual lively coral appearance; no flat pink material, no glass, no translucent jelly.\nSingle perfectly front-facing isolated horizontal button body, large across the canvas. True alpha background. Canvas can be 3:1 but button itself must be about 5.6:1, with transparent padding above/below. No caption, no label, no play icon, no decorative gold strokes, no surrounding UI, no watermark. Left/right ends smooth round; central face clean so runtime text can be placed on top. This is a production skin, not a mockup."
+    },
+    {
+      "id": "honey-button-v1",
+      "prompt": "Use case: background-extraction. Asset type: one transparent Unity UI selected-tab/button skin with NO text and NO icon.\nReference is the approved YarnScapes screen. Recreate ONLY the honey-yellow selected All tab body near the top. Remove \"All\" and reconstruct continuous yellow plastic. Match bright honey-gold face, soft lighter upper bevel, saturated golden orange shallow bottom rim, smooth broad rounded corners, restrained curved top-left ivory glint, subtle soft contact shadow.\nA single perfectly front-facing horizontal capsule, proportion roughly 3:1. Smooth opaque cheerful toy-plastic, clean center. True alpha transparent background, generous transparent margins for shadow; no text, no icon, no extra UI, no caption, no comparison. Match the reference exactly in material and color."
+    }
+  ]
+}

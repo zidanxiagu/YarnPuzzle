@@ -1,0 +1,10 @@
+{
+  "tool": "image_gen built-in",
+  "purpose": "Neutral fabric material only; existing level data provides all subjects and colors.",
+  "prompt": "Use case: stylized-concept. Asset type: seamless neutral material texture for a Unity mobile knitting game. The attached image is ONLY a material style reference: focus on the small fat round chenille crochet loops in the six collection thumbnails. Generate ONLY a square seamless edge-to-edge swatch of this exact kind of chunky, densely packed, plush chenille crochet. Exactly 8 columns and 8 rows of small rounded upright U-shaped/interlocking oval stitches, consistent grid, each stitch made of two very fat short rounded lobes nestled tightly together. Top-down orthographic, no perspective. All fibers are a single uniform medium-light neutral gray, not white, with physically soft ambient occlusion in shallow creases and broad diffuse light from upper-left; use luminance range roughly 0.25 in the narrowest recesses to 0.95 on upper rounded bulges. Fine soft velvety chenille nap covering every plump loop, no shiny plastic, no long hair. Seamless tiling with cropped stitches on edges aligned to opposing edges. Fill the entire canvas with dense fabric; no margins, no background around fabric, no text, no symbols, no subjects, no UI. Do NOT recreate bird, fox, cake or any illustration. Avoid thin pointed V stitches, braided diagonal ropes, black holes, sharp dark outlines, flat woven fabric. The goal is thick inflated round soft crochet bumps like the reference, readable at small size.",
+  "asset": "Assets/Resources/UIArtV2/rounded-chenille-v1.png",
+  "observed_stitch_grid": [
+    6,
+    8
+  ]
+}

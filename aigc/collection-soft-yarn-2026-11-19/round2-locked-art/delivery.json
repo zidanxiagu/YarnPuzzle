@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-19",
+  "status": "Approved and integrated into production gallery previews on 2026-11-19",
+  "supersedes": "Previous A/B illustrations changed level subjects and must not be used as level replacements.",
+  "invariants": [
+    "original level IDs",
+    "original cell dimensions and every color index",
+    "original subject outlines and internal pixel regions",
+    "original composition and artwork fitting",
+    "approved production UI untouched"
+  ],
+  "changes": [
+    "palette transformed in shader only; source palettes unchanged",
+    "neutral wool material lighting applied to original point-sampled cell colors"
+  ],
+  "rendering": "Unity Editor native shader render; no redraw of level artwork",
+  "wool_texture_generation": "built-in image_gen; neutral 8-by-8 stitch texture only",
+  "wool_prompt": "wool-material-prompt.txt",
+  "columns": [
+    "current original material and palette",
+    "softened palette only",
+    "softened palette plus wool texture"
+  ],
+  "outputs": [
+    {
+      "file": "01-original-color-material.png",
+      "size": [
+        1800,
+        2400
+      ],
+      "sha256": "67a5298421edaa417f5ae08bc7de9957ece539145611cecaff9cc136d50ec35e"
+    },
+    {
+      "file": "02-soft-collection-art.png",
+      "size": [
+        1200,
+        1240
+      ],
+      "sha256": "f02748bc880bda03f8da2ee2826f329b88f196bf35e4dca9b413130ce073105e"
+    },
+    {
+      "file": "03-flower-material-detail.png",
+      "size": [
+        2048,
+        1100
+      ],
+      "sha256": "5d651c4ec921efc101fce5c136d46be5a54157db74e4b1dd65a4033e30efcc45"
+    },
+    {
+      "file": "04-stitch-closeup.png",
+      "size": [
+        2048,
+        1100
+      ],
+      "sha256": "8b2c9f9a1ab38ccf0fc8b69ed63918ea59e0e6cf6f8e12b14f3d0d6fe7cecfcc"
+    },
+    {
+      "file": "fuzzy-wool-tile.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "9337733aae553451fe743f4e645d28d2332cf1450ca4b5eff71896e2935e92d9"
+    }
+  ],
+  "integration_evidence": "YarnScapes.Unity/Acceptance/2026-11-19/collection-soft-yarn"
+}

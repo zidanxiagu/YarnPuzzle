@@ -1,5 +1,163 @@
 # YarnScapes Offline Core
 
+## Gameplay feedback fixes (2026-11-20)
+
+Spools now use `WoundSpoolGraphic` and a cylinder-projected continuous winding.
+The upper flange occludes the yarn; a side outlet and outward thread tangent keep
+the animated strand away from the numbered cap. Palette control geometry is retained.
+`WeavingAudio` owns one loop instead of stacking a four-second clip every stitch.
+Region completion releases it within 60 ms; cancellation, reset, mute and leaving
+stop it immediately. Music and other effects use separate sources.
+`BoardViewportInput.FocusColor` centers its target, including border cells, with
+bounded overscroll while zoomed. Fit resets the pan; resizing retains a focused cell.
+
+Actual player screenshots and opt-in UI/gameplay checks are in
+[gameplay-feedback-fixes](Acceptance/2026-11-20/gameplay-feedback-fixes/).
+
+## Approved level artwork integration (2026-11-20)
+
+All 103 local playable levels now load their approved 1254×1254 artwork from
+`Assets/Resources/LevelArtwork/Approved/`. These files are byte-identical to
+`../aigc/level-art-style-2026-11-19/images/`; SHA-256 provenance is recorded in
+`Assets/Resources/LevelArtwork/approved-artwork.json`.
+`Tools/ImportApprovedLevelArtwork.py` verifies source hashes and catalog coverage
+before copying. `ApprovedArtworkImport` preserves resolution, sRGB and uncompressed
+color; no mipmaps, resizing or additional dye pass are used.
+
+`LevelArtwork` shares and releases textures by level ID. `KnitGalleryPreview` uses
+an untinted image for home, resume, daily, collection and completion art. Thumbnails
+show the complete artwork centered at 94% of the fitted size. `ArtworkThumbnail`
+extends a narrow strip of the same image's outer fabric to fill the rounded slot,
+so the subject is neither cropped nor stretched and there are no side bars.
+Full artwork and gameplay views retain the complete image.
+
+Each thumbnail also reserves a 38-unit footer for its saved progress state:
+`Completed` (green), `In progress · N%` (gold) or `Not started` (ivory).
+The footer does not cover the artwork or intercept clicks. Home, featured/resume
+and collection cards read the same save record when rebuilt after gameplay;
+zero progress remains unstarted and incomplete work never displays 100%.
+Unavailable catalog placeholders retain `Coming soon`.
+[Status examples on home](Acceptance/2026-11-20/thumbnail-status/runtime-theme/01-home.png)
+and [completed collection](Acceptance/2026-11-20/thumbnail-status/runtime-theme/05-collection.png).
+The status integration passed 34 UI checks and 25 gameplay checks, including fresh
+state, the first saved weave and natural completion; see
+[verification](Acceptance/2026-11-20/thumbnail-status/verification.json).
+
+The accepted UI layout and control assets remain intact.
+The thumbnail fill correction is captured in
+[home](Acceptance/2026-11-20/thumbnail-centered/runtime/01-home.png) and
+[collection](Acceptance/2026-11-20/thumbnail-centered/runtime/05-collection.png).
+
+
+The gameplay board uses `BoardViewSettings.RevealFilledArtwork` and the
+`ArtworkReveal` shader. Filled cells show the approved image, unfinished cells show
+a desaturated guide with the existing number overlays, and nonpaintable background
+is visible immediately. Original grids, palette IDs, connected-region routing,
+progress saving, reset and restore are retained. The plush appearance is baked into
+the approved image; it is not reconstructed with the old 3D yarn geometry. The old
+renderer remains available to other WeaveKit consumers and levels without this art.
+
+Run **YarnScapes / Verify Approved Artwork and Build Mac** to check all 103 hashes
+and import settings, mask orientation, selection, restore/reset and completed-image
+GPU fidelity, then run the existing core checks and build
+`Builds/YarnScapes-ApprovedArtwork.app`. Evidence is written to
+`Acceptance/2026-11-20/approved-level-artwork/`. Runtime theme and framework captures
+use isolated saves; historical visual results below do not describe this renderer.
+
+The macOS verification passed: 215 artwork/build checks, 30 theme checks,
+22 gameplay checks and 6 restart checks, with no runtime failures. The completed
+shader matched the direct PNG render with a maximum RGB byte difference of zero.
+All 107 level/configuration JSON files are unchanged. See
+[integration results](Acceptance/2026-11-20/approved-level-artwork/integration-checks.json),
+[home](Acceptance/2026-11-20/approved-level-artwork/runtime-theme/01-home.png),
+[playable board](Acceptance/2026-11-20/approved-level-artwork/runtime-theme/03-gameplay.png),
+[collection](Acceptance/2026-11-20/approved-level-artwork/runtime-theme/05-collection.png)
+and [natural completion](Acceptance/2026-11-20/approved-level-artwork/runtime-framework/06_complete.png).
+The full-art board capture `03c-gameplay-completed-art.png` is an explicit rendering
+fixture; its HUD retains the seeded 68% progress. Mobile devices were not tested in
+this pass.
+
+
+## Historical Round-7 UI and wool correction (2026-11-19)
+
+The UI source remains `../aigc/market-study-2026-11-17/round-7-selected-ui`.
+The current gallery material source is the user's collection-page reference,
+`Design/References/2026-11-19/rounded-chenille/collection-material-reference.png`.
+The latest side-by-side color target and rejected gray result are saved in
+`Design/References/2026-11-19/bright-yarn-color/`.
+`Round7Surface` supplies individual control skins and dynamic progress. `ReferenceInk`
+keeps reference glyph/icon shading within transparent coverage; alternate states and
+changing text remain native controls. No complete reference page is displayed.
+Dynamic text and reconstructed blank panel regions are not pixel-identical.
+
+`CozyYarnPalette.Soft` supplies bright chromatic dyes, charcoal outlines and warm
+whites to the board, spools and thumbnails. Its former 16% saturation reduction is
+removed; midtones are lifted while preserving the hue and ordering of palette IDs.
+`GalleryBackground` supplies clear sky blue, candy pink, spring green and apricot,
+with subject/category-specific backdrops instead of a shared dusty teal fallback.
+The gallery shader preserves the neutral loop relief, removes the extra 7% exposure
+reduction and adds highlights only within available color headroom. There is no
+gray/white overlay over the dyes. The playable board retains one paired stitch per source
+cell. Full-board thumbnail bakes lost their fibers at the actual home-card size.
+The gallery uses `GalleryYarnDye` to retain the original cells' colors and outline,
+plus `GalleryPlush` with the rounded, velvety `rounded-chenille-v1` neutral material.
+The built-in image generator created only this grayscale textile swatch; no level
+illustration was regenerated. Prompt and provenance live beside the reference.
+Its six paired columns and eight rows repeat twice across the original image width;
+the square material aspect stays intact. This gives 24 visible rounded lobes across
+the source image width. Background and subject use continuous matching fabric phase,
+with lower background contrast and no sticker drop shadow. Home, resume and collection
+cards share this rendering path. Original maps, palette IDs, silhouettes and fill
+groups remain unchanged. Overview stitch pitch differs from the playable board.
+
+Use **YarnScapes / Material Study / Preview Native Knit** for four sample renders
+and close-ups of the playable board's earlier material. **YarnScapes / Build T1 C1
+Mac Preview** checks the rounded chenille asset and builds the current UI; it no
+longer rebuilds the unused native thumbnail cache. `Tools/VerifyNativeGallery.py`
+checks that historical cache, not the current gallery display path.
+
+The native gallery cache remains a full-board reference, not the current thumbnail
+display path. Current small-card captures and before/after comparison are in
+`Acceptance/2026-11-19/bright-yarn-color/`. The previous `rounded-chenille/`, `plush-thumbnail-scale/`,
+`native-gallery-and-ui/`, `round7-material-repair` and `collection-soft-yarn` results
+are retained as historical evidence. Layout and interaction checks do not certify
+material fidelity; review the actual-size captures.
+
+## Visual fidelity scaffold (2026-11-18)
+
+The initial theme implementation below **does not meet the approved visual target**.
+Use [the diagnosis and scaffold guide](Design/UIFidelity/README.md) and
+[current visual evidence](Acceptance/2026-11-18/ui-fidelity/REPORT.md).
+`Assets/Scenes/UIBlueprint.unity` and the three `Assets/Prefabs/UIBlueprint` prefabs
+provide a separate native UGUI scaffold from a locked 941×1672 pixel contract.
+The Unity menu **YarnScapes / UI Fidelity** generates prefabs, builds an isolated
+preview, and opens reference/actual/overlay/difference comparison tools.
+Missing assets, an unapproved font, reference-version mismatches and pixel differences
+remain explicit blockers; structural/interaction tests cannot approve visual fidelity.
+
+## Current UI theme (2026-11-18)
+
+The sole visual source is now `../aigc/market-study-2026-11-17/round-7-selected-ui`.
+The previous v3 result mixed a round-9 home image with round-7 game/collection;
+its partial measurements must not be treated as approval against this target.
+
+Current production pages use a fixed 941×1672 artboard and uniform safe-area scaling.
+Round-7 cyan selected chips/navigation, white selected labels, coral action buttons,
+and the coral spool outline are restored. Static captions and symbols use measured
+foreground contours; dynamic content remains editable native text. Panel rims,
+shadows and button skins have been recalibrated. See the
+[unaltered reference / runtime comparison](Acceptance/2026-11-18/round7-alignment-v4/comparison.html)
+and [scope and verification](Acceptance/2026-11-18/round7-alignment-v4/REPORT.md).
+
+This is not full-page pixel approval: catalog artwork, dynamic type, logo and material
+highlights still differ. Existing playable catalog data and player progress are retained.
+No reference screen bitmap is displayed by the production UI.
+
+Run **YarnScapes / Build T1 C1 Mac Preview** to build `Builds/YarnScapes-T1C1.app`
+from Bootstrap. `Tools/BuildRound7Captions.py` regenerates caption/symbol contours
+from the hash-locked Editor reference files. Typography fallback fonts and their
+license/provenance are in `Assets/Resources/Fonts`.
+
 ## Current application framework (2026-11-16)
 
 The default boot now opens the original three-tab Home structure: Library,
@@ -57,6 +215,14 @@ ownership, cancellation, optional flat rendering, and integration limits.
 
 ## Open and run
 
+Level loading uses batched UI geometry for wool boards. Saved progress becomes
+playable immediately, with display-colored knit previews while the original wool
+geometry is rebuilt over subsequent frames. Run **YarnScapes / Verify Level Loading**
+in the Editor for board timings, rendering/input checks, and a real saved-game
+smoke test using an isolated temporary save. The report is written to
+`Path.GetTempPath()/yarn-level-loading.json`; screenshots are in
+`Path.GetTempPath()/yarn-loading-captures`. This menu enters Play Mode if necessary.
+
 1. Open this folder in Unity 2022.3.62f2.
 2. Open `Assets/Scenes/Bootstrap.unity`.
 3. Press Play.
@@ -75,7 +241,7 @@ keep the portrait play area visible in landscape windows.
 Desktop UI raycasts, zoom, drag and connected filling have executable acceptance
 coverage. The physical two-finger gesture still needs verification on a device.
 
-## Yarn material variants
+## Historical yarn material variants
 
 The current filled surface uses **V9 compact wool with a soft display palette**.
 `PlushYarnBoard` builds rounded interlocking tube meshes, a supporting yarn bed
@@ -178,7 +344,7 @@ reset screenshots, restored-board comparison and geometry close-ups are under
 same-camera comparisons document the revision. Earlier evidence remains under
 `Acceptance/2026-11-10/yarn-volume-v8`, `yarn-soft-v7`, `yarn-knit-v6`, `yarn-dense-v5`, `yarn-edge-v4` and `yarn-material-v3`.
 
-The user-requested reference material is active for `level_326863`: dense soft
+The historical V9 material used for `level_326863` was dense soft
 knit with 3x4 compact stitches per filled logical cell, matte crevice shading,
 fine fibers and a soft outer shadow. Blank knit, spool wraps and the connecting
 strand retain the earlier reference-inspired textures. It is a designed material variant

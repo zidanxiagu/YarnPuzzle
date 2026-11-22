@@ -1,0 +1,677 @@
+{
+  "method": "Dark/ivory glyph bounds measured in locked reference PNGs; largest connected row band excludes nearby icons. Runtime text remains native and dynamic.",
+  "referenceHashes": {
+    "home": "05954d987d0cf00f0a2bddd9e8db8baa58794fdb247fb0e7b19b0221a79a8bbd",
+    "gameplay": "0e06bc1b9e5307f97ee4e352d1a124c45f73409ac3fe4623957c72d99c04982e",
+    "collection": "409c573b3a68b0cff1678e142fa18fd260e58566c5ae5cae2d03ef1bbc6846d1"
+  },
+  "entries": [
+    {
+      "page": "home",
+      "id": "heading",
+      "text": "Library",
+      "inkRect": [
+        316,
+        127,
+        313,
+        79
+      ],
+      "align": "center",
+      "rasterInset": [
+        1,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "page": "home",
+      "id": "category-all",
+      "text": "All",
+      "inkRect": [
+        129,
+        240,
+        43,
+        27
+      ],
+      "align": "center",
+      "rasterInset": [
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "home",
+      "id": "category-animals",
+      "text": "Animals",
+      "inkRect": [
+        309,
+        240,
+        125,
+        26
+      ],
+      "align": "center",
+      "rasterInset": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page": "home",
+      "id": "category-nature",
+      "text": "Nature",
+      "inkRect": [
+        538,
+        241,
+        110,
+        25
+      ],
+      "align": "center",
+      "rasterInset": [
+        1,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "page": "home",
+      "id": "category-food",
+      "text": "Food",
+      "inkRect": [
+        763,
+        240,
+        80,
+        26
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "page": "home",
+      "id": "resume-heading",
+      "text": "Continue weaving",
+      "inkRect": [
+        232,
+        328,
+        480,
+        50
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "home",
+      "id": "resume-title",
+      "text": "Ocean Dream",
+      "inkRect": [
+        438,
+        456,
+        374,
+        41
+      ],
+      "align": "left",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "home",
+      "id": "resume-percent",
+      "text": "68%",
+      "inkRect": [
+        772,
+        533,
+        84,
+        31
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "home",
+      "id": "resume",
+      "text": "KEEP WEAVING",
+      "inkRect": [
+        311,
+        700,
+        440,
+        41
+      ],
+      "align": "center",
+      "rasterInset": [
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "page": "home",
+      "id": "gallery-heading",
+      "text": "Find your next piece",
+      "inkRect": [
+        210,
+        832,
+        528,
+        50
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "home",
+      "id": "forest-title",
+      "text": "Forest Song",
+      "inkRect": [
+        149,
+        1137,
+        212,
+        35
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "home",
+      "id": "fox-title",
+      "text": "Cozy Fox",
+      "inkRect": [
+        605,
+        1137,
+        161,
+        35
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "home",
+      "id": "cake-title",
+      "text": "Berry Cake",
+      "inkRect": [
+        158,
+        1441,
+        194,
+        36
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "home",
+      "id": "bloom-title",
+      "text": "Sunny Bloom",
+      "inkRect": [
+        569,
+        1441,
+        236,
+        36
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "home",
+      "id": "nav-home-label",
+      "text": "Library",
+      "inkRect": [
+        124,
+        1594,
+        122,
+        34
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "home",
+      "id": "nav-daily-label",
+      "text": "Daily",
+      "inkRect": [
+        432,
+        1594,
+        86,
+        35
+      ],
+      "align": "center",
+      "rasterInset": [
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "home",
+      "id": "nav-collection-label",
+      "text": "My",
+      "inkRect": [
+        745,
+        1596,
+        52,
+        33
+      ],
+      "align": "center",
+      "rasterInset": [
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "gameplay",
+      "id": "heading",
+      "text": "Ocean Dream",
+      "inkRect": [
+        247,
+        53,
+        449,
+        49
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "gameplay",
+      "id": "percent",
+      "text": "68%",
+      "inkRect": [
+        803,
+        160,
+        91,
+        34
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "gameplay",
+      "id": "fit",
+      "text": "Fit",
+      "inkRect": [
+        489,
+        1083,
+        44,
+        34
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "page": "gameplay",
+      "id": "instruction",
+      "text": "Choose a color, tap its number",
+      "inkRect": [
+        174,
+        1424,
+        594,
+        39
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "gameplay",
+      "id": "reset",
+      "text": "Reset",
+      "inkRect": [
+        170,
+        1547,
+        105,
+        30
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "page": "gameplay",
+      "id": "save",
+      "text": "SAVE",
+      "inkRect": [
+        596,
+        1533,
+        182,
+        54
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "heading",
+      "text": "My Collection",
+      "inkRect": [
+        191,
+        154,
+        559,
+        77
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "summary",
+      "text": "12 completed • 3 in progress",
+      "inkRect": [
+        197,
+        239,
+        548,
+        36
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "in-progress",
+      "text": "In Progress",
+      "inkRect": [
+        173,
+        324,
+        203,
+        35
+      ],
+      "align": "center",
+      "rasterInset": [
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "completed",
+      "text": "Completed",
+      "inkRect": [
+        570,
+        318,
+        216,
+        38
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "forest-title",
+      "text": "Forest Song",
+      "inkRect": [
+        104,
+        651,
+        210,
+        34
+      ],
+      "align": "left",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "fox-title",
+      "text": "Cozy Fox",
+      "inkRect": [
+        516,
+        651,
+        160,
+        34
+      ],
+      "align": "left",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "cake-title",
+      "text": "Berry Cake",
+      "inkRect": [
+        104,
+        958,
+        199,
+        35
+      ],
+      "align": "left",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "bloom-title",
+      "text": "Sunny Bloom",
+      "inkRect": [
+        516,
+        958,
+        235,
+        35
+      ],
+      "align": "left",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "moon-title",
+      "text": "Moon Garden",
+      "inkRect": [
+        103,
+        1268,
+        237,
+        28
+      ],
+      "align": "left",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "cottage-title",
+      "text": "Seaside Home",
+      "inkRect": [
+        516,
+        1266,
+        248,
+        29
+      ],
+      "align": "left",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "resume",
+      "text": "KEEP WEAVING",
+      "inkRect": [
+        307,
+        1382,
+        447,
+        44
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "nav-home-label",
+      "text": "Library",
+      "inkRect": [
+        135,
+        1576,
+        120,
+        36
+      ],
+      "align": "center",
+      "rasterInset": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "nav-daily-label",
+      "text": "Daily",
+      "inkRect": [
+        430,
+        1576,
+        86,
+        36
+      ],
+      "align": "center",
+      "rasterInset": [
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "page": "collection",
+      "id": "nav-collection-label",
+      "text": "My",
+      "inkRect": [
+        727,
+        1577,
+        56,
+        33
+      ],
+      "align": "center",
+      "rasterInset": [
+        1,
+        1,
+        2,
+        2
+      ]
+    }
+  ],
+  "rasterCalibration": "Measured font-atlas transparent margins from native 941x1672 production pass-2; target inkRect unchanged."
+}

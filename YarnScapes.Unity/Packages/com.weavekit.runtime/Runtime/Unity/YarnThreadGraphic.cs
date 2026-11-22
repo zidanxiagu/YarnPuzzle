@@ -81,6 +81,7 @@ namespace WeaveKit.Unity
             if (source == null || opacity <= 0 || !HasTarget) return;
             var start = Local(source.TransformPoint(new Vector3(0, source.rect.height * .3f, 0)));
             var control = (start + tip) * .5f + Vector2.right * Mathf.Min(90, Mathf.Abs(tip.y - start.y) * .15f);
+            if (style.SourceExitOffset.sqrMagnitude > 0) control = start + style.SourceExitOffset;
             var previous = start;
             textureDistance = 0;
             var segments = Mathf.Max(2, style.CurveSegments);

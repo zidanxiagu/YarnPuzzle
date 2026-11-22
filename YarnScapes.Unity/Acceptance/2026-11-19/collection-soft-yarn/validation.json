@@ -1,0 +1,29 @@
+{
+  "cross_window_note": "A few dynamic-font pixels differ by 1/255 after changing window scale; all artwork-window pixels and node geometry are unchanged.",
+  "runtime_checks_passed": 26,
+  "tall_checks_passed": 26,
+  "cross_window_native_comparison": [
+    {
+      "page": "home",
+      "art_changed_pixels": 0,
+      "all_changed_pixels": 6,
+      "max_channel_delta": 1,
+      "node_rects_identical": true
+    },
+    {
+      "page": "gameplay",
+      "art_changed_pixels": 0,
+      "all_changed_pixels": 0,
+      "max_channel_delta": 0,
+      "node_rects_identical": true
+    },
+    {
+      "page": "collection",
+      "art_changed_pixels": 0,
+      "all_changed_pixels": 7,
+      "max_channel_delta": 1,
+      "node_rects_identical": true
+    }
+  ],
+  "unchanged_source_files": 107
+}

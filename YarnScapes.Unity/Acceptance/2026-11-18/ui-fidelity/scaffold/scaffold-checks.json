@@ -1,0 +1,21 @@
+{
+    "scope": "Structural scaffolding only; NOT visual fidelity approval.",
+    "checks": [
+        "isolated_from_production_app",
+        "resume_routes_to_gameplay",
+        "back_routes_home",
+        "native_nav_routes_collection",
+        "dynamic_text_binding",
+        "contain_941x1672",
+        "contain_1170x2452",
+        "contain_2048x1536",
+        "native_render_target_resolution",
+        "home_all_nodes_present",
+        "home_pixel_rects_match_contract",
+        "gameplay_all_nodes_present",
+        "gameplay_pixel_rects_match_contract",
+        "collection_all_nodes_present",
+        "collection_pixel_rects_match_contract"
+    ],
+    "failures": []
+}

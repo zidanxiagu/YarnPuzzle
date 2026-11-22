@@ -1,0 +1,57 @@
+{
+  "status": "applied-and-runtime-verified; visual comparison supplied",
+  "captured_at": "2026-11-19T14:30:23.663853",
+  "scope": "Home, resume and collection thumbnails. Original playable patterns, palette mapping, fill groups and existing UI layout retained.",
+  "cause": "Per-source-cell knitted board renders reduced to 1–2-pixel stitches in the cards; native resolution close-ups did not predict small-card appearance.",
+  "changes": [
+    "Source-driven color and signed outline with shared, reference-counted runtime textures",
+    "16–24 overview courses adjusted to the actual displayed pixel size",
+    "Neutral native knit relief, short irregular edge pile, lifted creases and softened contact shadow",
+    "Same overview renderer for home/resume/collection; restrained background texture"
+  ],
+  "limitations": [
+    "Overview stitch density differs deliberately from playable board geometry.",
+    "Visual texture fidelity is judged from actual-size captures, not the automated layout or interaction pass count.",
+    "This update does not claim a pixel-identical material match to the reference."
+  ],
+  "build": {
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 0,
+    "bytes": 2423971284
+  },
+  "checks": {
+    "final": {
+      "screen": [
+        540,
+        960
+      ],
+      "interaction_checks": 28,
+      "failures": [],
+      "rects": 125,
+      "shared_captions": 24
+    },
+    "tall": {
+      "screen": [
+        390,
+        844
+      ],
+      "interaction_checks": 28,
+      "failures": [],
+      "rects": 125,
+      "shared_captions": 24
+    }
+  },
+  "input_integrity": [],
+  "unchanged_input_count": 108,
+  "source_sha256": {
+    "Assets/Scripts/Presentation/GalleryYarnDye.cs": "4a2345605dc4976aa6591bcb6c19650e5f971f9077d907002c2e34b1c9dc8a8e",
+    "Assets/Scripts/Presentation/KnitGalleryPreview.cs": "8947d2760183bd5b4f110e0e6a10efbe2e00794aeb083386f7e0f0e4fa8cc6ef",
+    "Assets/Scripts/Presentation/YarnScapesApp.cs": "7b1e4250fdecd57140903f169249fa97c2aaf07437ef1a20413eca137e0674d4",
+    "Assets/Resources/UIArtV2/GalleryPlush.shader": "e760680fe1e4e72113a2886709b81d002eda75e8184ba92ecd9d01f7a6a1f83b",
+    "Assets/Resources/UIArtV2/plush-stitch-light.png": "fed06801906cec267d3e56f141300d895373e5f0614dcd1686bfc2d43e7fba0a",
+    "Assets/Scripts/Presentation/ThemeAcceptanceCapture.cs": "b1c7767b4bcc42a840492383cec1dfe22d50fe0eb6ecfa608f83e3d91e9724db",
+    "Assets/Editor/ThemeVerification.cs": "7b00680d024755f27a871a69ae54730a7feaca4cfe20cefb1af3cb8bb6819cf7"
+  },
+  "evidence": "comparison.html"
+}

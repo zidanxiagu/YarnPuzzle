@@ -1,0 +1,32 @@
+{
+  "mode": "built-in image_gen",
+  "outputs": [
+    {
+      "variant": "A4",
+      "file": "a4-apricot-coral.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-e52e5aee-88d3-4e6e-8e10-5de2db470ebb.png"
+    },
+    {
+      "variant": "B4",
+      "file": "b4-peach-raspberry.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-f2dfd4a8-e6cf-413d-95b2-91446aaabd18.png"
+    },
+    {
+      "variant": "C4",
+      "file": "c4-butter-tangerine.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-6feccf05-c64f-42f6-9e23-912fa68acc7b.png"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>103 张关卡 · 绒线效果图对照</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="levels-data.js" defer></script><script src="gallery.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">YARNSCAPES · ART PREVIEW · 2026.11.19</div>
+    <h1>让每一关，都有绒线的温度。</h1>
+    <p class="intro">103 张原关卡的配色与材质效果图。鲜亮的染色毛线、圆润饱满的线圈、柔软纤维与浅层阴影。</p>
+    <div class="facts"><span>103 / 103 张</span><span>1254 × 1254 PNG</span><span>原主题与主要构图保留</span><span>工程未修改</span></div>
+    <details class="reference"><summary>查看本轮风格参考与交付说明</summary><div class="reference-body"><a href="style-reference.png" target="_blank" rel="noopener"><img src="style-reference.png" alt="用户指定的鲜亮绒线风格参考" width="280"></a><div><h2>本轮统一的视觉方向</h2><p>以参考图的明亮色彩和立体绒线为目标，调整现有关卡的材质与颜色。原有场景、角色和主题继续保留，未替换成参考图中的关卡。</p><p>左侧为现有关卡源图，右侧为新效果图。点击任意图片可放大对照；也可切换为仅看新效果。</p><p class="muted">这是美术效果预览，细部针脚和轮廓经过材质化重绘，并非像素级生产资源。此目录独立于 Unity 工程。</p><p><a href="manifest.json">关卡清单</a> · <a href="validation.json">完整性与工程检查</a></p></div></div></details>
+  </header>
+  <main>
+    <div class="toolbar">
+      <label class="search">查找关卡<input id="search" type="search" placeholder="输入关卡 ID 或图案名称" autocomplete="off"></label>
+      <label>目录分组<select id="category"><option value="">全部分组</option></select></label>
+      <div class="modes" role="group" aria-label="查看方式"><button id="compare" class="active" aria-pressed="true">原图 / 新图</button><button id="results" aria-pressed="false">仅看新效果</button></div>
+      <span id="count" role="status" aria-live="polite"></span>
+    </div>
+    <div class="legend"><span>左：原关卡源图</span><span>右：绒线效果图</span><span>点击图片可放大 · 方向键切换</span></div>
+    <section id="gallery" aria-label="关卡图片对照"></section>
+    <p id="empty" hidden>没有找到对应关卡，请调整关键词或分组。</p>
+    <noscript>请启用 JavaScript，或直接打开 images 文件夹查看全部 PNG。</noscript>
+  </main>
+  <footer>本轮仅交付效果图 · 关卡 ID 与原目录对应 · 图案中文名称仅用于查找辨识</footer>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head"><h2 id="viewer-title"></h2><button id="close" aria-label="关闭放大对照">关闭 ×</button></div>
+    <div class="viewer-pair"><figure><figcaption>原关卡源图</figcaption><img id="original-large" alt=""></figure><figure><figcaption>绒线效果图</figcaption><img id="result-large" alt=""></figure></div>
+    <div class="viewer-foot"><button id="previous">← 上一张</button><a id="full" target="_blank" rel="noopener">打开原尺寸 PNG ↗</a><button id="next">下一张 →</button></div>
+  </dialog>
+</body>
+</html>

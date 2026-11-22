@@ -1,0 +1,12 @@
+{
+  "mode": "built-in image_gen",
+  "file": "home-s5-honey.png",
+  "dimensions": [
+    941,
+    1672
+  ],
+  "source": "/Users/lmgzsPro01/.codex/generated_images/01a1e493-d9c4-78c3-be95-2505d63e008a/exec-c0146f43-8b27-4ff5-9398-45e27d1252f8.png",
+  "promptFile": "prompt-and-design-notes.json",
+  "visualReview": "All chip and Library tab are honey yellow with navy labels/icons. Coral primary button, teal progress indicator, typography, layout and artwork preserved.",
+  "scope": "Home visual concept only; no Unity changes."
+}
