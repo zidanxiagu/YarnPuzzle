@@ -1,0 +1,72 @@
+{
+  "states": 80,
+  "linkedEvidence": 480,
+  "checks": 360,
+  "pageStats": [
+    {
+      "page": "library",
+      "passed": 41
+    },
+    {
+      "page": "daily",
+      "passed": 25
+    },
+    {
+      "page": "collection",
+      "passed": 29
+    },
+    {
+      "page": "weave",
+      "passed": 27
+    },
+    {
+      "page": "settings",
+      "passed": 21
+    },
+    {
+      "page": "complete",
+      "passed": 27
+    },
+    {
+      "page": "collection-ongoing",
+      "passed": 29
+    },
+    {
+      "page": "game-settings",
+      "passed": 17
+    },
+    {
+      "page": "calendar",
+      "passed": 29
+    },
+    {
+      "page": "collection-empty",
+      "passed": 27
+    },
+    {
+      "page": "replay-confirm",
+      "passed": 13
+    },
+    {
+      "page": "exit-confirm",
+      "passed": 13
+    },
+    {
+      "page": "save-error",
+      "passed": 13
+    },
+    {
+      "page": "unavailable",
+      "passed": 11
+    },
+    {
+      "page": "finished-now",
+      "passed": 27
+    },
+    {
+      "page": "startup",
+      "passed": 11
+    }
+  ],
+  "failures": []
+}

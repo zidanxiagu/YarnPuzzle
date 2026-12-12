@@ -1,0 +1,192 @@
+{
+    "screenshotSHA256": "979d0caefd46c116b91b11fa0364f27f8c7a4b13e7517aff773b5a3c03ef7e89",
+    "buildGUID": "55917e7d787a4172858149ce9121d4a3",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "BackLabel",
+            "owner": "BackHome",
+            "text": "Library",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 78.0,
+                "y": 19.0,
+                "width": 200.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Number",
+            "owner": "Color_1",
+            "text": "1",
+            "asset": "PageRubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 16.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 114.0,
+                "y": 1280.0,
+                "width": 98.375,
+                "height": 40.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_2",
+            "text": "2",
+            "asset": "PageRubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 16.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 220.375,
+                "y": 1280.0,
+                "width": 98.40625,
+                "height": 40.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_3",
+            "text": "3",
+            "asset": "PageRubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 16.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 326.78125,
+                "y": 1280.0,
+                "width": 98.40625,
+                "height": 40.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_4",
+            "text": "4",
+            "asset": "PageRubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 16.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 433.1875,
+                "y": 1280.0,
+                "width": 98.40625,
+                "height": 40.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_5",
+            "text": "5",
+            "asset": "PageRubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 16.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 539.59375,
+                "y": 1280.0,
+                "width": 98.40625,
+                "height": 40.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_6",
+            "text": "6",
+            "asset": "PageRubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 16.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 646.0,
+                "y": 1280.0,
+                "width": 98.375,
+                "height": 40.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "YarnColors",
+            "owner": "PaletteHeader",
+            "text": "Yarn colors",
+            "asset": "PageRubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 40.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.0,
+                "y": 1128.0,
+                "width": 680.0,
+                "height": 48.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "StitchProgress",
+            "owner": "WeaveChrome",
+            "text": "0 / 720 stitches",
+            "asset": "WarmProgressFiguresRegular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 40.0,
+                "y": 426.0,
+                "width": 672.0,
+                "height": 34.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "WeaveTitle",
+            "owner": "WeaveChrome",
+            "text": "Sunflower with Butterflies in the Garden",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 79.0,
+            "generatedLines": 3,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 40.0,
+                "y": 128.0,
+                "width": 672.0,
+                "height": 272.0
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 1112.0,
+        "width": 752.0,
+        "height": 224.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 44.0,
+        "y": 526.0,
+        "width": 664.0,
+        "height": 542.0
+    }
+}

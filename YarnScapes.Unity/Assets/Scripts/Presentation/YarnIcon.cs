@@ -5,7 +5,7 @@ namespace YarnScapes.Presentation
 {
     [System.Serializable] internal sealed class ReferenceSymbol { public string key;public int width,height;public int[] runs; }
     [System.Serializable] internal sealed class ReferenceSymbolTable { public ReferenceSymbol[] entries; }
-    public enum YarnIconKind { Book, Calendar, Album, Gear, Back, Play, Save, Reset, Fit, Plus, Minus, Check, Yarn, Spark, SparkRight }
+    public enum YarnIconKind { Book, Calendar, Album, Gear, Back, Play, Save, Reset, Fit, Plus, Minus, Check, Yarn, Spark, SparkRight, Warning, Lock }
 
     // Small UI symbols share stroke width and scale with the canvas instead of relying on font glyphs.
     [RequireComponent(typeof(CanvasRenderer))]
@@ -112,10 +112,17 @@ namespace YarnScapes.Presentation
                     }break;
                 case YarnIconKind.Back: Path(false,.63f,.83f,.3f,.5f,.63f,.17f);break;
                 case YarnIconKind.Play:
-                    var playColor=drawColor;drawColor=new Color(.49f,.16f,.07f,.45f);
-                    Triangle(P(.16f,.04f),P(.9f,.45f),P(.16f,.86f));
-                    drawColor=playColor;Triangle(P(.16f,.1f),P(.9f,.51f),P(.16f,.92f));
+                    Triangle(P(.16f,.1f),P(.9f,.51f),P(.16f,.92f));
                     Path(true,.16f,.1f,.9f,.51f,.16f,.92f);break;
+                case YarnIconKind.Warning:
+                    Path(true,.5f,.91f,.93f,.14f,.07f,.14f);
+                    Path(false,.5f,.62f,.5f,.44f);
+                    Disc(.5f,.29f,.055f);
+                    break;
+                case YarnIconKind.Lock:
+                    Path(true,.17f,.18f,.83f,.18f,.83f,.57f,.17f,.57f);
+                    Curve(.29f,.56f,.29f,1f,.71f,1f,.71f,.56f);
+                    break;
                 case YarnIconKind.Save:
                     Path(true,.15f,.12f,.85f,.12f,.85f,.75f,.72f,.88f,.15f,.88f);Path(false,.32f,.88f,.32f,.62f,.66f,.62f,.66f,.88f);
                     break;

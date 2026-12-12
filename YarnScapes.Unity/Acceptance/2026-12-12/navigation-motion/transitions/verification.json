@@ -1,0 +1,136 @@
+{
+  "scene": "Bootstrap",
+  "buildGUID": "455f937e93a54eca953548bb2135a4a3",
+  "unityVersion": "2022.3.62f2",
+  "development": false,
+  "localFontPreview": false,
+  "rootVisible": false,
+  "logicalWidth": 390,
+  "logicalHeight": 844,
+  "checks": [
+    {
+      "id": "tab-out-active",
+      "detail": "alpha=0.4313455 region=(x:0.00, y:0.00, width:780.00, height:1554.00)",
+      "passed": true
+    },
+    {
+      "id": "rapid-tab-latest",
+      "detail": "Daily",
+      "passed": true
+    },
+    {
+      "id": "back-cancels-pending-tab",
+      "detail": "Daily",
+      "passed": true
+    },
+    {
+      "id": "collection-filter-out-active",
+      "detail": "alpha=0.0903156 region=(x:0.00, y:371.53, width:780.00, height:1182.47)",
+      "passed": true
+    },
+    {
+      "id": "collection-filter-region",
+      "detail": "filter bottom=371.5313, curtain top=371.5313",
+      "passed": true
+    },
+    {
+      "id": "rapid-filter-latest",
+      "detail": "selected ongoing=True",
+      "passed": true
+    },
+    {
+      "id": "opening-dialog-modal",
+      "detail": "alpha=0.05005152",
+      "passed": true
+    },
+    {
+      "id": "dismiss-releases-input",
+      "detail": "old dialog releasing; actual detail raycast succeeds",
+      "passed": true
+    },
+    {
+      "id": "rapid-reopen-one-dialog",
+      "detail": "active modals=1",
+      "passed": true
+    },
+    {
+      "id": "cancel-preserves-record",
+      "detail": "saved=908",
+      "passed": true
+    },
+    {
+      "id": "board-present",
+      "detail": "filled=240",
+      "passed": true
+    },
+    {
+      "id": "game-settings-fading",
+      "detail": "alpha=0.09256335",
+      "passed": true
+    },
+    {
+      "id": "game-settings-returns",
+      "detail": "saved unchanged 240",
+      "passed": true
+    },
+    {
+      "id": "save-error-enters",
+      "detail": "alpha=0.09509104, 240 stitches=240",
+      "passed": true
+    },
+    {
+      "id": "failed-retry-single-dialog",
+      "detail": "a single retry dialog; no route or stitch lost",
+      "passed": true
+    },
+    {
+      "id": "stay-releases-board",
+      "detail": "cancel returned input to board",
+      "passed": true
+    },
+    {
+      "id": "board-out-active",
+      "detail": "alpha=0.5829903 region=(x:0.00, y:0.00, width:780.00, height:1688.00)",
+      "passed": true
+    },
+    {
+      "id": "board-exit-saved",
+      "detail": "stored 240; single Library",
+      "passed": true
+    },
+    {
+      "id": "idle-does-not-block",
+      "detail": "disabled non-raycasting overlay Canvas",
+      "passed": true
+    }
+  ],
+  "cardsAtStartup": [],
+  "regularFont": "",
+  "boldFont": "",
+  "testPlayer": "Standalone macOS, Metal, actual Bootstrap screen. EventSystem PointerDown/Up/Click on raycast targets, temporary dedicated save.",
+  "framesSHA256": {
+    "board-before.png": "dfee715518ebb9c8dafcd0bdd150ba48ac74f8ebe0d84a8aab998c564aa21687",
+    "board-out.png": "09e09e835d924264fad07ef9c96e397ca09f441a1d116589d87bdb40cca94a81",
+    "collection-filter-out.png": "3d9c7a3801f097740618bf6a3facbb8262a49a61fa7f5d6408cbd08fa1eb4f27",
+    "dialog-in.png": "6b548ef1d8087fc68d8f5a1aa410f89199ff2608dbf8ec547c64b89a18ae4a38",
+    "tab-out.png": "4384bf28afca4b2cb2d49e6d2554ffcc0d2882ae90fd9082b14dca7f48944faa"
+  },
+  "boardPixelCheck": {
+    "screenRegionLTRB": [
+      94,
+      510,
+      680,
+      1170
+    ],
+    "selection": "Includes each pixel with at least one RGB channel differing from the paper by more than 45 levels in the opaque board frame.",
+    "pixels": 160007,
+    "paperRGB": [
+      245,
+      245,
+      240
+    ],
+    "recordedUIOpacity": 0.5829903,
+    "measuredUIOpacity": 0.5842731289012841,
+    "meanAbsoluteRGBErrorOutOf255": 0.2817406256132599
+  }
+}

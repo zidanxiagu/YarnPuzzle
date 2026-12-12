@@ -1,0 +1,108 @@
+{
+  "unity": "2022.3.62f2",
+  "graphics": "Apple M1 Max",
+  "fixture": "warm-sunflower-240-v1",
+  "source": {
+    "cameraAsset": "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/camera-complete.webp",
+    "webpSHA256": "71b25a6c617b4defd7106f72c211aeb722cc27ec0c822b21d4756e6b84084c8d",
+    "storedIndependentArtwork": "Assets/Resources/LevelArtwork/Thumbnails/level_90000003.png",
+    "packedPngSHA256": "05f39c6070cfd61d5e1d7764d215b51574c1424dafb654f8b1b1b5b038bcd979",
+    "all640x640RGBABytesMatch": true,
+    "otherLevels": "Load optional LevelArtwork/Thumbnails/<source name>; otherwise use the level\u2019s own full-color source. Both paths use real saved filledIndices without a progress-template image."
+  },
+  "sampling": "Object-fit/contain first, round each painted edge to a logical pixel, sample bilinearly from the largest full mip that does not require magnification beyond its nearest half-size threshold. Art and saved-cell mask use the same UV coordinates.",
+  "method": "Decode whole-screen screenshots at original dimensions. Within layout.json piece-mat excluding 10 physical pixels at each edge, the subject mask is min(reference R,G,B) < 209. MAE is the mean per-channel absolute error. High is the percentage with any channel error >=16. Exact requires equality of all four RGBA bytes.",
+  "buildGUID": "3df6535610ce4c2a9756ec9b40b7ea15",
+  "screens": [
+    {
+      "logicalSize": [
+        360,
+        800
+      ],
+      "prior": {
+        "mae": 7.2694,
+        "high": 17.675,
+        "exact": 0.078
+      },
+      "aligned": {
+        "mae": 0.9398,
+        "high": 0.004,
+        "exact": 7.972
+      },
+      "frameSHA256": "a08050e28232a5b5afb9099f414fc52c03720b2a4482dbce885dd915638805dc",
+      "arbitrarySaveCheck": "complete camera 640; in-progress source UV and mask on real collection; arbitrary mask count=304 and coordinates verified"
+    },
+    {
+      "logicalSize": [
+        376,
+        668
+      ],
+      "prior": {
+        "mae": 6.3196,
+        "high": 15.245,
+        "exact": 0.135
+      },
+      "aligned": {
+        "mae": 1.9216,
+        "high": 0.078,
+        "exact": 2.044
+      },
+      "frameSHA256": "3898c9b1f45a3d9eb608fdea2b72eda4bb1048eea6e985931223c3ff19e8982d",
+      "arbitrarySaveCheck": "complete camera 640; in-progress source UV and mask on real collection; arbitrary mask count=304 and coordinates verified"
+    },
+    {
+      "logicalSize": [
+        390,
+        844
+      ],
+      "prior": {
+        "mae": 8.3212,
+        "high": 24.058,
+        "exact": 0.075
+      },
+      "aligned": {
+        "mae": 0.9443,
+        "high": 0.015,
+        "exact": 8.366
+      },
+      "frameSHA256": "ce277f2d2ea2a2e48dca99ae9e7f95b68f51e1b6aaf4429b126125bcd8df7741",
+      "arbitrarySaveCheck": "complete camera 640; in-progress source UV and mask on real collection; arbitrary mask count=304 and coordinates verified"
+    },
+    {
+      "logicalSize": [
+        576,
+        768
+      ],
+      "prior": {
+        "mae": 9.374,
+        "high": 28.765,
+        "exact": 0.052
+      },
+      "aligned": {
+        "mae": 0.9427,
+        "high": 0.011,
+        "exact": 8.166
+      },
+      "frameSHA256": "12bd6ef1c51a43f79670e27525fb6ea16f641e221cbff8a6bb3853caf54fee10",
+      "arbitrarySaveCheck": "complete camera 640; in-progress source UV and mask on real collection; arbitrary mask count=304 and coordinates verified"
+    },
+    {
+      "logicalSize": [
+        700,
+        740
+      ],
+      "prior": {
+        "mae": 6.6338,
+        "high": 14.201,
+        "exact": 0.095
+      },
+      "aligned": {
+        "mae": 0.9391,
+        "high": 0.012,
+        "exact": 8.022
+      },
+      "frameSHA256": "73399964fd6a8e8cddd7de1de687ed820b3b9995df5495b37e280a8c67a43401",
+      "arbitrarySaveCheck": "complete camera 640; in-progress source UV and mask on real collection; arbitrary mask count=304 and coordinates verified"
+    }
+  ]
+}

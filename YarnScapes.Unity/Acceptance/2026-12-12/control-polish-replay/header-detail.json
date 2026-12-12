@@ -1,0 +1,14 @@
+{
+  "headerFrameHeight": 121,
+  "source": "settings-390",
+  "button": "Setting_Music",
+  "corner": "白色勾线",
+  "nativeBox": [
+    692,
+    323,
+    740,
+    371
+  ],
+  "enlargement": 5,
+  "selection": "Music checkbox, identified in the independent UI-edge review. Crop derived from the previous Settings/Music row and reused at exactly the same coordinates."
+}

@@ -1,0 +1,48 @@
+Mono path[0] = '/private/tmp/yarn-typography-cleanup.final-B/Review.app/Contents/Resources/Data/Managed'
+Mono config path = '/private/tmp/yarn-typography-cleanup.final-B/Review.app/Contents/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+Initialize engine version: 2022.3.62f2 (7670c08855a9)
+[Subsystems] Discovering subsystems at path /private/tmp/yarn-typography-cleanup.final-B/Review.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=0
+ preferred device: Apple M1 Max (high power)
+Metal devices available: 1
+0: Apple M1 Max (high power)
+Using device Apple M1 Max (high power)
+Initializing Metal device caps: Apple M1 Max
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.066 seconds
+- Finished resetting the current domain, in  0.001 seconds
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+UnloadTime: 0.471084 ms
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/library-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/daily-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/collection-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/weave-360
+Metal RecreateSurface[0x1046a56a0]: surface size 752x1336
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/library-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/daily-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/collection-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/weave-376
+Metal RecreateSurface[0x1046a56a0]: surface size 780x1688
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/library-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/daily-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/collection-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/weave-390
+Metal RecreateSurface[0x1046a56a0]: surface size 1152x1536
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/library-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/daily-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/collection-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/weave-576
+Metal RecreateSurface[0x1046a56a0]: surface size 1400x1480
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/library-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/daily-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/collection-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/repeat/weave-700
+Approved warm capture completed.
+Thread 0x16f2fb000 may have been prematurely finalized
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+Thread 0x16e017000 may have been prematurely finalized
+Memory Statistics:

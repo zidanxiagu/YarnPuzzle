@@ -1,0 +1,604 @@
+{
+  "cases": [
+    {
+      "id": "library-360",
+      "width": 720,
+      "height": 1600,
+      "glyphs": [
+        {
+          "asset": "library-active",
+          "x": 88,
+          "y": 1480,
+          "crop": [
+            87,
+            1480,
+            185,
+            1542
+          ]
+        },
+        {
+          "asset": "daily-idle",
+          "x": 312,
+          "y": 1480,
+          "crop": [
+            311,
+            1480,
+            409,
+            1542
+          ]
+        },
+        {
+          "asset": "collection-idle",
+          "x": 536,
+          "y": 1480,
+          "crop": [
+            535,
+            1480,
+            633,
+            1542
+          ]
+        }
+      ]
+    },
+    {
+      "id": "library-376",
+      "width": 752,
+      "height": 1336,
+      "glyphs": [
+        {
+          "asset": "library-active",
+          "x": 92,
+          "y": 1224,
+          "crop": [
+            92,
+            1223,
+            191,
+            1285
+          ]
+        },
+        {
+          "asset": "daily-idle",
+          "x": 326,
+          "y": 1224,
+          "crop": [
+            326,
+            1223,
+            425,
+            1285
+          ]
+        },
+        {
+          "asset": "collection-idle",
+          "x": 562,
+          "y": 1224,
+          "crop": [
+            561,
+            1223,
+            660,
+            1285
+          ]
+        }
+      ]
+    },
+    {
+      "id": "library-390",
+      "width": 780,
+      "height": 1688,
+      "glyphs": [
+        {
+          "asset": "library-active",
+          "x": 98,
+          "y": 1568,
+          "crop": [
+            97,
+            1568,
+            195,
+            1630
+          ]
+        },
+        {
+          "asset": "daily-idle",
+          "x": 342,
+          "y": 1568,
+          "crop": [
+            341,
+            1568,
+            439,
+            1630
+          ]
+        },
+        {
+          "asset": "collection-idle",
+          "x": 586,
+          "y": 1568,
+          "crop": [
+            585,
+            1568,
+            683,
+            1630
+          ]
+        }
+      ]
+    },
+    {
+      "id": "library-576",
+      "width": 1152,
+      "height": 1536,
+      "glyphs": [
+        {
+          "asset": "library-active",
+          "x": 160,
+          "y": 1416,
+          "crop": [
+            159,
+            1416,
+            257,
+            1478
+          ]
+        },
+        {
+          "asset": "daily-idle",
+          "x": 528,
+          "y": 1416,
+          "crop": [
+            527,
+            1416,
+            625,
+            1478
+          ]
+        },
+        {
+          "asset": "collection-idle",
+          "x": 896,
+          "y": 1416,
+          "crop": [
+            895,
+            1416,
+            993,
+            1478
+          ]
+        }
+      ]
+    },
+    {
+      "id": "library-700",
+      "width": 1400,
+      "height": 1480,
+      "glyphs": [
+        {
+          "asset": "library-active",
+          "x": 220,
+          "y": 1360,
+          "crop": [
+            220,
+            1360,
+            319,
+            1422
+          ]
+        },
+        {
+          "asset": "daily-idle",
+          "x": 650,
+          "y": 1360,
+          "crop": [
+            650,
+            1360,
+            749,
+            1422
+          ]
+        },
+        {
+          "asset": "collection-idle",
+          "x": 1082,
+          "y": 1360,
+          "crop": [
+            1081,
+            1360,
+            1180,
+            1422
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-360",
+      "width": 720,
+      "height": 1600,
+      "glyphs": [
+        {
+          "asset": "library-idle",
+          "x": 88,
+          "y": 1480,
+          "crop": [
+            87,
+            1480,
+            185,
+            1542
+          ]
+        },
+        {
+          "asset": "daily-active",
+          "x": 312,
+          "y": 1480,
+          "crop": [
+            311,
+            1480,
+            409,
+            1542
+          ]
+        },
+        {
+          "asset": "collection-idle",
+          "x": 536,
+          "y": 1480,
+          "crop": [
+            535,
+            1480,
+            633,
+            1542
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-376",
+      "width": 752,
+      "height": 1336,
+      "glyphs": [
+        {
+          "asset": "library-idle",
+          "x": 92,
+          "y": 1224,
+          "crop": [
+            92,
+            1223,
+            191,
+            1285
+          ]
+        },
+        {
+          "asset": "daily-active",
+          "x": 326,
+          "y": 1224,
+          "crop": [
+            326,
+            1223,
+            425,
+            1285
+          ]
+        },
+        {
+          "asset": "collection-idle",
+          "x": 562,
+          "y": 1224,
+          "crop": [
+            561,
+            1223,
+            660,
+            1285
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-390",
+      "width": 780,
+      "height": 1688,
+      "glyphs": [
+        {
+          "asset": "library-idle",
+          "x": 98,
+          "y": 1568,
+          "crop": [
+            97,
+            1568,
+            195,
+            1630
+          ]
+        },
+        {
+          "asset": "daily-active",
+          "x": 342,
+          "y": 1568,
+          "crop": [
+            341,
+            1568,
+            439,
+            1630
+          ]
+        },
+        {
+          "asset": "collection-idle",
+          "x": 586,
+          "y": 1568,
+          "crop": [
+            585,
+            1568,
+            683,
+            1630
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-576",
+      "width": 1152,
+      "height": 1536,
+      "glyphs": [
+        {
+          "asset": "library-idle",
+          "x": 160,
+          "y": 1416,
+          "crop": [
+            159,
+            1416,
+            257,
+            1478
+          ]
+        },
+        {
+          "asset": "daily-active",
+          "x": 528,
+          "y": 1416,
+          "crop": [
+            527,
+            1416,
+            625,
+            1478
+          ]
+        },
+        {
+          "asset": "collection-idle",
+          "x": 896,
+          "y": 1416,
+          "crop": [
+            895,
+            1416,
+            993,
+            1478
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-700",
+      "width": 1400,
+      "height": 1480,
+      "glyphs": [
+        {
+          "asset": "library-idle",
+          "x": 220,
+          "y": 1360,
+          "crop": [
+            220,
+            1360,
+            319,
+            1422
+          ]
+        },
+        {
+          "asset": "daily-active",
+          "x": 650,
+          "y": 1360,
+          "crop": [
+            650,
+            1360,
+            749,
+            1422
+          ]
+        },
+        {
+          "asset": "collection-idle",
+          "x": 1082,
+          "y": 1360,
+          "crop": [
+            1081,
+            1360,
+            1180,
+            1422
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collection-360",
+      "width": 720,
+      "height": 1600,
+      "glyphs": [
+        {
+          "asset": "library-idle",
+          "x": 88,
+          "y": 1480,
+          "crop": [
+            87,
+            1480,
+            185,
+            1542
+          ]
+        },
+        {
+          "asset": "daily-idle",
+          "x": 312,
+          "y": 1480,
+          "crop": [
+            311,
+            1480,
+            409,
+            1542
+          ]
+        },
+        {
+          "asset": "collection-active",
+          "x": 536,
+          "y": 1480,
+          "crop": [
+            535,
+            1480,
+            633,
+            1542
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collection-376",
+      "width": 752,
+      "height": 1336,
+      "glyphs": [
+        {
+          "asset": "library-idle",
+          "x": 92,
+          "y": 1224,
+          "crop": [
+            92,
+            1223,
+            191,
+            1285
+          ]
+        },
+        {
+          "asset": "daily-idle",
+          "x": 326,
+          "y": 1224,
+          "crop": [
+            326,
+            1223,
+            425,
+            1285
+          ]
+        },
+        {
+          "asset": "collection-active",
+          "x": 562,
+          "y": 1224,
+          "crop": [
+            561,
+            1223,
+            660,
+            1285
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collection-390",
+      "width": 780,
+      "height": 1688,
+      "glyphs": [
+        {
+          "asset": "library-idle",
+          "x": 98,
+          "y": 1568,
+          "crop": [
+            97,
+            1568,
+            195,
+            1630
+          ]
+        },
+        {
+          "asset": "daily-idle",
+          "x": 342,
+          "y": 1568,
+          "crop": [
+            341,
+            1568,
+            439,
+            1630
+          ]
+        },
+        {
+          "asset": "collection-active",
+          "x": 586,
+          "y": 1568,
+          "crop": [
+            585,
+            1568,
+            683,
+            1630
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collection-576",
+      "width": 1152,
+      "height": 1536,
+      "glyphs": [
+        {
+          "asset": "library-idle",
+          "x": 160,
+          "y": 1416,
+          "crop": [
+            159,
+            1416,
+            257,
+            1478
+          ]
+        },
+        {
+          "asset": "daily-idle",
+          "x": 528,
+          "y": 1416,
+          "crop": [
+            527,
+            1416,
+            625,
+            1478
+          ]
+        },
+        {
+          "asset": "collection-active",
+          "x": 896,
+          "y": 1416,
+          "crop": [
+            895,
+            1416,
+            993,
+            1478
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collection-700",
+      "width": 1400,
+      "height": 1480,
+      "glyphs": [
+        {
+          "asset": "library-idle",
+          "x": 220,
+          "y": 1360,
+          "crop": [
+            220,
+            1360,
+            319,
+            1422
+          ]
+        },
+        {
+          "asset": "daily-idle",
+          "x": 650,
+          "y": 1360,
+          "crop": [
+            650,
+            1360,
+            749,
+            1422
+          ]
+        },
+        {
+          "asset": "collection-active",
+          "x": 1082,
+          "y": 1360,
+          "crop": [
+            1081,
+            1360,
+            1180,
+            1422
+          ]
+        }
+      ]
+    }
+  ]
+}

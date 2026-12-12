@@ -1,0 +1,134 @@
+{
+    "screenshotSHA256": "4d65f4f9dd9b1d918097444ae6216bcee0bda4c4f91bda48574d5bae6f42d361",
+    "buildGUID": "15e463a8031e44a2a7e1a913fc1c9863",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "SettingName",
+            "owner": "Setting_AutoColor",
+            "text": "Auto-select next color",
+            "asset": "PageRubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 564.15625,
+                "width": 1130.0,
+                "height": 138.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "SettingName",
+            "owner": "Setting_Available",
+            "text": "Only playable artwork",
+            "asset": "PageRubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 844.15625,
+                "width": 1130.0,
+                "height": 138.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "SettingName",
+            "owner": "Setting_Music",
+            "text": "Music",
+            "asset": "PageRubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 284.15625,
+                "width": 1130.0,
+                "height": 138.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "SettingName",
+            "owner": "Setting_ShowCompleted",
+            "text": "Show completed artwork",
+            "asset": "PageRubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 704.15625,
+                "width": 1130.0,
+                "height": 138.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "SettingName",
+            "owner": "Setting_Sound",
+            "text": "Weaving sounds",
+            "asset": "PageRubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 424.15625,
+                "width": 1130.0,
+                "height": 138.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "BackLabel",
+            "owner": "SettingsBack",
+            "text": "Library",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 124.0,
+                "y": 42.53125,
+                "width": 200.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "heading",
+            "owner": "SettingsScrollBody",
+            "text": "Settings",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 108.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 150.0,
+                "width": 1228.0,
+                "height": 110.15625
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

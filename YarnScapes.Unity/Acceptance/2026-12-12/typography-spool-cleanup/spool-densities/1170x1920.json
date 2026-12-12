@@ -1,0 +1,131 @@
+{
+  "scene": "Bootstrap",
+  "buildGUID": "2823beaec9d5452cb6c4f436aad21371",
+  "unityVersion": "2022.3.62f2",
+  "development": false,
+  "localFontPreview": false,
+  "rootVisible": false,
+  "logicalWidth": 390,
+  "logicalHeight": 640,
+  "checks": [
+    {
+      "id": "fixture-palette",
+      "detail": "12 spools, 0 stitches",
+      "passed": true
+    },
+    {
+      "id": "ordinary-number-text",
+      "detail": "text 1,2,3,4,5,6,7,8,9,10,11,12 / #232925FF",
+      "passed": true
+    },
+    {
+      "id": "tray-title",
+      "detail": "Yarn colors, no SelectedSpool row",
+      "passed": true
+    },
+    {
+      "id": "select-1",
+      "detail": "Color_1 scale=3 hit=(x:171.00, y:1692.00, width:156.00, height:204.00) / logical min=52, below spool, viewport=(x:171.00, y:1692.00, width:828.00, height:204.00); native text bounds=(x:171.00, y:1836.00, width:156.00, height:60.00); text width=7.333333, stitches=0",
+      "passed": true
+    },
+    {
+      "id": "select-2",
+      "detail": "Color_2 scale=3 hit=(x:339.00, y:1692.00, width:156.00, height:204.00) / logical min=52, below spool, viewport=(x:171.00, y:1692.00, width:828.00, height:204.00); native text bounds=(x:339.00, y:1836.00, width:156.00, height:60.00); text width=10, stitches=0",
+      "passed": true
+    },
+    {
+      "id": "select-3",
+      "detail": "Color_3 scale=3 hit=(x:507.00, y:1692.00, width:156.00, height:204.00) / logical min=52, below spool, viewport=(x:171.00, y:1692.00, width:828.00, height:204.00); native text bounds=(x:507.00, y:1836.00, width:156.00, height:60.00); text width=10, stitches=0",
+      "passed": true
+    },
+    {
+      "id": "select-4",
+      "detail": "Color_4 scale=3 hit=(x:675.00, y:1692.00, width:156.00, height:204.00) / logical min=52, below spool, viewport=(x:171.00, y:1692.00, width:828.00, height:204.00); native text bounds=(x:675.00, y:1836.00, width:156.00, height:60.00); text width=10.33333, stitches=0",
+      "passed": true
+    },
+    {
+      "id": "select-5",
+      "detail": "Color_5 scale=3 hit=(x:819.00, y:1692.00, width:156.00, height:204.00) / logical min=52, below spool, viewport=(x:171.00, y:1692.00, width:828.00, height:204.00); native text bounds=(x:819.00, y:1836.00, width:156.00, height:60.00); text width=10, stitches=0",
+      "passed": true
+    },
+    {
+      "id": "select-6",
+      "detail": "Color_6 scale=3 hit=(x:195.00, y:1692.00, width:156.00, height:204.00) / logical min=52, below spool, viewport=(x:171.00, y:1692.00, width:828.00, height:204.00); native text bounds=(x:195.00, y:1836.00, width:156.00, height:60.00); text width=10, stitches=0",
+      "passed": true
+    },
+    {
+      "id": "select-7",
+      "detail": "Color_7 scale=3 hit=(x:363.00, y:1692.00, width:156.00, height:204.00) / logical min=52, below spool, viewport=(x:171.00, y:1692.00, width:828.00, height:204.00); native text bounds=(x:363.00, y:1836.00, width:156.00, height:60.00); text width=8.666667, stitches=0",
+      "passed": true
+    },
+    {
+      "id": "select-8",
+      "detail": "Color_8 scale=3 hit=(x:531.00, y:1692.00, width:156.00, height:204.00) / logical min=52, below spool, viewport=(x:171.00, y:1692.00, width:828.00, height:204.00); native text bounds=(x:531.00, y:1836.00, width:156.00, height:60.00); text width=10.33333, stitches=0",
+      "passed": true
+    },
+    {
+      "id": "select-9",
+      "detail": "Color_9 scale=3 hit=(x:699.00, y:1692.00, width:156.00, height:204.00) / logical min=52, below spool, viewport=(x:171.00, y:1692.00, width:828.00, height:204.00); native text bounds=(x:699.00, y:1836.00, width:156.00, height:60.00); text width=10, stitches=0",
+      "passed": true
+    },
+    {
+      "id": "select-10",
+      "detail": "Color_10 scale=3 hit=(x:819.00, y:1692.00, width:156.00, height:204.00) / logical min=52, below spool, viewport=(x:171.00, y:1692.00, width:828.00, height:204.00); native text bounds=(x:819.00, y:1836.00, width:156.00, height:60.00); text width=18, stitches=0",
+      "passed": true
+    },
+    {
+      "id": "select-11",
+      "detail": "Color_11 scale=3 hit=(x:675.00, y:1692.00, width:156.00, height:204.00) / logical min=52, below spool, viewport=(x:171.00, y:1692.00, width:828.00, height:204.00); native text bounds=(x:675.00, y:1836.00, width:156.00, height:60.00); text width=14.66667, stitches=0",
+      "passed": true
+    },
+    {
+      "id": "select-12",
+      "detail": "Color_12 scale=3 hit=(x:843.00, y:1692.00, width:156.00, height:204.00) / logical min=52, below spool, viewport=(x:171.00, y:1692.00, width:828.00, height:204.00); native text bounds=(x:843.00, y:1836.00, width:156.00, height:60.00); text width=17.33333, stitches=0",
+      "passed": true
+    },
+    {
+      "id": "palette-paged",
+      "detail": "Next page button clicks=2",
+      "passed": true
+    },
+    {
+      "id": "return-tabs",
+      "detail": "Library after Collection; 0 stitches before exit",
+      "passed": true
+    }
+  ],
+  "cardsAtStartup": [],
+  "regularFont": "",
+  "boldFont": "",
+  "renderSize": [
+    1170,
+    1920
+  ],
+  "logicalScale": 3,
+  "screenSha256": "0acdf18e777598c0fb85aab2dcfc7504ce5e71b0cd9b9d331e2940d17cfd4a14",
+  "font": "PageRubik-Medium",
+  "logicalPixelSize": 16.0,
+  "numberColor": "232925FF",
+  "observedInkPixelCountNumber12": 600,
+  "number12NativeBounds": {
+    "serializedVersion": "2",
+    "x": 843.0,
+    "y": 1836.0,
+    "width": 156.0,
+    "height": 60.0
+  },
+  "trayBounds": {
+    "serializedVersion": "2",
+    "x": 0.0,
+    "y": 1584.0,
+    "width": 1170.0,
+    "height": 336.0
+  },
+  "boardViewportBounds": {
+    "serializedVersion": "2",
+    "x": 66.0,
+    "y": 506.296875,
+    "width": 1038.0,
+    "height": 1011.703125
+  }
+}

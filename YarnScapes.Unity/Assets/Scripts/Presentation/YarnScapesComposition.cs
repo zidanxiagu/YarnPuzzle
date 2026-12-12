@@ -25,21 +25,23 @@ namespace YarnScapes.Presentation
             var approved = art != null && art.name == level.levelId;
             var filled = Resources.Load<Texture2D>("YarnMaterialsV1/" + level.levelId + "_filled");
             var unfilled = Resources.Load<Texture2D>("YarnMaterialsV1/" + level.levelId + "_unfilled");
-            return new BoardViewSettings
+            var settings = new BoardViewSettings
             {
                 Palette = Palette(level), FallbackSprite = fallback,
-                Font = YarnTheme.Body,
-                SelectedCellTint = YarnTheme.Hex(0xD3F8FF),
-                SelectedNumberColor = YarnTheme.Ink,
-                NumberColor = YarnTheme.Ink,
+                Font = WarmLibraryFonts.Rubik(700), NumberFontStyle = FontStyle.Normal,
                 FilledTexture = approved ? art : filled != null ? filled : art,
                 SmoothFilledTexture = approved || filled != null, RevealFilledArtwork = approved,
+                KnitStitches = approved, OverviewResolution = approved && Application.isPlaying ? 780 : 0,
+                UnworkedArtwork = approved && level.unfilledImageResource?.StartsWith(LevelArtwork.UnworkedRoot, System.StringComparison.Ordinal) == true
+                    ? Resources.Load<Texture2D>(level.unfilledImageResource) : null,
                 UnfilledTexture = UIArtV2.NumberedCell,
                 UnfilledTextureIsCellTile = true, SmoothUnfilledTexture = true,
                 ShadowTexture = approved ? null : Resources.Load<Texture2D>("YarnMaterialsV1/" + level.levelId + "_shadow"),
                 CellPulseSeconds = level.fillAnimationSeconds, RouteStepSeconds = level.routeStepSeconds,
                 Wool = approved ? null : WoolAssets()
             };
+            if (approved) settings.NumberColor = new Color32(24, 24, 24, 255);
+            return settings;
         }
     }
 }

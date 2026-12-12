@@ -1,0 +1,822 @@
+{
+    "screenshotSHA256": "e80c4af78b6346ef15c543f0fa05abd2a92c3829e5c0e03ac8da86db398a79d0",
+    "buildGUID": "15e463a8031e44a2a7e1a913fc1c9863",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "Caption",
+            "owner": "BrowseLibrary",
+            "text": "Browse library",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 81.21875,
+                "y": 1177.15625,
+                "width": 943.5625,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Weekday0",
+            "owner": "Calendar",
+            "text": "Sun",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 24.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 65.21875,
+                "y": 414.15625,
+                "width": 145.9375,
+                "height": 58.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Weekday1",
+            "owner": "Calendar",
+            "text": "Mon",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 24.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 211.15625,
+                "y": 414.15625,
+                "width": 145.9375,
+                "height": 58.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Weekday2",
+            "owner": "Calendar",
+            "text": "Tue",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 24.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 357.09375,
+                "y": 414.15625,
+                "width": 145.9375,
+                "height": 58.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Weekday3",
+            "owner": "Calendar",
+            "text": "Wed",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 24.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 503.03125,
+                "y": 414.15625,
+                "width": 145.9375,
+                "height": 58.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Weekday4",
+            "owner": "Calendar",
+            "text": "Thu",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 24.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 648.96875,
+                "y": 414.15625,
+                "width": 145.9375,
+                "height": 58.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Weekday5",
+            "owner": "Calendar",
+            "text": "Fri",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 24.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 794.90625,
+                "y": 414.15625,
+                "width": 145.9375,
+                "height": 58.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Weekday6",
+            "owner": "Calendar",
+            "text": "Sat",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 24.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 940.84375,
+                "y": 414.15625,
+                "width": 145.9375,
+                "height": 58.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "CurrentMonth",
+            "owner": "CalendarMonth",
+            "text": "December 2026",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 44.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 149.21875,
+                "y": 296.15625,
+                "width": 853.5625,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "CloseDailyCalendar",
+            "text": "Close calendar",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 79.21875,
+                "y": 1070.15625,
+                "width": 989.5625,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_1",
+            "text": "1",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 357.09375,
+                "y": 484.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_10",
+            "text": "10",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 648.96875,
+                "y": 576.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_11",
+            "text": "11",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 794.90625,
+                "y": 576.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayAvailability",
+            "owner": "DailyDay_12",
+            "text": "Today",
+            "asset": "PageRubik-Regular",
+            "ink": "FFFFFFFF",
+            "fontSize": 21.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 940.84375,
+                "y": 624.15625,
+                "width": 145.9375,
+                "height": 32.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_12",
+            "text": "12",
+            "asset": "PageRubik-Medium",
+            "ink": "FFFFFFFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 940.84375,
+                "y": 582.15625,
+                "width": 145.9375,
+                "height": 44.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_13",
+            "text": "13",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 65.21875,
+                "y": 668.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_14",
+            "text": "14",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 211.15625,
+                "y": 668.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_15",
+            "text": "15",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 357.09375,
+                "y": 668.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_16",
+            "text": "16",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 503.03125,
+                "y": 668.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_17",
+            "text": "17",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 648.96875,
+                "y": 668.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_18",
+            "text": "18",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 794.90625,
+                "y": 668.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_19",
+            "text": "19",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 940.84375,
+                "y": 668.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_2",
+            "text": "2",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 503.03125,
+                "y": 484.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_20",
+            "text": "20",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 65.21875,
+                "y": 760.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_21",
+            "text": "21",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 211.15625,
+                "y": 760.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_22",
+            "text": "22",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 357.09375,
+                "y": 760.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_23",
+            "text": "23",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 503.03125,
+                "y": 760.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_24",
+            "text": "24",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 648.96875,
+                "y": 760.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_25",
+            "text": "25",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 794.90625,
+                "y": 760.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_26",
+            "text": "26",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 940.84375,
+                "y": 760.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_27",
+            "text": "27",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 65.21875,
+                "y": 852.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_28",
+            "text": "28",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 211.15625,
+                "y": 852.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_29",
+            "text": "29",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 357.09375,
+                "y": 852.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_3",
+            "text": "3",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 648.96875,
+                "y": 484.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_30",
+            "text": "30",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 503.03125,
+                "y": 852.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_31",
+            "text": "31",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 648.96875,
+                "y": 852.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_4",
+            "text": "4",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 794.90625,
+                "y": 484.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_5",
+            "text": "5",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 940.84375,
+                "y": 484.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_6",
+            "text": "6",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 65.21875,
+                "y": 576.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_7",
+            "text": "7",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 211.15625,
+                "y": 576.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_8",
+            "text": "8",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 357.09375,
+                "y": 576.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DayNumber",
+            "owner": "DailyDay_9",
+            "text": "9",
+            "asset": "PageRubik-Regular",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 503.03125,
+                "y": 576.15625,
+                "width": 145.9375,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "BrandName",
+            "owner": "DailyScrollBody",
+            "text": "YarnScapes",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 38.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 131.21875,
+                "y": 68.125,
+                "width": 272.0,
+                "height": 38.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DailyStatus",
+            "owner": "DailyScrollBody",
+            "text": "No artwork scheduled",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 30.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 53.21875,
+                "y": 986.15625,
+                "width": 1045.5625,
+                "height": 60.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "heading",
+            "owner": "DailyScrollBody",
+            "text": "Daily",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 108.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 53.21875,
+                "y": 150.0,
+                "width": 1045.5625,
+                "height": 110.15625
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "NextMonth",
+            "text": "›",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 44.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 1010.78125,
+                "y": 296.15625,
+                "width": 88.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "PreviousMonth",
+            "text": "‹",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 44.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 53.21875,
+                "y": 296.15625,
+                "width": 88.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-daily-label",
+            "owner": "TabDaily",
+            "text": "Daily",
+            "asset": "Rubik-Bold",
+            "ink": "26704D00",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 392.0,
+                "y": 1482.0,
+                "width": 368.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-home-label",
+            "owner": "TabLibrary",
+            "text": "Library",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1482.0,
+                "width": 368.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-collection-label",
+            "owner": "TabMy",
+            "text": "Collection",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 760.0,
+                "y": 1482.0,
+                "width": 368.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

@@ -1,0 +1,884 @@
+{
+  "cases": [
+    {
+      "id": "weave-360",
+      "previousPNG": "8487cfbebfe64f96312f06651f468ad33f85fcfd9994ce4fc7163ce77ae1e123",
+      "finalPNG": "971b9ee8702a980d46b11eb221b4b2809678fa41caf7c42eda7a849d068a1b5a",
+      "againstPrevious": {
+        "full": {
+          "pixels": 1152000,
+          "equalRGBA": 1149838,
+          "equalRGB": 1149838,
+          "sumRGBDelta": 133703,
+          "equalAlpha": 1152000,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1066,
+          "significant": 1066,
+          "maxDelta": 184,
+          "maeRGB": 0.038687210648148146,
+          "bounds": [
+            0,
+            0,
+            720,
+            1600
+          ]
+        },
+        "numberBadges": {
+          "pixels": 14406,
+          "equalRGBA": 13254,
+          "equalRGB": 13254,
+          "sumRGBDelta": 103250,
+          "equalAlpha": 14406,
+          "sumAlphaDelta": 0,
+          "significantRGB": 764,
+          "significant": 764,
+          "maxDelta": 184,
+          "maeRGB": 2.3890508584386136,
+          "bounds": [
+            54,
+            1520,
+            666,
+            1569
+          ]
+        },
+        "selectedRingBand": {
+          "pixels": 1910,
+          "equalRGBA": 963,
+          "equalRGB": 963,
+          "sumRGBDelta": 29299,
+          "equalAlpha": 1910,
+          "sumAlphaDelta": 0,
+          "significantRGB": 298,
+          "significant": 298,
+          "maxDelta": 53,
+          "maeRGB": 5.113263525305411,
+          "bounds": [
+            363,
+            1409,
+            470,
+            1515
+          ]
+        },
+        "selectedMaterial": {
+          "pixels": 11236,
+          "equalRGBA": 10226,
+          "equalRGB": 10226,
+          "sumRGBDelta": 30453,
+          "equalAlpha": 11236,
+          "sumAlphaDelta": 0,
+          "significantRGB": 302,
+          "significant": 302,
+          "maxDelta": 53,
+          "maeRGB": 0.903435386258455,
+          "bounds": [
+            363,
+            1409,
+            469,
+            1515
+          ]
+        },
+        "outsideBadges": {
+          "pixels": 1137594,
+          "equalRGBA": 1136584,
+          "equalRGB": 1136584,
+          "sumRGBDelta": 30453,
+          "equalAlpha": 1137594,
+          "sumAlphaDelta": 0,
+          "significantRGB": 302,
+          "significant": 302,
+          "maxDelta": 53,
+          "maeRGB": 0.008923218652700349,
+          "bounds": [
+            0,
+            0,
+            720,
+            1600
+          ]
+        },
+        "outsideBadgesAndRing": {
+          "pixels": 1135684,
+          "equalRGBA": 1135621,
+          "equalRGB": 1135621,
+          "sumRGBDelta": 1154,
+          "equalAlpha": 1135684,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4,
+          "significant": 4,
+          "maxDelta": 28,
+          "maeRGB": 0.0003387092418900563,
+          "bounds": [
+            0,
+            0,
+            720,
+            1600
+          ]
+        },
+        "outsideBadgesAndSelectedMaterial": {
+          "pixels": 1126358,
+          "equalRGBA": 1126358,
+          "equalRGB": 1126358,
+          "sumRGBDelta": 0,
+          "equalAlpha": 1126358,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            0,
+            720,
+            1600
+          ]
+        },
+        "outsideBadgesAndMaterialOnePixel": {
+          "pixels": 1125930,
+          "equalRGBA": 1125930,
+          "equalRGB": 1125930,
+          "sumRGBDelta": 0,
+          "equalAlpha": 1125930,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            0,
+            720,
+            1600
+          ]
+        }
+      }
+    },
+    {
+      "id": "weave-376",
+      "previousPNG": "5b918dcf8af0c98d49fa47a7c1edeaf281878cad89900fbd370a1423e99ef4fa",
+      "finalPNG": "9130f0106058f6751c0a6ba418af2ee422a52b384f4730e31f8cb2a6f51d3bd6",
+      "againstPrevious": {
+        "full": {
+          "pixels": 1004672,
+          "equalRGBA": 1003011,
+          "equalRGB": 1003011,
+          "sumRGBDelta": 160018,
+          "equalAlpha": 1004672,
+          "sumAlphaDelta": 0,
+          "significantRGB": 980,
+          "significant": 980,
+          "maxDelta": 241,
+          "maeRGB": 0.0530912908226101,
+          "bounds": [
+            0,
+            0,
+            752,
+            1336
+          ]
+        },
+        "numberBadges": {
+          "pixels": 11616,
+          "equalRGBA": 10766,
+          "equalRGB": 10766,
+          "sumRGBDelta": 133036,
+          "equalAlpha": 11616,
+          "sumAlphaDelta": 0,
+          "significantRGB": 684,
+          "significant": 684,
+          "maxDelta": 241,
+          "maeRGB": 3.817607897153352,
+          "bounds": [
+            59,
+            1266,
+            693,
+            1310
+          ]
+        },
+        "selectedRingBand": {
+          "pixels": 1664,
+          "equalRGBA": 962,
+          "equalRGB": 962,
+          "sumRGBDelta": 23194,
+          "equalAlpha": 1664,
+          "sumAlphaDelta": 0,
+          "significantRGB": 252,
+          "significant": 252,
+          "maxDelta": 65,
+          "maeRGB": 4.6462339743589745,
+          "bounds": [
+            388,
+            1169,
+            482,
+            1263
+          ]
+        },
+        "selectedMaterial": {
+          "pixels": 8464,
+          "equalRGBA": 7677,
+          "equalRGB": 7677,
+          "sumRGBDelta": 26472,
+          "equalAlpha": 8464,
+          "sumAlphaDelta": 0,
+          "significantRGB": 293,
+          "significant": 293,
+          "maxDelta": 65,
+          "maeRGB": 1.0425330812854443,
+          "bounds": [
+            389,
+            1170,
+            481,
+            1262
+          ]
+        },
+        "outsideBadges": {
+          "pixels": 993056,
+          "equalRGBA": 992245,
+          "equalRGB": 992245,
+          "sumRGBDelta": 26982,
+          "equalAlpha": 993056,
+          "sumAlphaDelta": 0,
+          "significantRGB": 296,
+          "significant": 296,
+          "maxDelta": 65,
+          "maeRGB": 0.009056891051461348,
+          "bounds": [
+            0,
+            0,
+            752,
+            1336
+          ]
+        },
+        "outsideBadgesAndRing": {
+          "pixels": 991392,
+          "equalRGBA": 991283,
+          "equalRGB": 991283,
+          "sumRGBDelta": 3788,
+          "equalAlpha": 991392,
+          "sumAlphaDelta": 0,
+          "significantRGB": 44,
+          "significant": 44,
+          "maxDelta": 54,
+          "maeRGB": 0.0012736300743466425,
+          "bounds": [
+            0,
+            0,
+            752,
+            1336
+          ]
+        },
+        "outsideBadgesAndSelectedMaterial": {
+          "pixels": 984592,
+          "equalRGBA": 984568,
+          "equalRGB": 984568,
+          "sumRGBDelta": 510,
+          "equalAlpha": 984592,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3,
+          "significant": 3,
+          "maxDelta": 24,
+          "maeRGB": 0.00017266035068332875,
+          "bounds": [
+            0,
+            0,
+            752,
+            1336
+          ]
+        },
+        "outsideBadgesAndMaterialOnePixel": {
+          "pixels": 984220,
+          "equalRGBA": 984220,
+          "equalRGB": 984220,
+          "sumRGBDelta": 0,
+          "equalAlpha": 984220,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            0,
+            752,
+            1336
+          ]
+        }
+      }
+    },
+    {
+      "id": "weave-390",
+      "previousPNG": "1cebb54e251b677ac848c727a51977b7e47d0c74f327df507f08f6e45a5e892b",
+      "finalPNG": "b76e19b2c390b2e0d7e233dc3db4265f556a950096d7c6773a4585c7bb70ee9c",
+      "againstPrevious": {
+        "full": {
+          "pixels": 1316640,
+          "equalRGBA": 1314464,
+          "equalRGB": 1314464,
+          "sumRGBDelta": 171096,
+          "equalAlpha": 1316640,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1129,
+          "significant": 1129,
+          "maxDelta": 241,
+          "maeRGB": 0.04331632033053834,
+          "bounds": [
+            0,
+            0,
+            780,
+            1688
+          ]
+        },
+        "numberBadges": {
+          "pixels": 14112,
+          "equalRGBA": 13043,
+          "equalRGB": 13043,
+          "sumRGBDelta": 137469,
+          "equalAlpha": 14112,
+          "sumAlphaDelta": 0,
+          "significantRGB": 776,
+          "significant": 776,
+          "maxDelta": 241,
+          "maeRGB": 3.2470946712018143,
+          "bounds": [
+            59,
+            1610,
+            721,
+            1658
+          ]
+        },
+        "selectedRingBand": {
+          "pixels": 1964,
+          "equalRGBA": 964,
+          "equalRGB": 964,
+          "sumRGBDelta": 30863,
+          "equalAlpha": 1964,
+          "sumAlphaDelta": 0,
+          "significantRGB": 319,
+          "significant": 319,
+          "maxDelta": 52,
+          "maeRGB": 5.238119484046164,
+          "bounds": [
+            396,
+            1495,
+            506,
+            1605
+          ]
+        },
+        "selectedMaterial": {
+          "pixels": 11772,
+          "equalRGBA": 10665,
+          "equalRGB": 10665,
+          "sumRGBDelta": 33627,
+          "equalAlpha": 11772,
+          "sumAlphaDelta": 0,
+          "significantRGB": 353,
+          "significant": 353,
+          "maxDelta": 52,
+          "maeRGB": 0.9521746517159362,
+          "bounds": [
+            397,
+            1496,
+            506,
+            1604
+          ]
+        },
+        "outsideBadges": {
+          "pixels": 1302528,
+          "equalRGBA": 1301421,
+          "equalRGB": 1301421,
+          "sumRGBDelta": 33627,
+          "equalAlpha": 1302528,
+          "sumAlphaDelta": 0,
+          "significantRGB": 353,
+          "significant": 353,
+          "maxDelta": 52,
+          "maeRGB": 0.008605573162342768,
+          "bounds": [
+            0,
+            0,
+            780,
+            1688
+          ]
+        },
+        "outsideBadgesAndRing": {
+          "pixels": 1300564,
+          "equalRGBA": 1300457,
+          "equalRGB": 1300457,
+          "sumRGBDelta": 2764,
+          "equalAlpha": 1300564,
+          "sumAlphaDelta": 0,
+          "significantRGB": 34,
+          "significant": 34,
+          "maxDelta": 35,
+          "maeRGB": 0.0007084106075005408,
+          "bounds": [
+            0,
+            0,
+            780,
+            1688
+          ]
+        },
+        "outsideBadgesAndSelectedMaterial": {
+          "pixels": 1290756,
+          "equalRGBA": 1290756,
+          "equalRGB": 1290756,
+          "sumRGBDelta": 0,
+          "equalAlpha": 1290756,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            0,
+            780,
+            1688
+          ]
+        },
+        "outsideBadgesAndMaterialOnePixel": {
+          "pixels": 1290318,
+          "equalRGBA": 1290318,
+          "equalRGB": 1290318,
+          "sumRGBDelta": 0,
+          "equalAlpha": 1290318,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            0,
+            780,
+            1688
+          ]
+        }
+      }
+    },
+    {
+      "id": "weave-576",
+      "previousPNG": "c7375c4ad01a88030e95dccd149014e52f1ae4aed602ded5364b0b8a49882e0b",
+      "finalPNG": "3a9c237c17a6322f651be38dacf0f9047a090c0f021c60023946413226d70712",
+      "againstPrevious": {
+        "full": {
+          "pixels": 1769472,
+          "equalRGBA": 1767296,
+          "equalRGB": 1767296,
+          "sumRGBDelta": 171096,
+          "equalAlpha": 1769472,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1129,
+          "significant": 1129,
+          "maxDelta": 241,
+          "maeRGB": 0.03223108362268518,
+          "bounds": [
+            0,
+            0,
+            1152,
+            1536
+          ]
+        },
+        "numberBadges": {
+          "pixels": 14112,
+          "equalRGBA": 13043,
+          "equalRGB": 13043,
+          "sumRGBDelta": 137469,
+          "equalAlpha": 14112,
+          "sumAlphaDelta": 0,
+          "significantRGB": 776,
+          "significant": 776,
+          "maxDelta": 241,
+          "maeRGB": 3.2470946712018143,
+          "bounds": [
+            115,
+            1458,
+            1037,
+            1506
+          ]
+        },
+        "selectedRingBand": {
+          "pixels": 1964,
+          "equalRGBA": 964,
+          "equalRGB": 964,
+          "sumRGBDelta": 30863,
+          "equalAlpha": 1964,
+          "sumAlphaDelta": 0,
+          "significantRGB": 319,
+          "significant": 319,
+          "maxDelta": 52,
+          "maeRGB": 5.238119484046164,
+          "bounds": [
+            608,
+            1343,
+            718,
+            1453
+          ]
+        },
+        "selectedMaterial": {
+          "pixels": 11772,
+          "equalRGBA": 10665,
+          "equalRGB": 10665,
+          "sumRGBDelta": 33627,
+          "equalAlpha": 11772,
+          "sumAlphaDelta": 0,
+          "significantRGB": 353,
+          "significant": 353,
+          "maxDelta": 52,
+          "maeRGB": 0.9521746517159362,
+          "bounds": [
+            609,
+            1344,
+            718,
+            1452
+          ]
+        },
+        "outsideBadges": {
+          "pixels": 1755360,
+          "equalRGBA": 1754253,
+          "equalRGB": 1754253,
+          "sumRGBDelta": 33627,
+          "equalAlpha": 1755360,
+          "sumAlphaDelta": 0,
+          "significantRGB": 353,
+          "significant": 353,
+          "maxDelta": 52,
+          "maeRGB": 0.006385584723361589,
+          "bounds": [
+            0,
+            0,
+            1152,
+            1536
+          ]
+        },
+        "outsideBadgesAndRing": {
+          "pixels": 1753396,
+          "equalRGBA": 1753289,
+          "equalRGB": 1753289,
+          "sumRGBDelta": 2764,
+          "equalAlpha": 1753396,
+          "sumAlphaDelta": 0,
+          "significantRGB": 34,
+          "significant": 34,
+          "maxDelta": 35,
+          "maeRGB": 0.0005254565045964137,
+          "bounds": [
+            0,
+            0,
+            1152,
+            1536
+          ]
+        },
+        "outsideBadgesAndSelectedMaterial": {
+          "pixels": 1743588,
+          "equalRGBA": 1743588,
+          "equalRGB": 1743588,
+          "sumRGBDelta": 0,
+          "equalAlpha": 1743588,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            0,
+            1152,
+            1536
+          ]
+        },
+        "outsideBadgesAndMaterialOnePixel": {
+          "pixels": 1743150,
+          "equalRGBA": 1743150,
+          "equalRGB": 1743150,
+          "sumRGBDelta": 0,
+          "equalAlpha": 1743150,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            0,
+            1152,
+            1536
+          ]
+        }
+      }
+    },
+    {
+      "id": "weave-700",
+      "previousPNG": "160d6558ac4d60db00b6b10a07c4d4d6713e92ab18ad4d303f8310a914d20360",
+      "finalPNG": "1678ce92ae6521e079aced34a61a235b21b47b7db465caae3e79d3ae452b297b",
+      "againstPrevious": {
+        "full": {
+          "pixels": 2072000,
+          "equalRGBA": 2070043,
+          "equalRGB": 2070043,
+          "sumRGBDelta": 166663,
+          "equalAlpha": 2072000,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1037,
+          "significant": 1037,
+          "maxDelta": 241,
+          "maeRGB": 0.02681193693693694,
+          "bounds": [
+            0,
+            0,
+            1400,
+            1480
+          ]
+        },
+        "numberBadges": {
+          "pixels": 13824,
+          "equalRGBA": 12974,
+          "equalRGB": 12974,
+          "sumRGBDelta": 133036,
+          "equalAlpha": 13824,
+          "sumAlphaDelta": 0,
+          "significantRGB": 684,
+          "significant": 684,
+          "maxDelta": 241,
+          "maeRGB": 3.2078510802469133,
+          "bounds": [
+            161,
+            1402,
+            1239,
+            1450
+          ]
+        },
+        "selectedRingBand": {
+          "pixels": 1944,
+          "equalRGBA": 1011,
+          "equalRGB": 1011,
+          "sumRGBDelta": 29215,
+          "equalAlpha": 1944,
+          "sumAlphaDelta": 0,
+          "significantRGB": 304,
+          "significant": 304,
+          "maxDelta": 52,
+          "maeRGB": 5.00943072702332,
+          "bounds": [
+            748,
+            1287,
+            858,
+            1397
+          ]
+        },
+        "selectedMaterial": {
+          "pixels": 11664,
+          "equalRGBA": 10585,
+          "equalRGB": 10585,
+          "sumRGBDelta": 33262,
+          "equalAlpha": 11664,
+          "sumAlphaDelta": 0,
+          "significantRGB": 352,
+          "significant": 352,
+          "maxDelta": 52,
+          "maeRGB": 0.9505601280292638,
+          "bounds": [
+            749,
+            1288,
+            857,
+            1396
+          ]
+        },
+        "outsideBadges": {
+          "pixels": 2058176,
+          "equalRGBA": 2057069,
+          "equalRGB": 2057069,
+          "sumRGBDelta": 33627,
+          "equalAlpha": 2058176,
+          "sumAlphaDelta": 0,
+          "significantRGB": 353,
+          "significant": 353,
+          "maxDelta": 52,
+          "maeRGB": 0.005446084299884947,
+          "bounds": [
+            0,
+            0,
+            1400,
+            1480
+          ]
+        },
+        "outsideBadgesAndRing": {
+          "pixels": 2056232,
+          "equalRGBA": 2056058,
+          "equalRGB": 2056058,
+          "sumRGBDelta": 4412,
+          "equalAlpha": 2056232,
+          "sumAlphaDelta": 0,
+          "significantRGB": 49,
+          "significant": 49,
+          "maxDelta": 35,
+          "maeRGB": 0.0007152240927418048,
+          "bounds": [
+            0,
+            0,
+            1400,
+            1480
+          ]
+        },
+        "outsideBadgesAndSelectedMaterial": {
+          "pixels": 2046512,
+          "equalRGBA": 2046484,
+          "equalRGB": 2046484,
+          "sumRGBDelta": 365,
+          "equalAlpha": 2046512,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1,
+          "significant": 1,
+          "maxDelta": 16,
+          "maeRGB": 5.945074676653089e-05,
+          "bounds": [
+            0,
+            0,
+            1400,
+            1480
+          ]
+        },
+        "outsideBadgesAndMaterialOnePixel": {
+          "pixels": 2046076,
+          "equalRGBA": 2046076,
+          "equalRGB": 2046076,
+          "sumRGBDelta": 0,
+          "equalAlpha": 2046076,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            0,
+            1400,
+            1480
+          ]
+        }
+      }
+    },
+    {
+      "id": "collection-360",
+      "previousPNG": "a08050e28232a5b5afb9099f414fc52c03720b2a4482dbce885dd915638805dc",
+      "finalPNG": "a08050e28232a5b5afb9099f414fc52c03720b2a4482dbce885dd915638805dc",
+      "againstPrevious": {
+        "full": {
+          "pixels": 1152000,
+          "equalRGBA": 1152000,
+          "equalRGB": 1152000,
+          "sumRGBDelta": 0,
+          "equalAlpha": 1152000,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            0,
+            720,
+            1600
+          ]
+        }
+      }
+    },
+    {
+      "id": "collection-376",
+      "previousPNG": "3898c9b1f45a3d9eb608fdea2b72eda4bb1048eea6e985931223c3ff19e8982d",
+      "finalPNG": "3898c9b1f45a3d9eb608fdea2b72eda4bb1048eea6e985931223c3ff19e8982d",
+      "againstPrevious": {
+        "full": {
+          "pixels": 1004672,
+          "equalRGBA": 1004672,
+          "equalRGB": 1004672,
+          "sumRGBDelta": 0,
+          "equalAlpha": 1004672,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            0,
+            752,
+            1336
+          ]
+        }
+      }
+    },
+    {
+      "id": "collection-390",
+      "previousPNG": "ce277f2d2ea2a2e48dca99ae9e7f95b68f51e1b6aaf4429b126125bcd8df7741",
+      "finalPNG": "ce277f2d2ea2a2e48dca99ae9e7f95b68f51e1b6aaf4429b126125bcd8df7741",
+      "againstPrevious": {
+        "full": {
+          "pixels": 1316640,
+          "equalRGBA": 1316640,
+          "equalRGB": 1316640,
+          "sumRGBDelta": 0,
+          "equalAlpha": 1316640,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            0,
+            780,
+            1688
+          ]
+        }
+      }
+    },
+    {
+      "id": "collection-576",
+      "previousPNG": "12bd6ef1c51a43f79670e27525fb6ea16f641e221cbff8a6bb3853caf54fee10",
+      "finalPNG": "12bd6ef1c51a43f79670e27525fb6ea16f641e221cbff8a6bb3853caf54fee10",
+      "againstPrevious": {
+        "full": {
+          "pixels": 1769472,
+          "equalRGBA": 1769472,
+          "equalRGB": 1769472,
+          "sumRGBDelta": 0,
+          "equalAlpha": 1769472,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            0,
+            1152,
+            1536
+          ]
+        }
+      }
+    },
+    {
+      "id": "collection-700",
+      "previousPNG": "73399964fd6a8e8cddd7de1de687ed820b3b9995df5495b37e280a8c67a43401",
+      "finalPNG": "73399964fd6a8e8cddd7de1de687ed820b3b9995df5495b37e280a8c67a43401",
+      "againstPrevious": {
+        "full": {
+          "pixels": 2072000,
+          "equalRGBA": 2072000,
+          "equalRGB": 2072000,
+          "sumRGBDelta": 0,
+          "equalAlpha": 2072000,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            0,
+            1400,
+            1480
+          ]
+        }
+      }
+    }
+  ]
+}

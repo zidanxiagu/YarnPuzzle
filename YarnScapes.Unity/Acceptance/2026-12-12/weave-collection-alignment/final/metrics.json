@@ -1,0 +1,5388 @@
+{
+  "stage": "final",
+  "referenceLock": "bc689067bdbfc2ef254c06e99751971fe9816f5e109e80edeaa3098863ea2c96",
+  "cases": [
+    {
+      "id": "weave-360",
+      "page": "weave",
+      "width": 360,
+      "height": 800,
+      "regions": {
+        "full": {
+          "pixels": 1152000,
+          "equalRGBA": 964651,
+          "equalRGB": 964674,
+          "sumRGBDelta": 3523788,
+          "equalAlpha": 1146882,
+          "sumAlphaDelta": 131588,
+          "significantRGB": 15107,
+          "significant": 16447,
+          "maxDelta": 211,
+          "maeRGB": 1.0196145833333332,
+          "bounds": [
+            0,
+            0,
+            720,
+            1600
+          ]
+        },
+        "mast": {
+          "pixels": 97280,
+          "equalRGBA": 95926,
+          "equalRGB": 95926,
+          "sumRGBDelta": 182967,
+          "equalAlpha": 97280,
+          "sumAlphaDelta": 0,
+          "significantRGB": 941,
+          "significant": 941,
+          "maxDelta": 159,
+          "maeRGB": 0.6269428453947369,
+          "bounds": [
+            40,
+            0,
+            680,
+            152
+          ]
+        },
+        "title": {
+          "pixels": 49920,
+          "equalRGBA": 45999,
+          "equalRGB": 45999,
+          "sumRGBDelta": 931756,
+          "equalAlpha": 49920,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3043,
+          "significant": 3043,
+          "maxDelta": 211,
+          "maeRGB": 6.221661324786325,
+          "bounds": [
+            40,
+            166,
+            680,
+            244
+          ]
+        },
+        "progress": {
+          "pixels": 37760,
+          "equalRGBA": 35589,
+          "equalRGB": 35589,
+          "sumRGBDelta": 423917,
+          "equalAlpha": 37760,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1684,
+          "significant": 1684,
+          "maxDelta": 162,
+          "maeRGB": 3.7422051553672318,
+          "bounds": [
+            40,
+            267,
+            680,
+            326
+          ]
+        },
+        "frame": {
+          "pixels": 37008,
+          "equalRGBA": 36915,
+          "equalRGB": 36915,
+          "sumRGBDelta": 193,
+          "equalAlpha": 37008,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.001738362876495172,
+          "bounds": [
+            32,
+            355,
+            688,
+            1265
+          ]
+        },
+        "board": {
+          "pixels": 559952,
+          "equalRGBA": 411324,
+          "equalRGB": 411324,
+          "sumRGBDelta": 1061362,
+          "equalAlpha": 559952,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3360,
+          "significant": 3360,
+          "maxDelta": 57,
+          "maeRGB": 0.6318172510024669,
+          "bounds": [
+            44,
+            367,
+            676,
+            1253
+          ]
+        },
+        "ground": {
+          "pixels": 392943,
+          "equalRGBA": 391540,
+          "equalRGB": 391540,
+          "sumRGBDelta": 3236,
+          "equalAlpha": 392943,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.0027450970412163257,
+          "bounds": [
+            44,
+            367,
+            676,
+            1253
+          ]
+        },
+        "art": {
+          "pixels": 167009,
+          "equalRGBA": 19784,
+          "equalRGB": 19784,
+          "sumRGBDelta": 1058126,
+          "equalAlpha": 167009,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3360,
+          "significant": 3360,
+          "maxDelta": 57,
+          "maeRGB": 2.111914128380307,
+          "bounds": [
+            62,
+            523,
+            629,
+            1100
+          ]
+        },
+        "spools": {
+          "pixels": 218880,
+          "equalRGBA": 187710,
+          "equalRGB": 187733,
+          "sumRGBDelta": 920833,
+          "equalAlpha": 213762,
+          "sumAlphaDelta": 131588,
+          "significantRGB": 6069,
+          "significant": 7409,
+          "maxDelta": 188,
+          "maeRGB": 1.4023407041910332,
+          "bounds": [
+            0,
+            1296,
+            720,
+            1600
+          ]
+        },
+        "progress-text": {
+          "pixels": 8540,
+          "equalRGBA": 6443,
+          "equalRGB": 6443,
+          "sumRGBDelta": 419226,
+          "equalAlpha": 8540,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1652,
+          "significant": 1652,
+          "maxDelta": 162,
+          "maeRGB": 16.363231850117096,
+          "bounds": [
+            40,
+            267,
+            284,
+            302
+          ]
+        },
+        "progress-meter": {
+          "pixels": 5760,
+          "equalRGBA": 5688,
+          "equalRGB": 5688,
+          "sumRGBDelta": 4646,
+          "equalAlpha": 5760,
+          "sumAlphaDelta": 0,
+          "significantRGB": 32,
+          "significant": 32,
+          "maxDelta": 79,
+          "maeRGB": 0.2688657407407407,
+          "bounds": [
+            40,
+            317,
+            680,
+            326
+          ]
+        },
+        "progress-fill": {
+          "pixels": 1926,
+          "equalRGBA": 1870,
+          "equalRGB": 1870,
+          "sumRGBDelta": 4622,
+          "equalAlpha": 1926,
+          "sumAlphaDelta": 0,
+          "significantRGB": 32,
+          "significant": 32,
+          "maxDelta": 79,
+          "maeRGB": 0.7999307718933887,
+          "bounds": [
+            40,
+            317,
+            254,
+            326
+          ]
+        },
+        "spool-title": {
+          "pixels": 12921,
+          "equalRGBA": 10340,
+          "equalRGB": 10340,
+          "sumRGBDelta": 292863,
+          "equalAlpha": 12921,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1473,
+          "significant": 1473,
+          "maxDelta": 188,
+          "maeRGB": 7.555220184196269,
+          "bounds": [
+            36,
+            1326,
+            255,
+            1385
+          ]
+        },
+        "selection-text": {
+          "pixels": 6200,
+          "equalRGBA": 4649,
+          "equalRGB": 4649,
+          "sumRGBDelta": 207225,
+          "equalAlpha": 6200,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1057,
+          "significant": 1057,
+          "maxDelta": 172,
+          "maeRGB": 11.141129032258064,
+          "bounds": [
+            484,
+            1340,
+            684,
+            1371
+          ]
+        },
+        "spool-heading": {
+          "pixels": 38232,
+          "equalRGBA": 34097,
+          "equalRGB": 34097,
+          "sumRGBDelta": 500260,
+          "equalAlpha": 38232,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2531,
+          "significant": 2531,
+          "maxDelta": 188,
+          "maeRGB": 4.361616795703425,
+          "bounds": [
+            36,
+            1326,
+            684,
+            1385
+          ]
+        },
+        "colored": {
+          "pixels": 62378,
+          "equalRGBA": 162,
+          "equalRGB": 162,
+          "sumRGBDelta": 600646,
+          "equalAlpha": 62378,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3125,
+          "significant": 3125,
+          "maxDelta": 57,
+          "maeRGB": 3.2097106885974753,
+          "bounds": [
+            131,
+            539,
+            580,
+            1084
+          ]
+        },
+        "neutral": {
+          "pixels": 104631,
+          "equalRGBA": 19622,
+          "equalRGB": 19622,
+          "sumRGBDelta": 457480,
+          "equalAlpha": 104631,
+          "sumAlphaDelta": 0,
+          "significantRGB": 235,
+          "significant": 235,
+          "maxDelta": 42,
+          "maeRGB": 1.4574393184938816,
+          "bounds": [
+            62,
+            523,
+            629,
+            1100
+          ]
+        },
+        "spool-1": {
+          "pixels": 5934,
+          "equalRGBA": 2177,
+          "equalRGB": 2180,
+          "sumRGBDelta": 40124,
+          "equalAlpha": 5109,
+          "sumAlphaDelta": 22911,
+          "significantRGB": 290,
+          "significant": 533,
+          "maxDelta": 64,
+          "maeRGB": 2.253904055724076,
+          "bounds": [
+            44,
+            1419,
+            113,
+            1505
+          ]
+        },
+        "number-1": {
+          "pixels": 2401,
+          "equalRGBA": 2177,
+          "equalRGB": 2177,
+          "sumRGBDelta": 6131,
+          "equalAlpha": 2401,
+          "sumAlphaDelta": 0,
+          "significantRGB": 82,
+          "significant": 82,
+          "maxDelta": 63,
+          "maeRGB": 0.8511731223101485,
+          "bounds": [
+            54,
+            1520,
+            103,
+            1569
+          ]
+        },
+        "spool-2": {
+          "pixels": 5934,
+          "equalRGBA": 2016,
+          "equalRGB": 2019,
+          "sumRGBDelta": 42214,
+          "equalAlpha": 5002,
+          "sumAlphaDelta": 21280,
+          "significantRGB": 347,
+          "significant": 524,
+          "maxDelta": 64,
+          "maeRGB": 2.3713065947646332,
+          "bounds": [
+            156,
+            1419,
+            225,
+            1505
+          ]
+        },
+        "number-2": {
+          "pixels": 2401,
+          "equalRGBA": 2167,
+          "equalRGB": 2167,
+          "sumRGBDelta": 8549,
+          "equalAlpha": 2401,
+          "sumAlphaDelta": 0,
+          "significantRGB": 81,
+          "significant": 81,
+          "maxDelta": 61,
+          "maeRGB": 1.186866583368041,
+          "bounds": [
+            166,
+            1520,
+            215,
+            1569
+          ]
+        },
+        "spool-3": {
+          "pixels": 5934,
+          "equalRGBA": 2187,
+          "equalRGB": 2190,
+          "sumRGBDelta": 40731,
+          "equalAlpha": 5116,
+          "sumAlphaDelta": 22855,
+          "significantRGB": 257,
+          "significant": 436,
+          "maxDelta": 64,
+          "maeRGB": 2.2880013481631276,
+          "bounds": [
+            269,
+            1419,
+            338,
+            1505
+          ]
+        },
+        "number-3": {
+          "pixels": 2401,
+          "equalRGBA": 2142,
+          "equalRGB": 2142,
+          "sumRGBDelta": 6588,
+          "equalAlpha": 2401,
+          "sumAlphaDelta": 0,
+          "significantRGB": 67,
+          "significant": 67,
+          "maxDelta": 51,
+          "maeRGB": 0.9146189087880049,
+          "bounds": [
+            279,
+            1520,
+            328,
+            1569
+          ]
+        },
+        "spool-4": {
+          "pixels": 7144,
+          "equalRGBA": 2392,
+          "equalRGB": 2400,
+          "sumRGBDelta": 43884,
+          "equalAlpha": 6145,
+          "sumAlphaDelta": 21695,
+          "significantRGB": 226,
+          "significant": 538,
+          "maxDelta": 64,
+          "maeRGB": 2.047592385218365,
+          "bounds": [
+            378,
+            1415,
+            454,
+            1509
+          ]
+        },
+        "number-4": {
+          "pixels": 2401,
+          "equalRGBA": 2167,
+          "equalRGB": 2167,
+          "sumRGBDelta": 4727,
+          "equalAlpha": 2401,
+          "sumAlphaDelta": 0,
+          "significantRGB": 78,
+          "significant": 78,
+          "maxDelta": 59,
+          "maeRGB": 0.656254338470082,
+          "bounds": [
+            392,
+            1520,
+            441,
+            1569
+          ]
+        },
+        "spool-5": {
+          "pixels": 5934,
+          "equalRGBA": 1932,
+          "equalRGB": 1934,
+          "sumRGBDelta": 35756,
+          "equalAlpha": 5208,
+          "sumAlphaDelta": 19994,
+          "significantRGB": 220,
+          "significant": 477,
+          "maxDelta": 64,
+          "maeRGB": 2.0085383664756766,
+          "bounds": [
+            494,
+            1419,
+            563,
+            1505
+          ]
+        },
+        "number-5": {
+          "pixels": 2401,
+          "equalRGBA": 2157,
+          "equalRGB": 2157,
+          "sumRGBDelta": 8359,
+          "equalAlpha": 2401,
+          "sumAlphaDelta": 0,
+          "significantRGB": 78,
+          "significant": 78,
+          "maxDelta": 59,
+          "maeRGB": 1.1604886852700262,
+          "bounds": [
+            504,
+            1520,
+            553,
+            1569
+          ]
+        },
+        "spool-6": {
+          "pixels": 5934,
+          "equalRGBA": 2143,
+          "equalRGB": 2147,
+          "sumRGBDelta": 42636,
+          "equalAlpha": 5116,
+          "sumAlphaDelta": 22853,
+          "significantRGB": 291,
+          "significant": 463,
+          "maxDelta": 64,
+          "maeRGB": 2.395011796427368,
+          "bounds": [
+            607,
+            1419,
+            676,
+            1505
+          ]
+        },
+        "number-6": {
+          "pixels": 2401,
+          "equalRGBA": 2170,
+          "equalRGB": 2170,
+          "sumRGBDelta": 5545,
+          "equalAlpha": 2401,
+          "sumAlphaDelta": 0,
+          "significantRGB": 79,
+          "significant": 79,
+          "maxDelta": 59,
+          "maeRGB": 0.7698181313341662,
+          "bounds": [
+            617,
+            1520,
+            666,
+            1569
+          ]
+        },
+        "spool-images": {
+          "pixels": 36814,
+          "equalRGBA": 12847,
+          "equalRGB": 12870,
+          "sumRGBDelta": 245345,
+          "equalAlpha": 31696,
+          "sumAlphaDelta": 131588,
+          "significantRGB": 1631,
+          "significant": 2971,
+          "maxDelta": 64,
+          "maeRGB": 2.2214827692363412,
+          "bounds": [
+            44,
+            1415,
+            676,
+            1509
+          ]
+        },
+        "spool-numbers": {
+          "pixels": 14406,
+          "equalRGBA": 12980,
+          "equalRGB": 12980,
+          "sumRGBDelta": 39899,
+          "equalAlpha": 14406,
+          "sumAlphaDelta": 0,
+          "significantRGB": 465,
+          "significant": 465,
+          "maxDelta": 63,
+          "maeRGB": 0.9232032949234116,
+          "bounds": [
+            54,
+            1520,
+            666,
+            1569
+          ]
+        },
+        "spool-glyphs": {
+          "pixels": 1288,
+          "equalRGBA": 936,
+          "equalRGB": 936,
+          "sumRGBDelta": 500,
+          "equalAlpha": 1288,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 1,
+          "maeRGB": 0.12939958592132506,
+          "bounds": [
+            71,
+            1531,
+            650,
+            1553
+          ]
+        },
+        "selected-ring": {
+          "pixels": 1910,
+          "equalRGBA": 1531,
+          "equalRGB": 1535,
+          "sumRGBDelta": 1582,
+          "equalAlpha": 1802,
+          "sumAlphaDelta": 2198,
+          "significantRGB": 4,
+          "significant": 50,
+          "maxDelta": 64,
+          "maeRGB": 0.27609075043630016,
+          "bounds": [
+            363,
+            1409,
+            470,
+            1515
+          ]
+        }
+      },
+      "frameSha256": "971b9ee8702a980d46b11eb221b4b2809678fa41caf7c42eda7a849d068a1b5a",
+      "buildGUID": "3f0fb59ed14c4f5e844ff3c5c6e73b16",
+      "reference": "reference/warm-weave-360.webp",
+      "actual": "final/weave-360.png",
+      "delta": "final/weave-360.diff.png"
+    },
+    {
+      "id": "weave-376",
+      "page": "weave",
+      "width": 376,
+      "height": 668,
+      "regions": {
+        "full": {
+          "pixels": 1004672,
+          "equalRGBA": 807957,
+          "equalRGB": 807964,
+          "sumRGBDelta": 4076113,
+          "equalAlpha": 1000570,
+          "sumAlphaDelta": 116964,
+          "significantRGB": 17919,
+          "significant": 18664,
+          "maxDelta": 217,
+          "maeRGB": 1.35238598600671,
+          "bounds": [
+            0,
+            0,
+            752,
+            1336
+          ]
+        },
+        "mast": {
+          "pixels": 77952,
+          "equalRGBA": 76717,
+          "equalRGB": 76717,
+          "sumRGBDelta": 198547,
+          "equalAlpha": 77952,
+          "sumAlphaDelta": 0,
+          "significantRGB": 950,
+          "significant": 950,
+          "maxDelta": 162,
+          "maeRGB": 0.8490139230979749,
+          "bounds": [
+            40,
+            0,
+            712,
+            116
+          ]
+        },
+        "title": {
+          "pixels": 54432,
+          "equalRGBA": 50510,
+          "equalRGB": 50510,
+          "sumRGBDelta": 1083348,
+          "equalAlpha": 54432,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3349,
+          "significant": 3349,
+          "maxDelta": 211,
+          "maeRGB": 6.6342592592592595,
+          "bounds": [
+            40,
+            130,
+            712,
+            211
+          ]
+        },
+        "progress": {
+          "pixels": 39648,
+          "equalRGBA": 37119,
+          "equalRGB": 37119,
+          "sumRGBDelta": 595647,
+          "equalAlpha": 39648,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2112,
+          "significant": 2112,
+          "maxDelta": 162,
+          "maeRGB": 5.007793583535109,
+          "bounds": [
+            40,
+            234,
+            712,
+            293
+          ]
+        },
+        "frame": {
+          "pixels": 33192,
+          "equalRGBA": 33099,
+          "equalRGB": 33099,
+          "sumRGBDelta": 193,
+          "equalAlpha": 33192,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.001938218044508717,
+          "bounds": [
+            32,
+            322,
+            720,
+            1041
+          ]
+        },
+        "board": {
+          "pixels": 461480,
+          "equalRGBA": 298699,
+          "equalRGB": 298699,
+          "sumRGBDelta": 1132304,
+          "equalAlpha": 461480,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3555,
+          "significant": 3555,
+          "maxDelta": 66,
+          "maeRGB": 0.8178787090809281,
+          "bounds": [
+            44,
+            334,
+            708,
+            1029
+          ]
+        },
+        "ground": {
+          "pixels": 277820,
+          "equalRGBA": 276155,
+          "equalRGB": 276155,
+          "sumRGBDelta": 3814,
+          "equalAlpha": 277820,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.004576104432126317,
+          "bounds": [
+            44,
+            334,
+            708,
+            1029
+          ]
+        },
+        "art": {
+          "pixels": 183660,
+          "equalRGBA": 22544,
+          "equalRGB": 22544,
+          "sumRGBDelta": 1128490,
+          "equalAlpha": 183660,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3555,
+          "significant": 3555,
+          "maxDelta": 66,
+          "maeRGB": 2.048150568078696,
+          "bounds": [
+            64,
+            379,
+            659,
+            986
+          ]
+        },
+        "spools": {
+          "pixels": 198528,
+          "equalRGBA": 172385,
+          "equalRGB": 172392,
+          "sumRGBDelta": 1063148,
+          "equalAlpha": 194426,
+          "sumAlphaDelta": 116964,
+          "significantRGB": 7943,
+          "significant": 8688,
+          "maxDelta": 217,
+          "maeRGB": 1.785051310982162,
+          "bounds": [
+            0,
+            1072,
+            752,
+            1336
+          ]
+        },
+        "progress-text": {
+          "pixels": 8540,
+          "equalRGBA": 6087,
+          "equalRGB": 6087,
+          "sumRGBDelta": 590761,
+          "equalAlpha": 8540,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2072,
+          "significant": 2072,
+          "maxDelta": 162,
+          "maeRGB": 23.058587041373926,
+          "bounds": [
+            40,
+            234,
+            284,
+            269
+          ]
+        },
+        "progress-meter": {
+          "pixels": 6048,
+          "equalRGBA": 5974,
+          "equalRGB": 5974,
+          "sumRGBDelta": 4842,
+          "equalAlpha": 6048,
+          "sumAlphaDelta": 0,
+          "significantRGB": 40,
+          "significant": 40,
+          "maxDelta": 79,
+          "maeRGB": 0.26686507936507936,
+          "bounds": [
+            40,
+            284,
+            712,
+            293
+          ]
+        },
+        "progress-fill": {
+          "pixels": 2016,
+          "equalRGBA": 1960,
+          "equalRGB": 1960,
+          "sumRGBDelta": 4816,
+          "equalAlpha": 2016,
+          "sumAlphaDelta": 0,
+          "significantRGB": 40,
+          "significant": 40,
+          "maxDelta": 79,
+          "maeRGB": 0.7962962962962963,
+          "bounds": [
+            40,
+            284,
+            264,
+            293
+          ]
+        },
+        "spool-title": {
+          "pixels": 12921,
+          "equalRGBA": 10283,
+          "equalRGB": 10283,
+          "sumRGBDelta": 301738,
+          "equalAlpha": 12921,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1533,
+          "significant": 1533,
+          "maxDelta": 189,
+          "maeRGB": 7.7841756314010775,
+          "bounds": [
+            36,
+            1092,
+            255,
+            1151
+          ]
+        },
+        "selection-text": {
+          "pixels": 6200,
+          "equalRGBA": 4650,
+          "equalRGB": 4650,
+          "sumRGBDelta": 194690,
+          "equalAlpha": 6200,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1009,
+          "significant": 1009,
+          "maxDelta": 172,
+          "maeRGB": 10.467204301075268,
+          "bounds": [
+            516,
+            1106,
+            716,
+            1137
+          ]
+        },
+        "spool-heading": {
+          "pixels": 40120,
+          "equalRGBA": 35929,
+          "equalRGB": 35929,
+          "sumRGBDelta": 496600,
+          "equalAlpha": 40120,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2543,
+          "significant": 2543,
+          "maxDelta": 189,
+          "maeRGB": 4.125955466932536,
+          "bounds": [
+            36,
+            1092,
+            716,
+            1151
+          ]
+        },
+        "colored": {
+          "pixels": 68574,
+          "equalRGBA": 216,
+          "equalRGB": 216,
+          "sumRGBDelta": 645407,
+          "equalAlpha": 68574,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3349,
+          "significant": 3349,
+          "maxDelta": 62,
+          "maeRGB": 3.1372774909829766,
+          "bounds": [
+            136,
+            396,
+            606,
+            969
+          ]
+        },
+        "neutral": {
+          "pixels": 115086,
+          "equalRGBA": 22328,
+          "equalRGB": 22328,
+          "sumRGBDelta": 483083,
+          "equalAlpha": 115086,
+          "sumAlphaDelta": 0,
+          "significantRGB": 206,
+          "significant": 206,
+          "maxDelta": 66,
+          "maeRGB": 1.3991942257673973,
+          "bounds": [
+            64,
+            379,
+            659,
+            986
+          ]
+        },
+        "spool-1": {
+          "pixels": 4560,
+          "equalRGBA": 1592,
+          "equalRGB": 1592,
+          "sumRGBDelta": 34519,
+          "equalAlpha": 3926,
+          "sumAlphaDelta": 19646,
+          "significantRGB": 312,
+          "significant": 459,
+          "maxDelta": 64,
+          "maeRGB": 2.5233187134502923,
+          "bounds": [
+            51,
+            1178,
+            111,
+            1254
+          ]
+        },
+        "number-1": {
+          "pixels": 1936,
+          "equalRGBA": 1768,
+          "equalRGB": 1768,
+          "sumRGBDelta": 7620,
+          "equalAlpha": 1936,
+          "sumAlphaDelta": 0,
+          "significantRGB": 103,
+          "significant": 103,
+          "maxDelta": 90,
+          "maeRGB": 1.3119834710743803,
+          "bounds": [
+            59,
+            1266,
+            103,
+            1310
+          ]
+        },
+        "spool-2": {
+          "pixels": 4560,
+          "equalRGBA": 1603,
+          "equalRGB": 1603,
+          "sumRGBDelta": 40661,
+          "equalAlpha": 3940,
+          "sumAlphaDelta": 19353,
+          "significantRGB": 332,
+          "significant": 469,
+          "maxDelta": 64,
+          "maeRGB": 2.972295321637427,
+          "bounds": [
+            169,
+            1178,
+            229,
+            1254
+          ]
+        },
+        "number-2": {
+          "pixels": 1936,
+          "equalRGBA": 1745,
+          "equalRGB": 1745,
+          "sumRGBDelta": 10694,
+          "equalAlpha": 1936,
+          "sumAlphaDelta": 0,
+          "significantRGB": 103,
+          "significant": 103,
+          "maxDelta": 88,
+          "maeRGB": 1.8412534435261707,
+          "bounds": [
+            177,
+            1266,
+            221,
+            1310
+          ]
+        },
+        "spool-3": {
+          "pixels": 4560,
+          "equalRGBA": 1598,
+          "equalRGB": 1598,
+          "sumRGBDelta": 36271,
+          "equalAlpha": 3941,
+          "sumAlphaDelta": 19351,
+          "significantRGB": 315,
+          "significant": 458,
+          "maxDelta": 64,
+          "maeRGB": 2.651388888888889,
+          "bounds": [
+            287,
+            1178,
+            347,
+            1254
+          ]
+        },
+        "number-3": {
+          "pixels": 1936,
+          "equalRGBA": 1741,
+          "equalRGB": 1741,
+          "sumRGBDelta": 8221,
+          "equalAlpha": 1936,
+          "sumAlphaDelta": 0,
+          "significantRGB": 91,
+          "significant": 91,
+          "maxDelta": 73,
+          "maeRGB": 1.415461432506887,
+          "bounds": [
+            295,
+            1266,
+            339,
+            1310
+          ]
+        },
+        "spool-4": {
+          "pixels": 5412,
+          "equalRGBA": 1443,
+          "equalRGB": 1448,
+          "sumRGBDelta": 183416,
+          "equalAlpha": 4466,
+          "sumAlphaDelta": 19358,
+          "significantRGB": 1615,
+          "significant": 1663,
+          "maxDelta": 217,
+          "maeRGB": 11.296871150529688,
+          "bounds": [
+            402,
+            1175,
+            468,
+            1257
+          ]
+        },
+        "number-4": {
+          "pixels": 1936,
+          "equalRGBA": 1724,
+          "equalRGB": 1724,
+          "sumRGBDelta": 5950,
+          "equalAlpha": 1936,
+          "sumAlphaDelta": 0,
+          "significantRGB": 102,
+          "significant": 102,
+          "maxDelta": 83,
+          "maeRGB": 1.024449035812672,
+          "bounds": [
+            413,
+            1266,
+            457,
+            1310
+          ]
+        },
+        "spool-5": {
+          "pixels": 4560,
+          "equalRGBA": 1424,
+          "equalRGB": 1424,
+          "sumRGBDelta": 36400,
+          "equalAlpha": 3946,
+          "sumAlphaDelta": 18483,
+          "significantRGB": 320,
+          "significant": 434,
+          "maxDelta": 64,
+          "maeRGB": 2.6608187134502925,
+          "bounds": [
+            523,
+            1178,
+            583,
+            1254
+          ]
+        },
+        "number-5": {
+          "pixels": 1936,
+          "equalRGBA": 1740,
+          "equalRGB": 1740,
+          "sumRGBDelta": 10344,
+          "equalAlpha": 1936,
+          "sumAlphaDelta": 0,
+          "significantRGB": 102,
+          "significant": 102,
+          "maxDelta": 85,
+          "maeRGB": 1.7809917355371903,
+          "bounds": [
+            531,
+            1266,
+            575,
+            1310
+          ]
+        },
+        "spool-6": {
+          "pixels": 4560,
+          "equalRGBA": 1579,
+          "equalRGB": 1579,
+          "sumRGBDelta": 37649,
+          "equalAlpha": 3941,
+          "sumAlphaDelta": 19355,
+          "significantRGB": 317,
+          "significant": 458,
+          "maxDelta": 64,
+          "maeRGB": 2.7521198830409355,
+          "bounds": [
+            641,
+            1178,
+            701,
+            1254
+          ]
+        },
+        "number-6": {
+          "pixels": 1936,
+          "equalRGBA": 1750,
+          "equalRGB": 1750,
+          "sumRGBDelta": 6943,
+          "equalAlpha": 1936,
+          "sumAlphaDelta": 0,
+          "significantRGB": 102,
+          "significant": 102,
+          "maxDelta": 83,
+          "maeRGB": 1.1954201101928374,
+          "bounds": [
+            649,
+            1266,
+            693,
+            1310
+          ]
+        },
+        "spool-images": {
+          "pixels": 28212,
+          "equalRGBA": 9239,
+          "equalRGB": 9244,
+          "sumRGBDelta": 368916,
+          "equalAlpha": 24160,
+          "sumAlphaDelta": 115546,
+          "significantRGB": 3211,
+          "significant": 3941,
+          "maxDelta": 217,
+          "maeRGB": 4.358854388203601,
+          "bounds": [
+            51,
+            1175,
+            701,
+            1257
+          ]
+        },
+        "spool-numbers": {
+          "pixels": 11616,
+          "equalRGBA": 10468,
+          "equalRGB": 10468,
+          "sumRGBDelta": 49772,
+          "equalAlpha": 11616,
+          "sumAlphaDelta": 0,
+          "significantRGB": 603,
+          "significant": 603,
+          "maxDelta": 90,
+          "maeRGB": 1.4282598714416894,
+          "bounds": [
+            59,
+            1266,
+            693,
+            1310
+          ]
+        },
+        "spool-glyphs": {
+          "pixels": 1265,
+          "equalRGBA": 915,
+          "equalRGB": 915,
+          "sumRGBDelta": 507,
+          "equalAlpha": 1265,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 1,
+          "maeRGB": 0.13359683794466404,
+          "bounds": [
+            73,
+            1275,
+            679,
+            1297
+          ]
+        },
+        "selected-ring": {
+          "pixels": 1664,
+          "equalRGBA": 1164,
+          "equalRGB": 1171,
+          "sumRGBDelta": 21565,
+          "equalAlpha": 1400,
+          "sumAlphaDelta": 7350,
+          "significantRGB": 172,
+          "significant": 208,
+          "maxDelta": 194,
+          "maeRGB": 4.319911858974359,
+          "bounds": [
+            388,
+            1169,
+            482,
+            1263
+          ]
+        }
+      },
+      "frameSha256": "9130f0106058f6751c0a6ba418af2ee422a52b384f4730e31f8cb2a6f51d3bd6",
+      "buildGUID": "3f0fb59ed14c4f5e844ff3c5c6e73b16",
+      "reference": "reference/warm-weave-376.webp",
+      "actual": "final/weave-376.png",
+      "delta": "final/weave-376.diff.png"
+    },
+    {
+      "id": "weave-390",
+      "page": "weave",
+      "width": 390,
+      "height": 844,
+      "regions": {
+        "full": {
+          "pixels": 1316640,
+          "equalRGBA": 1096608,
+          "equalRGB": 1096635,
+          "sumRGBDelta": 4385827,
+          "equalAlpha": 1310874,
+          "sumAlphaDelta": 132036,
+          "significantRGB": 17304,
+          "significant": 18772,
+          "maxDelta": 211,
+          "maeRGB": 1.1103584376392435,
+          "bounds": [
+            0,
+            0,
+            780,
+            1688
+          ]
+        },
+        "mast": {
+          "pixels": 106400,
+          "equalRGBA": 104975,
+          "equalRGB": 104975,
+          "sumRGBDelta": 271842,
+          "equalAlpha": 106400,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1136,
+          "significant": 1136,
+          "maxDelta": 162,
+          "maeRGB": 0.8516353383458647,
+          "bounds": [
+            40,
+            0,
+            740,
+            152
+          ]
+        },
+        "title": {
+          "pixels": 58800,
+          "equalRGBA": 53937,
+          "equalRGB": 53937,
+          "sumRGBDelta": 1443306,
+          "equalAlpha": 58800,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4131,
+          "significant": 4131,
+          "maxDelta": 211,
+          "maeRGB": 8.182006802721089,
+          "bounds": [
+            40,
+            166,
+            740,
+            250
+          ]
+        },
+        "progress": {
+          "pixels": 41300,
+          "equalRGBA": 39113,
+          "equalRGB": 39113,
+          "sumRGBDelta": 425993,
+          "equalAlpha": 41300,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1687,
+          "significant": 1687,
+          "maxDelta": 162,
+          "maeRGB": 3.4382001614205002,
+          "bounds": [
+            40,
+            273,
+            740,
+            332
+          ]
+        },
+        "frame": {
+          "pixels": 40416,
+          "equalRGBA": 40323,
+          "equalRGB": 40323,
+          "sumRGBDelta": 193,
+          "equalAlpha": 40416,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.0015917788334652942,
+          "bounds": [
+            32,
+            361,
+            748,
+            1353
+          ]
+        },
+        "board": {
+          "pixels": 669856,
+          "equalRGBA": 492128,
+          "equalRGB": 492128,
+          "sumRGBDelta": 1262064,
+          "equalAlpha": 669856,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3901,
+          "significant": 3901,
+          "maxDelta": 58,
+          "maeRGB": 0.6280275163617255,
+          "bounds": [
+            44,
+            373,
+            736,
+            1341
+          ]
+        },
+        "ground": {
+          "pixels": 469961,
+          "equalRGBA": 468408,
+          "equalRGB": 468408,
+          "sumRGBDelta": 3523,
+          "equalAlpha": 469961,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.002498788906597214,
+          "bounds": [
+            44,
+            373,
+            736,
+            1341
+          ]
+        },
+        "art": {
+          "pixels": 199895,
+          "equalRGBA": 23720,
+          "equalRGB": 23720,
+          "sumRGBDelta": 1258541,
+          "equalAlpha": 199895,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3901,
+          "significant": 3901,
+          "maxDelta": 58,
+          "maeRGB": 2.0986701351542894,
+          "bounds": [
+            64,
+            542,
+            686,
+            1173
+          ]
+        },
+        "spools": {
+          "pixels": 237120,
+          "equalRGBA": 203396,
+          "equalRGB": 203423,
+          "sumRGBDelta": 979734,
+          "equalAlpha": 231354,
+          "sumAlphaDelta": 132036,
+          "significantRGB": 6439,
+          "significant": 7907,
+          "maxDelta": 193,
+          "maeRGB": 1.3772688933873145,
+          "bounds": [
+            0,
+            1384,
+            780,
+            1688
+          ]
+        },
+        "progress-text": {
+          "pixels": 8540,
+          "equalRGBA": 6437,
+          "equalRGB": 6437,
+          "sumRGBDelta": 420865,
+          "equalAlpha": 8540,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1647,
+          "significant": 1647,
+          "maxDelta": 162,
+          "maeRGB": 16.42720530835285,
+          "bounds": [
+            40,
+            273,
+            284,
+            308
+          ]
+        },
+        "progress-meter": {
+          "pixels": 6300,
+          "equalRGBA": 6218,
+          "equalRGB": 6218,
+          "sumRGBDelta": 5084,
+          "equalAlpha": 6300,
+          "sumAlphaDelta": 0,
+          "significantRGB": 40,
+          "significant": 40,
+          "maxDelta": 80,
+          "maeRGB": 0.268994708994709,
+          "bounds": [
+            40,
+            323,
+            740,
+            332
+          ]
+        },
+        "progress-fill": {
+          "pixels": 2106,
+          "equalRGBA": 2042,
+          "equalRGB": 2042,
+          "sumRGBDelta": 5058,
+          "equalAlpha": 2106,
+          "sumAlphaDelta": 0,
+          "significantRGB": 40,
+          "significant": 40,
+          "maxDelta": 80,
+          "maeRGB": 0.8005698005698005,
+          "bounds": [
+            40,
+            323,
+            274,
+            332
+          ]
+        },
+        "spool-title": {
+          "pixels": 12921,
+          "equalRGBA": 10205,
+          "equalRGB": 10205,
+          "sumRGBDelta": 339142,
+          "equalAlpha": 12921,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1708,
+          "significant": 1708,
+          "maxDelta": 193,
+          "maeRGB": 8.749116425457265,
+          "bounds": [
+            36,
+            1414,
+            255,
+            1473
+          ]
+        },
+        "selection-text": {
+          "pixels": 6200,
+          "equalRGBA": 4657,
+          "equalRGB": 4657,
+          "sumRGBDelta": 191643,
+          "equalAlpha": 6200,
+          "sumAlphaDelta": 0,
+          "significantRGB": 978,
+          "significant": 978,
+          "maxDelta": 172,
+          "maeRGB": 10.303387096774193,
+          "bounds": [
+            544,
+            1428,
+            744,
+            1459
+          ]
+        },
+        "spool-heading": {
+          "pixels": 41772,
+          "equalRGBA": 37510,
+          "equalRGB": 37510,
+          "sumRGBDelta": 530957,
+          "equalAlpha": 41772,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2687,
+          "significant": 2687,
+          "maxDelta": 193,
+          "maeRGB": 4.236945003032335,
+          "bounds": [
+            36,
+            1414,
+            744,
+            1473
+          ]
+        },
+        "colored": {
+          "pixels": 74674,
+          "equalRGBA": 219,
+          "equalRGB": 219,
+          "sumRGBDelta": 713948,
+          "equalAlpha": 74674,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3663,
+          "significant": 3663,
+          "maxDelta": 58,
+          "maeRGB": 3.1869548526484004,
+          "bounds": [
+            139,
+            559,
+            631,
+            1156
+          ]
+        },
+        "neutral": {
+          "pixels": 125221,
+          "equalRGBA": 23501,
+          "equalRGB": 23501,
+          "sumRGBDelta": 544593,
+          "equalAlpha": 125221,
+          "sumAlphaDelta": 0,
+          "significantRGB": 238,
+          "significant": 238,
+          "maxDelta": 45,
+          "maeRGB": 1.449684956996031,
+          "bounds": [
+            64,
+            542,
+            686,
+            1173
+          ]
+        },
+        "spool-1": {
+          "pixels": 6248,
+          "equalRGBA": 2149,
+          "equalRGB": 2153,
+          "sumRGBDelta": 41218,
+          "equalAlpha": 5273,
+          "sumAlphaDelta": 22732,
+          "significantRGB": 233,
+          "significant": 446,
+          "maxDelta": 64,
+          "maeRGB": 2.198997012377294,
+          "bounds": [
+            48,
+            1506,
+            119,
+            1594
+          ]
+        },
+        "number-1": {
+          "pixels": 2352,
+          "equalRGBA": 2129,
+          "equalRGB": 2129,
+          "sumRGBDelta": 6084,
+          "equalAlpha": 2352,
+          "sumAlphaDelta": 0,
+          "significantRGB": 76,
+          "significant": 76,
+          "maxDelta": 63,
+          "maeRGB": 0.8622448979591836,
+          "bounds": [
+            59,
+            1610,
+            108,
+            1658
+          ]
+        },
+        "spool-2": {
+          "pixels": 6336,
+          "equalRGBA": 2052,
+          "equalRGB": 2056,
+          "sumRGBDelta": 38856,
+          "equalAlpha": 5344,
+          "sumAlphaDelta": 21920,
+          "significantRGB": 271,
+          "significant": 548,
+          "maxDelta": 64,
+          "maeRGB": 2.044191919191919,
+          "bounds": [
+            170,
+            1506,
+            242,
+            1594
+          ]
+        },
+        "number-2": {
+          "pixels": 2352,
+          "equalRGBA": 2118,
+          "equalRGB": 2118,
+          "sumRGBDelta": 8485,
+          "equalAlpha": 2352,
+          "sumAlphaDelta": 0,
+          "significantRGB": 76,
+          "significant": 76,
+          "maxDelta": 61,
+          "maeRGB": 1.2025226757369614,
+          "bounds": [
+            181,
+            1610,
+            230,
+            1658
+          ]
+        },
+        "spool-3": {
+          "pixels": 6248,
+          "equalRGBA": 2147,
+          "equalRGB": 2151,
+          "sumRGBDelta": 42095,
+          "equalAlpha": 5283,
+          "sumAlphaDelta": 22289,
+          "significantRGB": 243,
+          "significant": 533,
+          "maxDelta": 64,
+          "maeRGB": 2.2457853179684166,
+          "bounds": [
+            293,
+            1506,
+            364,
+            1594
+          ]
+        },
+        "number-3": {
+          "pixels": 2352,
+          "equalRGBA": 2094,
+          "equalRGB": 2094,
+          "sumRGBDelta": 6538,
+          "equalAlpha": 2352,
+          "sumAlphaDelta": 0,
+          "significantRGB": 67,
+          "significant": 67,
+          "maxDelta": 51,
+          "maeRGB": 0.9265873015873015,
+          "bounds": [
+            304,
+            1610,
+            353,
+            1658
+          ]
+        },
+        "spool-4": {
+          "pixels": 7644,
+          "equalRGBA": 2432,
+          "equalRGB": 2439,
+          "sumRGBDelta": 52887,
+          "equalAlpha": 6549,
+          "sumAlphaDelta": 21194,
+          "significantRGB": 362,
+          "significant": 618,
+          "maxDelta": 64,
+          "maeRGB": 2.306253270538985,
+          "bounds": [
+            412,
+            1501,
+            490,
+            1599
+          ]
+        },
+        "number-4": {
+          "pixels": 2352,
+          "equalRGBA": 2118,
+          "equalRGB": 2118,
+          "sumRGBDelta": 4686,
+          "equalAlpha": 2352,
+          "sumAlphaDelta": 0,
+          "significantRGB": 75,
+          "significant": 75,
+          "maxDelta": 59,
+          "maeRGB": 0.6641156462585034,
+          "bounds": [
+            427,
+            1610,
+            476,
+            1658
+          ]
+        },
+        "spool-5": {
+          "pixels": 6336,
+          "equalRGBA": 1962,
+          "equalRGB": 1966,
+          "sumRGBDelta": 40954,
+          "equalAlpha": 5562,
+          "sumAlphaDelta": 21614,
+          "significantRGB": 331,
+          "significant": 503,
+          "maxDelta": 64,
+          "maeRGB": 2.1545664983164983,
+          "bounds": [
+            538,
+            1506,
+            610,
+            1594
+          ]
+        },
+        "number-5": {
+          "pixels": 2352,
+          "equalRGBA": 2109,
+          "equalRGB": 2109,
+          "sumRGBDelta": 8196,
+          "equalAlpha": 2352,
+          "sumAlphaDelta": 0,
+          "significantRGB": 75,
+          "significant": 75,
+          "maxDelta": 59,
+          "maeRGB": 1.16156462585034,
+          "bounds": [
+            549,
+            1610,
+            598,
+            1658
+          ]
+        },
+        "spool-6": {
+          "pixels": 6248,
+          "equalRGBA": 2107,
+          "equalRGB": 2111,
+          "sumRGBDelta": 43143,
+          "equalAlpha": 5283,
+          "sumAlphaDelta": 22287,
+          "significantRGB": 279,
+          "significant": 539,
+          "maxDelta": 64,
+          "maeRGB": 2.3016965428937257,
+          "bounds": [
+            661,
+            1506,
+            732,
+            1594
+          ]
+        },
+        "number-6": {
+          "pixels": 2352,
+          "equalRGBA": 2122,
+          "equalRGB": 2122,
+          "sumRGBDelta": 5495,
+          "equalAlpha": 2352,
+          "sumAlphaDelta": 0,
+          "significantRGB": 75,
+          "significant": 75,
+          "maxDelta": 59,
+          "maeRGB": 0.7787698412698413,
+          "bounds": [
+            672,
+            1610,
+            721,
+            1658
+          ]
+        },
+        "spool-images": {
+          "pixels": 39060,
+          "equalRGBA": 12849,
+          "equalRGB": 12876,
+          "sumRGBDelta": 259153,
+          "equalAlpha": 33294,
+          "sumAlphaDelta": 132036,
+          "significantRGB": 1719,
+          "significant": 3187,
+          "maxDelta": 64,
+          "maeRGB": 2.2115804744837004,
+          "bounds": [
+            48,
+            1501,
+            732,
+            1599
+          ]
+        },
+        "spool-numbers": {
+          "pixels": 14112,
+          "equalRGBA": 12690,
+          "equalRGB": 12690,
+          "sumRGBDelta": 39484,
+          "equalAlpha": 14112,
+          "sumAlphaDelta": 0,
+          "significantRGB": 444,
+          "significant": 444,
+          "maxDelta": 63,
+          "maeRGB": 0.932634164777022,
+          "bounds": [
+            59,
+            1610,
+            721,
+            1658
+          ]
+        },
+        "spool-glyphs": {
+          "pixels": 1288,
+          "equalRGBA": 936,
+          "equalRGB": 936,
+          "sumRGBDelta": 500,
+          "equalAlpha": 1288,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 1,
+          "maeRGB": 0.12939958592132506,
+          "bounds": [
+            76,
+            1621,
+            705,
+            1643
+          ]
+        },
+        "selected-ring": {
+          "pixels": 1964,
+          "equalRGBA": 1435,
+          "equalRGB": 1439,
+          "sumRGBDelta": 6820,
+          "equalAlpha": 1780,
+          "sumAlphaDelta": 3555,
+          "significantRGB": 58,
+          "significant": 111,
+          "maxDelta": 64,
+          "maeRGB": 1.1575016972165648,
+          "bounds": [
+            396,
+            1495,
+            506,
+            1605
+          ]
+        }
+      },
+      "frameSha256": "b76e19b2c390b2e0d7e233dc3db4265f556a950096d7c6773a4585c7bb70ee9c",
+      "buildGUID": "3f0fb59ed14c4f5e844ff3c5c6e73b16",
+      "reference": "reference/warm-weave-390.webp",
+      "actual": "final/weave-390.png",
+      "delta": "final/weave-390.diff.png"
+    },
+    {
+      "id": "weave-576",
+      "page": "weave",
+      "width": 576,
+      "height": 768,
+      "regions": {
+        "full": {
+          "pixels": 1769472,
+          "equalRGBA": 1479369,
+          "equalRGB": 1479396,
+          "sumRGBDelta": 5037539,
+          "equalAlpha": 1763706,
+          "sumAlphaDelta": 132036,
+          "significantRGB": 20015,
+          "significant": 21484,
+          "maxDelta": 211,
+          "maeRGB": 0.9489721604335455,
+          "bounds": [
+            0,
+            0,
+            1152,
+            1536
+          ]
+        },
+        "mast": {
+          "pixels": 147112,
+          "equalRGBA": 145748,
+          "equalRGB": 145748,
+          "sumRGBDelta": 210667,
+          "equalAlpha": 147112,
+          "sumAlphaDelta": 0,
+          "significantRGB": 962,
+          "significant": 962,
+          "maxDelta": 162,
+          "maeRGB": 0.47733926078996497,
+          "bounds": [
+            58,
+            0,
+            1094,
+            142
+          ]
+        },
+        "title": {
+          "pixels": 97384,
+          "equalRGBA": 92051,
+          "equalRGB": 92051,
+          "sumRGBDelta": 1520786,
+          "equalAlpha": 97384,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4343,
+          "significant": 4343,
+          "maxDelta": 211,
+          "maeRGB": 5.205461540567923,
+          "bounds": [
+            58,
+            156,
+            1094,
+            250
+          ]
+        },
+        "progress": {
+          "pixels": 61124,
+          "equalRGBA": 58755,
+          "equalRGB": 58755,
+          "sumRGBDelta": 461786,
+          "equalAlpha": 61124,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1769,
+          "significant": 1769,
+          "maxDelta": 162,
+          "maeRGB": 2.518301594572781,
+          "bounds": [
+            58,
+            273,
+            1094,
+            332
+          ]
+        },
+        "frame": {
+          "pixels": 44832,
+          "equalRGBA": 44739,
+          "equalRGB": 44739,
+          "sumRGBDelta": 193,
+          "equalAlpha": 44832,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.0014349869141089698,
+          "bounds": [
+            50,
+            361,
+            1102,
+            1201
+          ]
+        },
+        "board": {
+          "pixels": 838848,
+          "equalRGBA": 592344,
+          "equalRGB": 592344,
+          "sumRGBDelta": 1765763,
+          "equalAlpha": 838848,
+          "sumAlphaDelta": 0,
+          "significantRGB": 5703,
+          "significant": 5703,
+          "maxDelta": 79,
+          "maeRGB": 0.7016618823275095,
+          "bounds": [
+            62,
+            373,
+            1090,
+            1189
+          ]
+        },
+        "ground": {
+          "pixels": 561249,
+          "equalRGBA": 559179,
+          "equalRGB": 559179,
+          "sumRGBDelta": 4707,
+          "equalAlpha": 561249,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.0027955506379521385,
+          "bounds": [
+            62,
+            373,
+            1090,
+            1189
+          ]
+        },
+        "art": {
+          "pixels": 277599,
+          "equalRGBA": 33165,
+          "equalRGB": 33165,
+          "sumRGBDelta": 1761056,
+          "equalAlpha": 277599,
+          "sumAlphaDelta": 0,
+          "significantRGB": 5703,
+          "significant": 5703,
+          "maxDelta": 79,
+          "maeRGB": 2.1146281746932325,
+          "bounds": [
+            192,
+            409,
+            924,
+            1154
+          ]
+        },
+        "spools": {
+          "pixels": 350208,
+          "equalRGBA": 315780,
+          "equalRGB": 315807,
+          "sumRGBDelta": 1075448,
+          "equalAlpha": 344442,
+          "sumAlphaDelta": 132036,
+          "significantRGB": 7228,
+          "significant": 8697,
+          "maxDelta": 194,
+          "maeRGB": 1.023627863060429,
+          "bounds": [
+            0,
+            1232,
+            1152,
+            1536
+          ]
+        },
+        "progress-text": {
+          "pixels": 8540,
+          "equalRGBA": 6291,
+          "equalRGB": 6291,
+          "sumRGBDelta": 454156,
+          "equalAlpha": 8540,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1713,
+          "significant": 1713,
+          "maxDelta": 162,
+          "maeRGB": 17.72661982825917,
+          "bounds": [
+            58,
+            273,
+            302,
+            308
+          ]
+        },
+        "progress-meter": {
+          "pixels": 9324,
+          "equalRGBA": 9206,
+          "equalRGB": 9206,
+          "sumRGBDelta": 7586,
+          "equalAlpha": 9324,
+          "sumAlphaDelta": 0,
+          "significantRGB": 56,
+          "significant": 56,
+          "maxDelta": 83,
+          "maeRGB": 0.2711997711997712,
+          "bounds": [
+            58,
+            323,
+            1094,
+            332
+          ]
+        },
+        "progress-fill": {
+          "pixels": 3114,
+          "equalRGBA": 3020,
+          "equalRGB": 3020,
+          "sumRGBDelta": 7552,
+          "equalAlpha": 3114,
+          "sumAlphaDelta": 0,
+          "significantRGB": 56,
+          "significant": 56,
+          "maxDelta": 83,
+          "maeRGB": 0.8083922072361379,
+          "bounds": [
+            58,
+            323,
+            404,
+            332
+          ]
+        },
+        "spool-title": {
+          "pixels": 12921,
+          "equalRGBA": 10200,
+          "equalRGB": 10200,
+          "sumRGBDelta": 343572,
+          "equalAlpha": 12921,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1722,
+          "significant": 1722,
+          "maxDelta": 194,
+          "maeRGB": 8.863400665583159,
+          "bounds": [
+            66,
+            1262,
+            285,
+            1321
+          ]
+        },
+        "selection-text": {
+          "pixels": 6200,
+          "equalRGBA": 4651,
+          "equalRGB": 4651,
+          "sumRGBDelta": 215753,
+          "equalAlpha": 6200,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1030,
+          "significant": 1030,
+          "maxDelta": 172,
+          "maeRGB": 11.599623655913978,
+          "bounds": [
+            886,
+            1276,
+            1086,
+            1307
+          ]
+        },
+        "spool-heading": {
+          "pixels": 60180,
+          "equalRGBA": 55907,
+          "equalRGB": 55907,
+          "sumRGBDelta": 559497,
+          "equalAlpha": 60180,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2753,
+          "significant": 2753,
+          "maxDelta": 194,
+          "maeRGB": 3.0990196078431373,
+          "bounds": [
+            66,
+            1262,
+            1086,
+            1321
+          ]
+        },
+        "colored": {
+          "pixels": 103680,
+          "equalRGBA": 323,
+          "equalRGB": 323,
+          "sumRGBDelta": 1002416,
+          "equalAlpha": 103680,
+          "sumAlphaDelta": 0,
+          "significantRGB": 5340,
+          "significant": 5340,
+          "maxDelta": 62,
+          "maeRGB": 3.2227880658436217,
+          "bounds": [
+            280,
+            430,
+            860,
+            1133
+          ]
+        },
+        "neutral": {
+          "pixels": 173919,
+          "equalRGBA": 32842,
+          "equalRGB": 32842,
+          "sumRGBDelta": 758640,
+          "equalAlpha": 173919,
+          "sumAlphaDelta": 0,
+          "significantRGB": 363,
+          "significant": 363,
+          "maxDelta": 79,
+          "maeRGB": 1.4540102001506447,
+          "bounds": [
+            192,
+            409,
+            924,
+            1154
+          ]
+        },
+        "spool-1": {
+          "pixels": 6248,
+          "equalRGBA": 2149,
+          "equalRGB": 2153,
+          "sumRGBDelta": 41218,
+          "equalAlpha": 5273,
+          "sumAlphaDelta": 22732,
+          "significantRGB": 233,
+          "significant": 446,
+          "maxDelta": 64,
+          "maeRGB": 2.198997012377294,
+          "bounds": [
+            104,
+            1354,
+            175,
+            1442
+          ]
+        },
+        "number-1": {
+          "pixels": 2352,
+          "equalRGBA": 2129,
+          "equalRGB": 2129,
+          "sumRGBDelta": 6084,
+          "equalAlpha": 2352,
+          "sumAlphaDelta": 0,
+          "significantRGB": 76,
+          "significant": 76,
+          "maxDelta": 63,
+          "maeRGB": 0.8622448979591836,
+          "bounds": [
+            115,
+            1458,
+            164,
+            1506
+          ]
+        },
+        "spool-2": {
+          "pixels": 6336,
+          "equalRGBA": 2052,
+          "equalRGB": 2056,
+          "sumRGBDelta": 38856,
+          "equalAlpha": 5344,
+          "sumAlphaDelta": 21920,
+          "significantRGB": 271,
+          "significant": 548,
+          "maxDelta": 64,
+          "maeRGB": 2.044191919191919,
+          "bounds": [
+            278,
+            1354,
+            350,
+            1442
+          ]
+        },
+        "number-2": {
+          "pixels": 2352,
+          "equalRGBA": 2118,
+          "equalRGB": 2118,
+          "sumRGBDelta": 8485,
+          "equalAlpha": 2352,
+          "sumAlphaDelta": 0,
+          "significantRGB": 76,
+          "significant": 76,
+          "maxDelta": 61,
+          "maeRGB": 1.2025226757369614,
+          "bounds": [
+            289,
+            1458,
+            338,
+            1506
+          ]
+        },
+        "spool-3": {
+          "pixels": 6248,
+          "equalRGBA": 2147,
+          "equalRGB": 2151,
+          "sumRGBDelta": 42095,
+          "equalAlpha": 5283,
+          "sumAlphaDelta": 22289,
+          "significantRGB": 243,
+          "significant": 533,
+          "maxDelta": 64,
+          "maeRGB": 2.2457853179684166,
+          "bounds": [
+            453,
+            1354,
+            524,
+            1442
+          ]
+        },
+        "number-3": {
+          "pixels": 2352,
+          "equalRGBA": 2095,
+          "equalRGB": 2095,
+          "sumRGBDelta": 6852,
+          "equalAlpha": 2352,
+          "sumAlphaDelta": 0,
+          "significantRGB": 68,
+          "significant": 68,
+          "maxDelta": 51,
+          "maeRGB": 0.9710884353741497,
+          "bounds": [
+            464,
+            1458,
+            513,
+            1506
+          ]
+        },
+        "spool-4": {
+          "pixels": 7644,
+          "equalRGBA": 2447,
+          "equalRGB": 2454,
+          "sumRGBDelta": 52551,
+          "equalAlpha": 6549,
+          "sumAlphaDelta": 21194,
+          "significantRGB": 359,
+          "significant": 615,
+          "maxDelta": 64,
+          "maeRGB": 2.2916012558869703,
+          "bounds": [
+            624,
+            1349,
+            702,
+            1447
+          ]
+        },
+        "number-4": {
+          "pixels": 2352,
+          "equalRGBA": 2118,
+          "equalRGB": 2118,
+          "sumRGBDelta": 4686,
+          "equalAlpha": 2352,
+          "sumAlphaDelta": 0,
+          "significantRGB": 75,
+          "significant": 75,
+          "maxDelta": 59,
+          "maeRGB": 0.6641156462585034,
+          "bounds": [
+            639,
+            1458,
+            688,
+            1506
+          ]
+        },
+        "spool-5": {
+          "pixels": 6336,
+          "equalRGBA": 1962,
+          "equalRGB": 1966,
+          "sumRGBDelta": 40954,
+          "equalAlpha": 5562,
+          "sumAlphaDelta": 21614,
+          "significantRGB": 331,
+          "significant": 503,
+          "maxDelta": 64,
+          "maeRGB": 2.1545664983164983,
+          "bounds": [
+            802,
+            1354,
+            874,
+            1442
+          ]
+        },
+        "number-5": {
+          "pixels": 2352,
+          "equalRGBA": 2109,
+          "equalRGB": 2109,
+          "sumRGBDelta": 8196,
+          "equalAlpha": 2352,
+          "sumAlphaDelta": 0,
+          "significantRGB": 75,
+          "significant": 75,
+          "maxDelta": 59,
+          "maeRGB": 1.16156462585034,
+          "bounds": [
+            813,
+            1458,
+            862,
+            1506
+          ]
+        },
+        "spool-6": {
+          "pixels": 6248,
+          "equalRGBA": 2109,
+          "equalRGB": 2113,
+          "sumRGBDelta": 43107,
+          "equalAlpha": 5283,
+          "sumAlphaDelta": 22287,
+          "significantRGB": 278,
+          "significant": 539,
+          "maxDelta": 64,
+          "maeRGB": 2.299775928297055,
+          "bounds": [
+            977,
+            1354,
+            1048,
+            1442
+          ]
+        },
+        "number-6": {
+          "pixels": 2352,
+          "equalRGBA": 2122,
+          "equalRGB": 2122,
+          "sumRGBDelta": 5703,
+          "equalAlpha": 2352,
+          "sumAlphaDelta": 0,
+          "significantRGB": 80,
+          "significant": 80,
+          "maxDelta": 61,
+          "maeRGB": 0.8082482993197279,
+          "bounds": [
+            988,
+            1458,
+            1037,
+            1506
+          ]
+        },
+        "spool-images": {
+          "pixels": 39060,
+          "equalRGBA": 12866,
+          "equalRGB": 12893,
+          "sumRGBDelta": 258781,
+          "equalAlpha": 33294,
+          "sumAlphaDelta": 132036,
+          "significantRGB": 1715,
+          "significant": 3184,
+          "maxDelta": 64,
+          "maeRGB": 2.2084058713090973,
+          "bounds": [
+            104,
+            1349,
+            1048,
+            1447
+          ]
+        },
+        "spool-numbers": {
+          "pixels": 14112,
+          "equalRGBA": 12691,
+          "equalRGB": 12691,
+          "sumRGBDelta": 40006,
+          "equalAlpha": 14112,
+          "sumAlphaDelta": 0,
+          "significantRGB": 450,
+          "significant": 450,
+          "maxDelta": 63,
+          "maeRGB": 0.944964096749811,
+          "bounds": [
+            115,
+            1458,
+            1037,
+            1506
+          ]
+        },
+        "spool-glyphs": {
+          "pixels": 1288,
+          "equalRGBA": 936,
+          "equalRGB": 936,
+          "sumRGBDelta": 500,
+          "equalAlpha": 1288,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 1,
+          "maeRGB": 0.12939958592132506,
+          "bounds": [
+            132,
+            1469,
+            1021,
+            1491
+          ]
+        },
+        "selected-ring": {
+          "pixels": 1964,
+          "equalRGBA": 1481,
+          "equalRGB": 1485,
+          "sumRGBDelta": 4028,
+          "equalAlpha": 1780,
+          "sumAlphaDelta": 3555,
+          "significantRGB": 32,
+          "significant": 85,
+          "maxDelta": 64,
+          "maeRGB": 0.6836388323150033,
+          "bounds": [
+            608,
+            1343,
+            718,
+            1453
+          ]
+        }
+      },
+      "frameSha256": "3a9c237c17a6322f651be38dacf0f9047a090c0f021c60023946413226d70712",
+      "buildGUID": "3f0fb59ed14c4f5e844ff3c5c6e73b16",
+      "reference": "reference/warm-weave-576.webp",
+      "actual": "final/weave-576.png",
+      "delta": "final/weave-576.diff.png"
+    },
+    {
+      "id": "weave-700",
+      "page": "weave",
+      "width": 700,
+      "height": 740,
+      "regions": {
+        "full": {
+          "pixels": 2072000,
+          "equalRGBA": 1815276,
+          "equalRGB": 1815298,
+          "sumRGBDelta": 4740981,
+          "equalAlpha": 2066281,
+          "sumAlphaDelta": 131508,
+          "significantRGB": 19351,
+          "significant": 20787,
+          "maxDelta": 211,
+          "maeRGB": 0.7627060810810811,
+          "bounds": [
+            0,
+            0,
+            1400,
+            1480
+          ]
+        },
+        "mast": {
+          "pixels": 173808,
+          "equalRGBA": 172520,
+          "equalRGB": 172520,
+          "sumRGBDelta": 173187,
+          "equalAlpha": 173808,
+          "sumAlphaDelta": 0,
+          "significantRGB": 934,
+          "significant": 934,
+          "maxDelta": 159,
+          "maeRGB": 0.33214236398784863,
+          "bounds": [
+            88,
+            0,
+            1312,
+            142
+          ]
+        },
+        "title": {
+          "pixels": 115056,
+          "equalRGBA": 109723,
+          "equalRGB": 109723,
+          "sumRGBDelta": 1520786,
+          "equalAlpha": 115056,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4343,
+          "significant": 4343,
+          "maxDelta": 211,
+          "maeRGB": 4.4059298660362485,
+          "bounds": [
+            88,
+            156,
+            1312,
+            250
+          ]
+        },
+        "progress": {
+          "pixels": 72216,
+          "equalRGBA": 69833,
+          "equalRGB": 69833,
+          "sumRGBDelta": 463126,
+          "equalAlpha": 72216,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1777,
+          "significant": 1777,
+          "maxDelta": 162,
+          "maeRGB": 2.137688785495366,
+          "bounds": [
+            88,
+            273,
+            1312,
+            332
+          ]
+        },
+        "frame": {
+          "pixels": 48000,
+          "equalRGBA": 47907,
+          "equalRGB": 47907,
+          "sumRGBDelta": 193,
+          "equalAlpha": 48000,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.001340277777777778,
+          "bounds": [
+            80,
+            361,
+            1320,
+            1145
+          ]
+        },
+        "board": {
+          "pixels": 924160,
+          "equalRGBA": 710932,
+          "equalRGB": 710932,
+          "sumRGBDelta": 1518988,
+          "equalAlpha": 924160,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4772,
+          "significant": 4772,
+          "maxDelta": 79,
+          "maeRGB": 0.5478805978762696,
+          "bounds": [
+            92,
+            373,
+            1308,
+            1133
+          ]
+        },
+        "ground": {
+          "pixels": 684282,
+          "equalRGBA": 682362,
+          "equalRGB": 682362,
+          "sumRGBDelta": 4423,
+          "equalAlpha": 684282,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.0021545698021186196,
+          "bounds": [
+            92,
+            373,
+            1308,
+            1133
+          ]
+        },
+        "art": {
+          "pixels": 239878,
+          "equalRGBA": 28570,
+          "equalRGB": 28570,
+          "sumRGBDelta": 1514565,
+          "equalAlpha": 239878,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4772,
+          "significant": 4772,
+          "maxDelta": 79,
+          "maeRGB": 2.1046323547803465,
+          "bounds": [
+            344,
+            407,
+            1023,
+            1100
+          ]
+        },
+        "spools": {
+          "pixels": 407360,
+          "equalRGBA": 372973,
+          "equalRGB": 372995,
+          "sumRGBDelta": 1062024,
+          "equalAlpha": 401641,
+          "sumAlphaDelta": 131508,
+          "significantRGB": 7515,
+          "significant": 8951,
+          "maxDelta": 190,
+          "maeRGB": 0.8690298507462687,
+          "bounds": [
+            30,
+            1176,
+            1370,
+            1480
+          ]
+        },
+        "progress-text": {
+          "pixels": 8540,
+          "equalRGBA": 6291,
+          "equalRGB": 6291,
+          "sumRGBDelta": 454156,
+          "equalAlpha": 8540,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1713,
+          "significant": 1713,
+          "maxDelta": 162,
+          "maeRGB": 17.72661982825917,
+          "bounds": [
+            88,
+            273,
+            332,
+            308
+          ]
+        },
+        "progress-meter": {
+          "pixels": 11016,
+          "equalRGBA": 10884,
+          "equalRGB": 10884,
+          "sumRGBDelta": 8926,
+          "equalAlpha": 11016,
+          "sumAlphaDelta": 0,
+          "significantRGB": 64,
+          "significant": 64,
+          "maxDelta": 83,
+          "maeRGB": 0.2700919874122489,
+          "bounds": [
+            88,
+            323,
+            1312,
+            332
+          ]
+        },
+        "progress-fill": {
+          "pixels": 3672,
+          "equalRGBA": 3568,
+          "equalRGB": 3568,
+          "sumRGBDelta": 8888,
+          "equalAlpha": 3672,
+          "sumAlphaDelta": 0,
+          "significantRGB": 64,
+          "significant": 64,
+          "maxDelta": 83,
+          "maeRGB": 0.8068264342774146,
+          "bounds": [
+            88,
+            323,
+            496,
+            332
+          ]
+        },
+        "spool-title": {
+          "pixels": 12921,
+          "equalRGBA": 10257,
+          "equalRGB": 10257,
+          "sumRGBDelta": 313168,
+          "equalAlpha": 12921,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1621,
+          "significant": 1621,
+          "maxDelta": 190,
+          "maeRGB": 8.079044449604003,
+          "bounds": [
+            96,
+            1206,
+            315,
+            1265
+          ]
+        },
+        "selection-text": {
+          "pixels": 6200,
+          "equalRGBA": 4657,
+          "equalRGB": 4657,
+          "sumRGBDelta": 191643,
+          "equalAlpha": 6200,
+          "sumAlphaDelta": 0,
+          "significantRGB": 978,
+          "significant": 978,
+          "maxDelta": 172,
+          "maeRGB": 10.303387096774193,
+          "bounds": [
+            1104,
+            1220,
+            1304,
+            1251
+          ]
+        },
+        "spool-heading": {
+          "pixels": 71272,
+          "equalRGBA": 67062,
+          "equalRGB": 67062,
+          "sumRGBDelta": 504983,
+          "equalAlpha": 71272,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2600,
+          "significant": 2600,
+          "maxDelta": 190,
+          "maeRGB": 2.3617643207243613,
+          "bounds": [
+            96,
+            1206,
+            1304,
+            1265
+          ]
+        },
+        "colored": {
+          "pixels": 89599,
+          "equalRGBA": 271,
+          "equalRGB": 271,
+          "sumRGBDelta": 861433,
+          "equalAlpha": 89599,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4459,
+          "significant": 4459,
+          "maxDelta": 79,
+          "maeRGB": 3.2047716306357583,
+          "bounds": [
+            426,
+            426,
+            963,
+            1081
+          ]
+        },
+        "neutral": {
+          "pixels": 150279,
+          "equalRGBA": 28299,
+          "equalRGB": 28299,
+          "sumRGBDelta": 653132,
+          "equalAlpha": 150279,
+          "sumAlphaDelta": 0,
+          "significantRGB": 313,
+          "significant": 313,
+          "maxDelta": 77,
+          "maeRGB": 1.4487098441343544,
+          "bounds": [
+            344,
+            407,
+            1023,
+            1100
+          ]
+        },
+        "spool-1": {
+          "pixels": 6336,
+          "equalRGBA": 2239,
+          "equalRGB": 2243,
+          "sumRGBDelta": 41746,
+          "equalAlpha": 5361,
+          "sumAlphaDelta": 22732,
+          "significantRGB": 236,
+          "significant": 445,
+          "maxDelta": 64,
+          "maeRGB": 2.196233164983165,
+          "bounds": [
+            149,
+            1298,
+            221,
+            1386
+          ]
+        },
+        "number-1": {
+          "pixels": 2304,
+          "equalRGBA": 2104,
+          "equalRGB": 2104,
+          "sumRGBDelta": 5297,
+          "equalAlpha": 2304,
+          "sumAlphaDelta": 0,
+          "significantRGB": 67,
+          "significant": 67,
+          "maxDelta": 63,
+          "maeRGB": 0.7663483796296297,
+          "bounds": [
+            161,
+            1402,
+            209,
+            1450
+          ]
+        },
+        "spool-2": {
+          "pixels": 6336,
+          "equalRGBA": 2227,
+          "equalRGB": 2230,
+          "sumRGBDelta": 44754,
+          "equalAlpha": 5370,
+          "sumAlphaDelta": 22182,
+          "significantRGB": 375,
+          "significant": 547,
+          "maxDelta": 64,
+          "maeRGB": 2.354482323232323,
+          "bounds": [
+            355,
+            1298,
+            427,
+            1386
+          ]
+        },
+        "number-2": {
+          "pixels": 2304,
+          "equalRGBA": 2084,
+          "equalRGB": 2084,
+          "sumRGBDelta": 7401,
+          "equalAlpha": 2304,
+          "sumAlphaDelta": 0,
+          "significantRGB": 67,
+          "significant": 67,
+          "maxDelta": 61,
+          "maeRGB": 1.070746527777778,
+          "bounds": [
+            367,
+            1402,
+            415,
+            1450
+          ]
+        },
+        "spool-3": {
+          "pixels": 6336,
+          "equalRGBA": 2237,
+          "equalRGB": 2241,
+          "sumRGBDelta": 42380,
+          "equalAlpha": 5371,
+          "sumAlphaDelta": 22289,
+          "significantRGB": 249,
+          "significant": 535,
+          "maxDelta": 64,
+          "maeRGB": 2.229587542087542,
+          "bounds": [
+            561,
+            1298,
+            633,
+            1386
+          ]
+        },
+        "number-3": {
+          "pixels": 2304,
+          "equalRGBA": 2076,
+          "equalRGB": 2076,
+          "sumRGBDelta": 5679,
+          "equalAlpha": 2304,
+          "sumAlphaDelta": 0,
+          "significantRGB": 58,
+          "significant": 58,
+          "maxDelta": 51,
+          "maeRGB": 0.8216145833333334,
+          "bounds": [
+            573,
+            1402,
+            621,
+            1450
+          ]
+        },
+        "spool-4": {
+          "pixels": 7644,
+          "equalRGBA": 2445,
+          "equalRGB": 2452,
+          "sumRGBDelta": 52687,
+          "equalAlpha": 6549,
+          "sumAlphaDelta": 21194,
+          "significantRGB": 360,
+          "significant": 616,
+          "maxDelta": 64,
+          "maeRGB": 2.297531833246119,
+          "bounds": [
+            764,
+            1293,
+            842,
+            1391
+          ]
+        },
+        "number-4": {
+          "pixels": 2304,
+          "equalRGBA": 2058,
+          "equalRGB": 2058,
+          "sumRGBDelta": 4119,
+          "equalAlpha": 2304,
+          "sumAlphaDelta": 0,
+          "significantRGB": 66,
+          "significant": 66,
+          "maxDelta": 59,
+          "maeRGB": 0.595920138888889,
+          "bounds": [
+            779,
+            1402,
+            827,
+            1450
+          ]
+        },
+        "spool-5": {
+          "pixels": 6336,
+          "equalRGBA": 2142,
+          "equalRGB": 2142,
+          "sumRGBDelta": 37889,
+          "equalAlpha": 5583,
+          "sumAlphaDelta": 20824,
+          "significantRGB": 251,
+          "significant": 506,
+          "maxDelta": 64,
+          "maeRGB": 1.9933186026936027,
+          "bounds": [
+            973,
+            1298,
+            1045,
+            1386
+          ]
+        },
+        "number-5": {
+          "pixels": 2304,
+          "equalRGBA": 2078,
+          "equalRGB": 2078,
+          "sumRGBDelta": 6701,
+          "equalAlpha": 2304,
+          "sumAlphaDelta": 0,
+          "significantRGB": 69,
+          "significant": 69,
+          "maxDelta": 59,
+          "maeRGB": 0.9694733796296297,
+          "bounds": [
+            985,
+            1402,
+            1033,
+            1450
+          ]
+        },
+        "spool-6": {
+          "pixels": 6336,
+          "equalRGBA": 2198,
+          "equalRGB": 2202,
+          "sumRGBDelta": 43450,
+          "equalAlpha": 5371,
+          "sumAlphaDelta": 22287,
+          "significantRGB": 281,
+          "significant": 539,
+          "maxDelta": 64,
+          "maeRGB": 2.2858796296296298,
+          "bounds": [
+            1179,
+            1298,
+            1251,
+            1386
+          ]
+        },
+        "number-6": {
+          "pixels": 2304,
+          "equalRGBA": 2091,
+          "equalRGB": 2091,
+          "sumRGBDelta": 4791,
+          "equalAlpha": 2304,
+          "sumAlphaDelta": 0,
+          "significantRGB": 66,
+          "significant": 66,
+          "maxDelta": 59,
+          "maeRGB": 0.6931423611111112,
+          "bounds": [
+            1191,
+            1402,
+            1239,
+            1450
+          ]
+        },
+        "spool-images": {
+          "pixels": 39324,
+          "equalRGBA": 13488,
+          "equalRGB": 13510,
+          "sumRGBDelta": 262906,
+          "equalAlpha": 33605,
+          "sumAlphaDelta": 131508,
+          "significantRGB": 1752,
+          "significant": 3188,
+          "maxDelta": 64,
+          "maeRGB": 2.228545756620215,
+          "bounds": [
+            149,
+            1293,
+            1251,
+            1391
+          ]
+        },
+        "spool-numbers": {
+          "pixels": 13824,
+          "equalRGBA": 12491,
+          "equalRGB": 12491,
+          "sumRGBDelta": 33988,
+          "equalAlpha": 13824,
+          "sumAlphaDelta": 0,
+          "significantRGB": 393,
+          "significant": 393,
+          "maxDelta": 63,
+          "maeRGB": 0.8195408950617283,
+          "bounds": [
+            161,
+            1402,
+            1239,
+            1450
+          ]
+        },
+        "spool-glyphs": {
+          "pixels": 1265,
+          "equalRGBA": 915,
+          "equalRGB": 915,
+          "sumRGBDelta": 507,
+          "equalAlpha": 1265,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 1,
+          "maeRGB": 0.13359683794466404,
+          "bounds": [
+            177,
+            1413,
+            1223,
+            1435
+          ]
+        },
+        "selected-ring": {
+          "pixels": 1944,
+          "equalRGBA": 1469,
+          "equalRGB": 1473,
+          "sumRGBDelta": 6518,
+          "equalAlpha": 1762,
+          "sumAlphaDelta": 3526,
+          "significantRGB": 59,
+          "significant": 114,
+          "maxDelta": 64,
+          "maeRGB": 1.1176268861454046,
+          "bounds": [
+            748,
+            1287,
+            858,
+            1397
+          ]
+        }
+      },
+      "frameSha256": "1678ce92ae6521e079aced34a61a235b21b47b7db465caae3e79d3ae452b297b",
+      "buildGUID": "3f0fb59ed14c4f5e844ff3c5c6e73b16",
+      "reference": "reference/warm-weave-700.webp",
+      "actual": "final/weave-700.png",
+      "delta": "final/weave-700.diff.png"
+    },
+    {
+      "id": "collection-360",
+      "page": "collection",
+      "width": 360,
+      "height": 800,
+      "regions": {
+        "full": {
+          "pixels": 1152000,
+          "equalRGBA": 1055645,
+          "equalRGB": 1055645,
+          "sumRGBDelta": 5748305,
+          "equalAlpha": 1152000,
+          "sumAlphaDelta": 0,
+          "significantRGB": 18142,
+          "significant": 18142,
+          "maxDelta": 219,
+          "maeRGB": 1.663282696759259,
+          "bounds": [
+            0,
+            0,
+            720,
+            1600
+          ]
+        },
+        "mast": {
+          "pixels": 99408,
+          "equalRGBA": 95195,
+          "equalRGB": 95195,
+          "sumRGBDelta": 878708,
+          "equalAlpha": 99408,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3114,
+          "significant": 3114,
+          "maxDelta": 210,
+          "maeRGB": 2.9464697676913993,
+          "bounds": [
+            33,
+            0,
+            687,
+            152
+          ]
+        },
+        "title": {
+          "pixels": 57552,
+          "equalRGBA": 51886,
+          "equalRGB": 51886,
+          "sumRGBDelta": 1875089,
+          "equalAlpha": 57552,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4835,
+          "significant": 4835,
+          "maxDelta": 211,
+          "maeRGB": 10.860259707163378,
+          "bounds": [
+            33,
+            160,
+            687,
+            248
+          ]
+        },
+        "segment": {
+          "pixels": 64746,
+          "equalRGBA": 62346,
+          "equalRGB": 62346,
+          "sumRGBDelta": 516387,
+          "equalAlpha": 64746,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1899,
+          "significant": 1899,
+          "maxDelta": 217,
+          "maeRGB": 2.6585271677014797,
+          "bounds": [
+            33,
+            277,
+            687,
+            376
+          ]
+        },
+        "counter": {
+          "pixels": 22890,
+          "equalRGBA": 20460,
+          "equalRGB": 20460,
+          "sumRGBDelta": 800775,
+          "equalAlpha": 22890,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2206,
+          "significant": 2206,
+          "maxDelta": 162,
+          "maeRGB": 11.661205766710353,
+          "bounds": [
+            33,
+            421,
+            687,
+            456
+          ]
+        },
+        "card": {
+          "pixels": 395016,
+          "equalRGBA": 315566,
+          "equalRGB": 315566,
+          "sumRGBDelta": 1122356,
+          "equalAlpha": 395016,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4284,
+          "significant": 4284,
+          "maxDelta": 219,
+          "maeRGB": 0.9470975015358029,
+          "bounds": [
+            33,
+            481,
+            687,
+            1085
+          ]
+        },
+        "mat": {
+          "pixels": 178187,
+          "equalRGBA": 177946,
+          "equalRGB": 177946,
+          "sumRGBDelta": 590,
+          "equalAlpha": 178187,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.001103709398927344,
+          "bounds": [
+            47,
+            495,
+            673,
+            907
+          ]
+        },
+        "camera": {
+          "pixels": 79725,
+          "equalRGBA": 6656,
+          "equalRGB": 6656,
+          "sumRGBDelta": 224576,
+          "equalAlpha": 79725,
+          "sumAlphaDelta": 0,
+          "significantRGB": 9,
+          "significant": 9,
+          "maxDelta": 33,
+          "maeRGB": 0.9389610118114352,
+          "bounds": [
+            196,
+            550,
+            523,
+            854
+          ]
+        },
+        "caption": {
+          "pixels": 103290,
+          "equalRGBA": 97226,
+          "equalRGB": 97226,
+          "sumRGBDelta": 897061,
+          "equalAlpha": 103290,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4275,
+          "significant": 4275,
+          "maxDelta": 219,
+          "maeRGB": 2.894959176428825,
+          "bounds": [
+            47,
+            906,
+            673,
+            1071
+          ]
+        },
+        "category": {
+          "pixels": 3500,
+          "equalRGBA": 2720,
+          "equalRGB": 2720,
+          "sumRGBDelta": 100916,
+          "equalAlpha": 3500,
+          "sumAlphaDelta": 0,
+          "significantRGB": 531,
+          "significant": 531,
+          "maxDelta": 170,
+          "maeRGB": 9.61104761904762,
+          "bounds": [
+            65,
+            1012,
+            165,
+            1047
+          ]
+        },
+        "browse": {
+          "pixels": 58206,
+          "equalRGBA": 56010,
+          "equalRGB": 56010,
+          "sumRGBDelta": 554990,
+          "equalAlpha": 58206,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1804,
+          "significant": 1804,
+          "maxDelta": 207,
+          "maeRGB": 3.1783092235622905,
+          "bounds": [
+            33,
+            1118,
+            687,
+            1207
+          ]
+        },
+        "footer": {
+          "pixels": 96480,
+          "equalRGBA": 96480,
+          "equalRGB": 96480,
+          "sumRGBDelta": 0,
+          "equalAlpha": 96480,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            1466,
+            720,
+            1600
+          ]
+        },
+        "ongoing-control": {
+          "pixels": 26228,
+          "equalRGBA": 25094,
+          "equalRGB": 25094,
+          "sumRGBDelta": 253812,
+          "equalAlpha": 26228,
+          "sumAlphaDelta": 0,
+          "significantRGB": 958,
+          "significant": 958,
+          "maxDelta": 148,
+          "maeRGB": 3.2257129784962633,
+          "bounds": [
+            41,
+            285,
+            357,
+            368
+          ]
+        },
+        "done-control": {
+          "pixels": 26228,
+          "equalRGBA": 25018,
+          "equalRGB": 25018,
+          "sumRGBDelta": 262500,
+          "equalAlpha": 26228,
+          "sumAlphaDelta": 0,
+          "significantRGB": 941,
+          "significant": 941,
+          "maxDelta": 217,
+          "maeRGB": 3.336129327436328,
+          "bounds": [
+            363,
+            285,
+            679,
+            368
+          ]
+        },
+        "card-frame": {
+          "pixels": 34440,
+          "equalRGBA": 34364,
+          "equalRGB": 34364,
+          "sumRGBDelta": 129,
+          "equalAlpha": 34440,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 1,
+          "maeRGB": 0.001248548199767712,
+          "bounds": [
+            33,
+            481,
+            687,
+            1085
+          ]
+        },
+        "art-title": {
+          "pixels": 35990,
+          "equalRGBA": 31917,
+          "equalRGB": 31917,
+          "sumRGBDelta": 609563,
+          "equalAlpha": 35990,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2824,
+          "significant": 2824,
+          "maxDelta": 219,
+          "maeRGB": 5.645670093544503,
+          "bounds": [
+            65,
+            934,
+            655,
+            995
+          ]
+        },
+        "detail-link": {
+          "pixels": 6860,
+          "equalRGBA": 5649,
+          "equalRGB": 5649,
+          "sumRGBDelta": 186582,
+          "equalAlpha": 6860,
+          "sumAlphaDelta": 0,
+          "significantRGB": 920,
+          "significant": 920,
+          "maxDelta": 217,
+          "maeRGB": 9.066180758017493,
+          "bounds": [
+            459,
+            1012,
+            655,
+            1047
+          ]
+        }
+      },
+      "frameSha256": "a08050e28232a5b5afb9099f414fc52c03720b2a4482dbce885dd915638805dc",
+      "buildGUID": "3f0fb59ed14c4f5e844ff3c5c6e73b16",
+      "reference": "reference/warm-collection-360.webp",
+      "actual": "final/collection-360.png",
+      "delta": "final/collection-360.diff.png"
+    },
+    {
+      "id": "collection-376",
+      "page": "collection",
+      "width": 376,
+      "height": 668,
+      "regions": {
+        "full": {
+          "pixels": 1004672,
+          "equalRGBA": 928739,
+          "equalRGB": 928739,
+          "sumRGBDelta": 5796731,
+          "equalAlpha": 1004672,
+          "sumAlphaDelta": 0,
+          "significantRGB": 18770,
+          "significant": 18770,
+          "maxDelta": 217,
+          "maeRGB": 1.923258204336009,
+          "bounds": [
+            0,
+            0,
+            752,
+            1336
+          ]
+        },
+        "mast": {
+          "pixels": 79344,
+          "equalRGBA": 75519,
+          "equalRGB": 75519,
+          "sumRGBDelta": 942351,
+          "equalAlpha": 79344,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3016,
+          "significant": 3016,
+          "maxDelta": 210,
+          "maeRGB": 3.95892569066344,
+          "bounds": [
+            34,
+            0,
+            718,
+            116
+          ]
+        },
+        "title": {
+          "pixels": 62928,
+          "equalRGBA": 57617,
+          "equalRGB": 57617,
+          "sumRGBDelta": 1426815,
+          "equalAlpha": 62928,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4493,
+          "significant": 4493,
+          "maxDelta": 210,
+          "maeRGB": 7.557923340961099,
+          "bounds": [
+            34,
+            124,
+            718,
+            216
+          ]
+        },
+        "segment": {
+          "pixels": 67716,
+          "equalRGBA": 64844,
+          "equalRGB": 64844,
+          "sumRGBDelta": 591326,
+          "equalAlpha": 67716,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2225,
+          "significant": 2225,
+          "maxDelta": 217,
+          "maeRGB": 2.91081379093075,
+          "bounds": [
+            34,
+            245,
+            718,
+            344
+          ]
+        },
+        "counter": {
+          "pixels": 23940,
+          "equalRGBA": 21411,
+          "equalRGB": 21411,
+          "sumRGBDelta": 777023,
+          "equalAlpha": 23940,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2281,
+          "significant": 2281,
+          "maxDelta": 162,
+          "maeRGB": 10.819033695349484,
+          "bounds": [
+            34,
+            389,
+            718,
+            424
+          ]
+        },
+        "card": {
+          "pixels": 367308,
+          "equalRGBA": 308070,
+          "equalRGB": 308070,
+          "sumRGBDelta": 1608650,
+          "equalAlpha": 367308,
+          "sumAlphaDelta": 0,
+          "significantRGB": 5016,
+          "significant": 5016,
+          "maxDelta": 217,
+          "maeRGB": 1.4598556706270125,
+          "bounds": [
+            34,
+            449,
+            718,
+            986
+          ]
+        },
+        "mat": {
+          "pixels": 172679,
+          "equalRGBA": 172461,
+          "equalRGB": 172461,
+          "sumRGBDelta": 583,
+          "equalAlpha": 172679,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 4,
+          "maeRGB": 0.0011254022396083678,
+          "bounds": [
+            48,
+            463,
+            704,
+            808
+          ]
+        },
+        "camera": {
+          "pixels": 53641,
+          "equalRGBA": 1157,
+          "equalRGB": 1157,
+          "sumRGBDelta": 309082,
+          "equalAlpha": 53641,
+          "sumAlphaDelta": 0,
+          "significantRGB": 43,
+          "significant": 43,
+          "maxDelta": 29,
+          "maeRGB": 1.9206825624677641,
+          "bounds": [
+            242,
+            522,
+            509,
+            750
+          ]
+        },
+        "caption": {
+          "pixels": 108240,
+          "equalRGBA": 101780,
+          "equalRGB": 101780,
+          "sumRGBDelta": 1298856,
+          "equalAlpha": 108240,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4973,
+          "significant": 4973,
+          "maxDelta": 217,
+          "maeRGB": 3.9999260901699927,
+          "bounds": [
+            48,
+            807,
+            704,
+            972
+          ]
+        },
+        "category": {
+          "pixels": 3500,
+          "equalRGBA": 2634,
+          "equalRGB": 2634,
+          "sumRGBDelta": 140178,
+          "equalAlpha": 3500,
+          "sumAlphaDelta": 0,
+          "significantRGB": 633,
+          "significant": 633,
+          "maxDelta": 172,
+          "maeRGB": 13.350285714285713,
+          "bounds": [
+            66,
+            913,
+            166,
+            948
+          ]
+        },
+        "browse": {
+          "pixels": 60876,
+          "equalRGBA": 58718,
+          "equalRGB": 58718,
+          "sumRGBDelta": 450566,
+          "equalAlpha": 60876,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1739,
+          "significant": 1739,
+          "maxDelta": 207,
+          "maeRGB": 2.467124427798585,
+          "bounds": [
+            34,
+            1019,
+            718,
+            1108
+          ]
+        },
+        "footer": {
+          "pixels": 90240,
+          "equalRGBA": 90240,
+          "equalRGB": 90240,
+          "sumRGBDelta": 0,
+          "equalAlpha": 90240,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            1216,
+            752,
+            1336
+          ]
+        },
+        "ongoing-control": {
+          "pixels": 27473,
+          "equalRGBA": 26041,
+          "equalRGB": 26041,
+          "sumRGBDelta": 285819,
+          "equalAlpha": 27473,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1099,
+          "significant": 1099,
+          "maxDelta": 148,
+          "maeRGB": 3.467877552506097,
+          "bounds": [
+            42,
+            253,
+            373,
+            336
+          ]
+        },
+        "done-control": {
+          "pixels": 27473,
+          "equalRGBA": 26116,
+          "equalRGB": 26116,
+          "sumRGBDelta": 305323,
+          "equalAlpha": 27473,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1126,
+          "significant": 1126,
+          "maxDelta": 217,
+          "maeRGB": 3.704522015554666,
+          "bounds": [
+            379,
+            253,
+            710,
+            336
+          ]
+        },
+        "card-frame": {
+          "pixels": 33404,
+          "equalRGBA": 33328,
+          "equalRGB": 33328,
+          "sumRGBDelta": 129,
+          "equalAlpha": 33404,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 1,
+          "maeRGB": 0.0012872709855107172,
+          "bounds": [
+            34,
+            449,
+            718,
+            986
+          ]
+        },
+        "art-title": {
+          "pixels": 37820,
+          "equalRGBA": 33621,
+          "equalRGB": 33621,
+          "sumRGBDelta": 907577,
+          "equalAlpha": 37820,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3285,
+          "significant": 3285,
+          "maxDelta": 215,
+          "maeRGB": 7.999092191080557,
+          "bounds": [
+            66,
+            835,
+            686,
+            896
+          ]
+        },
+        "detail-link": {
+          "pixels": 6895,
+          "equalRGBA": 5500,
+          "equalRGB": 5500,
+          "sumRGBDelta": 251101,
+          "equalAlpha": 6895,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1055,
+          "significant": 1055,
+          "maxDelta": 217,
+          "maeRGB": 12.139279671259366,
+          "bounds": [
+            489,
+            913,
+            686,
+            948
+          ]
+        }
+      },
+      "frameSha256": "3898c9b1f45a3d9eb608fdea2b72eda4bb1048eea6e985931223c3ff19e8982d",
+      "buildGUID": "3f0fb59ed14c4f5e844ff3c5c6e73b16",
+      "reference": "reference/warm-collection-376.webp",
+      "actual": "final/collection-376.png",
+      "delta": "final/collection-376.diff.png"
+    },
+    {
+      "id": "collection-390",
+      "page": "collection",
+      "width": 390,
+      "height": 844,
+      "regions": {
+        "full": {
+          "pixels": 1316640,
+          "equalRGBA": 1213062,
+          "equalRGB": 1213062,
+          "sumRGBDelta": 4468226,
+          "equalAlpha": 1316640,
+          "sumAlphaDelta": 0,
+          "significantRGB": 16240,
+          "significant": 16240,
+          "maxDelta": 217,
+          "maeRGB": 1.1312193664681816,
+          "bounds": [
+            0,
+            0,
+            780,
+            1688
+          ]
+        },
+        "mast": {
+          "pixels": 107616,
+          "equalRGBA": 103145,
+          "equalRGB": 103145,
+          "sumRGBDelta": 1218470,
+          "equalAlpha": 107616,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3541,
+          "significant": 3541,
+          "maxDelta": 210,
+          "maeRGB": 3.774129001883239,
+          "bounds": [
+            36,
+            0,
+            744,
+            152
+          ]
+        },
+        "title": {
+          "pixels": 67968,
+          "equalRGBA": 63799,
+          "equalRGB": 63799,
+          "sumRGBDelta": 566194,
+          "equalAlpha": 67968,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2750,
+          "significant": 2750,
+          "maxDelta": 193,
+          "maeRGB": 2.7767674984306336,
+          "bounds": [
+            36,
+            160,
+            744,
+            256
+          ]
+        },
+        "segment": {
+          "pixels": 70092,
+          "equalRGBA": 67658,
+          "equalRGB": 67658,
+          "sumRGBDelta": 352731,
+          "equalAlpha": 70092,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1712,
+          "significant": 1712,
+          "maxDelta": 217,
+          "maeRGB": 1.6774667579752325,
+          "bounds": [
+            36,
+            285,
+            744,
+            384
+          ]
+        },
+        "counter": {
+          "pixels": 24780,
+          "equalRGBA": 22107,
+          "equalRGB": 22107,
+          "sumRGBDelta": 781742,
+          "equalAlpha": 24780,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2349,
+          "significant": 2349,
+          "maxDelta": 162,
+          "maeRGB": 10.51576540220608,
+          "bounds": [
+            36,
+            429,
+            744,
+            464
+          ]
+        },
+        "card": {
+          "pixels": 443208,
+          "equalRGBA": 355723,
+          "equalRGB": 355723,
+          "sumRGBDelta": 1000087,
+          "equalAlpha": 443208,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3966,
+          "significant": 3966,
+          "maxDelta": 212,
+          "maeRGB": 0.7521577528684801,
+          "bounds": [
+            36,
+            489,
+            744,
+            1115
+          ]
+        },
+        "mat": {
+          "pixels": 205996,
+          "equalRGBA": 205785,
+          "equalRGB": 205785,
+          "sumRGBDelta": 530,
+          "equalAlpha": 205996,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 5,
+          "maeRGB": 0.0008576218308446118,
+          "bounds": [
+            50,
+            503,
+            730,
+            937
+          ]
+        },
+        "camera": {
+          "pixels": 89124,
+          "equalRGBA": 7844,
+          "equalRGB": 7844,
+          "sumRGBDelta": 252080,
+          "equalAlpha": 89124,
+          "sumAlphaDelta": 0,
+          "significantRGB": 18,
+          "significant": 18,
+          "maxDelta": 29,
+          "maeRGB": 0.9428062773962869,
+          "bounds": [
+            217,
+            552,
+            562,
+            882
+          ]
+        },
+        "caption": {
+          "pixels": 112200,
+          "equalRGBA": 106282,
+          "equalRGB": 106282,
+          "sumRGBDelta": 747348,
+          "equalAlpha": 112200,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3948,
+          "significant": 3948,
+          "maxDelta": 212,
+          "maeRGB": 2.2202852049910873,
+          "bounds": [
+            50,
+            936,
+            730,
+            1101
+          ]
+        },
+        "category": {
+          "pixels": 3500,
+          "equalRGBA": 2644,
+          "equalRGB": 2644,
+          "sumRGBDelta": 98799,
+          "equalAlpha": 3500,
+          "sumAlphaDelta": 0,
+          "significantRGB": 551,
+          "significant": 551,
+          "maxDelta": 164,
+          "maeRGB": 9.409428571428572,
+          "bounds": [
+            68,
+            1042,
+            168,
+            1077
+          ]
+        },
+        "browse": {
+          "pixels": 63012,
+          "equalRGBA": 60666,
+          "equalRGB": 60666,
+          "sumRGBDelta": 549002,
+          "equalAlpha": 63012,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1922,
+          "significant": 1922,
+          "maxDelta": 207,
+          "maeRGB": 2.9042193021435074,
+          "bounds": [
+            36,
+            1148,
+            744,
+            1237
+          ]
+        },
+        "footer": {
+          "pixels": 104520,
+          "equalRGBA": 104520,
+          "equalRGB": 104520,
+          "sumRGBDelta": 0,
+          "equalAlpha": 104520,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            1554,
+            780,
+            1688
+          ]
+        },
+        "ongoing-control": {
+          "pixels": 28469,
+          "equalRGBA": 27261,
+          "equalRGB": 27261,
+          "sumRGBDelta": 170530,
+          "equalAlpha": 28469,
+          "sumAlphaDelta": 0,
+          "significantRGB": 842,
+          "significant": 842,
+          "maxDelta": 148,
+          "maeRGB": 1.9966747456297493,
+          "bounds": [
+            44,
+            293,
+            387,
+            376
+          ]
+        },
+        "done-control": {
+          "pixels": 28469,
+          "equalRGBA": 27299,
+          "equalRGB": 27299,
+          "sumRGBDelta": 182126,
+          "equalAlpha": 28469,
+          "sumAlphaDelta": 0,
+          "significantRGB": 870,
+          "significant": 870,
+          "maxDelta": 217,
+          "maeRGB": 2.1324481599868865,
+          "bounds": [
+            393,
+            293,
+            736,
+            376
+          ]
+        },
+        "card-frame": {
+          "pixels": 36568,
+          "equalRGBA": 36492,
+          "equalRGB": 36492,
+          "sumRGBDelta": 129,
+          "equalAlpha": 36568,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 1,
+          "maeRGB": 0.0011758914898271713,
+          "bounds": [
+            36,
+            489,
+            744,
+            1115
+          ]
+        },
+        "art-title": {
+          "pixels": 39284,
+          "equalRGBA": 35592,
+          "equalRGB": 35592,
+          "sumRGBDelta": 484238,
+          "equalAlpha": 39284,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2458,
+          "significant": 2458,
+          "maxDelta": 212,
+          "maeRGB": 4.108865356548892,
+          "bounds": [
+            68,
+            964,
+            712,
+            1025
+          ]
+        },
+        "detail-link": {
+          "pixels": 6860,
+          "equalRGBA": 5490,
+          "equalRGB": 5490,
+          "sumRGBDelta": 164311,
+          "equalAlpha": 6860,
+          "sumAlphaDelta": 0,
+          "significantRGB": 939,
+          "significant": 939,
+          "maxDelta": 212,
+          "maeRGB": 7.984013605442176,
+          "bounds": [
+            516,
+            1042,
+            712,
+            1077
+          ]
+        }
+      },
+      "frameSha256": "ce277f2d2ea2a2e48dca99ae9e7f95b68f51e1b6aaf4429b126125bcd8df7741",
+      "buildGUID": "3f0fb59ed14c4f5e844ff3c5c6e73b16",
+      "reference": "reference/warm-collection-390.webp",
+      "actual": "final/collection-390.png",
+      "delta": "final/collection-390.diff.png"
+    },
+    {
+      "id": "collection-576",
+      "page": "collection",
+      "width": 576,
+      "height": 768,
+      "regions": {
+        "full": {
+          "pixels": 1769472,
+          "equalRGBA": 1678569,
+          "equalRGB": 1678569,
+          "sumRGBDelta": 4716777,
+          "equalAlpha": 1769472,
+          "sumAlphaDelta": 0,
+          "significantRGB": 17401,
+          "significant": 17401,
+          "maxDelta": 217,
+          "maeRGB": 0.8885469789858217,
+          "bounds": [
+            0,
+            0,
+            1152,
+            1536
+          ]
+        },
+        "mast": {
+          "pixels": 148532,
+          "equalRGBA": 144009,
+          "equalRGB": 144009,
+          "sumRGBDelta": 986998,
+          "equalAlpha": 148532,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3141,
+          "significant": 3141,
+          "maxDelta": 210,
+          "maeRGB": 2.2150064183700033,
+          "bounds": [
+            53,
+            0,
+            1099,
+            142
+          ]
+        },
+        "title": {
+          "pixels": 116106,
+          "equalRGBA": 110705,
+          "equalRGB": 110705,
+          "sumRGBDelta": 862583,
+          "equalAlpha": 116106,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3935,
+          "significant": 3935,
+          "maxDelta": 205,
+          "maeRGB": 2.47642384258063,
+          "bounds": [
+            53,
+            150,
+            1099,
+            261
+          ]
+        },
+        "segment": {
+          "pixels": 103554,
+          "equalRGBA": 100805,
+          "equalRGB": 100805,
+          "sumRGBDelta": 456194,
+          "equalAlpha": 103554,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1938,
+          "significant": 1938,
+          "maxDelta": 217,
+          "maeRGB": 1.4684576806947744,
+          "bounds": [
+            53,
+            290,
+            1099,
+            389
+          ]
+        },
+        "counter": {
+          "pixels": 36610,
+          "equalRGBA": 33997,
+          "equalRGB": 33997,
+          "sumRGBDelta": 815487,
+          "equalAlpha": 36610,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2328,
+          "significant": 2328,
+          "maxDelta": 162,
+          "maeRGB": 7.424993171264681,
+          "bounds": [
+            53,
+            434,
+            1099,
+            469
+          ]
+        },
+        "card": {
+          "pixels": 614002,
+          "equalRGBA": 540639,
+          "equalRGB": 540639,
+          "sumRGBDelta": 1033467,
+          "equalAlpha": 614002,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4230,
+          "significant": 4230,
+          "maxDelta": 217,
+          "maeRGB": 0.56105517571604,
+          "bounds": [
+            53,
+            494,
+            1099,
+            1081
+          ]
+        },
+        "mat": {
+          "pixels": 329116,
+          "equalRGBA": 328879,
+          "equalRGB": 328879,
+          "sumRGBDelta": 618,
+          "equalAlpha": 329116,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.0006259191288178028,
+          "bounds": [
+            67,
+            508,
+            1085,
+            903
+          ]
+        },
+        "camera": {
+          "pixels": 72994,
+          "equalRGBA": 6246,
+          "equalRGB": 6246,
+          "sumRGBDelta": 205970,
+          "equalAlpha": 72994,
+          "sumAlphaDelta": 0,
+          "significantRGB": 15,
+          "significant": 15,
+          "maxDelta": 32,
+          "maeRGB": 0.9405795910166131,
+          "bounds": [
+            419,
+            560,
+            732,
+            837
+          ]
+        },
+        "caption": {
+          "pixels": 167970,
+          "equalRGBA": 161668,
+          "equalRGB": 161668,
+          "sumRGBDelta": 826746,
+          "equalAlpha": 167970,
+          "sumAlphaDelta": 0,
+          "significantRGB": 4215,
+          "significant": 4215,
+          "maxDelta": 217,
+          "maeRGB": 1.640662022980294,
+          "bounds": [
+            67,
+            902,
+            1085,
+            1067
+          ]
+        },
+        "category": {
+          "pixels": 3500,
+          "equalRGBA": 2654,
+          "equalRGB": 2654,
+          "sumRGBDelta": 98567,
+          "equalAlpha": 3500,
+          "sumAlphaDelta": 0,
+          "significantRGB": 516,
+          "significant": 516,
+          "maxDelta": 170,
+          "maeRGB": 9.387333333333332,
+          "bounds": [
+            85,
+            1008,
+            185,
+            1043
+          ]
+        },
+        "browse": {
+          "pixels": 93094,
+          "equalRGBA": 90840,
+          "equalRGB": 90840,
+          "sumRGBDelta": 562048,
+          "equalAlpha": 93094,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1829,
+          "significant": 1829,
+          "maxDelta": 207,
+          "maeRGB": 2.0124748462127884,
+          "bounds": [
+            53,
+            1114,
+            1099,
+            1203
+          ]
+        },
+        "footer": {
+          "pixels": 154368,
+          "equalRGBA": 154368,
+          "equalRGB": 154368,
+          "sumRGBDelta": 0,
+          "equalAlpha": 154368,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            0,
+            1402,
+            1152,
+            1536
+          ]
+        },
+        "ongoing-control": {
+          "pixels": 42496,
+          "equalRGBA": 41112,
+          "equalRGB": 41112,
+          "sumRGBDelta": 220583,
+          "equalAlpha": 42496,
+          "sumAlphaDelta": 0,
+          "significantRGB": 938,
+          "significant": 938,
+          "maxDelta": 148,
+          "maeRGB": 1.7302255898594376,
+          "bounds": [
+            61,
+            298,
+            573,
+            381
+          ]
+        },
+        "done-control": {
+          "pixels": 42496,
+          "equalRGBA": 41187,
+          "equalRGB": 41187,
+          "sumRGBDelta": 235536,
+          "equalAlpha": 42496,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1000,
+          "significant": 1000,
+          "maxDelta": 217,
+          "maeRGB": 1.8475150602409638,
+          "bounds": [
+            579,
+            298,
+            1091,
+            381
+          ]
+        },
+        "card-frame": {
+          "pixels": 44940,
+          "equalRGBA": 44864,
+          "equalRGB": 44864,
+          "sumRGBDelta": 133,
+          "equalAlpha": 44940,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.0009865005192107995,
+          "bounds": [
+            53,
+            494,
+            1099,
+            1081
+          ]
+        },
+        "art-title": {
+          "pixels": 59902,
+          "equalRGBA": 55846,
+          "equalRGB": 55846,
+          "sumRGBDelta": 553484,
+          "equalAlpha": 59902,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2743,
+          "significant": 2743,
+          "maxDelta": 195,
+          "maeRGB": 3.0799416825259036,
+          "bounds": [
+            85,
+            930,
+            1067,
+            991
+          ]
+        },
+        "detail-link": {
+          "pixels": 6860,
+          "equalRGBA": 5460,
+          "equalRGB": 5460,
+          "sumRGBDelta": 174695,
+          "equalAlpha": 6860,
+          "sumAlphaDelta": 0,
+          "significantRGB": 956,
+          "significant": 956,
+          "maxDelta": 217,
+          "maeRGB": 8.488581146744412,
+          "bounds": [
+            871,
+            1008,
+            1067,
+            1043
+          ]
+        }
+      },
+      "frameSha256": "12bd6ef1c51a43f79670e27525fb6ea16f641e221cbff8a6bb3853caf54fee10",
+      "buildGUID": "3f0fb59ed14c4f5e844ff3c5c6e73b16",
+      "reference": "reference/warm-collection-576.webp",
+      "actual": "final/collection-576.png",
+      "delta": "final/collection-576.diff.png"
+    },
+    {
+      "id": "collection-700",
+      "page": "collection",
+      "width": 700,
+      "height": 740,
+      "regions": {
+        "full": {
+          "pixels": 2072000,
+          "equalRGBA": 1988825,
+          "equalRGB": 1988825,
+          "sumRGBDelta": 4297656,
+          "equalAlpha": 2072000,
+          "sumAlphaDelta": 0,
+          "significantRGB": 16376,
+          "significant": 16376,
+          "maxDelta": 219,
+          "maeRGB": 0.6913861003861004,
+          "bounds": [
+            0,
+            0,
+            1400,
+            1480
+          ]
+        },
+        "mast": {
+          "pixels": 174376,
+          "equalRGBA": 170719,
+          "equalRGB": 170719,
+          "sumRGBDelta": 812543,
+          "equalAlpha": 174376,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3005,
+          "significant": 3005,
+          "maxDelta": 210,
+          "maeRGB": 1.5532393601565966,
+          "bounds": [
+            86,
+            0,
+            1314,
+            142
+          ]
+        },
+        "title": {
+          "pixels": 136308,
+          "equalRGBA": 131746,
+          "equalRGB": 131746,
+          "sumRGBDelta": 815160,
+          "equalAlpha": 136308,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3607,
+          "significant": 3607,
+          "maxDelta": 209,
+          "maeRGB": 1.9934266514071073,
+          "bounds": [
+            86,
+            150,
+            1314,
+            261
+          ]
+        },
+        "segment": {
+          "pixels": 121572,
+          "equalRGBA": 118795,
+          "equalRGB": 118795,
+          "sumRGBDelta": 469789,
+          "equalAlpha": 121572,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2031,
+          "significant": 2031,
+          "maxDelta": 217,
+          "maeRGB": 1.2880953947729192,
+          "bounds": [
+            86,
+            290,
+            1314,
+            389
+          ]
+        },
+        "counter": {
+          "pixels": 42980,
+          "equalRGBA": 40272,
+          "equalRGB": 40272,
+          "sumRGBDelta": 803726,
+          "equalAlpha": 42980,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2390,
+          "significant": 2390,
+          "maxDelta": 162,
+          "maeRGB": 6.233333333333333,
+          "bounds": [
+            86,
+            434,
+            1314,
+            469
+          ]
+        },
+        "card": {
+          "pixels": 703644,
+          "equalRGBA": 636776,
+          "equalRGB": 636776,
+          "sumRGBDelta": 751675,
+          "equalAlpha": 703644,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3104,
+          "significant": 3104,
+          "maxDelta": 219,
+          "maeRGB": 0.3560867901002969,
+          "bounds": [
+            86,
+            494,
+            1314,
+            1067
+          ]
+        },
+        "mat": {
+          "pixels": 390247,
+          "equalRGBA": 390096,
+          "equalRGB": 390096,
+          "sumRGBDelta": 367,
+          "equalAlpha": 390247,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 2,
+          "maeRGB": 0.0003134766784455315,
+          "bounds": [
+            100,
+            508,
+            1300,
+            889
+          ]
+        },
+        "camera": {
+          "pixels": 66953,
+          "equalRGBA": 5606,
+          "equalRGB": 5606,
+          "sumRGBDelta": 188752,
+          "equalAlpha": 66953,
+          "sumAlphaDelta": 0,
+          "significantRGB": 13,
+          "significant": 13,
+          "maxDelta": 35,
+          "maeRGB": 0.9397238859100164,
+          "bounds": [
+            550,
+            559,
+            849,
+            825
+          ]
+        },
+        "caption": {
+          "pixels": 198000,
+          "equalRGBA": 192743,
+          "equalRGB": 192743,
+          "sumRGBDelta": 562041,
+          "equalAlpha": 198000,
+          "sumAlphaDelta": 0,
+          "significantRGB": 3091,
+          "significant": 3091,
+          "maxDelta": 219,
+          "maeRGB": 0.9461969696969698,
+          "bounds": [
+            100,
+            888,
+            1300,
+            1053
+          ]
+        },
+        "category": {
+          "pixels": 3500,
+          "equalRGBA": 2765,
+          "equalRGB": 2765,
+          "sumRGBDelta": 69354,
+          "equalAlpha": 3500,
+          "sumAlphaDelta": 0,
+          "significantRGB": 507,
+          "significant": 507,
+          "maxDelta": 140,
+          "maeRGB": 6.605142857142858,
+          "bounds": [
+            118,
+            994,
+            218,
+            1029
+          ]
+        },
+        "browse": {
+          "pixels": 109292,
+          "equalRGBA": 106689,
+          "equalRGB": 106689,
+          "sumRGBDelta": 644763,
+          "equalAlpha": 109292,
+          "sumAlphaDelta": 0,
+          "significantRGB": 2239,
+          "significant": 2239,
+          "maxDelta": 207,
+          "maeRGB": 1.9664842806426819,
+          "bounds": [
+            86,
+            1100,
+            1314,
+            1189
+          ]
+        },
+        "footer": {
+          "pixels": 179560,
+          "equalRGBA": 179560,
+          "equalRGB": 179560,
+          "sumRGBDelta": 0,
+          "equalAlpha": 179560,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 0,
+          "maeRGB": 0.0,
+          "bounds": [
+            30,
+            1346,
+            1370,
+            1480
+          ]
+        },
+        "ongoing-control": {
+          "pixels": 50049,
+          "equalRGBA": 48694,
+          "equalRGB": 48694,
+          "sumRGBDelta": 232789,
+          "equalAlpha": 50049,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1014,
+          "significant": 1014,
+          "maxDelta": 148,
+          "maeRGB": 1.550407267544473,
+          "bounds": [
+            94,
+            298,
+            697,
+            381
+          ]
+        },
+        "done-control": {
+          "pixels": 50049,
+          "equalRGBA": 48687,
+          "equalRGB": 48687,
+          "sumRGBDelta": 236916,
+          "equalAlpha": 50049,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1017,
+          "significant": 1017,
+          "maxDelta": 217,
+          "maeRGB": 1.577893664209075,
+          "bounds": [
+            703,
+            298,
+            1306,
+            381
+          ]
+        },
+        "card-frame": {
+          "pixels": 49644,
+          "equalRGBA": 49531,
+          "equalRGB": 49531,
+          "sumRGBDelta": 515,
+          "equalAlpha": 49644,
+          "sumAlphaDelta": 0,
+          "significantRGB": 0,
+          "significant": 0,
+          "maxDelta": 10,
+          "maeRGB": 0.003457953965568179,
+          "bounds": [
+            86,
+            494,
+            1314,
+            1067
+          ]
+        },
+        "art-title": {
+          "pixels": 71004,
+          "equalRGBA": 67751,
+          "equalRGB": 67751,
+          "sumRGBDelta": 354716,
+          "equalAlpha": 71004,
+          "sumAlphaDelta": 0,
+          "significantRGB": 1715,
+          "significant": 1715,
+          "maxDelta": 219,
+          "maeRGB": 1.6652395170225152,
+          "bounds": [
+            118,
+            916,
+            1282,
+            977
+          ]
+        },
+        "detail-link": {
+          "pixels": 6860,
+          "equalRGBA": 5591,
+          "equalRGB": 5591,
+          "sumRGBDelta": 137971,
+          "equalAlpha": 6860,
+          "sumAlphaDelta": 0,
+          "significantRGB": 869,
+          "significant": 869,
+          "maxDelta": 197,
+          "maeRGB": 6.7041302235179785,
+          "bounds": [
+            1086,
+            994,
+            1282,
+            1029
+          ]
+        }
+      },
+      "frameSha256": "73399964fd6a8e8cddd7de1de687ed820b3b9995df5495b37e280a8c67a43401",
+      "buildGUID": "3f0fb59ed14c4f5e844ff3c5c6e73b16",
+      "reference": "reference/warm-collection-700.webp",
+      "actual": "final/collection-700.png",
+      "delta": "final/collection-700.diff.png"
+    }
+  ],
+  "summary": {
+    "weave:full": {
+      "pixels": 7314784,
+      "equalRGBA": 6163861,
+      "equalRGB": 6163967,
+      "equalAlpha": 7288313,
+      "sumRGBDelta": 21764248,
+      "sumAlphaDelta": 644132,
+      "significantRGB": 89696,
+      "significant": 96154,
+      "maxDelta": 217,
+      "exactPct": 84.2657965019883,
+      "exactRGBPct": 84.267245622017,
+      "maeRGB": 0.9917926945393511,
+      "significantPct": 1.3145159173531302
+    },
+    "weave:mast": {
+      "pixels": 602552,
+      "equalRGBA": 595886,
+      "equalRGB": 595886,
+      "equalAlpha": 602552,
+      "sumRGBDelta": 1037210,
+      "sumAlphaDelta": 0,
+      "significantRGB": 4923,
+      "significant": 4923,
+      "maxDelta": 162,
+      "exactPct": 98.89370543953054,
+      "exactRGBPct": 98.89370543953054,
+      "maeRGB": 0.5737872692591953,
+      "significantPct": 0.8170249206707471
+    },
+    "weave:title": {
+      "pixels": 375592,
+      "equalRGBA": 352220,
+      "equalRGB": 352220,
+      "equalAlpha": 375592,
+      "sumRGBDelta": 6499982,
+      "sumAlphaDelta": 0,
+      "significantRGB": 19209,
+      "significant": 19209,
+      "maxDelta": 211,
+      "exactPct": 93.77729025112356,
+      "exactRGBPct": 93.77729025112356,
+      "maeRGB": 5.768654994426576,
+      "significantPct": 5.114326183731283
+    },
+    "weave:progress": {
+      "pixels": 252048,
+      "equalRGBA": 240409,
+      "equalRGB": 240409,
+      "equalAlpha": 252048,
+      "sumRGBDelta": 2370469,
+      "sumAlphaDelta": 0,
+      "significantRGB": 9029,
+      "significant": 9029,
+      "maxDelta": 162,
+      "exactPct": 95.38222878181934,
+      "exactRGBPct": 95.38222878181934,
+      "maeRGB": 3.134943873124696,
+      "significantPct": 3.5822541738081637
+    },
+    "weave:frame": {
+      "pixels": 203448,
+      "equalRGBA": 202983,
+      "equalRGB": 202983,
+      "equalAlpha": 203448,
+      "sumRGBDelta": 965,
+      "sumAlphaDelta": 0,
+      "significantRGB": 0,
+      "significant": 0,
+      "maxDelta": 2,
+      "exactPct": 99.77144036805474,
+      "exactRGBPct": 99.77144036805474,
+      "maeRGB": 0.0015810755901589923,
+      "significantPct": 0.0
+    },
+    "weave:board": {
+      "pixels": 3454296,
+      "equalRGBA": 2505427,
+      "equalRGB": 2505427,
+      "equalAlpha": 3454296,
+      "sumRGBDelta": 6740481,
+      "sumAlphaDelta": 0,
+      "significantRGB": 21291,
+      "significant": 21291,
+      "maxDelta": 79,
+      "exactPct": 72.53075590511062,
+      "exactRGBPct": 72.53075590511062,
+      "maeRGB": 0.6504442583959221,
+      "significantPct": 0.6163629289441321
+    },
+    "weave:ground": {
+      "pixels": 2386255,
+      "equalRGBA": 2377644,
+      "equalRGB": 2377644,
+      "equalAlpha": 2386255,
+      "sumRGBDelta": 19703,
+      "sumAlphaDelta": 0,
+      "significantRGB": 0,
+      "significant": 0,
+      "maxDelta": 2,
+      "exactPct": 99.6391416675921,
+      "exactRGBPct": 99.6391416675921,
+      "maeRGB": 0.0027522903741078243,
+      "significantPct": 0.0
+    },
+    "weave:art": {
+      "pixels": 1068041,
+      "equalRGBA": 127783,
+      "equalRGB": 127783,
+      "equalAlpha": 1068041,
+      "sumRGBDelta": 6720778,
+      "sumAlphaDelta": 0,
+      "significantRGB": 21291,
+      "significant": 21291,
+      "maxDelta": 79,
+      "exactPct": 11.964241073142324,
+      "exactRGBPct": 11.964241073142324,
+      "maeRGB": 2.0975405750653144,
+      "significantPct": 1.9934627977764898
+    },
+    "weave:spools": {
+      "pixels": 1412096,
+      "equalRGBA": 1252244,
+      "equalRGB": 1252350,
+      "equalAlpha": 1385625,
+      "sumRGBDelta": 5101187,
+      "sumAlphaDelta": 644132,
+      "significantRGB": 35194,
+      "significant": 41652,
+      "maxDelta": 217,
+      "exactPct": 88.67980647208122,
+      "exactRGBPct": 88.68731304387236,
+      "maeRGB": 1.204164353320643,
+      "significantPct": 2.9496578136330673
+    },
+    "weave:progress-text": {
+      "pixels": 42700,
+      "equalRGBA": 31549,
+      "equalRGB": 31549,
+      "equalAlpha": 42700,
+      "sumRGBDelta": 2339164,
+      "sumAlphaDelta": 0,
+      "significantRGB": 8797,
+      "significant": 8797,
+      "maxDelta": 162,
+      "exactPct": 73.88524590163935,
+      "exactRGBPct": 73.88524590163935,
+      "maeRGB": 18.260452771272444,
+      "significantPct": 20.601873536299767
+    },
+    "weave:progress-meter": {
+      "pixels": 38448,
+      "equalRGBA": 37970,
+      "equalRGB": 37970,
+      "equalAlpha": 38448,
+      "sumRGBDelta": 31084,
+      "sumAlphaDelta": 0,
+      "significantRGB": 232,
+      "significant": 232,
+      "maxDelta": 83,
+      "exactPct": 98.75676238035788,
+      "exactRGBPct": 98.75676238035788,
+      "maeRGB": 0.26948952698016365,
+      "significantPct": 0.6034124011652101
+    },
+    "weave:progress-fill": {
+      "pixels": 12834,
+      "equalRGBA": 12460,
+      "equalRGB": 12460,
+      "equalAlpha": 12834,
+      "sumRGBDelta": 30936,
+      "sumAlphaDelta": 0,
+      "significantRGB": 232,
+      "significant": 232,
+      "maxDelta": 83,
+      "exactPct": 97.08586566931588,
+      "exactRGBPct": 97.08586566931588,
+      "maeRGB": 0.8034907277544024,
+      "significantPct": 1.807698301386941
+    },
+    "weave:spool-title": {
+      "pixels": 64605,
+      "equalRGBA": 51285,
+      "equalRGB": 51285,
+      "equalAlpha": 64605,
+      "sumRGBDelta": 1590483,
+      "sumAlphaDelta": 0,
+      "significantRGB": 8057,
+      "significant": 8057,
+      "maxDelta": 194,
+      "exactPct": 79.38240074297654,
+      "exactRGBPct": 79.38240074297654,
+      "maeRGB": 8.206191471248355,
+      "significantPct": 12.471170961999846
+    },
+    "weave:selection-text": {
+      "pixels": 31000,
+      "equalRGBA": 23264,
+      "equalRGB": 23264,
+      "equalAlpha": 31000,
+      "sumRGBDelta": 1000954,
+      "sumAlphaDelta": 0,
+      "significantRGB": 5052,
+      "significant": 5052,
+      "maxDelta": 172,
+      "exactPct": 75.04516129032258,
+      "exactRGBPct": 75.04516129032258,
+      "maeRGB": 10.76294623655914,
+      "significantPct": 16.296774193548387
+    },
+    "weave:spool-heading": {
+      "pixels": 251576,
+      "equalRGBA": 230505,
+      "equalRGB": 230505,
+      "equalAlpha": 251576,
+      "sumRGBDelta": 2592297,
+      "sumAlphaDelta": 0,
+      "significantRGB": 13114,
+      "significant": 13114,
+      "maxDelta": 194,
+      "exactPct": 91.62439978376315,
+      "exactRGBPct": 91.62439978376315,
+      "maeRGB": 3.4347433777466847,
+      "significantPct": 5.212738894012148
+    },
+    "weave:colored": {
+      "pixels": 398905,
+      "equalRGBA": 1191,
+      "equalRGB": 1191,
+      "equalAlpha": 398905,
+      "sumRGBDelta": 3823850,
+      "sumAlphaDelta": 0,
+      "significantRGB": 19936,
+      "significant": 19936,
+      "maxDelta": 79,
+      "exactPct": 0.2985673280605658,
+      "exactRGBPct": 0.2985673280605658,
+      "maeRGB": 3.1952887696736485,
+      "significantPct": 4.997681152154022
+    },
+    "weave:neutral": {
+      "pixels": 669136,
+      "equalRGBA": 126592,
+      "equalRGB": 126592,
+      "equalAlpha": 669136,
+      "sumRGBDelta": 2896928,
+      "sumAlphaDelta": 0,
+      "significantRGB": 1355,
+      "significant": 1355,
+      "maxDelta": 79,
+      "exactPct": 18.91872504244279,
+      "exactRGBPct": 18.91872504244279,
+      "maeRGB": 1.443118688378247,
+      "significantPct": 0.20249994022141987
+    },
+    "weave:spool-1": {
+      "pixels": 29326,
+      "equalRGBA": 10306,
+      "equalRGB": 10321,
+      "equalAlpha": 24942,
+      "sumRGBDelta": 198825,
+      "sumAlphaDelta": 110753,
+      "significantRGB": 1304,
+      "significant": 2329,
+      "maxDelta": 64,
+      "exactPct": 35.14287662824797,
+      "exactRGBPct": 35.194025779172065,
+      "maeRGB": 2.259939984996249,
+      "significantPct": 7.941758166814431
+    },
+    "weave:number-1": {
+      "pixels": 11345,
+      "equalRGBA": 10307,
+      "equalRGB": 10307,
+      "equalAlpha": 11345,
+      "sumRGBDelta": 31216,
+      "sumAlphaDelta": 0,
+      "significantRGB": 404,
+      "significant": 404,
+      "maxDelta": 90,
+      "exactPct": 90.85059497576025,
+      "exactRGBPct": 90.85059497576025,
+      "maeRGB": 0.9171734978698399,
+      "significantPct": 3.5610401057734684
+    },
+    "weave:spool-2": {
+      "pixels": 29502,
+      "equalRGBA": 9950,
+      "equalRGB": 9964,
+      "equalAlpha": 25000,
+      "sumRGBDelta": 205341,
+      "sumAlphaDelta": 106655,
+      "significantRGB": 1596,
+      "significant": 2636,
+      "maxDelta": 64,
+      "exactPct": 33.72652701511762,
+      "exactRGBPct": 33.773981424988136,
+      "maeRGB": 2.320079994576639,
+      "significantPct": 8.93498745847739
+    },
+    "weave:number-2": {
+      "pixels": 11345,
+      "equalRGBA": 10232,
+      "equalRGB": 10232,
+      "equalAlpha": 11345,
+      "sumRGBDelta": 43614,
+      "sumAlphaDelta": 0,
+      "significantRGB": 403,
+      "significant": 403,
+      "maxDelta": 88,
+      "exactPct": 90.18951079770824,
+      "exactRGBPct": 90.18951079770824,
+      "maeRGB": 1.281445570736007,
+      "significantPct": 3.5522256500661085
+    },
+    "weave:spool-3": {
+      "pixels": 29326,
+      "equalRGBA": 10316,
+      "equalRGB": 10331,
+      "equalAlpha": 24994,
+      "sumRGBDelta": 203572,
+      "sumAlphaDelta": 109073,
+      "significantRGB": 1307,
+      "significant": 2495,
+      "maxDelta": 64,
+      "exactPct": 35.17697606219737,
+      "exactRGBPct": 35.228125213121466,
+      "maeRGB": 2.313896655982177,
+      "significantPct": 8.507808770374412
+    },
+    "weave:number-3": {
+      "pixels": 11345,
+      "equalRGBA": 10148,
+      "equalRGB": 10148,
+      "equalAlpha": 11345,
+      "sumRGBDelta": 33878,
+      "sumAlphaDelta": 0,
+      "significantRGB": 351,
+      "significant": 351,
+      "maxDelta": 73,
+      "exactPct": 89.44909651828999,
+      "exactRGBPct": 89.44909651828999,
+      "maeRGB": 0.9953871015131482,
+      "significantPct": 3.0938739532833845
+    },
+    "weave:spool-4": {
+      "pixels": 35488,
+      "equalRGBA": 11159,
+      "equalRGB": 11193,
+      "equalAlpha": 30258,
+      "sumRGBDelta": 385425,
+      "sumAlphaDelta": 104635,
+      "significantRGB": 2922,
+      "significant": 4050,
+      "maxDelta": 217,
+      "exactPct": 31.444431920649233,
+      "exactRGBPct": 31.540238954012622,
+      "maeRGB": 3.620237826871055,
+      "significantPct": 11.412308385933272
+    },
+    "weave:number-4": {
+      "pixels": 11345,
+      "equalRGBA": 10185,
+      "equalRGB": 10185,
+      "equalAlpha": 11345,
+      "sumRGBDelta": 24168,
+      "sumAlphaDelta": 0,
+      "significantRGB": 396,
+      "significant": 396,
+      "maxDelta": 83,
+      "exactPct": 89.77523137946231,
+      "exactRGBPct": 89.77523137946231,
+      "maeRGB": 0.7100925517849274,
+      "significantPct": 3.490524460114588
+    },
+    "weave:spool-5": {
+      "pixels": 29502,
+      "equalRGBA": 9422,
+      "equalRGB": 9432,
+      "equalAlpha": 25861,
+      "sumRGBDelta": 191953,
+      "sumAlphaDelta": 102529,
+      "significantRGB": 1453,
+      "significant": 2423,
+      "maxDelta": 64,
+      "exactPct": 31.93681784285811,
+      "exactRGBPct": 31.97071384990848,
+      "maeRGB": 2.1688134137798567,
+      "significantPct": 8.213002508304521
+    },
+    "weave:number-5": {
+      "pixels": 11345,
+      "equalRGBA": 10193,
+      "equalRGB": 10193,
+      "equalAlpha": 11345,
+      "sumRGBDelta": 41796,
+      "sumAlphaDelta": 0,
+      "significantRGB": 399,
+      "significant": 399,
+      "maxDelta": 85,
+      "exactPct": 89.8457470251212,
+      "exactRGBPct": 89.8457470251212,
+      "maeRGB": 1.228029969149405,
+      "significantPct": 3.5169678272366682
+    },
+    "weave:spool-6": {
+      "pixels": 29326,
+      "equalRGBA": 10136,
+      "equalRGB": 10152,
+      "equalAlpha": 24994,
+      "sumRGBDelta": 209985,
+      "sumAlphaDelta": 109069,
+      "significantRGB": 1446,
+      "significant": 2538,
+      "maxDelta": 64,
+      "exactPct": 34.563186251108235,
+      "exactRGBPct": 34.61774534542727,
+      "maeRGB": 2.386789879288004,
+      "significantPct": 8.654436336356817
+    },
+    "weave:number-6": {
+      "pixels": 11345,
+      "equalRGBA": 10255,
+      "equalRGB": 10255,
+      "equalAlpha": 11345,
+      "sumRGBDelta": 28477,
+      "sumAlphaDelta": 0,
+      "significantRGB": 402,
+      "significant": 402,
+      "maxDelta": 83,
+      "exactPct": 90.39224327897752,
+      "exactRGBPct": 90.39224327897752,
+      "maeRGB": 0.8366975172616424,
+      "significantPct": 3.5434111943587485
+    },
+    "weave:spool-images": {
+      "pixels": 182470,
+      "equalRGBA": 61289,
+      "equalRGB": 61393,
+      "equalAlpha": 156049,
+      "sumRGBDelta": 1395101,
+      "sumAlphaDelta": 642714,
+      "significantRGB": 10028,
+      "significant": 16471,
+      "maxDelta": 217,
+      "exactPct": 33.58853510166055,
+      "exactRGBPct": 33.64553077218173,
+      "maeRGB": 2.5485486198644525,
+      "significantPct": 9.02668931879213
+    },
+    "weave:spool-numbers": {
+      "pixels": 68070,
+      "equalRGBA": 61320,
+      "equalRGB": 61320,
+      "equalAlpha": 68070,
+      "sumRGBDelta": 203149,
+      "sumAlphaDelta": 0,
+      "significantRGB": 2355,
+      "significant": 2355,
+      "maxDelta": 90,
+      "exactPct": 90.08373732921991,
+      "exactRGBPct": 90.08373732921991,
+      "maeRGB": 0.994804368052495,
+      "significantPct": 3.4596738651388277
+    },
+    "weave:spool-glyphs": {
+      "pixels": 6394,
+      "equalRGBA": 4638,
+      "equalRGB": 4638,
+      "equalAlpha": 6394,
+      "sumRGBDelta": 2514,
+      "sumAlphaDelta": 0,
+      "significantRGB": 0,
+      "significant": 0,
+      "maxDelta": 1,
+      "exactPct": 72.53675320613075,
+      "exactRGBPct": 72.53675320613075,
+      "maeRGB": 0.13106036909602753,
+      "significantPct": 0.0
+    },
+    "weave:selected-ring": {
+      "pixels": 9446,
+      "equalRGBA": 7080,
+      "equalRGB": 7103,
+      "equalAlpha": 8524,
+      "sumRGBDelta": 40513,
+      "sumAlphaDelta": 20184,
+      "significantRGB": 325,
+      "significant": 568,
+      "maxDelta": 194,
+      "exactPct": 74.95236078763497,
+      "exactRGBPct": 75.19585009527843,
+      "maeRGB": 1.4296351189215895,
+      "significantPct": 6.0131272496294725
+    },
+    "collection:full": {
+      "pixels": 7314784,
+      "equalRGBA": 6864840,
+      "equalRGB": 6864840,
+      "equalAlpha": 7314784,
+      "sumRGBDelta": 25027695,
+      "sumAlphaDelta": 0,
+      "significantRGB": 86929,
+      "significant": 86929,
+      "maxDelta": 219,
+      "exactPct": 93.84884092271214,
+      "exactRGBPct": 93.84884092271214,
+      "maeRGB": 1.1405073615297459,
+      "significantPct": 1.1884014620253995
+    },
+    "collection:mast": {
+      "pixels": 609276,
+      "equalRGBA": 588587,
+      "equalRGB": 588587,
+      "equalAlpha": 609276,
+      "sumRGBDelta": 4839070,
+      "sumAlphaDelta": 0,
+      "significantRGB": 15817,
+      "significant": 15817,
+      "maxDelta": 210,
+      "exactPct": 96.60433038557238,
+      "exactRGBPct": 96.60433038557238,
+      "maeRGB": 2.6474427571959724,
+      "significantPct": 2.596032011764783
+    },
+    "collection:title": {
+      "pixels": 440862,
+      "equalRGBA": 415753,
+      "equalRGB": 415753,
+      "equalAlpha": 440862,
+      "sumRGBDelta": 5545841,
+      "sumAlphaDelta": 0,
+      "significantRGB": 19620,
+      "significant": 19620,
+      "maxDelta": 211,
+      "exactPct": 94.30456696199718,
+      "exactRGBPct": 94.30456696199718,
+      "maeRGB": 4.193179876393671,
+      "significantPct": 4.4503722253222096
+    },
+    "collection:segment": {
+      "pixels": 427680,
+      "equalRGBA": 414448,
+      "equalRGB": 414448,
+      "equalAlpha": 427680,
+      "sumRGBDelta": 2386427,
+      "sumAlphaDelta": 0,
+      "significantRGB": 9805,
+      "significant": 9805,
+      "maxDelta": 217,
+      "exactPct": 96.90609801720913,
+      "exactRGBPct": 96.90609801720913,
+      "maeRGB": 1.8599786444693853,
+      "significantPct": 2.2926019453797233
+    },
+    "collection:counter": {
+      "pixels": 151200,
+      "equalRGBA": 138247,
+      "equalRGB": 138247,
+      "equalAlpha": 151200,
+      "sumRGBDelta": 3978753,
+      "sumAlphaDelta": 0,
+      "significantRGB": 11554,
+      "significant": 11554,
+      "maxDelta": 162,
+      "exactPct": 91.43320105820106,
+      "exactRGBPct": 91.43320105820106,
+      "maeRGB": 8.771501322751323,
+      "significantPct": 7.641534391534392
+    },
+    "collection:card": {
+      "pixels": 2523178,
+      "equalRGBA": 2156774,
+      "equalRGB": 2156774,
+      "equalAlpha": 2523178,
+      "sumRGBDelta": 5516235,
+      "sumAlphaDelta": 0,
+      "significantRGB": 20600,
+      "significant": 20600,
+      "maxDelta": 219,
+      "exactPct": 85.47847199048185,
+      "exactRGBPct": 85.47847199048185,
+      "maeRGB": 0.7287416900432708,
+      "significantPct": 0.8164307076234811
+    },
+    "collection:mat": {
+      "pixels": 1276225,
+      "equalRGBA": 1275167,
+      "equalRGB": 1275167,
+      "equalAlpha": 1276225,
+      "sumRGBDelta": 2688,
+      "sumAlphaDelta": 0,
+      "significantRGB": 0,
+      "significant": 0,
+      "maxDelta": 5,
+      "exactPct": 99.91709925757606,
+      "exactRGBPct": 99.91709925757606,
+      "maeRGB": 0.0007020705596583675,
+      "significantPct": 0.0
+    },
+    "collection:camera": {
+      "pixels": 362437,
+      "equalRGBA": 27509,
+      "equalRGB": 27509,
+      "equalAlpha": 362437,
+      "sumRGBDelta": 1180460,
+      "sumAlphaDelta": 0,
+      "significantRGB": 98,
+      "significant": 98,
+      "maxDelta": 35,
+      "exactPct": 7.590008746347641,
+      "exactRGBPct": 7.590008746347641,
+      "maeRGB": 1.085669141579548,
+      "significantPct": 0.02703918198197204
+    },
+    "collection:caption": {
+      "pixels": 689700,
+      "equalRGBA": 659699,
+      "equalRGB": 659699,
+      "equalAlpha": 689700,
+      "sumRGBDelta": 4332052,
+      "sumAlphaDelta": 0,
+      "significantRGB": 20502,
+      "significant": 20502,
+      "maxDelta": 219,
+      "exactPct": 95.65013774104683,
+      "exactRGBPct": 95.65013774104683,
+      "maeRGB": 2.093689043545503,
+      "significantPct": 2.9725967812092216
+    },
+    "collection:category": {
+      "pixels": 17500,
+      "equalRGBA": 13417,
+      "equalRGB": 13417,
+      "equalAlpha": 17500,
+      "sumRGBDelta": 507814,
+      "sumAlphaDelta": 0,
+      "significantRGB": 2738,
+      "significant": 2738,
+      "maxDelta": 172,
+      "exactPct": 76.66857142857143,
+      "exactRGBPct": 76.66857142857143,
+      "maeRGB": 9.672647619047618,
+      "significantPct": 15.645714285714286
+    },
+    "collection:browse": {
+      "pixels": 384480,
+      "equalRGBA": 372923,
+      "equalRGB": 372923,
+      "equalAlpha": 384480,
+      "sumRGBDelta": 2761369,
+      "sumAlphaDelta": 0,
+      "significantRGB": 9533,
+      "significant": 9533,
+      "maxDelta": 207,
+      "exactPct": 96.99412193091969,
+      "exactRGBPct": 96.99412193091969,
+      "maeRGB": 2.3940291649327228,
+      "significantPct": 2.4794527673741156
+    },
+    "collection:footer": {
+      "pixels": 625168,
+      "equalRGBA": 625168,
+      "equalRGB": 625168,
+      "equalAlpha": 625168,
+      "sumRGBDelta": 0,
+      "sumAlphaDelta": 0,
+      "significantRGB": 0,
+      "significant": 0,
+      "maxDelta": 0,
+      "exactPct": 100.0,
+      "exactRGBPct": 100.0,
+      "maeRGB": 0.0,
+      "significantPct": 0.0
+    },
+    "collection:ongoing-control": {
+      "pixels": 174715,
+      "equalRGBA": 168202,
+      "equalRGB": 168202,
+      "equalAlpha": 174715,
+      "sumRGBDelta": 1163533,
+      "sumAlphaDelta": 0,
+      "significantRGB": 4851,
+      "significant": 4851,
+      "maxDelta": 148,
+      "exactPct": 96.27221474973528,
+      "exactRGBPct": 96.27221474973528,
+      "maeRGB": 2.2198685478255062,
+      "significantPct": 2.7765217640156825
+    },
+    "collection:done-control": {
+      "pixels": 174715,
+      "equalRGBA": 168307,
+      "equalRGB": 168307,
+      "equalAlpha": 174715,
+      "sumRGBDelta": 1222401,
+      "sumAlphaDelta": 0,
+      "significantRGB": 4954,
+      "significant": 4954,
+      "maxDelta": 217,
+      "exactPct": 96.33231262341528,
+      "exactRGBPct": 96.33231262341528,
+      "maeRGB": 2.3321809804538822,
+      "significantPct": 2.8354749162922475
+    },
+    "collection:card-frame": {
+      "pixels": 198996,
+      "equalRGBA": 198579,
+      "equalRGB": 198579,
+      "equalAlpha": 198996,
+      "sumRGBDelta": 1035,
+      "sumAlphaDelta": 0,
+      "significantRGB": 0,
+      "significant": 0,
+      "maxDelta": 10,
+      "exactPct": 99.79044804920701,
+      "exactRGBPct": 99.79044804920701,
+      "maeRGB": 0.0017337031900138697,
+      "significantPct": 0.0
+    },
+    "collection:art-title": {
+      "pixels": 244000,
+      "equalRGBA": 224727,
+      "equalRGB": 224727,
+      "equalAlpha": 244000,
+      "sumRGBDelta": 2909578,
+      "sumAlphaDelta": 0,
+      "significantRGB": 13025,
+      "significant": 13025,
+      "maxDelta": 219,
+      "exactPct": 92.10122950819672,
+      "exactRGBPct": 92.10122950819672,
+      "maeRGB": 3.974833333333333,
+      "significantPct": 5.338114754098361
+    },
+    "collection:detail-link": {
+      "pixels": 34335,
+      "equalRGBA": 27690,
+      "equalRGB": 27690,
+      "equalAlpha": 34335,
+      "sumRGBDelta": 914660,
+      "sumAlphaDelta": 0,
+      "significantRGB": 4739,
+      "significant": 4739,
+      "maxDelta": 217,
+      "exactPct": 80.64657055482743,
+      "exactRGBPct": 80.64657055482743,
+      "maeRGB": 8.879763118295228,
+      "significantPct": 13.80224260958206
+    }
+  }
+}

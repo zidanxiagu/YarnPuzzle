@@ -16,7 +16,7 @@ namespace YarnScapes.Editor
     {
         private static int checks;
         private static readonly List<string> results = new List<string>();
-        private const string Output = "Acceptance/2026-11-10/refactor-reuse-v1";
+        private const string Output = "Library/YarnScapes/Verification/WeaveKit";
         [MenuItem("YarnScapes/Verify WeaveKit and Build")]
         public static void VerifyAndBuild()
         {
@@ -66,6 +66,21 @@ namespace YarnScapes.Editor
             Check("reset_clears_state_and_route", state.FilledCount == 0 && state.Remaining(0) == 3 && !session.IsPlaying);
             Check("null_restore_is_safe", session.Restore(null).Length == 0);
 
+            // Two separate components of the same dye can be woven alongside another dye.
+            var shared = new BoardState(new GridDefinition(5, 1, 2, new[] { 0, 0, 1, -1, 0 }));
+            var left = new FillSession(shared);
+            var middle = new FillSession(shared);
+            var right = new FillSession(shared);
+            Check("parallel_region_reservations", left.TryStart(0, 0) && !right.TryStart(1, 0)
+                && middle.TryStart(2, 1) && right.TryStart(4, 0) && shared.FilledCount == 0);
+            Check("parallel_commit_once", left.Advance(out _) && middle.Advance(out _) && shared.FilledCount == 2);
+            left.Cancel();
+            Check("cancel_releases_only_its_route", !left.TryStart(4, 0) && left.TryStart(1, 0));
+            while (left.Advance(out _)) { }
+            while (middle.Advance(out _)) { }
+            while (right.Advance(out _)) { }
+            Check("parallel_routes_finish_exactly_once", shared.IsComplete && shared.FilledCount == 4);
+
             // Random boards compare traversal against an independent BFS region oracle.
             var random = new System.Random(731);
             for (var sample = 0; sample < 100; sample++)
@@ -95,9 +110,11 @@ namespace YarnScapes.Editor
             }
             Check("600_random_routes_match_independent_bfs_and_adjacency", true);
 
-            var level = new ResourcesLevelRepository().Load("level_326863");
+            var level = new ResourcesLevelRepository().Load(FrameworkVerification.GingerKittenId);
             var live = new FillSession(new BoardState(YarnScapesComposition.Grid(level)));
             var regions = 0; var steps = 0; var uniqueFills = 0;
+            int background = level.backgroundColorIndex;
+            Check("retained_kitten_has_a_background_spool", level.palette.Length == background + 1);
             for (var color = 0; color < level.palette.Length; color++)
             {
                 int seed;
@@ -106,9 +123,14 @@ namespace YarnScapes.Editor
                     live.TryStart(seed, color); regions++;
                     while (live.Advance(out var step)) { steps++; if (step.NewlyFilled) uniqueFills++; }
                 }
+                if (color == background - 1)
+                {
+                    Check("original_535_kitten_stitches_in_19_regions", uniqueFills == 535 && regions == 19 && steps == 2 * 535 - 19);
+                    Check("foreground_requires_background_before_completion", !live.State.IsComplete && live.State.Remaining(background) == 489);
+                }
             }
-            Check("real_level_1334_cells_32_regions", live.State.IsComplete && uniqueFills == 1334 && regions == 32);
-            Check("real_level_keeps_backtracking_steps", steps == 2 * 1334 - 32);
+            Check("full_kitten_chart_reachable", live.State.IsComplete && uniqueFills == 1024 && live.State.TotalCount == uniqueFills);
+            Check("full_level_keeps_backtracking_steps", steps == 2 * uniqueFills - regions);
             var restored = new BoardState(live.State.Definition); restored.Restore(live.State.GetFilledIndices());
             Check("real_level_snapshot_roundtrip", restored.IsComplete && restored.GetFilledIndices().SequenceEqual(live.State.GetFilledIndices()));
 
@@ -117,7 +139,7 @@ namespace YarnScapes.Editor
             {
                 new LocalProgressStore(temporary).SaveLevel(level, restored.FilledCount, true, restored.GetFilledIndices());
                 var record = new LocalProgressStore(temporary).Get(level.levelId);
-                Check("existing_save_schema_roundtrip", record.completed && record.totalCells == 1334 && record.rewardGems == level.rewardGems && record.filledIndices.SequenceEqual(restored.GetFilledIndices()));
+                Check("existing_save_schema_roundtrip", record.completed && record.totalCells == live.State.TotalCount && record.rewardGems == level.rewardGems && record.filledIndices.SequenceEqual(restored.GetFilledIndices()));
             }
             finally { if (File.Exists(temporary)) File.Delete(temporary); }
             Check("core_has_no_unity_reference", !typeof(GridDefinition).Assembly.GetReferencedAssemblies().Any(x => x.Name.StartsWith("Unity")));

@@ -1,0 +1,205 @@
+{
+    "scene": "Bootstrap",
+    "buildGUID": "afc9509dbdd14b11b17519e87d95855f",
+    "unityVersion": "2022.3.62f2",
+    "development": false,
+    "localFontPreview": true,
+    "rootVisible": true,
+    "logicalWidth": 576,
+    "logicalHeight": 768,
+    "checks": [
+        {
+            "id": "bootstrap",
+            "detail": "Bootstrap / Library",
+            "passed": true
+        },
+        {
+            "id": "gallery-settings-edge",
+            "detail": "left edge +1 canvas unit | bounds=(x:1026.78, y:1400.88, width:96.00, height:96.00) | point=(1028.78, 1448.88) | canvasScale=2",
+            "passed": true
+        },
+        {
+            "id": "settings-entry",
+            "detail": "Settings",
+            "passed": true
+        },
+        {
+            "id": "persist-Music",
+            "detail": "disk True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "persist-Sound",
+            "detail": "disk True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "persist-AutoColor",
+            "detail": "disk True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "persist-ShowCompleted",
+            "detail": "disk True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "persist-availability",
+            "detail": "disk Playable -> All -> Playable",
+            "passed": true
+        },
+        {
+            "id": "exit-dialog",
+            "detail": "DialogCancel=(x:236.00, y:619.00, width:332.00, height:88.00) hit=DialogCancel enabled=True / DialogConfirm=(x:584.00, y:615.00, width:332.00, height:92.00) hit=DialogConfirm enabled=True / Home Library",
+            "passed": true
+        },
+        {
+            "id": "cancel-exit",
+            "detail": "Library",
+            "passed": true
+        },
+        {
+            "id": "unavailable-artwork",
+            "detail": "Unknown catalog ID dismissed by normal error action",
+            "passed": true
+        },
+        {
+            "id": "daily-empty",
+            "detail": "listed=0",
+            "passed": true
+        },
+        {
+            "id": "daily-settings-edge",
+            "detail": "left edge +1 canvas unit | bounds=(x:1026.78, y:1400.88, width:96.00, height:96.00) | point=(1028.78, 1448.88) | canvasScale=2",
+            "passed": true
+        },
+        {
+            "id": "daily-settings-open",
+            "detail": "Settings",
+            "passed": true
+        },
+        {
+            "id": "daily-settings-return",
+            "detail": "Daily / 0 / level_90000006",
+            "passed": true
+        },
+        {
+            "id": "calendar-months",
+            "detail": "December 2026 -> November 2026 -> December 2026",
+            "passed": true
+        },
+        {
+            "id": "collection-in-progress",
+            "detail": "listed=2",
+            "passed": true
+        },
+        {
+            "id": "collection-completed",
+            "detail": "listed=1",
+            "passed": true
+        },
+        {
+            "id": "collection-settings-edge",
+            "detail": "left edge +1 canvas unit | bounds=(x:1026.78, y:1400.88, width:96.00, height:96.00) | point=(1028.78, 1448.88) | canvasScale=2",
+            "passed": true
+        },
+        {
+            "id": "collection-settings-open",
+            "detail": "Settings",
+            "passed": true
+        },
+        {
+            "id": "collection-settings-return",
+            "detail": "My / 1 / level_90000006",
+            "passed": true
+        },
+        {
+            "id": "camera-detail",
+            "detail": "level_90000003",
+            "passed": true
+        },
+        {
+            "id": "camera-category",
+            "detail": "Objects",
+            "passed": true
+        },
+        {
+            "id": "cancel-replay",
+            "detail": "completed=True",
+            "passed": true
+        },
+        {
+            "id": "detail-settings-return",
+            "detail": "Complete / level_90000003",
+            "passed": true
+        },
+        {
+            "id": "detail-collection-return",
+            "detail": "My / 1",
+            "passed": true
+        },
+        {
+            "id": "restore-sunflower",
+            "detail": "level_90000006 / 240 / 720 / 3",
+            "passed": true
+        },
+        {
+            "id": "spool-live-label",
+            "detail": "selected=2",
+            "passed": true
+        },
+        {
+            "id": "weave-settings-edge",
+            "detail": "left edge +1 canvas unit | bounds=(x:1022.00, y:1400.88, width:96.00, height:96.00) | point=(1024.00, 1448.88) | canvasScale=2",
+            "passed": true
+        },
+        {
+            "id": "game-persist-Sound",
+            "detail": "disk True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "game-persist-AutoColor",
+            "detail": "disk True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "game-settings-persist",
+            "detail": "disk music True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "save-error",
+            "detail": "stitches=271",
+            "passed": true
+        },
+        {
+            "id": "stitch-saved-retry",
+            "detail": "before=240, after=271, disk=271",
+            "passed": true
+        },
+        {
+            "id": "replay-resets-selected-piece",
+            "detail": "camera=0 / sunflower=271",
+            "passed": true
+        },
+        {
+            "id": "last-stitch-completes",
+            "detail": "disk=908/908",
+            "passed": true
+        },
+        {
+            "id": "next-artwork",
+            "detail": "level_90000002",
+            "passed": true
+        },
+        {
+            "id": "return-library",
+            "detail": "Library",
+            "passed": true
+        }
+    ],
+    "cardsAtStartup": [],
+    "regularFont": "macOS CoreText / Baskerville",
+    "boldFont": "macOS CoreText / Baskerville-SemiBold"
+}

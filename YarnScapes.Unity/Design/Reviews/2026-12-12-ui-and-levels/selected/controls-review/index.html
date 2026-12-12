@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>主按钮与线轴 · 五种屏幕比例对照</title>
+  <style>
+    :root { color-scheme:light; --paper:#faf7f0; --panel:#fffcf6; --ink:#232925; --muted:#536258; --green:#26704d; --rule:#d7d5c8; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
+    main { width:min(1100px,100%); margin:auto; padding:24px clamp(16px,4vw,52px) 48px; }
+    a { color:var(--green); text-underline-offset:.2em; }
+    h1,h2,p,figure { margin:0; }
+    .top { display:flex; justify-content:space-between; align-items:center; gap:12px; padding-bottom:12px; border-bottom:1px solid var(--rule); }
+    .brand { font:600 23px/1.2 Baskerville,Georgia,serif; color:#2c4939; }
+    .top a,.links { font-size:14px; }
+    h1 { font:600 clamp(30px,4.5vw,48px)/1.24 "Songti SC",STSong,Georgia,serif; margin:24px 0 8px; }
+    .intro { color:var(--muted); }
+    .links { display:flex; flex-wrap:wrap; gap:8px 18px; margin:14px 0 22px; }
+    .filters { border-block:1px solid var(--rule); display:grid; gap:10px; padding:13px 0; }
+    .filter { display:flex; gap:6px 12px; flex-wrap:wrap; align-items:center; }
+    .label { width:40px; font-size:14px; color:#34443c; }
+    .choices { display:flex; gap:5px; flex-wrap:wrap; }
+    .choices button { border:1px solid #c4ccbf; border-radius:8px; background:var(--panel); color:#34443c; min-height:44px; padding:7px 12px; font:inherit; font-size:14px; font-weight:500; line-height:1.2; cursor:pointer; }
+    .choices button[aria-pressed="true"] { color:white; border-color:var(--green); background:var(--green); font-weight:650; }
+    a:focus-visible,button:focus-visible { outline:3px solid #245f47; outline-offset:3px; }
+    .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(10px,3vw,34px); align-items:start; margin:23px 0 12px; }
+    .pair figure { min-width:0; }
+    .pair figcaption { margin-bottom:9px; font-size:clamp(15px,2vw,20px); font-weight:650; }
+    .pair figure:last-of-type figcaption { color:var(--green); }
+    .pair a { display:block; }
+    .pair img { display:block; width:100%; height:auto; border:1px solid var(--rule); border-radius:6px; }
+    .caption { color:var(--muted); min-height:2em; font-size:14px; }
+    @media(max-width:600px) { main {padding-top:15px;} .filter { display:block; } .label { display:block; width:auto; margin-bottom:4px; } .choices button { padding:7px 9px; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="top"><span class="brand" lang="en">YarnScapes</span><a href="../../index.html">设计评审</a></div>
+    <h1>主按钮与线轴 · 实屏对照</h1>
+    <p class="intro">同一份向日葵存档，已织 240 / 720 针，默认选中 4 号线轴。选尺寸和页面后，两侧同步切换；点截图可看原尺寸。</p>
+    <nav class="links" aria-label="样稿与图片">
+      <a href="../controls.html">体验新版样稿</a>
+      <a href="overview.jpg">五种比例全图</a>
+      <a href="details.jpg">按钮与线轴局部对比</a>
+      <a href="../friendly-review/index.html">最新样稿 · 背景与图库分类</a>
+    </nav>
+  </header>
+  <div class="filters">
+    <div class="filter"><span class="label" id="size-label">视口</span>
+      <div class="choices" role="group" aria-labelledby="size-label" data-filter="size">
+        <button type="button" data-value="360" aria-pressed="false">360 × 800</button>
+        <button type="button" data-value="376" aria-pressed="false">376 × 668</button>
+        <button type="button" data-value="390" aria-pressed="true">390 × 844</button>
+        <button type="button" data-value="576" aria-pressed="false">576 × 768</button>
+        <button type="button" data-value="700" aria-pressed="false">700 × 740</button>
+      </div>
+    </div>
+    <div class="filter"><span class="label" id="view-label">界面</span>
+      <div class="choices" role="group" aria-labelledby="view-label" data-filter="view">
+        <button type="button" data-value="library" aria-pressed="true">图库</button>
+        <button type="button" data-value="weave" aria-pressed="false">编织</button>
+        <button type="button" data-value="collection" aria-pressed="false">收藏</button>
+      </div>
+    </div>
+  </div>
+  <div class="pair">
+    <figure data-version="before"><figcaption>上版 · 自然绿</figcaption><a href="screens/before-library-390.webp"><img src="screens/before-library-390.webp" width="780" height="1688" alt="上版图库截图，390 × 844"></a></figure>
+    <figure data-version="after"><figcaption>新版 · 拼豆与填色控件</figcaption><a href="screens/after-library-390.webp"><img src="screens/after-library-390.webp" width="780" height="1688" alt="新版图库截图，390 × 844"></a></figure>
+  </div>
+  <p class="caption" aria-live="polite"></p>
+</main>
+<script>
+  const heights = {360:800,376:668,390:844,576:768,700:740};
+  const names = {library:"图库",weave:"编织",collection:"收藏"};
+  const notes = {library:"对照续织卡上 Continue 按钮的顶边、底边与文字。",weave:"对照底部六个线轴、选中环和色号，与上方画布的位置。",collection:"对照作品卡、分组与底部导航的位置。"};
+  const state = {size:"390",view:"library"};
+  function update() {
+    const {size,view} = state;
+    const height = heights[size];
+    for (const group of document.querySelectorAll("[data-filter]")) {
+      for (const item of group.querySelectorAll("button")) {
+        item.setAttribute("aria-pressed",String(state[group.dataset.filter] === item.dataset.value));
+      }
+    }
+    for (const figure of document.querySelectorAll("[data-version]")) {
+      const version = figure.dataset.version;
+      // Both captures of Collection have identical pixels at each viewport.
+      const captureVersion = view === 'collection' ? 'after' : version;
+      const href = 'screens/'+captureVersion+'-'+view+'-'+size+'.webp';
+      const img = figure.querySelector("img");
+      img.width = Number(size)*2; img.height = height*2;
+      img.alt = (version === "before" ? "上版" : "新版")+names[view]+"截图，"+size+" × "+height;
+      img.src = href;
+      figure.querySelector("a").href = href;
+    }
+    document.querySelector(".caption").textContent=size+" × "+height+" · "+names[view]+"。"+notes[view];
+  }
+  for (const group of document.querySelectorAll("[data-filter]")) {
+    group.addEventListener("click", event => {
+      const item = event.target.closest("button");
+      if (!item) return;
+      state[group.dataset.filter] = item.dataset.value;
+      update();
+    });
+  }
+  update();
+</script>
+</body>
+</html>

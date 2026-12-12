@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>编织与收藏 · 五屏对照</title><style>
+:root{font:16px/1.55 system-ui,sans-serif;color:#233128;background:#f4f5ef}body{max-width:1050px;margin:auto;padding:26px}h1{font-size:clamp(26px,4vw,41px);letter-spacing:-.04em;margin:0}p{max-width:890px}.controls{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}label{display:grid;gap:3px;color:#374b3d;font-size:14px;font-weight:650}select{font:inherit;background:white;color:#203a28;border:1px solid #96a996;border-radius:7px;padding:7px 10px}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}figure{margin:0;min-width:0}figcaption{margin:6px 0;font-weight:700}.compare canvas{display:block;background:#e6e8df;width:100%;height:clamp(240px,52vh,630px);object-fit:contain;object-position:top center;border-radius:7px}a{color:#236844}.muted{color:#526154}table{border-collapse:collapse;margin:6px 0;min-width:550px;font-variant-numeric:tabular-nums}th,td{padding:7px 12px;border-bottom:1px solid #ccd3c8;text-align:left}th{font-size:14px}.scroll{overflow-x:auto}summary{cursor:pointer;font-weight:650}h2{font-size:21px;margin-bottom:5px}.readout{background:#e7efe2;border-radius:8px;padding:10px 15px;min-height:1.5em;margin-bottom:8px}small{font-size:13px}button{font:inherit}@media(max-width:600px){body{padding:11px}.compare{gap:5px}.compare canvas{height:41vh}figcaption{font-size:13px}.controls{gap:6px}select{max-width:160px}td,th{padding:6px}}
+</style><h1>编织与收藏</h1><p>五种屏幕比例，使用同一存档拍摄。可切换整页、作品、底色、边框、编号和选中环，查看每个区域与确认稿的距离。</p>
+<div class="controls"><label>界面<select id="page"><option value="weave">编织</option><option value="collection">收藏</option></select></label><label>屏幕<select id="width"></select></label><label>比较方式<select id="pair"></select></label><label>画面区域<select id="region"></select></label></div>
+<div class="readout" id="readout"></div><div class="compare" id="compare"><figure><figcaption id="lefttitle"></figcaption><a id="leftfile"><canvas id="left"></canvas></a></figure><figure><figcaption id="righttitle"></figcaption><a id="rightfile"><canvas id="right"></canvas></a></figure></div>
+<small class="muted">点击任一图可打开对应完整原生帧。局部显示包围框，指标只统计该区域掩膜内的像素。</small>
+<h2>当前规格的测量</h2><div class="scroll" id="metrics"></div>
+<details><summary>查看本区域五种尺寸合计</summary><div class="scroll" id="total"></div></details>
+<p>完全相同要求 RGBA 四通道全同。平均色差是 RGB 三通道绝对差均值，取值 0 到 255。显著差异指任意通道绝对差达到 16。各区域共享像素时单独计算。</p>
+<p id="sources"></p><p><a href="README.md">范围与复跑说明</a> · <a href="result.json">全部分区数据</a></p>
+<script>const R=__REPORT__,N=__LABELS__,B=__BASIS__,S=__STAGES__,$=x=>document.getElementById(x);const stages=Object.keys(R.stages);
+for(const w of [[360,800],[376,668],[390,844],[576,768],[700,740]])$('width').add(new Option(w.join(' × '),w[0]));
+const params=new URLSearchParams(location.search);$('width').value=params.get('width')||'390';$('page').value=params.get('page')==='collection'?'collection':'weave';
+function choices(){const p=$('page').value,v=$('region').value,mode=$('pair').value;$('region').replaceChildren();for(const k of B[p])$('region').add(new Option(N[k]||k,k));
+if(p==='weave')for(let i=1;i<=6;i++){for(const k of ['spool-','number-'])$('region').add(new Option(i+'号'+(k==='spool-'?'线轴':'编号'),k+i));}
+if([...$('region').options].some(o=>o.value===v))$('region').value=v;
+const ok=stages.filter(stage=>R.stages[stage].cases.some(c=>c.page===p));$('pair').replaceChildren();const newest=ok.at(-1);
+$('pair').add(new Option('确认稿 / '+S[newest],'reference,'+newest));
+if(newest!=='before')$('pair').add(new Option('上轮 / '+S[newest],'before,'+newest));
+if(ok.length>1)$('pair').add(new Option('确认稿 / 替换前','reference,before'));
+if(ok.includes('before-figures')&&newest==='final')$('pair').add(new Option('编号更新前 / 最终','before-figures,final'));
+if(ok.includes('stage1')&&newest==='final')$('pair').add(new Option('第一阶段 / 最终','stage1,final'));
+if([...$('pair').options].some(o=>o.value===mode))$('pair').value=mode;}
+const format=(v,n=2)=>v.toLocaleString('zh-CN',{minimumFractionDigits:n,maximumFractionDigits:n});
+const percent=(x,y)=>100*x/y;function table(all){const id=$('page').value+'-'+$('width').value,k=$('region').value;
+let rows=stages.map(s=>{const d=R.stages[s],c=d.cases.find(c=>c.id===id);if(!c)return '';const r=all?d.summary[c.page+':'+k]:c.regions[k];return '<tr><td>'+S[s]+'</td><td>'+format(percent(r.equalRGBA,r.pixels))+'%</td><td>'+format(percent(r.equalRGB,r.pixels))+'%</td><td>'+format(r.sumRGBDelta/r.pixels/3,3)+'</td><td>'+format(percent(r.significant,r.pixels))+'%</td><td>'+format(r.pixels,0)+'</td></tr>'}).join('');
+return '<table><tr><th>游戏画面</th><th>RGBA 严格相同</th><th>RGB 相同</th><th>RGB 平均色差</th><th>显著差异</th><th>参与像素</th></tr>'+rows+'</table>';}
+let epoch=0;async function show(){const seq=++epoch,p=$('page').value,w=$('width').value,k=$('region').value,id=p+'-'+w;
+const c0=R.stages.before.cases.find(c=>c.id===id);const selected=$('pair').value.split(',');let names=[];
+for(const [i,s] of selected.entries()){const c=s==='reference'?c0:R.stages[s].cases.find(c=>c.id===id);const url=s==='reference'?c0.reference:c.actual;
+const key=i===0?'left':'right';const label=s==='reference'?'原确认图':S[s];names.push(label);$(key+'title').textContent=label;
+const im=new Image();im.src=url;await im.decode();if(seq!==epoch)return;const [x,y,right,bottom]=c0.regions[k].bounds;const canvas=$(key);canvas.width=right-x;canvas.height=bottom-y;
+canvas.getContext('2d').drawImage(im,x,y,right-x,bottom-y,0,0,right-x,bottom-y);$(key+'file').href=url;}
+const rows=stages.map(s=>R.stages[s].cases.find(c=>c.id===id)).filter(Boolean),latest=rows.at(-1).regions[k],prior=rows[0].regions[k];
+const pp=percent(latest.equalRGBA,latest.pixels)-percent(prior.equalRGBA,prior.pixels);
+$('readout').textContent=(N[k]||$('region').selectedOptions[0].text)+' · '+(rows.length===1?'替换前完全相同 '+format(percent(prior.equalRGBA,prior.pixels))+'%':'替换前 '+format(percent(prior.equalRGBA,prior.pixels))+'% → 本轮 '+format(percent(latest.equalRGBA,latest.pixels))+'%，变化 '+(pp>=0?'+':'')+format(pp)+' 个百分点');
+$('metrics').innerHTML=table(false);$('total').innerHTML=table(true);
+$('sources').innerHTML=rows.map(c=>'<a href="'+c.actual.replace(/\.png$/,'.json')+'">'+S[c.actual.split('/')[0]]+'元信息</a>'+(c.delta?' · <a href="'+c.delta+'">放大差异图</a>':'')).join(' · ');}
+$('page').onchange=()=>{choices();show()};for(const id of ['width','pair','region'])$(id).onchange=show;choices();if(params.has('region'))$('region').value=params.get('region');show();</script></html>

@@ -42,11 +42,11 @@ namespace YarnScapes.Presentation
             for(var y=0;y<h;y++)for(var x=0;x<w;x++)
             {
                 var d=RoundedDistance(new Vector2(x+.5f-w*.5f,y+.5f-h*.5f),new Vector2(w*.5f-1,h*.5f-1),46);
-                var t=y/(float)h;var body=track?Color.Lerp(YarnTheme.Hex(0xC3E2F8),YarnTheme.Hex(0xB8DCF4),t):progress?Color.Lerp(YarnTheme.Hex(0x00AFC8),YarnTheme.Hex(0x03C1D4),t):Color.Lerp(YarnTheme.Hex(0x00A9D5),YarnTheme.Hex(0x00B7E3),t);
-                var rim=track?Color.white:Color.Lerp(YarnTheme.SelectedBase,YarnTheme.Hex(0x89EBF5),t*t);
+                var t=y/(float)h;var body=track?Color.Lerp(YarnTheme.Hex(0xC3E2F8),YarnTheme.Hex(0xB8DCF4),t):progress?Color.Lerp(YarnTheme.Hex(0x006477),YarnTheme.Hex(0x007387),t):Color.Lerp(YarnTheme.Hex(0x00A9D5),YarnTheme.Hex(0x00B7E3),t);
+                var rim=track?Color.white:progress?YarnTheme.Hex(0x00586C):Color.Lerp(YarnTheme.SelectedBase,YarnTheme.Hex(0x89EBF5),t*t);
                 if(utility){body=Color.Lerp(YarnTheme.Hex(0xECF7FF),YarnTheme.Hex(0xF7FCFF),t);rim=Color.Lerp(YarnTheme.Hex(0x59B3E5),Color.white,t);}
                 var color=Color.Lerp(rim,body,Mathf.Clamp01((-d-1)/(track?4:2)));
-                if(!track&&y<5)color=utility?YarnTheme.Hex(0x59B3E5):YarnTheme.SelectedBase;
+                if(!track&&y<5)color=utility?YarnTheme.Hex(0x59B3E5):progress?rim:YarnTheme.SelectedBase;
                 color.a=Mathf.Clamp01(.5f-d);pixels[y*w+x]=color;
             }
             texture.SetPixels(pixels);texture.Apply(false,true);texture.filterMode=FilterMode.Bilinear;texture.wrapMode=TextureWrapMode.Clamp;
@@ -84,7 +84,7 @@ namespace YarnScapes.Presentation
                 paper=Sprite.Create(texture,new Rect(9,15,238,234),new Vector2(.5f,.5f),100,0,SpriteMeshType.FullRect,new Vector4(46,40,46,48));return paper;
             }
         }
-        public static void Backdrop(Image image,string page="home")
+        public static void Backdrop(Image image)
         {
             if(backdrop==null)
             {
@@ -102,7 +102,6 @@ namespace YarnScapes.Presentation
                 backdrop=Sprite.Create(texture,new Rect(0,0,w,h),new Vector2(.5f,.5f),100);
             }
             image.sprite=backdrop;image.color=Color.white;
-            Round7Surface.Backdrop(image,page);
         }
         private static float RoundedDistance(Vector2 p,Vector2 half,float radius)
         {

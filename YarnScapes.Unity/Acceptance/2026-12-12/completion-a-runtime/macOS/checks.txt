@@ -1,0 +1,62 @@
+PASS visual restored all but one stitch
+PASS visual saved all exact cells before result actions
+PASS visual captions and buttons appear in order
+PASS visual one reward touch and one audio playback
+PASS visual captured each milestone
+PASS visual existing piece opens static detail
+PASS visual cancel replay keeps finished record
+PASS visual confirmed replay clears only the selected work
+PASS visual restored all but one stitch
+PASS visual saved all exact cells before result actions
+PASS visual captions and buttons appear in order
+PASS visual one reward touch and one audio playback
+PASS visual captured each milestone
+PASS visual existing piece opens static detail
+PASS visual cancel replay keeps finished record
+PASS visual confirmed replay clears only the selected work
+PASS visual restored all but one stitch
+PASS visual saved all exact cells before result actions
+PASS visual captions and buttons appear in order
+PASS visual one reward touch and one audio playback
+PASS visual captured each milestone
+PASS visual existing piece opens static detail
+PASS visual cancel replay keeps finished record
+PASS visual confirmed replay clears only the selected work
+PASS visual restored all but one stitch
+PASS visual saved all exact cells before result actions
+PASS visual captions and buttons appear in order
+PASS visual one reward touch and one audio playback
+PASS visual captured each milestone
+PASS visual existing piece opens static detail
+PASS visual cancel replay keeps finished record
+PASS visual confirmed replay clears only the selected work
+PASS visual restored all but one stitch
+PASS visual saved all exact cells before result actions
+PASS visual captions and buttons appear in order
+PASS visual one reward touch and one audio playback
+PASS visual captured each milestone
+PASS visual existing piece opens static detail
+PASS visual cancel replay keeps finished record
+PASS visual confirmed replay clears only the selected work
+PASS timing restored all but one stitch
+PASS timing saved all exact cells before result actions
+PASS timing captions and buttons appear in order
+PASS timing one reward touch and one audio playback
+PASS timing next opens different unfinished work
+PASS skip restored all but one stitch
+PASS skip saved all exact cells before result actions
+PASS skip ends in accessible saved state
+PASS pause restored all but one stitch
+PASS pause saved all exact cells before result actions
+PASS pause ends in accessible saved state
+PASS reduced restored all but one stitch
+PASS reduced saved all exact cells before result actions
+PASS reduced no reward sound or touch throughout
+PASS reduced ends in accessible saved state
+PASS reduced audio was not started
+PASS reduce motion settles within 1s
+PASS muted restored all but one stitch
+PASS muted saved all exact cells before result actions
+PASS muted no reward sound or touch throughout
+PASS muted ends in accessible saved state
+PASS muted audio was not started

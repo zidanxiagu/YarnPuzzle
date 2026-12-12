@@ -1,0 +1,171 @@
+screen	control	reference	before	after	after_background	before_text_to_fabric	after_text_to_fabric	after_text_to_keyline	outcome	before_png	before_fg_x	before_fg_y	before_fg	before_bg_png	before_bg_x	before_bg_y	before_bg	after_png	after_fg_x	after_fg_y	after_fg	after_bg_png	after_bg_x	after_bg_y	after_bg
+360x800	10-zoom-dark-unselected	4.5	2.182	17.756	white glyph keyline	2.182	6.547	17.756	met	10-zoom.png	185	637	#646464	10-bare.png	185	637	#9D9D9D	10-zoom.png	185	637	#181818	10-zoom.png	185	635	#FFFFFF
+376x668	10-zoom-dark-unselected	4.5	2.487	16.865	white glyph keyline	2.487	8.66	16.865	met	10-zoom.png	316	429	#6E6E6E	10-bare.png	316	429	#B5B5B5	10-zoom.png	316	429	#181818	10-zoom.png	315	428	#F9F9F9
+390x844	10-zoom-dark-unselected	4.5	2.176	13.578	white glyph keyline	2.176	6.628	13.578	met	10-zoom.png	327	554	#656565	10-bare.png	327	554	#9E9E9E	10-zoom.png	327	554	#181818	10-zoom.png	326	555	#E1E1E1
+576x768	10-zoom-dark-unselected	4.5	2.598	17.756	white glyph keyline	2.598	9.451	17.756	met	10-zoom.png	332	409	#717171	10-bare.png	332	409	#BDBDBD	10-zoom.png	332	409	#181818	10-zoom.png	330	408	#FFFFFF
+700x740	10-zoom-dark-unselected	4.5	2.561	15.03	white glyph keyline	2.561	9.05	15.03	met	10-zoom.png	667	393	#6F6F6F	10-bare.png	667	393	#B9B9B9	10-zoom.png	667	393	#181818	10-zoom.png	666	391	#ECECEC
+360x800	10-zoom-light-unselected	4.5	2.708	17.756	white glyph keyline	2.708	10.287	17.756	met	10-zoom.png	156	370	#747474	10-bare.png	156	370	#C5C5C5	10-zoom.png	156	370	#181818	10-zoom.png	156	368	#FFFFFF
+376x668	10-zoom-light-unselected	4.5	2.708	17.756	white glyph keyline	2.708	10.287	17.756	met	10-zoom.png	162	305	#747474	10-bare.png	162	305	#C5C5C5	10-zoom.png	162	305	#181818	10-zoom.png	162	306	#FFFFFF
+390x844	10-zoom-light-unselected	4.5	2.616	17.756	white glyph keyline	2.616	9.656	17.756	met	10-zoom.png	167	393	#727272	10-bare.png	167	393	#BFBFBF	10-zoom.png	167	393	#181818	10-zoom.png	167	394	#FFFFFF
+576x768	10-zoom-light-unselected	4.5	2.561	17.756	white glyph keyline	2.561	9.05	17.756	met	10-zoom.png	284	314	#6F6F6F	10-bare.png	284	314	#B9B9B9	10-zoom.png	284	314	#181818	10-zoom.png	284	316	#FFFFFF
+700x740	10-zoom-light-unselected	4.5	2.552	17.756	white glyph keyline	2.552	9.149	17.756	met	10-zoom.png	301	347	#707070	10-bare.png	301	347	#BABABA	10-zoom.png	301	347	#181818	10-zoom.png	299	347	#FFFFFF
+360x800	10-zoom-mid-unselected	4.5	2.626	17.756	white glyph keyline	2.626	9.553	17.756	met	10-zoom.png	185	460	#717171	10-bare.png	185	460	#BEBEBE	10-zoom.png	185	460	#181818	10-zoom.png	183	460	#FFFFFF
+376x668	10-zoom-mid-unselected	4.5	2.598	17.606	white glyph keyline	2.598	9.451	17.606	met	10-zoom.png	193	336	#717171	10-bare.png	193	336	#BDBDBD	10-zoom.png	193	336	#181818	10-zoom.png	194	337	#FEFEFE
+390x844	10-zoom-mid-unselected	4.5	2.561	17.606	white glyph keyline	2.561	9.05	17.606	met	10-zoom.png	199	489	#6F6F6F	10-bare.png	199	489	#B9B9B9	10-zoom.png	199	489	#181818	10-zoom.png	198	488	#FEFEFE
+576x768	10-zoom-mid-unselected	4.5	2.616	17.756	white glyph keyline	2.616	9.656	17.756	met	10-zoom.png	237	409	#727272	10-bare.png	237	409	#BFBFBF	10-zoom.png	237	409	#181818	10-zoom.png	237	411	#FFFFFF
+700x740	10-zoom-mid-unselected	4.5	2.449	14.759	white glyph keyline	2.449	8.28	14.759	met	10-zoom.png	347	393	#6C6C6C	10-bare.png	347	393	#B1B1B1	10-zoom.png	347	393	#181818	10-zoom.png	345	393	#EAEAEA
+360x800	10-zoom-selected	4.5	9.894	9.894	fabric	9.894	9.894		met	10-zoom.png	38	252	#FFFFFF	10-bare.png	38	252	#434343	10-zoom.png	38	252	#FFFFFF	10-bare.png	38	252	#434343
+376x668	10-zoom-selected	4.5	9.894	9.894	fabric	9.894	9.894		met	10-zoom.png	39	181	#FFFFFF	10-bare.png	39	181	#434343	10-zoom.png	39	181	#FFFFFF	10-bare.png	39	181	#434343
+390x844	10-zoom-selected	4.5	10.05	10.05	fabric	10.05	10.05		met	10-zoom.png	136	168	#FFFFFF	10-bare.png	136	168	#424242	10-zoom.png	136	168	#FFFFFF	10-bare.png	136	168	#424242
+576x768	10-zoom-selected	4.5	11.202	11.202	fabric	11.202	11.202		met	10-zoom.png	143	125	#FFFFFF	10-bare.png	143	125	#3B3B3B	10-zoom.png	143	125	#FFFFFF	10-bare.png	143	125	#3B3B3B
+700x740	10-zoom-selected	4.5	10.696	10.696	fabric	10.696	10.696		met	10-zoom.png	166	119	#FFFFFF	10-bare.png	166	119	#3E3E3E	10-zoom.png	166	119	#FFFFFF	10-bare.png	166	119	#3E3E3E
+360x800	17-early-dark-unselected	4.5	2.175	13.836	white glyph keyline	2.175	4.943	13.836	met	17-early.png	186	535	#525252	17-bare.png	186	535	#878787	17-early.png	186	535	#181818	17-early.png	186	534	#E3E3E3
+376x668	17-early-dark-unselected	4.5	1.908	17.756	white glyph keyline	1.908	4.137	17.756	met	17-early.png	313	402	#4F4F4F	17-bare.png	313	402	#7A7A7A	17-early.png	313	402	#181818	17-early.png	312	402	#FFFFFF
+390x844	17-early-dark-unselected	4.5	1.935	17.756	white glyph keyline	1.935	4.195	17.756	met	17-early.png	350	418	#4F4F4F	17-bare.png	350	418	#7B7B7B	17-early.png	350	418	#181818	17-early.png	351	418	#FFFFFF
+576x768	17-early-dark-unselected	4.5	1.885	17.756	white glyph keyline	1.885	4.022	17.756	met	17-early.png	554	382	#4E4E4E	17-bare.png	554	382	#787878	17-early.png	554	382	#181818	17-early.png	553	382	#FFFFFF
+700x740	17-early-dark-unselected	4.5	1.286	17.756	white glyph keyline	1.286	2.956	17.756	met	17-early.png	146	406	#454545	17-bare.png	146	406	#555555	17-early.png	146	403	#181818	17-early.png	146	404	#FFFFFF
+360x800	17-early-light-unselected	4.5	3.093	17.756	white glyph keyline	3.093	8.469	17.756	met	17-early.png	220	362	#5E5E5E	17-bare.png	220	362	#B3B3B3	17-early.png	220	362	#181818	17-early.png	219	362	#FFFFFF
+376x668	17-early-light-unselected	4.5	3.554	17.756	white glyph keyline	3.554	10.504	17.756	met	17-early.png	158	330	#636363	17-bare.png	158	330	#C7C7C7	17-early.png	158	330	#181818	17-early.png	158	329	#FFFFFF
+390x844	17-early-light-unselected	4.5	3.276	17.756	white glyph keyline	3.276	9.249	17.756	met	17-early.png	52	555	#606060	17-bare.png	52	555	#BBBBBB	17-early.png	52	555	#181818	17-early.png	52	556	#FFFFFF
+576x768	17-early-light-unselected	4.5	3.368	17.756	white glyph keyline	3.368	9.656	17.756	met	17-early.png	260	382	#616161	17-bare.png	260	382	#BFBFBF	17-early.png	260	382	#181818	17-early.png	259	382	#FFFFFF
+700x740	17-early-light-unselected	4.5	3.534	17.756	white glyph keyline	3.534	10.287	17.756	met	17-early.png	306	368	#626262	17-bare.png	306	368	#C5C5C5	17-early.png	306	368	#181818	17-early.png	306	369	#FFFFFF
+360x800	17-early-mid-unselected	4.5	2.923	17.756	white glyph keyline	2.923	7.643	17.756	met	17-early.png	25	443	#5B5B5B	17-bare.png	25	443	#AAAAAA	17-early.png	25	443	#181818	17-early.png	24	443	#FFFFFF
+376x668	17-early-mid-unselected	4.5	3.071	17.756	white glyph keyline	3.071	8.28	17.756	met	17-early.png	266	342	#5D5D5D	17-bare.png	266	342	#B1B1B1	17-early.png	266	342	#181818	17-early.png	265	342	#FFFFFF
+390x844	17-early-mid-unselected	4.5	3.058	17.756	white glyph keyline	3.058	8.374	17.756	met	17-early.png	201	617	#5E5E5E	17-bare.png	201	617	#B2B2B2	17-early.png	201	617	#181818	17-early.png	200	617	#FFFFFF
+576x768	17-early-mid-unselected	4.5	3.162	17.756	white glyph keyline	3.162	8.66	17.756	met	17-early.png	463	345	#5E5E5E	17-bare.png	463	345	#B5B5B5	17-early.png	463	345	#181818	17-early.png	464	345	#FFFFFF
+700x740	17-early-mid-unselected	4.5	3.002	17.756	white glyph keyline	3.002	8.095	17.756	met	17-early.png	323	528	#5D5D5D	17-bare.png	323	528	#AFAFAF	17-early.png	323	528	#181818	17-early.png	322	527	#FFFFFF
+360x800	17-early-selected	4.5	8.927	8.927	fabric	8.927	8.927		met	17-early.png	81	384	#FEFEFE	17-bare.png	81	384	#494949	17-early.png	81	384	#FEFEFE	17-bare.png	81	384	#494949
+376x668	17-early-selected	4.5	10.531	10.531	fabric	10.531	10.531		met	17-early.png	194	222	#FFFFFF	17-bare.png	194	222	#3F3F3F	17-early.png	194	222	#FFFFFF	17-bare.png	194	222	#3F3F3F
+390x844	17-early-selected	4.5	9.588	9.588	fabric	9.588	9.588		met	17-early.png	89	404	#FFFFFF	17-bare.png	89	404	#454545	17-early.png	89	404	#FFFFFF	17-bare.png	89	404	#454545
+576x768	17-early-selected	4.5	9.74	9.74	fabric	9.74	9.74		met	17-early.png	243	254	#FFFFFF	17-bare.png	243	254	#444444	17-early.png	243	254	#FFFFFF	17-bare.png	243	254	#444444
+700x740	17-early-selected	4.5	10.05	10.05	fabric	10.05	10.05		met	17-early.png	271	244	#FFFFFF	17-bare.png	271	244	#424242	17-early.png	271	244	#FFFFFF	17-bare.png	271	244	#424242
+360x800	calendar-play	4.5	2.669	5.591	adjacent UI surface				met	04-calendar-play.png	188	289	#EEF8FE	04-calendar-play.png	185	288	#00A5D1	04-calendar-play.png	169	275	#072658	04-calendar-play.png	166	275	#00ADD9
+376x668	calendar-play	4.5	2.57	6.121	adjacent UI surface				met	04-calendar-play.png	197	278	#F9FDFE	04-calendar-play.png	200	278	#00ADD9	04-calendar-play.png	197	278	#081C4F	04-calendar-play.png	194	278	#00ACD8
+390x844	calendar-play	4.5	2.57	6.143	adjacent UI surface				met	04-calendar-play.png	204	299	#F9FDFE	04-calendar-play.png	207	299	#00ADD9	04-calendar-play.png	204	299	#081D4F	04-calendar-play.png	201	299	#00ADD9
+576x768	calendar-play	4.5	2.622	6.307	adjacent UI surface				met	04-calendar-play.png	275	318	#FDFFFF	04-calendar-play.png	272	318	#00ADD9	04-calendar-play.png	275	318	#081A4D	04-calendar-play.png	272	318	#00ADD9
+700x740	calendar-play	4.5	2.627	6.307	adjacent UI surface				met	04-calendar-play.png	360	308	#FEFFFF	04-calendar-play.png	357	308	#00ADD9	04-calendar-play.png	354	305	#081A4D	04-calendar-play.png	348	304	#00ADD9
+360x800	category-selected	4.5	2.575	6.504	adjacent UI surface				met	01-library.png	48	97	#FFFFFF	01-library.png	41	96	#00AFDB	01-library.png	48	97	#08194C	01-library.png	41	97	#00AFDB
+376x668	category-selected	4.5	2.547	6.575	adjacent UI surface				met	01-library.png	54	99	#FFFFFF	01-library.png	51	99	#00B0DC	01-library.png	54	99	#08194C	01-library.png	51	99	#00B0DC
+390x844	category-selected	4.5	2.547	6.575	adjacent UI surface				met	01-library.png	56	103	#FFFFFF	01-library.png	53	103	#00B0DC	01-library.png	56	103	#08194C	01-library.png	53	103	#00B0DC
+576x768	category-selected	4.5	2.547	6.575	adjacent UI surface				met	01-library.png	63	114	#FFFFFF	01-library.png	60	114	#00B0DC	01-library.png	63	114	#08194C	01-library.png	60	114	#00B0DC
+700x740	category-selected	4.5	2.547	6.575	adjacent UI surface				met	01-library.png	59	110	#FFFFFF	01-library.png	67	110	#00B0DC	01-library.png	59	110	#08194C	01-library.png	56	109	#00B0DC
+360x800	collection-filter	4.5	2.547	6.575	adjacent UI surface				met	05-collection.png	93	126	#FFFFFF	05-collection.png	97	125	#00B0DC	05-collection.png	95	127	#08194C	05-collection.png	74	127	#00B0DC
+376x668	collection-filter	4.5	2.547	6.504	adjacent UI surface				met	05-collection.png	99	131	#FFFFFF	05-collection.png	78	131	#00B0DC	05-collection.png	101	133	#08194C	05-collection.png	93	134	#00AFDB
+390x844	collection-filter	4.5	2.575	6.504	adjacent UI surface				met	05-collection.png	104	138	#FFFFFF	05-collection.png	96	139	#00AFDB	05-collection.png	104	138	#08194C	05-collection.png	96	139	#00AFDB
+576x768	collection-filter	4.5	2.575	6.504	adjacent UI surface				met	05-collection.png	172	153	#FFFFFF	05-collection.png	163	154	#00AFDB	05-collection.png	172	153	#08194C	05-collection.png	163	154	#00AFDB
+700x740	collection-filter	4.5	2.547	6.575	adjacent UI surface				met	05-collection.png	239	147	#FFFFFF	05-collection.png	214	147	#00B0DC	05-collection.png	239	147	#08194C	05-collection.png	214	147	#00B0DC
+360x800	collection-primary	4.5	2.903	5.411	adjacent UI surface				met	05-collection.png	194	474	#FFF7E6	05-collection.png	210	474	#FB5E44	05-collection.png	194	474	#08194C	05-collection.png	197	474	#FB5E43
+376x668	collection-primary	4.5	2.887	5.413	adjacent UI surface				met	05-collection.png	203	411	#FFF7E6	05-collection.png	206	410	#FB5F44	05-collection.png	203	411	#08194C	05-collection.png	207	411	#FB5E44
+390x844	collection-primary	4.5	2.87	5.474	adjacent UI surface				met	05-collection.png	212	498	#FFF7E6	05-collection.png	216	499	#FB6046	05-collection.png	212	498	#08194C	05-collection.png	216	499	#FB6046
+576x768	collection-primary	4.5	2.887	5.413	adjacent UI surface				met	05-collection.png	306	472	#FFF7E6	05-collection.png	309	472	#FB5F44	05-collection.png	306	472	#08194C	05-collection.png	324	473	#FB5E44
+700x740	collection-primary	4.5	2.887	5.441	adjacent UI surface				met	05-collection.png	366	454	#FFF7E6	05-collection.png	369	455	#FB5F44	05-collection.png	366	454	#08194C	05-collection.png	369	455	#FB5F44
+360x800	collection-primary-icon	3	2.887	5.413	adjacent UI surface				met	05-collection.png	70	473	#FFF7E6	05-collection.png	83	474	#FB5F44	05-collection.png	70	473	#08194C	05-collection.png	112	474	#FB5E44
+376x668	collection-primary-icon	3	2.887	5.441	adjacent UI surface				met	05-collection.png	73	410	#FFF7E6	05-collection.png	90	411	#FB5F44	05-collection.png	73	410	#08194C	05-collection.png	90	411	#FB5F44
+390x844	collection-primary-icon	3	2.887	5.441	adjacent UI surface				met	05-collection.png	75	501	#FFF7E6	05-collection.png	89	502	#FB5F44	05-collection.png	75	501	#08194C	05-collection.png	89	502	#FB5F44
+576x768	collection-primary-icon	3	2.887	5.413	adjacent UI surface				met	05-collection.png	155	472	#FFF7E6	05-collection.png	170	472	#FB5F44	05-collection.png	155	472	#08194C	05-collection.png	175	471	#FB5E44
+700x740	collection-primary-icon	3	2.887	5.413	adjacent UI surface				met	05-collection.png	222	455	#FFF7E6	05-collection.png	237	455	#FB5F44	05-collection.png	222	455	#08194C	05-collection.png	238	455	#FB5E44
+360x800	complete-primary	4.5	2.887	5.441	adjacent UI surface				met	15-complete.png	177	659	#FFF7E6	15-complete.png	180	658	#FB5F44	15-complete.png	177	659	#08194C	15-complete.png	180	658	#FB5F44
+376x668	complete-primary	4.5	2.887	5.441	adjacent UI surface				met	15-complete.png	185	567	#FFF7E6	15-complete.png	188	567	#FB5F44	15-complete.png	185	567	#08194C	15-complete.png	188	567	#FB5F44
+390x844	complete-primary	4.5	2.887	5.441	adjacent UI surface				met	15-complete.png	192	697	#FFF7E6	15-complete.png	179	698	#FB5F44	15-complete.png	192	697	#08194C	15-complete.png	179	698	#FB5F44
+576x768	complete-primary	4.5	2.887	5.441	adjacent UI surface				met	15-complete.png	285	652	#FFF7E6	15-complete.png	289	653	#FB5F44	15-complete.png	285	652	#08194C	15-complete.png	289	653	#FB5F44
+700x740	complete-primary	4.5	2.887	5.443	adjacent UI surface				met	15-complete.png	347	628	#FFF7E6	15-complete.png	349	628	#FB5F44	15-complete.png	347	628	#08194C	15-complete.png	350	628	#FB5F45
+360x800	game-off	4.5	15.19	15.19	adjacent UI surface				met	12-game-off.png	273	364	#08194C	12-game-off.png	267	364	#E8F6FE	12-game-off.png	273	364	#08194C	12-game-off.png	267	364	#E8F6FE
+376x668	game-off	4.5	15.093	15.093	adjacent UI surface				met	12-game-off.png	288	297	#08194C	12-game-off.png	279	297	#E8F5FE	12-game-off.png	288	297	#08194C	12-game-off.png	279	297	#E8F5FE
+390x844	game-off	4.5	15.19	15.19	adjacent UI surface				met	12-game-off.png	297	383	#08194C	12-game-off.png	303	383	#E8F6FE	12-game-off.png	297	383	#08194C	12-game-off.png	303	383	#E8F6FE
+576x768	game-off	4.5	15.19	15.19	adjacent UI surface				met	12-game-off.png	403	341	#08194C	12-game-off.png	394	341	#E8F6FE	12-game-off.png	403	341	#08194C	12-game-off.png	394	341	#E8F6FE
+700x740	game-off	4.5	15.093	15.093	adjacent UI surface				met	12-game-off.png	461	329	#08194C	12-game-off.png	452	329	#E8F5FE	12-game-off.png	461	329	#08194C	12-game-off.png	452	329	#E8F5FE
+360x800	game-on	4.5	2.683	6.243	adjacent UI surface				met	11-game-settings.png	277	364	#FFFFFF	11-game-settings.png	271	364	#00ABD9	11-game-settings.png	277	364	#08194C	11-game-settings.png	271	364	#00ABD9
+376x668	game-on	4.5	2.683	6.243	adjacent UI surface				met	11-game-settings.png	290	296	#FFFFFF	11-game-settings.png	283	296	#00ABD9	11-game-settings.png	290	296	#08194C	11-game-settings.png	283	296	#00ABD9
+390x844	game-on	4.5	2.683	6.243	adjacent UI surface				met	11-game-settings.png	300	383	#FFFFFF	11-game-settings.png	293	383	#00ABD9	11-game-settings.png	300	383	#08194C	11-game-settings.png	293	383	#00ABD9
+576x768	game-on	4.5	2.683	6.243	adjacent UI surface				met	11-game-settings.png	405	341	#FFFFFF	11-game-settings.png	398	341	#00ABD9	11-game-settings.png	405	341	#08194C	11-game-settings.png	398	341	#00ABD9
+700x740	game-on	4.5	2.683	6.243	adjacent UI surface				met	11-game-settings.png	462	328	#FFFFFF	11-game-settings.png	455	328	#00ABD9	11-game-settings.png	462	328	#08194C	11-game-settings.png	456	328	#00ABD9
+360x800	game-primary	4.5	2.887	5.441	adjacent UI surface				met	11-game-settings.png	180	476	#FFF7E6	11-game-settings.png	162	476	#FB5F44	11-game-settings.png	180	476	#08194C	11-game-settings.png	162	476	#FB5F44
+376x668	game-primary	4.5	2.903	5.413	adjacent UI surface				met	11-game-settings.png	188	414	#FFF7E6	11-game-settings.png	196	415	#FB5E44	11-game-settings.png	188	414	#08194C	11-game-settings.png	196	415	#FB5E44
+390x844	game-primary	4.5	2.887	5.413	adjacent UI surface				met	11-game-settings.png	195	505	#FFF7E6	11-game-settings.png	203	506	#FB5F44	11-game-settings.png	195	505	#08194C	11-game-settings.png	203	505	#FB5E44
+576x768	game-primary	4.5	2.887	5.413	adjacent UI surface				met	11-game-settings.png	288	476	#FFF7E6	11-game-settings.png	309	477	#FB5F44	11-game-settings.png	288	476	#08194C	11-game-settings.png	264	475	#FB5E44
+700x740	game-primary	4.5	2.887	5.441	adjacent UI surface				met	11-game-settings.png	350	458	#FFF7E6	11-game-settings.png	359	459	#FB5F44	11-game-settings.png	350	458	#08194C	11-game-settings.png	359	459	#FB5F44
+360x800	nav-collection	4.5	2.603	6.434	adjacent UI surface				met	05-collection.png	291	775	#FFFFFF	05-collection.png	297	774	#00AEDA	05-collection.png	291	775	#08194C	05-collection.png	297	774	#00AEDA
+376x668	nav-collection	4.5	2.603	6.434	adjacent UI surface				met	05-collection.png	307	642	#FFFFFF	05-collection.png	315	642	#00AEDA	05-collection.png	307	642	#08194C	05-collection.png	315	642	#00AEDA
+390x844	nav-collection	4.5	2.632	6.364	adjacent UI surface				met	05-collection.png	316	818	#FFFFFF	05-collection.png	305	818	#00ADD9	05-collection.png	316	818	#08194C	05-collection.png	305	818	#00ADD9
+576x768	nav-collection	4.5	2.632	6.364	adjacent UI surface				met	05-collection.png	461	739	#FFFFFF	05-collection.png	448	739	#00ADD9	05-collection.png	461	739	#08194C	05-collection.png	468	738	#00ADD9
+700x740	nav-collection	4.5	2.632	6.364	adjacent UI surface				met	05-collection.png	516	712	#FFFFFF	05-collection.png	504	712	#00ADD9	05-collection.png	516	712	#08194C	05-collection.png	504	712	#00ADD9
+360x800	nav-daily	4.5	2.632	6.364	adjacent UI surface				met	03-daily.png	181	776	#FFFFFF	03-daily.png	167	776	#00ADD9	03-daily.png	181	776	#08194C	03-daily.png	167	776	#00ADD9
+376x668	nav-daily	4.5	2.632	6.364	adjacent UI surface				met	03-daily.png	189	643	#FFFFFF	03-daily.png	196	644	#00ADD9	03-daily.png	189	643	#08194C	03-daily.png	196	644	#00ADD9
+390x844	nav-daily	4.5	2.632	6.364	adjacent UI surface				met	03-daily.png	193	818	#FFFFFF	03-daily.png	182	818	#00ADD9	03-daily.png	193	818	#08194C	03-daily.png	182	818	#00ADD9
+576x768	nav-daily	4.5	2.632	6.364	adjacent UI surface				met	03-daily.png	286	739	#FFFFFF	03-daily.png	274	739	#00ADD9	03-daily.png	286	739	#08194C	03-daily.png	274	739	#00ADD9
+700x740	nav-daily	4.5	2.632	6.364	adjacent UI surface				met	03-daily.png	348	712	#FFFFFF	03-daily.png	336	712	#00ADD9	03-daily.png	348	712	#08194C	03-daily.png	337	712	#00ADD9
+360x800	nav-library	4.5	2.632	6.364	adjacent UI surface				met	01-library.png	65	776	#FFFFFF	01-library.png	50	776	#00ADD9	01-library.png	65	776	#08194C	01-library.png	50	776	#00ADD9
+376x668	nav-library	4.5	2.603	6.434	adjacent UI surface				met	01-library.png	70	642	#FFFFFF	01-library.png	53	642	#00AEDA	01-library.png	70	642	#08194C	01-library.png	53	642	#00AEDA
+390x844	nav-library	4.5	2.603	6.434	adjacent UI surface				met	01-library.png	73	817	#FFFFFF	01-library.png	56	817	#00AEDA	01-library.png	73	817	#08194C	01-library.png	56	817	#00AEDA
+576x768	nav-library	4.5	2.603	6.434	adjacent UI surface				met	01-library.png	115	738	#FFFFFF	01-library.png	96	738	#00AEDA	01-library.png	115	738	#08194C	01-library.png	96	738	#00AEDA
+700x740	nav-library	4.5	2.632	6.364	adjacent UI surface				met	01-library.png	180	712	#FFFFFF	01-library.png	164	712	#00ADD9	01-library.png	180	712	#08194C	01-library.png	164	712	#00ADD9
+360x800	nav-selected-icon	3	2.467	6.791	adjacent UI surface				met	01-library.png	67	756	#FFFFFF	01-library.png	65	756	#00B3DF	01-library.png	67	756	#08194C	01-library.png	65	756	#00B3DF
+376x668	nav-selected-icon	3	2.467	6.791	adjacent UI surface				met	01-library.png	70	622	#FFFFFF	01-library.png	68	622	#00B3DF	01-library.png	70	622	#08194C	01-library.png	68	622	#00B3DF
+390x844	nav-selected-icon	3	2.44	6.863	adjacent UI surface				met	01-library.png	73	796	#FFFFFF	01-library.png	71	796	#00B4E0	01-library.png	73	796	#08194C	01-library.png	71	796	#00B4E0
+576x768	nav-selected-icon	3	2.44	6.863	adjacent UI surface				met	01-library.png	115	715	#FFFFFF	01-library.png	116	715	#00B4E0	01-library.png	115	715	#08194C	01-library.png	116	715	#00B4E0
+700x740	nav-selected-icon	3	2.467	6.791	adjacent UI surface				met	01-library.png	183	689	#FFFFFF	01-library.png	181	689	#00B3DF	01-library.png	183	689	#08194C	01-library.png	181	689	#00B3DF
+360x800	not-started-badge	4.5	4.047	5.345	adjacent UI surface				met	01-library.png	270	697	#657080	01-library.png	261	697	#E4E7EB	01-library.png	270	697	#515E6C	01-library.png	261	697	#E4E7EB
+376x668	not-started-badge	4.5	4.01	5.295	adjacent UI surface				met	01-library.png	283	560	#657080	01-library.png	273	559	#E3E6EA	01-library.png	282	560	#515E6C	01-library.png	273	559	#E3E6EA
+390x844	not-started-badge	4.5	4.047	5.345	adjacent UI surface				met	01-library.png	293	732	#657080	01-library.png	283	732	#E4E7EB	01-library.png	293	732	#515E6C	01-library.png	283	732	#E4E7EB
+576x768	not-started-badge	4.5	4.047	5.345	adjacent UI surface				met	01-library.png	480	644	#657080	01-library.png	468	644	#E4E7EB	01-library.png	480	644	#515E6C	01-library.png	468	644	#E4E7EB
+700x740	not-started-badge	4.5	4.01	5.295	adjacent UI surface				met	01-library.png	610	621	#657080	01-library.png	613	620	#E3E6EA	01-library.png	610	621	#515E6C	01-library.png	613	620	#E3E6EA
+360x800	notice-primary	4.5	2.887	5.441	adjacent UI surface				met	08-unavailable.png	182	451	#FFF7E6	08-unavailable.png	189	452	#FB5F44	08-unavailable.png	182	451	#08194C	08-unavailable.png	189	452	#FB5F44
+376x668	notice-primary	4.5	2.887	5.441	adjacent UI surface				met	08-unavailable.png	189	387	#FFF7E6	08-unavailable.png	196	388	#FB5F44	08-unavailable.png	189	387	#08194C	08-unavailable.png	196	388	#FB5F44
+390x844	notice-primary	4.5	2.887	5.441	adjacent UI surface				met	08-unavailable.png	196	477	#FFF7E6	08-unavailable.png	205	478	#FB5F44	08-unavailable.png	196	477	#08194C	08-unavailable.png	205	478	#FB5F44
+576x768	notice-primary	4.5	2.887	5.441	adjacent UI surface				met	08-unavailable.png	290	445	#FFF7E6	08-unavailable.png	288	444	#FB5F44	08-unavailable.png	290	445	#08194C	08-unavailable.png	288	444	#FB5F44
+700x740	notice-primary	4.5	2.887	5.441	adjacent UI surface				met	08-unavailable.png	352	429	#FFF7E6	08-unavailable.png	350	429	#FB5F44	08-unavailable.png	352	429	#08194C	08-unavailable.png	350	429	#FB5F44
+360x800	primary-default	4.5	2.887	5.413	adjacent UI surface				met	01-library.png	243	268	#FFF7E6	01-library.png	218	269	#FB5F44	01-library.png	243	268	#08194C	01-library.png	236	269	#FB5E44
+376x668	primary-default	4.5	2.887	5.413	adjacent UI surface				met	01-library.png	255	258	#FFF7E6	01-library.png	245	258	#FB5F44	01-library.png	255	258	#08194C	01-library.png	242	259	#FB5E44
+390x844	primary-default	4.5	2.872	5.413	adjacent UI surface				met	01-library.png	263	287	#FFF7E6	01-library.png	253	287	#FB6044	01-library.png	263	287	#08194C	01-library.png	285	288	#FB5E44
+576x768	primary-default	4.5	2.887	5.441	adjacent UI surface				met	01-library.png	380	297	#FFF7E6	01-library.png	371	298	#FB5F44	01-library.png	380	297	#08194C	01-library.png	371	298	#FB5F44
+700x740	primary-default	4.5	2.887	5.441	adjacent UI surface				met	01-library.png	439	286	#FFF7E6	01-library.png	411	287	#FB5F44	01-library.png	439	286	#08194C	01-library.png	411	287	#FB5F44
+360x800	primary-pressed	4.5	3.228	4.841	adjacent UI surface				met	02-pressed.png	243	268	#FFF7E6	02-pressed.png	234	268	#EC5A40	02-pressed.png	243	268	#08194C	02-pressed.png	234	269	#EC5940
+376x668	primary-pressed	4.5	3.21	4.841	adjacent UI surface				met	02-pressed.png	255	258	#FFF7E6	02-pressed.png	244	258	#ED5A40	02-pressed.png	255	258	#08194C	02-pressed.png	243	258	#EC5940
+390x844	primary-pressed	4.5	3.208	4.843	adjacent UI surface				met	02-pressed.png	263	287	#FFF7E6	02-pressed.png	253	287	#ED5A41	02-pressed.png	263	287	#08194C	02-pressed.png	285	287	#EC5941
+576x768	primary-pressed	4.5	3.228	4.841	adjacent UI surface				met	02-pressed.png	380	297	#FFF7E6	02-pressed.png	372	297	#EC5A40	02-pressed.png	380	297	#08194C	02-pressed.png	371	298	#EC5940
+700x740	primary-pressed	4.5	3.228	4.841	adjacent UI surface				met	02-pressed.png	439	286	#FFF7E6	02-pressed.png	399	287	#EC5A40	02-pressed.png	439	286	#08194C	02-pressed.png	427	286	#EC5940
+360x800	replay-destructive	4.5	2.887	6.31	adjacent UI surface				met	16-replay.png	257	452	#FFF7E6	16-replay.png	253	453	#FB5F44	16-replay.png	265	452	#FFF7E6	16-replay.png	262	452	#A63231
+376x668	replay-destructive	4.5	2.904	6.31	adjacent UI surface				met	16-replay.png	269	390	#FFF7E6	16-replay.png	265	390	#FB5E43	16-replay.png	278	390	#FFF7E6	16-replay.png	275	389	#A63231
+390x844	replay-destructive	4.5	2.904	6.31	adjacent UI surface				met	16-replay.png	279	479	#FFF7E6	16-replay.png	274	479	#FB5E43	16-replay.png	288	479	#FFF7E6	16-replay.png	285	479	#A63231
+576x768	replay-destructive	4.5	2.887	6.31	adjacent UI surface				met	16-replay.png	380	445	#FFF7E6	16-replay.png	377	446	#FB5F44	16-replay.png	389	448	#FFF7E6	16-replay.png	386	448	#A63231
+700x740	replay-destructive	4.5	2.887	6.31	adjacent UI surface				met	16-replay.png	438	430	#FFF7E6	16-replay.png	431	429	#FB5F44	16-replay.png	448	430	#FFF7E6	16-replay.png	444	430	#A63231
+360x800	resume-fill-vs-track	3	1.723	4.421	adjacent UI surface				met	14-resume.png	159	204	#01B8CE	14-resume.png	200	204	#BEDFF6	14-resume.png	159	204	#006B7F	14-resume.png	200	204	#BEDFF6
+376x668	resume-fill-vs-track	3	1.723	4.368	adjacent UI surface				met	14-resume.png	166	213	#02B8CE	14-resume.png	209	213	#BEDFF6	14-resume.png	166	213	#006C7F	14-resume.png	209	213	#BEDFF6
+390x844	resume-fill-vs-track	3	1.723	4.368	adjacent UI surface				met	14-resume.png	172	221	#02B8CE	14-resume.png	217	221	#BEDFF6	14-resume.png	172	221	#006C7F	14-resume.png	217	221	#BEDFF6
+576x768	resume-fill-vs-track	3	1.723	4.368	adjacent UI surface				met	14-resume.png	233	245	#02B8CE	14-resume.png	313	245	#BEDFF6	14-resume.png	233	245	#006C7F	14-resume.png	313	245	#BEDFF6
+700x740	resume-fill-vs-track	3	1.723	4.368	adjacent UI surface				met	14-resume.png	289	236	#02B8CE	14-resume.png	372	236	#BEDFF6	14-resume.png	289	236	#006C7F	14-resume.png	372	236	#BEDFF6
+360x800	resume-primary	4.5	2.871	5.413	adjacent UI surface				met	14-resume.png	244	268	#FFF7E6	14-resume.png	253	267	#FB6045	14-resume.png	244	268	#08194C	14-resume.png	179	268	#FB5E44
+376x668	resume-primary	4.5	2.871	5.441	adjacent UI surface				met	14-resume.png	254	258	#FFF7E6	14-resume.png	233	258	#FB6045	14-resume.png	254	258	#08194C	14-resume.png	262	259	#FB5F44
+390x844	resume-primary	4.5	2.887	5.385	adjacent UI surface				met	14-resume.png	263	288	#FFF7E6	14-resume.png	331	288	#FB5F44	14-resume.png	263	288	#08194C	14-resume.png	271	289	#FB5D44
+576x768	resume-primary	4.5	2.887	5.441	adjacent UI surface				met	14-resume.png	383	297	#FFF7E6	14-resume.png	393	297	#FB5F44	14-resume.png	383	297	#08194C	14-resume.png	393	297	#FB5F44
+700x740	resume-primary	4.5	2.887	5.441	adjacent UI surface				met	14-resume.png	440	286	#FFF7E6	14-resume.png	450	287	#FB5F44	14-resume.png	440	286	#08194C	14-resume.png	450	287	#FB5F44
+360x800	settings-off	4.5	16.239	16.239	adjacent UI surface				met	07-settings-off.png	295	202	#08194C	07-settings-off.png	289	202	#F8FCFF	07-settings-off.png	295	202	#08194C	07-settings-off.png	289	202	#F8FCFF
+376x668	settings-off	4.5	16.239	16.239	adjacent UI surface				met	07-settings-off.png	311	169	#08194C	07-settings-off.png	301	169	#F8FCFF	07-settings-off.png	311	169	#08194C	07-settings-off.png	301	169	#F8FCFF
+390x844	settings-off	4.5	16.239	16.239	adjacent UI surface				met	07-settings-off.png	322	213	#08194C	07-settings-off.png	313	213	#F8FCFF	07-settings-off.png	322	213	#08194C	07-settings-off.png	313	213	#F8FCFF
+576x768	settings-off	4.5	16.239	16.239	adjacent UI surface				met	07-settings-off.png	463	194	#08194C	07-settings-off.png	454	194	#F8FCFF	07-settings-off.png	463	194	#08194C	07-settings-off.png	454	194	#F8FCFF
+700x740	settings-off	4.5	16.239	16.239	adjacent UI surface				met	07-settings-off.png	517	186	#08194C	07-settings-off.png	510	186	#F8FCFF	07-settings-off.png	517	186	#08194C	07-settings-off.png	510	186	#F8FCFF
+360x800	settings-on	4.5	6.575	6.575	adjacent UI surface				met	06-settings.png	299	201	#08194C	06-settings.png	293	202	#00B0DC	06-settings.png	299	201	#08194C	06-settings.png	293	202	#00B0DC
+376x668	settings-on	4.5	6.575	6.575	adjacent UI surface				met	06-settings.png	312	168	#08194C	06-settings.png	305	168	#00B0DC	06-settings.png	312	168	#08194C	06-settings.png	305	168	#00B0DC
+390x844	settings-on	4.5	6.575	6.575	adjacent UI surface				met	06-settings.png	324	213	#08194C	06-settings.png	317	213	#00B0DC	06-settings.png	324	213	#08194C	06-settings.png	317	213	#00B0DC
+576x768	settings-on	4.5	6.575	6.575	adjacent UI surface				met	06-settings.png	465	194	#08194C	06-settings.png	458	194	#00B0DC	06-settings.png	465	194	#08194C	06-settings.png	458	194	#00B0DC
+700x740	settings-on	4.5	6.575	6.575	adjacent UI surface				met	06-settings.png	521	186	#08194C	06-settings.png	514	186	#00B0DC	06-settings.png	521	186	#08194C	06-settings.png	514	186	#00B0DC
+360x800	settings-primary	4.5	2.887	5.441	adjacent UI surface				met	06-settings.png	181	648	#FFF7E6	06-settings.png	186	648	#FB5F44	06-settings.png	181	648	#08194C	06-settings.png	186	648	#FB5F44
+376x668	settings-primary	4.5	2.887	5.441	adjacent UI surface				met	06-settings.png	189	541	#FFF7E6	06-settings.png	198	542	#FB5F44	06-settings.png	189	541	#08194C	06-settings.png	198	542	#FB5F44
+390x844	settings-primary	4.5	2.887	5.441	adjacent UI surface				met	06-settings.png	196	684	#FFF7E6	06-settings.png	205	685	#FB5F44	06-settings.png	196	684	#08194C	06-settings.png	205	685	#FB5F44
+576x768	settings-primary	4.5	2.887	5.441	adjacent UI surface				met	06-settings.png	290	622	#FFF7E6	06-settings.png	288	622	#FB5F44	06-settings.png	290	622	#08194C	06-settings.png	288	622	#FB5F44
+700x740	settings-primary	4.5	2.887	5.441	adjacent UI surface				met	06-settings.png	352	599	#FFF7E6	06-settings.png	349	598	#FB5F44	06-settings.png	352	599	#08194C	06-settings.png	349	598	#FB5F44
+360x800	spool-selection-check	3	2.936	5.89	adjacent UI surface				met	09-fit.png	97	779	#FFFFFF	09-fit.png	96	778	#F66B55	09-fit.png	97	779	#FFFFFF	09-fit.png	96	778	#B8342C
+376x668	spool-selection-check	3	2.936	5.89	adjacent UI surface				met	09-fit.png	102	646	#FFFFFF	09-fit.png	101	645	#F66B55	09-fit.png	102	646	#FFFFFF	09-fit.png	101	645	#B8342C
+390x844	spool-selection-check	3	2.936	5.89	adjacent UI surface				met	09-fit.png	106	821	#FFFFFF	09-fit.png	105	820	#F66B55	09-fit.png	106	821	#FFFFFF	09-fit.png	105	820	#B8342C
+576x768	spool-selection-check	3	2.936	5.89	adjacent UI surface				met	09-fit.png	120	743	#FFFFFF	09-fit.png	119	742	#F66B55	09-fit.png	120	743	#FFFFFF	09-fit.png	119	742	#B8342C
+700x740	spool-selection-check	3	2.936	5.89	adjacent UI surface				met	09-fit.png	113	715	#FFFFFF	09-fit.png	112	714	#F66B55	09-fit.png	113	715	#FFFFFF	09-fit.png	112	714	#B8342C
+360x800	spool-selection-ring	3	2.846	5.71	adjacent UI surface				met	09-fit.png	59	753	#F66B55	09-fit.png	61	753	#F8FCFF	09-fit.png	59	753	#B8342C	09-fit.png	61	753	#F8FCFF
+376x668	spool-selection-ring	3	2.846	5.71	adjacent UI surface				met	09-fit.png	62	618	#F66B55	09-fit.png	63	618	#F8FCFF	09-fit.png	62	618	#B8342C	09-fit.png	63	618	#F8FCFF
+390x844	spool-selection-ring	3	2.846	5.71	adjacent UI surface				met	09-fit.png	64	793	#F66B55	09-fit.png	66	793	#F8FCFF	09-fit.png	64	793	#B8342C	09-fit.png	66	793	#F8FCFF
+576x768	spool-selection-ring	3	2.846	5.71	adjacent UI surface				met	09-fit.png	71	711	#F66B55	09-fit.png	73	711	#F8FCFF	09-fit.png	71	711	#B8342C	09-fit.png	73	711	#F8FCFF
+700x740	spool-selection-ring	3	2.846	5.71	adjacent UI surface				met	09-fit.png	69	685	#F66B55	09-fit.png	70	685	#F8FCFF	09-fit.png	69	685	#B8342C	09-fit.png	70	685	#F8FCFF
+360x800	today-outline	3	2.35	4.568	adjacent UI surface				met	03-daily.png	206	264	#69AAB6	03-daily.png	210	264	#E4F6FA	03-daily.png	207	264	#377783	03-daily.png	210	264	#E4F6FA
+376x668	today-outline	3	2.35	4.568	adjacent UI surface				met	03-daily.png	215	265	#69AAB6	03-daily.png	219	265	#E4F6FA	03-daily.png	216	265	#377783	03-daily.png	219	265	#E4F6FA
+390x844	today-outline	3	2.35	4.568	adjacent UI surface				met	03-daily.png	223	286	#69AAB6	03-daily.png	227	286	#E4F6FA	03-daily.png	224	286	#377783	03-daily.png	227	286	#E4F6FA
+576x768	today-outline	3	1.596	4.568	adjacent UI surface				met	03-daily.png	329	313	#A1C9D4	03-daily.png	336	313	#E4F6FA	03-daily.png	331	305	#377783	03-daily.png	336	305	#E4F6FA
+700x740	today-outline	3	2.35	4.568	adjacent UI surface				met	03-daily.png	392	294	#69AAB6	03-daily.png	398	294	#E4F6FA	03-daily.png	393	294	#377783	03-daily.png	398	294	#E4F6FA

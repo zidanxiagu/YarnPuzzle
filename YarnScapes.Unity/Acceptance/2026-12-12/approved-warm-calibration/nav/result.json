@@ -1,0 +1,787 @@
+{
+  "scope": "Native UGUI Button glyph RGBA regions, fixed white footer, DPR 2.",
+  "unity": {
+    "unityVersion": "2022.3.62f2",
+    "graphicsDevice": "Apple M1 Max",
+    "colorSpace": "Gamma"
+  },
+  "baselineSha256": "bc689067bdbfc2ef254c06e99751971fe9816f5e109e80edeaa3098863ea2c96",
+  "sourceJsSha256": "0dc4a03cd4b6cad60b258a9b71c6ab1d19d7c85fcf87aeb653169c360faf52c8",
+  "layoutSha256": "0f76f4e113bb91f7fc8be757dd2a3863c8803237758b7f0e675bc334ff78823a",
+  "atlasSha256": "e9852a93132e9b76515fdeaf59017a98559f4b3d05e2b3ecb48cbd2f7c9de0b4",
+  "mappingSha256": "4ac3c3fde783b77e4eb1cfabd218b7273e8c157e9d67b1d75b6fbf7ce4053edc",
+  "pointerActivations": 45,
+  "regions": 45,
+  "exactRegions": 45,
+  "comparedPixels": 274536,
+  "differentPixels": 0,
+  "maxChannelDelta": 0,
+  "passed": true,
+  "cases": [
+    {
+      "case": "library-360",
+      "role": "library",
+      "glyph": "library-active",
+      "selected": true,
+      "referenceBox": [
+        87,
+        1480,
+        185,
+        1542
+      ],
+      "actualSha256": "49e68b2066e01784f8df82ba4235240a0df0b38307730870a29d75b9cbb941f9",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-360",
+      "role": "daily",
+      "glyph": "daily-idle",
+      "selected": false,
+      "referenceBox": [
+        311,
+        1480,
+        409,
+        1542
+      ],
+      "actualSha256": "49e68b2066e01784f8df82ba4235240a0df0b38307730870a29d75b9cbb941f9",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-360",
+      "role": "collection",
+      "glyph": "collection-idle",
+      "selected": false,
+      "referenceBox": [
+        535,
+        1480,
+        633,
+        1542
+      ],
+      "actualSha256": "49e68b2066e01784f8df82ba4235240a0df0b38307730870a29d75b9cbb941f9",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-360",
+      "role": "library",
+      "glyph": "library-idle",
+      "selected": false,
+      "referenceBox": [
+        87,
+        1480,
+        185,
+        1542
+      ],
+      "actualSha256": "6046912c95efc8d1cb7e3fb02c4f1dcca26b92bca4b8a9bc5cbc663d64f751f5",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-360",
+      "role": "daily",
+      "glyph": "daily-active",
+      "selected": true,
+      "referenceBox": [
+        311,
+        1480,
+        409,
+        1542
+      ],
+      "actualSha256": "6046912c95efc8d1cb7e3fb02c4f1dcca26b92bca4b8a9bc5cbc663d64f751f5",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-360",
+      "role": "collection",
+      "glyph": "collection-idle",
+      "selected": false,
+      "referenceBox": [
+        535,
+        1480,
+        633,
+        1542
+      ],
+      "actualSha256": "6046912c95efc8d1cb7e3fb02c4f1dcca26b92bca4b8a9bc5cbc663d64f751f5",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-360",
+      "role": "library",
+      "glyph": "library-idle",
+      "selected": false,
+      "referenceBox": [
+        87,
+        1480,
+        185,
+        1542
+      ],
+      "actualSha256": "bee3215788bdab05bd398cf7b0c30dc0e980d91d478a7d65de2230dafbce58df",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-360",
+      "role": "daily",
+      "glyph": "daily-idle",
+      "selected": false,
+      "referenceBox": [
+        311,
+        1480,
+        409,
+        1542
+      ],
+      "actualSha256": "bee3215788bdab05bd398cf7b0c30dc0e980d91d478a7d65de2230dafbce58df",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-360",
+      "role": "collection",
+      "glyph": "collection-active",
+      "selected": true,
+      "referenceBox": [
+        535,
+        1480,
+        633,
+        1542
+      ],
+      "actualSha256": "bee3215788bdab05bd398cf7b0c30dc0e980d91d478a7d65de2230dafbce58df",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-376",
+      "role": "library",
+      "glyph": "library-active",
+      "selected": true,
+      "referenceBox": [
+        92,
+        1223,
+        191,
+        1285
+      ],
+      "actualSha256": "388f2bb08e9bf1d1dca35ee8f142f9633153208fed9ec764dea06605799181bb",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-376",
+      "role": "daily",
+      "glyph": "daily-idle",
+      "selected": false,
+      "referenceBox": [
+        326,
+        1223,
+        425,
+        1285
+      ],
+      "actualSha256": "388f2bb08e9bf1d1dca35ee8f142f9633153208fed9ec764dea06605799181bb",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-376",
+      "role": "collection",
+      "glyph": "collection-idle",
+      "selected": false,
+      "referenceBox": [
+        561,
+        1223,
+        660,
+        1285
+      ],
+      "actualSha256": "388f2bb08e9bf1d1dca35ee8f142f9633153208fed9ec764dea06605799181bb",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-376",
+      "role": "library",
+      "glyph": "library-idle",
+      "selected": false,
+      "referenceBox": [
+        92,
+        1223,
+        191,
+        1285
+      ],
+      "actualSha256": "83c5ec6eaffad2fccb81165cd2d90dd78a7adcfb35635f4cea5fd06f9a2fd1ef",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-376",
+      "role": "daily",
+      "glyph": "daily-active",
+      "selected": true,
+      "referenceBox": [
+        326,
+        1223,
+        425,
+        1285
+      ],
+      "actualSha256": "83c5ec6eaffad2fccb81165cd2d90dd78a7adcfb35635f4cea5fd06f9a2fd1ef",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-376",
+      "role": "collection",
+      "glyph": "collection-idle",
+      "selected": false,
+      "referenceBox": [
+        561,
+        1223,
+        660,
+        1285
+      ],
+      "actualSha256": "83c5ec6eaffad2fccb81165cd2d90dd78a7adcfb35635f4cea5fd06f9a2fd1ef",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-376",
+      "role": "library",
+      "glyph": "library-idle",
+      "selected": false,
+      "referenceBox": [
+        92,
+        1223,
+        191,
+        1285
+      ],
+      "actualSha256": "f18566391218b6398f111365df8e1f4acdc024fe7f46d064d7c98fde043098e3",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-376",
+      "role": "daily",
+      "glyph": "daily-idle",
+      "selected": false,
+      "referenceBox": [
+        326,
+        1223,
+        425,
+        1285
+      ],
+      "actualSha256": "f18566391218b6398f111365df8e1f4acdc024fe7f46d064d7c98fde043098e3",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-376",
+      "role": "collection",
+      "glyph": "collection-active",
+      "selected": true,
+      "referenceBox": [
+        561,
+        1223,
+        660,
+        1285
+      ],
+      "actualSha256": "f18566391218b6398f111365df8e1f4acdc024fe7f46d064d7c98fde043098e3",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-390",
+      "role": "library",
+      "glyph": "library-active",
+      "selected": true,
+      "referenceBox": [
+        97,
+        1568,
+        195,
+        1630
+      ],
+      "actualSha256": "014785c2b732c136804145472286944c2f4b0cd8aa7d45feef3061134edfd49e",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-390",
+      "role": "daily",
+      "glyph": "daily-idle",
+      "selected": false,
+      "referenceBox": [
+        341,
+        1568,
+        439,
+        1630
+      ],
+      "actualSha256": "014785c2b732c136804145472286944c2f4b0cd8aa7d45feef3061134edfd49e",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-390",
+      "role": "collection",
+      "glyph": "collection-idle",
+      "selected": false,
+      "referenceBox": [
+        585,
+        1568,
+        683,
+        1630
+      ],
+      "actualSha256": "014785c2b732c136804145472286944c2f4b0cd8aa7d45feef3061134edfd49e",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-390",
+      "role": "library",
+      "glyph": "library-idle",
+      "selected": false,
+      "referenceBox": [
+        97,
+        1568,
+        195,
+        1630
+      ],
+      "actualSha256": "c675994b0cbebf7b32a867394cd74f79a22e3c593cf4ffef749c6340f5fd8396",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-390",
+      "role": "daily",
+      "glyph": "daily-active",
+      "selected": true,
+      "referenceBox": [
+        341,
+        1568,
+        439,
+        1630
+      ],
+      "actualSha256": "c675994b0cbebf7b32a867394cd74f79a22e3c593cf4ffef749c6340f5fd8396",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-390",
+      "role": "collection",
+      "glyph": "collection-idle",
+      "selected": false,
+      "referenceBox": [
+        585,
+        1568,
+        683,
+        1630
+      ],
+      "actualSha256": "c675994b0cbebf7b32a867394cd74f79a22e3c593cf4ffef749c6340f5fd8396",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-390",
+      "role": "library",
+      "glyph": "library-idle",
+      "selected": false,
+      "referenceBox": [
+        97,
+        1568,
+        195,
+        1630
+      ],
+      "actualSha256": "dfc6fc894afe4fc5ae39c25eb6f02ca63698eb44bd19782dbf509784d07a724f",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-390",
+      "role": "daily",
+      "glyph": "daily-idle",
+      "selected": false,
+      "referenceBox": [
+        341,
+        1568,
+        439,
+        1630
+      ],
+      "actualSha256": "dfc6fc894afe4fc5ae39c25eb6f02ca63698eb44bd19782dbf509784d07a724f",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-390",
+      "role": "collection",
+      "glyph": "collection-active",
+      "selected": true,
+      "referenceBox": [
+        585,
+        1568,
+        683,
+        1630
+      ],
+      "actualSha256": "dfc6fc894afe4fc5ae39c25eb6f02ca63698eb44bd19782dbf509784d07a724f",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-576",
+      "role": "library",
+      "glyph": "library-active",
+      "selected": true,
+      "referenceBox": [
+        159,
+        1416,
+        257,
+        1478
+      ],
+      "actualSha256": "ea480d1153675f39a6c360e122fbf94ad566503aadce4c49b5e1941dd2ae5716",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-576",
+      "role": "daily",
+      "glyph": "daily-idle",
+      "selected": false,
+      "referenceBox": [
+        527,
+        1416,
+        625,
+        1478
+      ],
+      "actualSha256": "ea480d1153675f39a6c360e122fbf94ad566503aadce4c49b5e1941dd2ae5716",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-576",
+      "role": "collection",
+      "glyph": "collection-idle",
+      "selected": false,
+      "referenceBox": [
+        895,
+        1416,
+        993,
+        1478
+      ],
+      "actualSha256": "ea480d1153675f39a6c360e122fbf94ad566503aadce4c49b5e1941dd2ae5716",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-576",
+      "role": "library",
+      "glyph": "library-idle",
+      "selected": false,
+      "referenceBox": [
+        159,
+        1416,
+        257,
+        1478
+      ],
+      "actualSha256": "478bd1a1d5b0e3206fd8dc9ec3eb694552a8e8c9dc440f93cfcd7d49c82b5a2e",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-576",
+      "role": "daily",
+      "glyph": "daily-active",
+      "selected": true,
+      "referenceBox": [
+        527,
+        1416,
+        625,
+        1478
+      ],
+      "actualSha256": "478bd1a1d5b0e3206fd8dc9ec3eb694552a8e8c9dc440f93cfcd7d49c82b5a2e",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-576",
+      "role": "collection",
+      "glyph": "collection-idle",
+      "selected": false,
+      "referenceBox": [
+        895,
+        1416,
+        993,
+        1478
+      ],
+      "actualSha256": "478bd1a1d5b0e3206fd8dc9ec3eb694552a8e8c9dc440f93cfcd7d49c82b5a2e",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-576",
+      "role": "library",
+      "glyph": "library-idle",
+      "selected": false,
+      "referenceBox": [
+        159,
+        1416,
+        257,
+        1478
+      ],
+      "actualSha256": "a79dc6b3e7a991a494ffb3b423ee0315cf86549c7de696fe35103b7b2f0cd18a",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-576",
+      "role": "daily",
+      "glyph": "daily-idle",
+      "selected": false,
+      "referenceBox": [
+        527,
+        1416,
+        625,
+        1478
+      ],
+      "actualSha256": "a79dc6b3e7a991a494ffb3b423ee0315cf86549c7de696fe35103b7b2f0cd18a",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-576",
+      "role": "collection",
+      "glyph": "collection-active",
+      "selected": true,
+      "referenceBox": [
+        895,
+        1416,
+        993,
+        1478
+      ],
+      "actualSha256": "a79dc6b3e7a991a494ffb3b423ee0315cf86549c7de696fe35103b7b2f0cd18a",
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-700",
+      "role": "library",
+      "glyph": "library-active",
+      "selected": true,
+      "referenceBox": [
+        220,
+        1360,
+        319,
+        1422
+      ],
+      "actualSha256": "713daa76d0d3f989c161dd8a5d06ca6720c4b127b795dde4b99d72da211165a3",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-700",
+      "role": "daily",
+      "glyph": "daily-idle",
+      "selected": false,
+      "referenceBox": [
+        650,
+        1360,
+        749,
+        1422
+      ],
+      "actualSha256": "713daa76d0d3f989c161dd8a5d06ca6720c4b127b795dde4b99d72da211165a3",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-700",
+      "role": "collection",
+      "glyph": "collection-idle",
+      "selected": false,
+      "referenceBox": [
+        1081,
+        1360,
+        1180,
+        1422
+      ],
+      "actualSha256": "713daa76d0d3f989c161dd8a5d06ca6720c4b127b795dde4b99d72da211165a3",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-700",
+      "role": "library",
+      "glyph": "library-idle",
+      "selected": false,
+      "referenceBox": [
+        220,
+        1360,
+        319,
+        1422
+      ],
+      "actualSha256": "2f2253bcb736f58ae6f192d5608bb7413b11fabcbb996728a641c237986e31de",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-700",
+      "role": "daily",
+      "glyph": "daily-active",
+      "selected": true,
+      "referenceBox": [
+        650,
+        1360,
+        749,
+        1422
+      ],
+      "actualSha256": "2f2253bcb736f58ae6f192d5608bb7413b11fabcbb996728a641c237986e31de",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "daily-700",
+      "role": "collection",
+      "glyph": "collection-idle",
+      "selected": false,
+      "referenceBox": [
+        1081,
+        1360,
+        1180,
+        1422
+      ],
+      "actualSha256": "2f2253bcb736f58ae6f192d5608bb7413b11fabcbb996728a641c237986e31de",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-700",
+      "role": "library",
+      "glyph": "library-idle",
+      "selected": false,
+      "referenceBox": [
+        220,
+        1360,
+        319,
+        1422
+      ],
+      "actualSha256": "b57defa6fa5ba9e4051b36b693409b9df8b53a3c45f70eb44bf38d0d44857070",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-700",
+      "role": "daily",
+      "glyph": "daily-idle",
+      "selected": false,
+      "referenceBox": [
+        650,
+        1360,
+        749,
+        1422
+      ],
+      "actualSha256": "b57defa6fa5ba9e4051b36b693409b9df8b53a3c45f70eb44bf38d0d44857070",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "collection-700",
+      "role": "collection",
+      "glyph": "collection-active",
+      "selected": true,
+      "referenceBox": [
+        1081,
+        1360,
+        1180,
+        1422
+      ],
+      "actualSha256": "b57defa6fa5ba9e4051b36b693409b9df8b53a3c45f70eb44bf38d0d44857070",
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    }
+  ]
+}

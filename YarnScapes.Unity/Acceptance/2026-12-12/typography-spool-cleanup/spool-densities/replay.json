@@ -1,0 +1,45 @@
+{
+    "scene": "Bootstrap",
+    "buildGUID": "2823beaec9d5452cb6c4f436aad21371",
+    "unityVersion": "2022.3.62f2",
+    "development": false,
+    "localFontPreview": false,
+    "rootVisible": false,
+    "logicalWidth": 390,
+    "logicalHeight": 844,
+    "checks": [
+        {
+            "id": "cancel-preserves-all-stitches",
+            "detail": "previously completed: 908",
+            "passed": true
+        },
+        {
+            "id": "confirmed-replay-starts-empty",
+            "detail": "live board: 0/908",
+            "passed": true
+        },
+        {
+            "id": "actual-spool-numbers-own-renderers",
+            "detail": "masked number layers: 5",
+            "passed": true
+        },
+        {
+            "id": "saved-exact-replay-stitch",
+            "detail": "saved index 508; other count 240",
+            "passed": true
+        },
+        {
+            "id": "reopen-restores-exact-stitch",
+            "detail": "restored 508",
+            "passed": true
+        },
+        {
+            "id": "no-runtime-errors",
+            "detail": "No errors, exceptions or assertions during replay and reopening.",
+            "passed": true
+        }
+    ],
+    "cardsAtStartup": [],
+    "regularFont": "",
+    "boldFont": ""
+}

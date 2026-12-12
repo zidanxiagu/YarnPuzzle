@@ -1,0 +1,117 @@
+{
+    "captureSHA256": "f61001ff8cec1a953e936b8c56f4344ac81f529108d1bd4bfa4ed2a41dc05876",
+    "buildGUID": "f88ab437d8c24263994899526a2954c6",
+    "page": "finished-now",
+    "width": 1152,
+    "height": 1536,
+    "controls": [
+        {
+            "id": "CompleteBack",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 39.21875,
+                "y": 43.125,
+                "width": 252.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "CompleteHome",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 53.21875,
+                "y": 1239.2762451171875,
+                "width": 1045.5625,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "NextArtwork",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 53.21875,
+                "y": 1349.2762451171875,
+                "width": 514.78125,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "OpenSettings",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 1030.78125,
+                "y": 43.125,
+                "width": 88.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "ReplayArtwork",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 584.0,
+                "y": 1349.2762451171875,
+                "width": 514.78125,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "SettingsIcon",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 1053.78125,
+                "y": 66.125,
+                "width": 42.0,
+                "height": 42.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "TabDaily",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 392.0,
+                "y": 1404.0,
+                "width": 368.0,
+                "height": 126.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "TabLibrary",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1404.0,
+                "width": 368.0,
+                "height": 126.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "TabMy",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 760.0,
+                "y": 1404.0,
+                "width": 368.0,
+                "height": 126.0
+            },
+            "button": true,
+            "reachable": true
+        }
+    ]
+}

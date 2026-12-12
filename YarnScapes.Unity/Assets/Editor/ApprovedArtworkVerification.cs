@@ -15,7 +15,7 @@ namespace YarnScapes.Editor
 {
     public static class ApprovedArtworkVerification
     {
-        public const string Output = "Acceptance/2026-11-20/approved-level-artwork";
+        public const string Output = "Library/YarnScapes/Verification/ApprovedArtwork";
         [Serializable] private sealed class ArtEntry { public string levelId, sha256; public int width, height; }
         [Serializable] private sealed class ArtManifest { public int count; public ArtEntry[] levels; }
         [Serializable] private sealed class Report
@@ -32,8 +32,14 @@ namespace YarnScapes.Editor
             var report = new Report();
             var manifest = JsonUtility.FromJson<ArtManifest>(Resources.Load<TextAsset>("LevelArtwork/approved-artwork").text);
             var catalog = new ResourcesLevelRepository().LoadCatalog();
-            Require(manifest.count == 103 && manifest.levels.Length == 103 &&
-                new HashSet<string>(manifest.levels.Select(x => x.levelId)).SetEquals(catalog.Select(x => x.levelId)), "all_103_catalog_levels_covered", report);
+            var library = new FrameworkRepository().Catalog.levels;
+            var approvedIds = new HashSet<string>(manifest.levels.Select(item => item.levelId));
+            Require(manifest.count == manifest.levels.Length && approvedIds.Count == manifest.count &&
+                approvedIds.SetEquals(catalog.Select(item => item.levelId)) &&
+                approvedIds.SetEquals(library.Where(item => item.available).Select(item => item.levelId)),
+                "approved_manifest_matches_current_playable_library", report);
+            Require(approvedIds.Contains(FrameworkVerification.GingerKittenId),
+                "original_ginger_kitten_preserved", report);
             foreach (var item in manifest.levels)
             {
                 var path = "Assets/Resources/LevelArtwork/Approved/" + item.levelId + ".png";
@@ -49,9 +55,17 @@ namespace YarnScapes.Editor
                     importer.sRGBTexture && importer.npotScale == TextureImporterNPOTScale.None &&
                     importer.textureCompression == TextureImporterCompression.Uncompressed && !importer.isReadable,
                     item.levelId + "_full_resolution_srgb_import", report);
+                var gallery = catalog.First(entry => entry.levelId == item.levelId);
+                var previewPath = "Assets/Resources/" + gallery.sourceResource + ".png";
+                var previewImporter = (TextureImporter)AssetImporter.GetAtPath(previewPath);
+                Require(previewImporter != null && previewImporter.DoesSourceTextureHaveAlpha() &&
+                    previewImporter.alphaSource == TextureImporterAlphaSource.FromInput && previewImporter.alphaIsTransparency &&
+                    previewImporter.mipmapEnabled && previewImporter.filterMode == FilterMode.Trilinear,
+                    item.levelId + "_gallery_preserves_source_alpha", report);
             }
             report.artworkCount = manifest.count;
             VerifyReveal(report);
+            VerifyGingerKitten(report);
             FrameworkVerification.Verify();
             WeaveKitVerification.Verify();
             var build = BuildPipeline.BuildPlayer(new BuildPlayerOptions
@@ -67,9 +81,28 @@ namespace YarnScapes.Editor
             Debug.Log("APPROVED_ARTWORK_BUILD_PASSED");
         }
 
+        private static void VerifyGingerKitten(Report report)
+        {
+            const string id = FrameworkVerification.GingerKittenId;
+            var chart = new ResourcesLevelRepository().Load(id);
+            var texture = LevelArtwork.Acquire(id);
+            var host = new GameObject("GingerKittenBoardCheck", typeof(RectTransform), typeof(PixelBoardRenderer));
+            try
+            {
+                Require(chart != null && texture != null, "ginger_kitten_chart_and_artwork_load", report);
+                var board = host.GetComponent<PixelBoardRenderer>();
+                var settings = YarnScapesComposition.BoardSettings(chart, null, texture);
+                board.Build(YarnScapesComposition.Grid(chart), settings, _ => { });
+                Require(settings.KnitStitches && settings.UnworkedArtwork != null && board.UsesArtworkReveal &&
+                    board.TotalCount == chart.width * chart.height && board.Remaining(3) == 489,
+                    "ginger_kitten_opens_with_its_own_knitting_chart", report);
+            }
+            finally { UnityEngine.Object.DestroyImmediate(host); LevelArtwork.Release(id); }
+        }
+
         private static void VerifyReveal(Report report)
         {
-            var texture = LevelArtwork.Acquire("level_326863");
+            var texture = LevelArtwork.Acquire(FrameworkVerification.GingerKittenId);
             var host = new GameObject("ArtworkRevealCheck", typeof(RectTransform), typeof(PixelBoardRenderer));
             try
             {
@@ -107,7 +140,7 @@ namespace YarnScapes.Editor
                 }
                 finally { UnityEngine.Object.DestroyImmediate(baseline); UnityEngine.Object.DestroyImmediate(actual); }
             }
-            finally { UnityEngine.Object.DestroyImmediate(host); LevelArtwork.Release("level_326863"); }
+            finally { UnityEngine.Object.DestroyImmediate(host); LevelArtwork.Release(FrameworkVerification.GingerKittenId); }
         }
         private static Texture2D Render(Texture2D source, Material material)
         {

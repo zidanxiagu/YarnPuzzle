@@ -1,0 +1,74 @@
+{
+  "01": {
+    "highLow": {
+      "changed": 41215,
+      "worst": 5,
+      "meanWhenChanged": 1.04,
+      "farTopChanges": 0
+    },
+    "lowDisabled": {
+      "changed": 140104,
+      "worst": 53,
+      "meanWhenChanged": 3.935,
+      "farTopChanges": 0
+    },
+    "stillReturn": {
+      "changed": 0,
+      "worst": 0,
+      "meanWhenChanged": 0,
+      "farTopChanges": 0
+    }
+  },
+  "03": {
+    "highLow": {
+      "changed": 44982,
+      "worst": 7,
+      "meanWhenChanged": 1.06,
+      "farTopChanges": 0
+    },
+    "lowDisabled": {
+      "changed": 146365,
+      "worst": 69,
+      "meanWhenChanged": 4.352,
+      "farTopChanges": 0
+    },
+    "stillReturn": {
+      "changed": 0,
+      "worst": 0,
+      "meanWhenChanged": 0,
+      "farTopChanges": 0
+    }
+  },
+  "08": {
+    "highLow": {
+      "changed": 52903,
+      "worst": 7,
+      "meanWhenChanged": 1.074,
+      "farTopChanges": 0
+    },
+    "lowDisabled": {
+      "changed": 129628,
+      "worst": 71,
+      "meanWhenChanged": 5.035,
+      "farTopChanges": 0
+    },
+    "stillReturn": {
+      "changed": 0,
+      "worst": 0,
+      "meanWhenChanged": 0,
+      "farTopChanges": 0
+    }
+  },
+  "meshFallback": {
+    "changed": 165871,
+    "worst": 241,
+    "meanWhenChanged": 48.019,
+    "farTopChanges": 0
+  },
+  "optionalBackdrop": {
+    "changed": 3870,
+    "worst": 19,
+    "meanWhenChanged": 2.003,
+    "farTopChanges": 0
+  }
+}

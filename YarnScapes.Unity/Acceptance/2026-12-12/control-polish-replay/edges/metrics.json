@@ -1,0 +1,1777 @@
+{
+  "source": "Native standalone Unity Bootstrap player before/after. Control rectangles were read from the live RectTransforms. Third-party visual comparisons use the confirmed CSS in Chrome at the same viewport and DPR.",
+  "edgeBand": "Physical pixels within 3px of the outer contour; includes the inner outline or check stroke where applicable. Navigation masks select local differences >=12 in the independently rendered icon. Selected-ring comparison excludes the overlapping winding.",
+  "cases": [
+    {
+      "width": 720,
+      "scale": 2.0,
+      "control": "settings/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        636.75,
+        317.75,
+        44.0,
+        44.0
+      ],
+      "before": {
+        "pixels": 1260,
+        "mae": 6.8656084656084655,
+        "atLeast16Pct": 16.746031746031743
+      },
+      "after": {
+        "pixels": 1260,
+        "mae": 0.4515873015873016,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 720,
+      "scale": 2.0,
+      "control": "settings-off/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        636.75,
+        317.75,
+        44.0,
+        44.0
+      ],
+      "before": {
+        "pixels": 1254,
+        "mae": 8.69377990430622,
+        "atLeast16Pct": 22.647527910685806
+      },
+      "after": {
+        "pixels": 1254,
+        "mae": 0.246943115364168,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 720,
+      "scale": 2.0,
+      "control": "dialog/DialogCancel",
+      "role": "DialogCancel",
+      "oracle": "16x16 area coverage",
+      "box": [
+        72.0,
+        861.0,
+        280.0,
+        88.0
+      ],
+      "before": {
+        "pixels": 5020,
+        "mae": 0.32749003984063746,
+        "atLeast16Pct": 1.0358565737051793
+      },
+      "after": {
+        "pixels": 5020,
+        "mae": 0.06401062416998672,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 720,
+      "scale": 2.0,
+      "control": "library/ContinueLast",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        64.0,
+        594.0,
+        296.0,
+        92.0
+      ],
+      "before": {
+        "pixels": 6194,
+        "mae": 0.029813798299429557,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 6194,
+        "mae": 0.029813798299429557,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 720,
+      "scale": 2.0,
+      "control": "daily/BrowseLibrary",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        34.0,
+        692.0,
+        652.0,
+        88.0
+      ],
+      "before": {
+        "pixels": 8784,
+        "mae": 0.003984517304189436,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 8784,
+        "mae": 0.003984517304189436,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 720,
+      "scale": 2.0,
+      "control": "collection/MyCompleted",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        364.0,
+        286.0,
+        314.0,
+        82.0
+      ],
+      "before": {
+        "pixels": 4672,
+        "mae": 0.0028538812785388126,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 4672,
+        "mae": 0.0028538812785388126,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 720,
+      "scale": 2.0,
+      "control": "library/Category_All",
+      "role": "Selection",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        44.0,
+        356.0,
+        36.0,
+        6.0
+      ],
+      "before": {
+        "pixels": 472,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 472,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 720,
+      "scale": 2.0,
+      "control": "library/TabLibrary",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        88.0,
+        1480.0,
+        98.0,
+        62.0
+      ],
+      "before": {
+        "pixels": 1607,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 1607,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 720,
+      "scale": 2.0,
+      "control": "library/TabDaily",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        312.0,
+        1480.0,
+        98.0,
+        62.0
+      ],
+      "before": {
+        "pixels": 1018,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 1018,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 720,
+      "scale": 2.0,
+      "control": "weave/Color_4",
+      "role": "SelectionRing",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        364.0,
+        1410.0,
+        104.0,
+        104.0
+      ],
+      "before": {
+        "pixels": 1548,
+        "mae": 0.08527131782945736,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 1548,
+        "mae": 0.08527131782945736,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 720,
+      "scale": 2.0,
+      "control": "weave/Color_1",
+      "role": "YarnNumber",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        54.0,
+        1520.0,
+        48.0,
+        48.0
+      ],
+      "before": {
+        "pixels": 896,
+        "mae": 2.2563244047619047,
+        "atLeast16Pct": 9.151785714285714
+      },
+      "after": {
+        "pixels": 896,
+        "mae": 1.6953125,
+        "atLeast16Pct": 7.2544642857142865
+      }
+    },
+    {
+      "width": 752,
+      "scale": 2.0,
+      "control": "settings/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        667.28125,
+        271.65625,
+        44.0,
+        44.0
+      ],
+      "before": {
+        "pixels": 1269,
+        "mae": 5.61859732072498,
+        "atLeast16Pct": 16.78486997635934
+      },
+      "after": {
+        "pixels": 1269,
+        "mae": 0.9758339900183872,
+        "atLeast16Pct": 0.07880220646178093
+      }
+    },
+    {
+      "width": 752,
+      "scale": 2.0,
+      "control": "settings-off/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        667.28125,
+        271.65625,
+        44.0,
+        44.0
+      ],
+      "before": {
+        "pixels": 1254,
+        "mae": 6.791866028708134,
+        "atLeast16Pct": 22.40829346092504
+      },
+      "after": {
+        "pixels": 1254,
+        "mae": 1.0980861244019138,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 752,
+      "scale": 2.0,
+      "control": "dialog/DialogCancel",
+      "role": "DialogCancel",
+      "oracle": "16x16 area coverage",
+      "box": [
+        72.0,
+        729.0,
+        296.0,
+        88.0
+      ],
+      "before": {
+        "pixels": 5244,
+        "mae": 0.3135011441647597,
+        "atLeast16Pct": 0.9916094584286803
+      },
+      "after": {
+        "pixels": 5244,
+        "mae": 0.06127637935418256,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 752,
+      "scale": 2.0,
+      "control": "library/ContinueLast",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        66.0,
+        548.0,
+        310.0,
+        92.0
+      ],
+      "before": {
+        "pixels": 6446,
+        "mae": 0.02942393215430758,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 6446,
+        "mae": 0.02942393215430758,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 752,
+      "scale": 2.0,
+      "control": "daily/BrowseLibrary",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        34.0,
+        612.0,
+        684.0,
+        88.0
+      ],
+      "before": {
+        "pixels": 9168,
+        "mae": 0.003817626527050611,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 9168,
+        "mae": 0.003817626527050611,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 752,
+      "scale": 2.0,
+      "control": "collection/MyCompleted",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        380.0,
+        254.0,
+        330.0,
+        82.0
+      ],
+      "before": {
+        "pixels": 4864,
+        "mae": 0.012472587719298246,
+        "atLeast16Pct": 0.041118421052631575
+      },
+      "after": {
+        "pixels": 4864,
+        "mae": 0.012472587719298246,
+        "atLeast16Pct": 0.041118421052631575
+      }
+    },
+    {
+      "width": 752,
+      "scale": 2.0,
+      "control": "library/Category_All",
+      "role": "Selection",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        44.0,
+        310.0,
+        36.0,
+        6.0
+      ],
+      "before": {
+        "pixels": 472,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 472,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 752,
+      "scale": 2.0,
+      "control": "library/TabLibrary",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        92.0,
+        1224.0,
+        98.0,
+        62.0
+      ],
+      "before": {
+        "pixels": 1606,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 1606,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 752,
+      "scale": 2.0,
+      "control": "library/TabDaily",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        326.0,
+        1224.0,
+        98.0,
+        62.0
+      ],
+      "before": {
+        "pixels": 1018,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 1018,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 752,
+      "scale": 2.0,
+      "control": "weave/Color_4",
+      "role": "SelectionRing",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        390.0,
+        1170.0,
+        92.0,
+        92.0
+      ],
+      "before": {
+        "pixels": 1388,
+        "mae": 0.07853025936599424,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 1388,
+        "mae": 0.07853025936599424,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 752,
+      "scale": 2.0,
+      "control": "weave/Color_1",
+      "role": "YarnNumber",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        60.0,
+        1266.0,
+        44.0,
+        44.0
+      ],
+      "before": {
+        "pixels": 852,
+        "mae": 3.2715179968701094,
+        "atLeast16Pct": 13.262910798122066
+      },
+      "after": {
+        "pixels": 852,
+        "mae": 2.119718309859155,
+        "atLeast16Pct": 10.328638497652582
+      }
+    },
+    {
+      "width": 780,
+      "scale": 2.0,
+      "control": "settings/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        693.96875,
+        325.0625,
+        44.0,
+        44.0
+      ],
+      "before": {
+        "pixels": 1263,
+        "mae": 3.712852995513328,
+        "atLeast16Pct": 7.363420427553444
+      },
+      "after": {
+        "pixels": 1263,
+        "mae": 0.7197149643705463,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 780,
+      "scale": 2.0,
+      "control": "settings-off/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        693.96875,
+        325.0625,
+        44.0,
+        44.0
+      ],
+      "before": {
+        "pixels": 1254,
+        "mae": 2.5324295587453483,
+        "atLeast16Pct": 3.9074960127591707
+      },
+      "after": {
+        "pixels": 1254,
+        "mae": 0.6318447634237108,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 780,
+      "scale": 2.0,
+      "control": "dialog/DialogCancel",
+      "role": "DialogCancel",
+      "oracle": "16x16 area coverage",
+      "box": [
+        72.0,
+        905.0,
+        310.0,
+        88.0
+      ],
+      "before": {
+        "pixels": 5440,
+        "mae": 0.30220588235294116,
+        "atLeast16Pct": 0.9558823529411765
+      },
+      "after": {
+        "pixels": 5440,
+        "mae": 0.05906862745098039,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 780,
+      "scale": 2.0,
+      "control": "library/ContinueLast",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        68.0,
+        604.0,
+        322.0,
+        92.0
+      ],
+      "before": {
+        "pixels": 6662,
+        "mae": 0.029170419293505452,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 6662,
+        "mae": 0.029170419293505452,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 780,
+      "scale": 2.0,
+      "control": "daily/BrowseLibrary",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        36.0,
+        650.0,
+        708.0,
+        88.0
+      ],
+      "before": {
+        "pixels": 9456,
+        "mae": 0.003701353637901861,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 9456,
+        "mae": 0.003701353637901861,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 780,
+      "scale": 2.0,
+      "control": "collection/MyCompleted",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        394.0,
+        294.0,
+        342.0,
+        82.0
+      ],
+      "before": {
+        "pixels": 5008,
+        "mae": 0.0026624068157614484,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 5008,
+        "mae": 0.0026624068157614484,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 780,
+      "scale": 2.0,
+      "control": "library/Category_All",
+      "role": "Selection",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        46.0,
+        364.0,
+        36.0,
+        6.0
+      ],
+      "before": {
+        "pixels": 472,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 472,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 780,
+      "scale": 2.0,
+      "control": "library/TabLibrary",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        98.0,
+        1568.0,
+        98.0,
+        62.0
+      ],
+      "before": {
+        "pixels": 1606,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 1606,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 780,
+      "scale": 2.0,
+      "control": "library/TabDaily",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        342.0,
+        1568.0,
+        98.0,
+        62.0
+      ],
+      "before": {
+        "pixels": 1018,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 1018,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 780,
+      "scale": 2.0,
+      "control": "weave/Color_4",
+      "role": "SelectionRing",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        398.0,
+        1496.0,
+        108.0,
+        108.0
+      ],
+      "before": {
+        "pixels": 1596,
+        "mae": 0.6915204678362573,
+        "atLeast16Pct": 1.6290726817042605
+      },
+      "after": {
+        "pixels": 1596,
+        "mae": 0.6915204678362573,
+        "atLeast16Pct": 1.6290726817042605
+      }
+    },
+    {
+      "width": 780,
+      "scale": 2.0,
+      "control": "weave/Color_1",
+      "role": "YarnNumber",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        60.0,
+        1610.0,
+        48.0,
+        48.0
+      ],
+      "before": {
+        "pixels": 896,
+        "mae": 2.2388392857142856,
+        "atLeast16Pct": 8.482142857142858
+      },
+      "after": {
+        "pixels": 896,
+        "mae": 1.6889880952380953,
+        "atLeast16Pct": 7.03125
+      }
+    },
+    {
+      "width": 1152,
+      "scale": 2.0,
+      "control": "settings/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        1048.78125,
+        330.15625,
+        44.0,
+        44.0
+      ],
+      "before": {
+        "pixels": 1269,
+        "mae": 5.620698712897294,
+        "atLeast16Pct": 16.548463356973993
+      },
+      "after": {
+        "pixels": 1269,
+        "mae": 0.9632256369845023,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1152,
+      "scale": 2.0,
+      "control": "settings-off/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        1048.78125,
+        330.15625,
+        44.0,
+        44.0
+      ],
+      "before": {
+        "pixels": 1257,
+        "mae": 6.619199151418722,
+        "atLeast16Pct": 21.957040572792362
+      },
+      "after": {
+        "pixels": 1257,
+        "mae": 1.1042163882259348,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1152,
+      "scale": 2.0,
+      "control": "dialog/DialogCancel",
+      "role": "DialogCancel",
+      "oracle": "16x16 area coverage",
+      "box": [
+        236.0,
+        829.0,
+        332.0,
+        88.0
+      ],
+      "before": {
+        "pixels": 5748,
+        "mae": 0.2860125260960334,
+        "atLeast16Pct": 0.9046624913013221
+      },
+      "after": {
+        "pixels": 5748,
+        "mae": 0.05590350266759453,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1152,
+      "scale": 2.0,
+      "control": "library/ContinueLast",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        110.0,
+        620.0,
+        452.0,
+        92.0
+      ],
+      "before": {
+        "pixels": 9002,
+        "mae": 0.027734577501296008,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 9002,
+        "mae": 0.027734577501296008,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1152,
+      "scale": 2.0,
+      "control": "daily/BrowseLibrary",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        54.0,
+        656.0,
+        1044.0,
+        88.0
+      ],
+      "before": {
+        "pixels": 13488,
+        "mae": 0.0025948991696322656,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 13488,
+        "mae": 0.0025948991696322656,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1152,
+      "scale": 2.0,
+      "control": "collection/MyCompleted",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        580.0,
+        298.0,
+        510.0,
+        82.0
+      ],
+      "before": {
+        "pixels": 7024,
+        "mae": 0.0018982536066818527,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 7024,
+        "mae": 0.0018982536066818527,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1152,
+      "scale": 2.0,
+      "control": "library/Category_All",
+      "role": "Selection",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        64.0,
+        368.0,
+        36.0,
+        6.0
+      ],
+      "before": {
+        "pixels": 472,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 472,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1152,
+      "scale": 2.0,
+      "control": "library/TabLibrary",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        160.0,
+        1416.0,
+        98.0,
+        62.0
+      ],
+      "before": {
+        "pixels": 1604,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 1604,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1152,
+      "scale": 2.0,
+      "control": "library/TabDaily",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        528.0,
+        1416.0,
+        98.0,
+        62.0
+      ],
+      "before": {
+        "pixels": 1018,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 1018,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1152,
+      "scale": 2.0,
+      "control": "weave/Color_4",
+      "role": "SelectionRing",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        610.0,
+        1344.0,
+        108.0,
+        108.0
+      ],
+      "before": {
+        "pixels": 1596,
+        "mae": 0.09085213032581453,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 1596,
+        "mae": 0.09085213032581453,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1152,
+      "scale": 2.0,
+      "control": "weave/Color_1",
+      "role": "YarnNumber",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        116.0,
+        1458.0,
+        48.0,
+        48.0
+      ],
+      "before": {
+        "pixels": 896,
+        "mae": 2.2388392857142856,
+        "atLeast16Pct": 8.482142857142858
+      },
+      "after": {
+        "pixels": 896,
+        "mae": 1.6889880952380953,
+        "atLeast16Pct": 7.03125
+      }
+    },
+    {
+      "width": 1400,
+      "scale": 2.0,
+      "control": "settings/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        1264.0,
+        330.15625,
+        44.0,
+        44.0
+      ],
+      "before": {
+        "pixels": 1265,
+        "mae": 4.044268774703557,
+        "atLeast16Pct": 11.620553359683793
+      },
+      "after": {
+        "pixels": 1265,
+        "mae": 0.6977602108036891,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1400,
+      "scale": 2.0,
+      "control": "settings-off/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        1264.0,
+        330.15625,
+        44.0,
+        44.0
+      ],
+      "before": {
+        "pixels": 1254,
+        "mae": 3.52046783625731,
+        "atLeast16Pct": 13.078149920255184
+      },
+      "after": {
+        "pixels": 1254,
+        "mae": 0.6028708133971292,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1400,
+      "scale": 2.0,
+      "control": "dialog/DialogCancel",
+      "role": "DialogCancel",
+      "oracle": "16x16 area coverage",
+      "box": [
+        360.0,
+        801.0,
+        332.0,
+        88.0
+      ],
+      "before": {
+        "pixels": 5748,
+        "mae": 0.2860125260960334,
+        "atLeast16Pct": 0.9046624913013221
+      },
+      "after": {
+        "pixels": 5748,
+        "mae": 0.05590350266759453,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1400,
+      "scale": 2.0,
+      "control": "library/ContinueLast",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        142.0,
+        620.0,
+        550.0,
+        92.0
+      ],
+      "before": {
+        "pixels": 10766,
+        "mae": 0.027463000805003406,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 10766,
+        "mae": 0.027463000805003406,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1400,
+      "scale": 2.0,
+      "control": "daily/BrowseLibrary",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        86.0,
+        656.0,
+        1228.0,
+        88.0
+      ],
+      "before": {
+        "pixels": 15696,
+        "mae": 0.00222986748216106,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 15696,
+        "mae": 0.00222986748216106,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1400,
+      "scale": 2.0,
+      "control": "collection/MyCompleted",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        704.0,
+        298.0,
+        602.0,
+        82.0
+      ],
+      "before": {
+        "pixels": 8128,
+        "mae": 0.010211614173228346,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 8128,
+        "mae": 0.010211614173228346,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1400,
+      "scale": 2.0,
+      "control": "library/Category_All",
+      "role": "Selection",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        96.0,
+        368.0,
+        36.0,
+        6.0
+      ],
+      "before": {
+        "pixels": 472,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 472,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1400,
+      "scale": 2.0,
+      "control": "library/TabLibrary",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        220.0,
+        1360.0,
+        98.0,
+        62.0
+      ],
+      "before": {
+        "pixels": 1606,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 1606,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1400,
+      "scale": 2.0,
+      "control": "library/TabDaily",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        650.0,
+        1360.0,
+        98.0,
+        62.0
+      ],
+      "before": {
+        "pixels": 1018,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      },
+      "after": {
+        "pixels": 1018,
+        "mae": 0.0,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1400,
+      "scale": 2.0,
+      "control": "weave/Color_4",
+      "role": "SelectionRing",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        750.0,
+        1288.0,
+        108.0,
+        108.0
+      ],
+      "before": {
+        "pixels": 1596,
+        "mae": 0.7019632414369257,
+        "atLeast16Pct": 1.9423558897243107
+      },
+      "after": {
+        "pixels": 1596,
+        "mae": 0.7019632414369257,
+        "atLeast16Pct": 1.9423558897243107
+      }
+    },
+    {
+      "width": 1400,
+      "scale": 2.0,
+      "control": "weave/Color_1",
+      "role": "YarnNumber",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        162.0,
+        1402.0,
+        48.0,
+        48.0
+      ],
+      "before": {
+        "pixels": 896,
+        "mae": 2.2388392857142856,
+        "atLeast16Pct": 8.482142857142858
+      },
+      "after": {
+        "pixels": 896,
+        "mae": 1.6889880952380953,
+        "atLeast16Pct": 7.03125
+      }
+    },
+    {
+      "width": 1170,
+      "scale": 3.0,
+      "control": "settings/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        1040.953125,
+        412.59375,
+        66.0,
+        66.0
+      ],
+      "before": {
+        "pixels": 1902,
+        "mae": 3.521205748335086,
+        "atLeast16Pct": 8.517350157728707
+      },
+      "after": {
+        "pixels": 1902,
+        "mae": 0.7700665965650193,
+        "atLeast16Pct": 0.10515247108307045
+      }
+    },
+    {
+      "width": 1170,
+      "scale": 3.0,
+      "control": "settings-off/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        1040.953125,
+        412.59375,
+        66.0,
+        66.0
+      ],
+      "before": {
+        "pixels": 2220,
+        "mae": 2.500750750750751,
+        "atLeast16Pct": 5.36036036036036
+      },
+      "after": {
+        "pixels": 2220,
+        "mae": 0.7082582582582583,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1170,
+      "scale": 3.0,
+      "control": "dialog/DialogCancel",
+      "role": "DialogCancel",
+      "oracle": "16x16 area coverage",
+      "box": [
+        108.0,
+        1051.5,
+        465.0,
+        132.0
+      ],
+      "before": {
+        "pixels": 10162,
+        "mae": 0.2118349406284852,
+        "atLeast16Pct": 0.19681165124975397
+      },
+      "after": {
+        "pixels": 10162,
+        "mae": 0.11106737518861116,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1170,
+      "scale": 3.0,
+      "control": "library/ContinueLast",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        102.0,
+        831.0,
+        483.0,
+        138.0
+      ],
+      "before": {
+        "pixels": 11946,
+        "mae": 4.94182153021932,
+        "atLeast16Pct": 15.687259333668175
+      },
+      "after": {
+        "pixels": 11946,
+        "mae": 0.04336179474301021,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1170,
+      "scale": 3.0,
+      "control": "daily/BrowseLibrary",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        54.0,
+        921.0,
+        1062.0,
+        132.0
+      ],
+      "before": {
+        "pixels": 14180,
+        "mae": 9.500423131170663,
+        "atLeast16Pct": 33.70239774330042
+      },
+      "after": {
+        "pixels": 14180,
+        "mae": 0.004466384579219558,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 1170,
+      "scale": 3.0,
+      "control": "collection/MyCompleted",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        591.0,
+        387.0,
+        513.0,
+        123.0
+      ],
+      "before": {
+        "pixels": 7516,
+        "mae": 4.758382118147951,
+        "atLeast16Pct": 17.256519425226184
+      },
+      "after": {
+        "pixels": 7516,
+        "mae": 0.04372893383005145,
+        "atLeast16Pct": 0.10643959552953698
+      }
+    },
+    {
+      "width": 1170,
+      "scale": 3.0,
+      "control": "library/Category_All",
+      "role": "Selection",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        69.0,
+        471.0,
+        54.0,
+        9.0
+      ],
+      "before": {
+        "pixels": 708,
+        "mae": 0.3093220338983051,
+        "atLeast16Pct": 0.847457627118644
+      },
+      "after": {
+        "pixels": 708,
+        "mae": 0.3093220338983051,
+        "atLeast16Pct": 0.847457627118644
+      }
+    },
+    {
+      "width": 1170,
+      "scale": 3.0,
+      "control": "library/TabLibrary",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        147.0,
+        1752.0,
+        147.0,
+        93.0
+      ],
+      "before": {
+        "pixels": 2604,
+        "mae": 19.74283154121864,
+        "atLeast16Pct": 40.053763440860216
+      },
+      "after": {
+        "pixels": 2604,
+        "mae": 0.3462621607782898,
+        "atLeast16Pct": 0.7680491551459293
+      }
+    },
+    {
+      "width": 1170,
+      "scale": 3.0,
+      "control": "library/TabDaily",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        513.0,
+        1752.0,
+        147.0,
+        93.0
+      ],
+      "before": {
+        "pixels": 1526,
+        "mae": 31.830712101354305,
+        "atLeast16Pct": 58.38794233289646
+      },
+      "after": {
+        "pixels": 1526,
+        "mae": 0.16273481869812145,
+        "atLeast16Pct": 0.19659239842726078
+      }
+    },
+    {
+      "width": 1170,
+      "scale": 3.0,
+      "control": "weave/Color_4",
+      "role": "SelectionRing",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        609.0,
+        1671.0,
+        138.0,
+        138.0
+      ],
+      "before": {
+        "pixels": 2252,
+        "mae": 0.31779159265837775,
+        "atLeast16Pct": 0.6216696269982238
+      },
+      "after": {
+        "pixels": 2252,
+        "mae": 0.31779159265837775,
+        "atLeast16Pct": 0.6216696269982238
+      }
+    },
+    {
+      "width": 1170,
+      "scale": 3.0,
+      "control": "weave/Color_1",
+      "role": "YarnNumber",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        93.0,
+        1815.0,
+        66.0,
+        66.0
+      ],
+      "before": {
+        "pixels": 1232,
+        "mae": 2.7375541125541125,
+        "atLeast16Pct": 11.931818181818182
+      },
+      "after": {
+        "pixels": 1232,
+        "mae": 2.8203463203463204,
+        "atLeast16Pct": 13.068181818181818
+      }
+    },
+    {
+      "width": 512,
+      "scale": 1.312820553779602,
+      "control": "settings/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        455.5281982421875,
+        213.3743896484375,
+        28.882049560546875,
+        28.882080078125
+      ],
+      "before": {
+        "pixels": 800,
+        "mae": 4.72375,
+        "atLeast16Pct": 13.125
+      },
+      "after": {
+        "pixels": 800,
+        "mae": 0.7933333333333333,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 512,
+      "scale": 1.312820553779602,
+      "control": "settings-off/Setting_Music",
+      "role": "Switch",
+      "oracle": "16x16 area coverage",
+      "box": [
+        455.5281982421875,
+        213.3743896484375,
+        28.882049560546875,
+        28.882080078125
+      ],
+      "before": {
+        "pixels": 707,
+        "mae": 5.532296086751533,
+        "atLeast16Pct": 15.417256011315416
+      },
+      "after": {
+        "pixels": 707,
+        "mae": 0.8057520037718058,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 512,
+      "scale": 1.312820553779602,
+      "control": "dialog/DialogCancel",
+      "role": "DialogCancel",
+      "oracle": "16x16 area coverage",
+      "box": [
+        47.26153564453125,
+        594.041015625,
+        203.4871826171875,
+        57.76409912109375
+      ],
+      "before": {
+        "pixels": 3358,
+        "mae": 5.812189795513202,
+        "atLeast16Pct": 15.723645026801666
+      },
+      "after": {
+        "pixels": 3358,
+        "mae": 0.6915822910462577,
+        "atLeast16Pct": 0.0
+      }
+    },
+    {
+      "width": 512,
+      "scale": 1.312820553779602,
+      "control": "library/ContinueLast",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        44.635894775390625,
+        396.4718017578125,
+        211.36410522460938,
+        60.3897705078125
+      ],
+      "before": {
+        "pixels": 3731,
+        "mae": 9.36880192977754,
+        "atLeast16Pct": 27.8209595282766
+      },
+      "after": {
+        "pixels": 3731,
+        "mae": 9.36924863754132,
+        "atLeast16Pct": 27.8209595282766
+      }
+    },
+    {
+      "width": 512,
+      "scale": 1.312820553779602,
+      "control": "daily/BrowseLibrary",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        23.6307373046875,
+        426.66668701171875,
+        464.73846435546875,
+        57.76409912109375
+      ],
+      "before": {
+        "pixels": 6204,
+        "mae": 6.869492800343864,
+        "atLeast16Pct": 16.61831076724694
+      },
+      "after": {
+        "pixels": 6204,
+        "mae": 6.870782290995057,
+        "atLeast16Pct": 16.602192134107028
+      }
+    },
+    {
+      "width": 512,
+      "scale": 1.312820553779602,
+      "control": "collection/MyCompleted",
+      "role": "Paint",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        258.6256408691406,
+        192.9844970703125,
+        224.4923095703125,
+        53.82562255859375
+      ],
+      "before": {
+        "pixels": 3287,
+        "mae": 2.271372071797992,
+        "atLeast16Pct": 9.613629449345908
+      },
+      "after": {
+        "pixels": 3287,
+        "mae": 2.2702565662711693,
+        "atLeast16Pct": 9.613629449345908
+      }
+    },
+    {
+      "width": 512,
+      "scale": 1.312820553779602,
+      "control": "library/Category_All",
+      "role": "Selection",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        30.194839477539062,
+        238.933349609375,
+        23.63077163696289,
+        3.9384765625
+      ],
+      "before": {
+        "pixels": 276,
+        "mae": 7.765700483091788,
+        "atLeast16Pct": 11.231884057971014
+      },
+      "after": {
+        "pixels": 276,
+        "mae": 7.479468599033816,
+        "atLeast16Pct": 12.318840579710146
+      }
+    },
+    {
+      "width": 512,
+      "scale": 1.312820553779602,
+      "control": "library/TabLibrary",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        64.32820129394531,
+        1029.251220703125,
+        64.32820129394531,
+        40.69743728637695
+      ],
+      "before": {
+        "pixels": 1033,
+        "mae": 10.163923846402065,
+        "atLeast16Pct": 23.814133591481124
+      },
+      "after": {
+        "pixels": 1033,
+        "mae": 4.225233946434334,
+        "atLeast16Pct": 10.648596321393997
+      }
+    },
+    {
+      "width": 512,
+      "scale": 1.312820553779602,
+      "control": "library/TabDaily",
+      "role": "NavigationGlyph",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        224.4923095703125,
+        1029.251220703125,
+        64.32821655273438,
+        40.69743728637695
+      ],
+      "before": {
+        "pixels": 680,
+        "mae": 12.125,
+        "atLeast16Pct": 35.0
+      },
+      "after": {
+        "pixels": 680,
+        "mae": 7.105882352941176,
+        "atLeast16Pct": 23.97058823529412
+      }
+    },
+    {
+      "width": 512,
+      "scale": 1.312820553779602,
+      "control": "weave/Color_4",
+      "role": "SelectionRing",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        261.25128173828125,
+        981.98974609375,
+        70.89230346679688,
+        70.8923110961914
+      ],
+      "before": {
+        "pixels": 916,
+        "mae": 4.7776564774381365,
+        "atLeast16Pct": 15.283842794759824
+      },
+      "after": {
+        "pixels": 916,
+        "mae": 4.7776564774381365,
+        "atLeast16Pct": 15.283842794759824
+      }
+    },
+    {
+      "width": 512,
+      "scale": 1.312820553779602,
+      "control": "weave/Color_1",
+      "role": "YarnNumber",
+      "oracle": "independent confirmed CSS",
+      "box": [
+        39.384613037109375,
+        1056.820556640625,
+        31.5076904296875,
+        31.507694244384766
+      ],
+      "before": {
+        "pixels": 595,
+        "mae": 4.058263305322129,
+        "atLeast16Pct": 14.957983193277311
+      },
+      "after": {
+        "pixels": 595,
+        "mae": 1.4784313725490197,
+        "atLeast16Pct": 6.218487394957983
+      }
+    }
+  ]
+}

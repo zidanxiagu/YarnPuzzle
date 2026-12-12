@@ -1,5 +1,14 @@
 # YarnScapes Offline Core
 
+## Subject album (2026-12-12)
+
+The playable collection contains 14 pieces. Ginger Kitten retains its original artwork, chart ID and saved stitches. Each of the 13 themes also has a new knitted subject. Gallery, collection and completion previews fit the full subject against a shared warm white background (`#F6F3ED`). The kitten has its own transparent album cutout in `Assets/Resources/LevelArtwork/Subjects/`.
+
+Library, featured and collection thumbnails start in grayscale. Each saved stitch reveals the original color at its position. Completing the piece reveals the entire image in color, including the fine fibers around its edge.
+
+Rebuild the catalog and the new charts with `python3 Tools/BuildGalleryCollection.py` (Pillow required). Use `--check` to verify them. The 13 new 40×40 charts derive their playable cells from the PNG alpha mask. Archived gallery resources and their previous catalogs live in `Design/Archive/RetiredGallery/` outside the player’s Resources folders.
+
+
 ## Gameplay feedback fixes (2026-11-20)
 
 Spools now use `WoundSpoolGraphic` and a cylinder-projected continuous winding.
@@ -14,7 +23,7 @@ bounded overscroll while zoomed. Fit resets the pan; resizing retains a focused 
 Actual player screenshots and opt-in UI/gameplay checks are in
 [gameplay-feedback-fixes](Acceptance/2026-11-20/gameplay-feedback-fixes/).
 
-## Approved level artwork integration (2026-11-20)
+## Historical artwork integration (2026-11-20)
 
 All 103 local playable levels now load their approved 1254×1254 artwork from
 `Assets/Resources/LevelArtwork/Approved/`. These files are byte-identical to
@@ -123,7 +132,13 @@ display path. Current small-card captures and before/after comparison are in
 are retained as historical evidence. Layout and interaction checks do not certify
 material fidelity; review the actual-size captures.
 
-## Visual fidelity scaffold (2026-11-18)
+## Approved warm UI scaffold (2026-12-12)
+
+The [production UI comparison](Acceptance/2026-12-12/warm-game-complete/index.html) shows the Bootstrap player beside the approved Library, Daily, Collection and Weaving screens at five viewport sizes. It also covers settings, empty states, artwork details, completion and confirmation dialogs. The [design scaffold](Design/UIFidelity/ApprovedWarm/README.md) contains the layout measurements, native UGUI calibration and earlier captures.
+
+The [production Library review](Acceptance/2026-12-12/warm-library-game/index.html) pairs the five approved viewports with native captures from Bootstrap, using the real catalog and seeded progress. The [isolated controls](Acceptance/2026-12-12/approved-warm-calibration/comparison/index.html) are also available. The [Baskerville verification](Design/UIFidelity/ApprovedWarm/HEADINGS.md) documents the two system faces used for local macOS previews and the pending distribution license.
+
+## Earlier visual fidelity scaffold (2026-11-18)
 
 The initial theme implementation below **does not meet the approved visual target**.
 Use [the diagnosis and scaffold guide](Design/UIFidelity/README.md) and
@@ -135,17 +150,18 @@ preview, and opens reference/actual/overlay/difference comparison tools.
 Missing assets, an unapproved font, reference-version mismatches and pixel differences
 remain explicit blockers; structural/interaction tests cannot approve visual fidelity.
 
-## Current UI theme (2026-11-18)
+## Pre-migration game theme (2026-12-10)
 
-The sole visual source is now `../aigc/market-study-2026-11-17/round-7-selected-ui`.
+The visual source for this earlier implementation was `../aigc/market-study-2026-11-17/round-7-selected-ui`.
 The previous v3 result mixed a round-9 home image with round-7 game/collection;
 its partial measurements must not be treated as approval against this target.
 
-Current production pages use a fixed 941×1672 artboard and uniform safe-area scaling.
-Round-7 cyan selected chips/navigation, white selected labels, coral action buttons,
-and the coral spool outline are restored. Static captions and symbols use measured
-foreground contours; dynamic content remains editable native text. Panel rims,
-shadows and button skins have been recalibrated. See the
+Production pages scale from a 941×1672 reference to the device safe area. Coral
+actions, cyan selection controls and settings switches use navy text. Selected
+categories and navigation tabs also carry an underline. A dark coral ring and
+check badge identify the active spool. Restart confirmation uses a deep red
+button with an ivory warning icon and caption. Progress bars use dark teal on
+a light blue track. The original control skins and layout are documented in the
 [unaltered reference / runtime comparison](Acceptance/2026-11-18/round7-alignment-v4/comparison.html)
 and [scope and verification](Acceptance/2026-11-18/round7-alignment-v4/REPORT.md).
 
@@ -178,7 +194,7 @@ The subsequent interaction repair is recorded separately under
 This is the first Unity reconstruction slice for the local YarnScapes APK set.
 It implements only the offline pixel filling loop:
 
-`load level -> choose color and focus -> click matching cell -> weave connected region -> autosave -> completion placeholder`
+`load level -> choose color -> click matching cell -> weave connected region -> autosave -> completion placeholder`
 
 The project uses Unity `2022.3.62f2` and has no online services, ads, subscriptions,
 community, AI creation, or analytics.
@@ -227,16 +243,21 @@ smoke test using an isolated temporary save. The report is written to
 2. Open `Assets/Scenes/Bootstrap.unity`.
 3. Press Play.
 
-Click a bottom spool to select its color and focus the first remaining cell.
-Click a dark highlighted cell with the same number to weave its entire remaining
-eight-neighbour region. Different-color cells are rejected. Color changes are
-locked while a region is being woven; completing a color selects the next one.
-Drag the board to pan; use the mouse wheel, +/− buttons or two-finger pinch to
-zoom (1–8x). Double-click toggles zoom, and 全图 restores the fitted view. Drag the
-spool strip horizontally to reach all 13 colors. 重置 cancels any current weaving
-and clears the board; 保存 saves the currently filled cells. Region completion
-also saves automatically. Desktop builds use a resizable portrait window and
-keep the portrait play area visible in landscape windows.
+Click a bottom spool to highlight its remaining stitches. Both manual and automatic
+spool changes keep the board at its current position and zoom.
+At 1.15× zoom and above, every unworked stitch shows its number. White numbers
+match the selected spool. Other numbers use opaque charcoal ink with a narrow white
+outline. Their unworked yarn gradually lightens as you zoom in, up to 3.5×.
+Click a highlighted stitch to weave its connected region. While it runs, tap
+another separate region or choose a different spool to start a second thread.
+Up to four regions can weave together. Each spool turns and unwinds according
+to the stitches drawn by all threads of that color.
+Drag the artwork to pan. Pinch with two fingers or use the mouse wheel to zoom
+(1–8×). A double-tap or double-click toggles between a close view and the full
+artwork. Swipe the spool strip to reach the remaining colors. Progress saves
+automatically when a region finishes, when you leave the artwork and when the
+app enters the background. You can start a completed artwork again from its
+result screen. Desktop builds support resizable windows.
 
 Desktop UI raycasts, zoom, drag and connected filling have executable acceptance
 coverage. The physical two-finger gesture still needs verification on a device.
@@ -391,7 +412,7 @@ JSONs under `Assets/Original/LottieJson`. They are **not played by this runtime*
 The current completion burst is a custom placeholder using original textures;
 reusing textures does not make its animation or timing match the original.
 The unfilled grayscale texture and reconstructed spool layout are approximations.
-The current shaded thread, eight-neighbour traversal presentation, focus jump,
+The current shaded thread, eight-neighbour traversal presentation,
 and completion burst are approximations. The original GLES yarn shader, exact
 route/timing, camera transitions and completion sequence remain visual acceptance
 blockers. Tintable mask derivatives preserve original alpha silhouettes while
@@ -428,10 +449,10 @@ Launch the Windows player with `-screen-fullscreen 0 -screen-width 540
 direct GPU frames and `interaction_report.json`, then exits. It raycasts the UI
 to select all spools, zooms and pans, rejects a wrong color, weaves a region,
 and then completes every remaining region through spool/cell pointer events.
-It checks final completion, reset and unchanged persistent progress. This opt-in
-mode starts with a clean in-memory board and never writes progress. Append
-`--acceptance-smoke` to stop after the first region and reset; use that for quick
-layout checks. The reports explicitly distinguish full playthrough from smoke
+It checks final completion and compares an empty-board rendering fixture with
+the starting view. This opt-in mode uses an in-memory board and checks that
+persistent progress stays intact. Append `--acceptance-smoke` to stop after the
+first region for a quick layout and interaction check. The reports explicitly distinguish full playthrough from smoke
 coverage, and do not claim original visual parity or physical touch testing.
 
 `Tools/AuditLevel.py --source <original-small-PNG> --level <level-JSON> --output

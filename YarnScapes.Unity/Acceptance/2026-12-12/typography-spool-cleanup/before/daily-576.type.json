@@ -1,0 +1,150 @@
+{
+    "screenshotSHA256": "28c0d1b2651d241239642d776419d629fb39fed358515f8a4050fafd9d4ec412",
+    "buildGUID": "15e463a8031e44a2a7e1a913fc1c9863",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "Caption",
+            "owner": "BrowseLibrary",
+            "text": "Browse library",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 81.21875,
+                "y": 654.75,
+                "width": 943.5625,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DailyDescription0",
+            "owner": "DailyEmpty",
+            "text": "You can choose a piece from the library.",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 93.21875,
+                "y": 504.15625,
+                "width": 965.5625,
+                "height": 49.59375
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DailyStatus",
+            "owner": "DailyEmpty",
+            "text": "No artwork scheduled",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 52.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 93.21875,
+                "y": 430.15625,
+                "width": 965.5625,
+                "height": 58.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "BrandName",
+            "owner": "DailyScrollBody",
+            "text": "YarnScapes",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 38.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 131.21875,
+                "y": 68.125,
+                "width": 272.0,
+                "height": 38.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "heading",
+            "owner": "DailyScrollBody",
+            "text": "Daily",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 108.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 53.21875,
+                "y": 150.0,
+                "width": 1045.5625,
+                "height": 110.15625
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-daily-label",
+            "owner": "TabDaily",
+            "text": "Daily",
+            "asset": "Rubik-Bold",
+            "ink": "26704D00",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 392.0,
+                "y": 1482.0,
+                "width": 368.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-home-label",
+            "owner": "TabLibrary",
+            "text": "Library",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1482.0,
+                "width": 368.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-collection-label",
+            "owner": "TabMy",
+            "text": "Collection",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 760.0,
+                "y": 1482.0,
+                "width": 368.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

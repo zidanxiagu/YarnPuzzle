@@ -1,0 +1,36 @@
+{
+    "source": "unity-standalone-controls",
+    "page": "library",
+    "captureMethod": "ScreenCapture.CaptureScreenshotAsTexture",
+    "scene": "ApprovedWarmControlPlayer",
+    "buildGUID": "327844494cbf48f38fd2b3179d4d2f9b",
+    "unityVersion": "2022.3.62f2",
+    "graphicsDevice": "Apple M1 Max",
+    "sha256": "902b4e13d09396ab451245c177748fb7d498ddfdac81e530245c776ff1d8013d",
+    "category": "All",
+    "nav": "library",
+    "logicalWidth": 376,
+    "logicalHeight": 668,
+    "dpr": 2,
+    "pixelWidth": 752,
+    "pixelHeight": 1336,
+    "safeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 752.0,
+        "height": 1336.0
+    },
+    "categoryClicks": [
+        "Animals",
+        "Nature",
+        "Objects",
+        "Mandala",
+        "All"
+    ],
+    "navClicks": [
+        "daily",
+        "collection",
+        "library"
+    ]
+}

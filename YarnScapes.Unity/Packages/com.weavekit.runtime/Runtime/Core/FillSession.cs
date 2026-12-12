@@ -18,6 +18,7 @@ namespace WeaveKit.Core
         private int cursor;
         public BoardState State { get; }
         public bool IsPlaying => route != null;
+        public int RemainingSteps => route == null ? 0 : route.Count - cursor;
         public FillSession(BoardState state, IRegionRoutePlanner planner = null)
         {
             State = state ?? throw new ArgumentNullException(nameof(state));
@@ -25,7 +26,7 @@ namespace WeaveKit.Core
         }
         public bool TryStart(int seed, int color)
         {
-            if (IsPlaying || !State.CanFill(seed, color)) return false;
+            if (IsPlaying || !State.CanFill(seed, color) || State.IsReserved(seed)) return false;
             var planned = planner.Build(State, seed, color);
             if (planned == null || planned.Count == 0) return false;
             // Own the route so a strategy cannot mutate a running session.
@@ -35,7 +36,14 @@ namespace WeaveKit.Core
                 if (!State.CanFill(planned[i], color)) throw new InvalidOperationException("Route contains an unavailable cell.");
                 copy[i] = planned[i];
             }
+            if (!State.TryReserve(copy)) return false;
             route = copy; cursor = 0; return true;
+        }
+        // The presenter can form this loop before committing it to persistent progress.
+        public bool TryPeek(out int index)
+        {
+            index = RemainingSteps > 0 ? route[cursor] : -1;
+            return index >= 0;
         }
         public bool Advance(out FillStep step)
         {
@@ -46,7 +54,11 @@ namespace WeaveKit.Core
             step = new FillStep(index, State.TryFill(index));
             return true;
         }
-        public void Cancel() { route = null; cursor = 0; }
+        public void Cancel()
+        {
+            if (route != null) State.Release(route);
+            route = null; cursor = 0;
+        }
         public void Reset() { Cancel(); State.Reset(); }
         public int[] Restore(IEnumerable<int> indices)
         {

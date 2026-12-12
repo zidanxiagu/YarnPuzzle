@@ -1,0 +1,226 @@
+{
+    "screenshotSHA256": "86acc0adeb96c38a5895be784eb9540e6bc8bdbb0de3251fce27c1d6294ea438",
+    "buildGUID": "d678010448b14b30802b622a50745a65",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "BackLabel",
+            "owner": "CompleteBack",
+            "text": "Library",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 124.0,
+                "y": 42.53125,
+                "width": 200.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "CompleteHome",
+            "text": "Back to library",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 114.0,
+                "y": 1184.4124755859375,
+                "width": 1126.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "FinishedStatus",
+            "owner": "CompletedPieceBody",
+            "text": "Completed",
+            "asset": "PageRubik-Regular",
+            "ink": "26704DFF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 1170.0,
+                "y": 965.4124755859375,
+                "width": 144.0,
+                "height": 46.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceCategory",
+            "owner": "CompletedPieceBody",
+            "text": "Objects",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 965.4124755859375,
+                "width": 1012.0,
+                "height": 46.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "RewardCaption",
+            "owner": "CompletedPieceBody",
+            "text": "Saved to your collection",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 1115.4124755859375,
+                "width": 1228.0,
+                "height": 48.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "RewardHeading",
+            "owner": "CompletedPieceBody",
+            "text": "Beautifully woven!",
+            "asset": "PageRubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 40.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 1059.4124755859375,
+                "width": 1228.0,
+                "height": 56.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "heading",
+            "owner": "CompletedPieceBody",
+            "text": "Pocket Camera",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 92.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 150.0,
+                "width": 1228.0,
+                "height": 93.8125
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "NextArtwork",
+            "text": "Next artwork",
+            "asset": "PageRubik-Medium",
+            "ink": "FFFFFFFF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 114.0,
+                "y": 1295.4124755859375,
+                "width": 550.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "ReplayArtwork",
+            "text": "Weave again",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 734.0,
+                "y": 1295.4124755859375,
+                "width": 550.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-daily-label",
+            "owner": "TabDaily",
+            "text": "Daily",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 484.65625,
+                "y": 1426.0,
+                "width": 430.65625,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-home-label",
+            "owner": "TabLibrary",
+            "text": "Library",
+            "asset": "Rubik-Bold",
+            "ink": "26704D00",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 54.0,
+                "y": 1426.0,
+                "width": 430.65625,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-collection-label",
+            "owner": "TabMy",
+            "text": "Collection",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 915.3125,
+                "y": 1426.0,
+                "width": 430.6875,
+                "height": 36.0
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

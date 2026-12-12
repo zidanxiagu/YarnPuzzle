@@ -1,0 +1,50 @@
+{
+  "source": "Isolated OSX Metal standalone player. The test disabled RenderTexture support before creating each reel. The production WoundSpool.shader SPOOL_LIVE variant rendered directly to the gameplay canvas.",
+  "fixture": "level_90000006, 390x844 logical pixels at DPR2",
+  "renderTextureAllocated": false,
+  "allSixVerifiedLiveKeyword": true,
+  "fullHalfEmpty": [
+    {
+      "spool": 1,
+      "fullVsHalfPixelsAtLeast16": 1900,
+      "halfVsEmptyPixelsAtLeast16": 2015,
+      "nonWhitePixelsOnFull": 4180
+    },
+    {
+      "spool": 2,
+      "fullVsHalfPixelsAtLeast16": 1662,
+      "halfVsEmptyPixelsAtLeast16": 2106,
+      "nonWhitePixelsOnFull": 4346
+    },
+    {
+      "spool": 3,
+      "fullVsHalfPixelsAtLeast16": 1678,
+      "halfVsEmptyPixelsAtLeast16": 2009,
+      "nonWhitePixelsOnFull": 4180
+    },
+    {
+      "spool": 4,
+      "fullVsHalfPixelsAtLeast16": 2364,
+      "halfVsEmptyPixelsAtLeast16": 2407,
+      "nonWhitePixelsOnFull": 5416
+    },
+    {
+      "spool": 5,
+      "fullVsHalfPixelsAtLeast16": 1626,
+      "halfVsEmptyPixelsAtLeast16": 2101,
+      "nonWhitePixelsOnFull": 4346
+    },
+    {
+      "spool": 6,
+      "fullVsHalfPixelsAtLeast16": 1890,
+      "halfVsEmptyPixelsAtLeast16": 2011,
+      "nonWhitePixelsOnFull": 4180
+    }
+  ],
+  "restoringFullAllScreenPngSha256Identical": true,
+  "fullScreenPngHashes": {
+    "100": "a8635cee8072f475eded89f50d17b46ed2f0e234393ff0f858e2979209dbc20a",
+    "50": "948e438cdf6b4448eea4a2ac5c32f18754f90e543aa87ca5385690bd8a21f633",
+    "0": "54be9d7a165ce91cdb3515a5fb63183533573e9f5973bd0f3328afef9bf8076d"
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "tiles": [
+    {
+      "y": 0,
+      "w": 107,
+      "h": 29
+    },
+    {
+      "y": 29,
+      "w": 73,
+      "h": 29
+    },
+    {
+      "y": 58,
+      "w": 151,
+      "h": 24
+    },
+    {
+      "y": 82,
+      "w": 107,
+      "h": 29
+    },
+    {
+      "y": 111,
+      "w": 73,
+      "h": 29
+    },
+    {
+      "y": 140,
+      "w": 151,
+      "h": 24
+    },
+    {
+      "y": 164,
+      "w": 107,
+      "h": 29
+    },
+    {
+      "y": 193,
+      "w": 73,
+      "h": 29
+    },
+    {
+      "y": 222,
+      "w": 151,
+      "h": 24
+    },
+    {
+      "y": 246,
+      "w": 107,
+      "h": 29
+    },
+    {
+      "y": 275,
+      "w": 73,
+      "h": 29
+    },
+    {
+      "y": 304,
+      "w": 151,
+      "h": 24
+    }
+  ],
+  "entries": [
+    {
+      "width": 360,
+      "height": 800,
+      "caption": "Library",
+      "active": true,
+      "tile": 0,
+      "dx": 29.5,
+      "dy": 41.5
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "caption": "Daily",
+      "active": false,
+      "tile": 1,
+      "dx": 38.0,
+      "dy": 41.5
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "caption": "Collection",
+      "active": false,
+      "tile": 2,
+      "dx": 18.0,
+      "dy": 41.5
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "caption": "Library",
+      "active": false,
+      "tile": 3,
+      "dx": 29.5,
+      "dy": 41.5
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "caption": "Daily",
+      "active": true,
+      "tile": 4,
+      "dx": 38.0,
+      "dy": 41.5
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "caption": "Collection",
+      "active": true,
+      "tile": 5,
+      "dx": 18.0,
+      "dy": 41.5
+    },
+    {
+      "width": 376,
+      "height": 668,
+      "caption": "Library",
+      "active": true,
+      "tile": 6,
+      "dx": 32.5,
+      "dy": 38.5
+    },
+    {
+      "width": 376,
+      "height": 668,
+      "caption": "Daily",
+      "active": false,
+      "tile": 7,
+      "dx": 40.671875,
+      "dy": 38.5
+    },
+    {
+      "width": 376,
+      "height": 668,
+      "caption": "Collection",
+      "active": false,
+      "tile": 8,
+      "dx": 20.84375,
+      "dy": 38.5
+    },
+    {
+      "width": 376,
+      "height": 668,
+      "caption": "Library",
+      "active": false,
+      "tile": 9,
+      "dx": 32.5,
+      "dy": 38.5
+    },
+    {
+      "width": 376,
+      "height": 668,
+      "caption": "Daily",
+      "active": true,
+      "tile": 10,
+      "dx": 40.671875,
+      "dy": 38.5
+    },
+    {
+      "width": 376,
+      "height": 668,
+      "caption": "Collection",
+      "active": true,
+      "tile": 11,
+      "dx": 20.84375,
+      "dy": 38.5
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "caption": "Library",
+      "active": true,
+      "tile": 0,
+      "dx": 34.5,
+      "dy": 41.5
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "caption": "Daily",
+      "active": false,
+      "tile": 1,
+      "dx": 43.0,
+      "dy": 41.5
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "caption": "Collection",
+      "active": false,
+      "tile": 2,
+      "dx": 23.0,
+      "dy": 41.5
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "caption": "Library",
+      "active": false,
+      "tile": 3,
+      "dx": 34.5,
+      "dy": 41.5
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "caption": "Daily",
+      "active": true,
+      "tile": 4,
+      "dx": 43.0,
+      "dy": 41.5
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "caption": "Collection",
+      "active": true,
+      "tile": 5,
+      "dx": 23.0,
+      "dy": 41.5
+    },
+    {
+      "width": 576,
+      "height": 768,
+      "caption": "Library",
+      "active": true,
+      "tile": 0,
+      "dx": 65.5,
+      "dy": 41.5
+    },
+    {
+      "width": 576,
+      "height": 768,
+      "caption": "Daily",
+      "active": false,
+      "tile": 1,
+      "dx": 74.0,
+      "dy": 41.5
+    },
+    {
+      "width": 576,
+      "height": 768,
+      "caption": "Collection",
+      "active": false,
+      "tile": 2,
+      "dx": 54.0,
+      "dy": 41.5
+    },
+    {
+      "width": 576,
+      "height": 768,
+      "caption": "Library",
+      "active": false,
+      "tile": 3,
+      "dx": 65.5,
+      "dy": 41.5
+    },
+    {
+      "width": 576,
+      "height": 768,
+      "caption": "Daily",
+      "active": true,
+      "tile": 4,
+      "dx": 74.0,
+      "dy": 41.5
+    },
+    {
+      "width": 576,
+      "height": 768,
+      "caption": "Collection",
+      "active": true,
+      "tile": 5,
+      "dx": 54.0,
+      "dy": 41.5
+    },
+    {
+      "width": 700,
+      "height": 740,
+      "caption": "Library",
+      "active": true,
+      "tile": 6,
+      "dx": 81.5,
+      "dy": 41.5
+    },
+    {
+      "width": 700,
+      "height": 740,
+      "caption": "Daily",
+      "active": false,
+      "tile": 7,
+      "dx": 89.671875,
+      "dy": 41.5
+    },
+    {
+      "width": 700,
+      "height": 740,
+      "caption": "Collection",
+      "active": false,
+      "tile": 8,
+      "dx": 69.84375,
+      "dy": 41.5
+    },
+    {
+      "width": 700,
+      "height": 740,
+      "caption": "Library",
+      "active": false,
+      "tile": 9,
+      "dx": 81.5,
+      "dy": 41.5
+    },
+    {
+      "width": 700,
+      "height": 740,
+      "caption": "Daily",
+      "active": true,
+      "tile": 10,
+      "dx": 89.671875,
+      "dy": 41.5
+    },
+    {
+      "width": 700,
+      "height": 740,
+      "caption": "Collection",
+      "active": true,
+      "tile": 11,
+      "dx": 69.84375,
+      "dy": 41.5
+    }
+  ]
+}

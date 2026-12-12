@@ -1,0 +1,6463 @@
+{
+  "schema": 1,
+  "source": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly.html",
+  "fixtureId": "warm-sunflower-240-v1",
+  "units": {
+    "box": "[x,y,width,height] top-left layout viewport, logical CSS pixels",
+    "textRects": "Text range rectangles, not glyph ink bounds",
+    "safeInsets": "[top,right,bottom,left] logical CSS pixels",
+    "typography": "[CSS font-family, font-size, weight, line-height, letter-spacing, align]",
+    "faces": "[actual family, actual PostScript name, web font] reported by Chrome for visible text nodes",
+    "pixelMapping": "Multiply CSS coordinates by viewport DPR; retain fractional values during layout"
+  },
+  "fonts": {
+    "Rubik": {
+      "files": [
+        "Assets/Resources/Fonts/Rubik-Regular.ttf",
+        "Assets/Resources/Fonts/Rubik-Medium.ttf",
+        "Assets/Resources/Fonts/Rubik-Bold.ttf"
+      ],
+      "license": "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/Rubik-OFL.txt"
+    },
+    "headings": {
+      "css": "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+      "coverage": "Host font; no bundled Baskerville asset in this Unity project. Confirm redistribution rights or approve and rebaseline a different face before cross-platform fidelity sign-off."
+    }
+  },
+  "goldens": "20 warm-*.webp stills, English, DPR 2, default scroll position, zero safe-area insets. Other scales, notch insets, locales and dynamic states need separate captures.",
+  "symbols": {
+    "standard": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly.html#paths",
+    "footer": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-nav.js"
+  },
+  "fixture": {
+    "library": "All; in-progress Sunflower 33%; Ginger Kitten, Pocket Camera, River Otter, Lotus Mandala",
+    "weave": "Sunflower 240 / 720 stitches; selected spool 4 of 6",
+    "collection": "Completed; one finished Pocket Camera",
+    "daily": "No artwork scheduled"
+  },
+  "styleTable": {
+    "a092979e8973": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgb(245, 245, 240)"
+    },
+    "d6ff03f875d1": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "overflow": [
+        "auto",
+        "auto"
+      ]
+    },
+    "29c539526ece": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgba(0, 0, 0, 0)"
+    },
+    "278b844d3de9": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "19px",
+        "600",
+        "19px",
+        "-0.57px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville-SemiBold",
+          false
+        ]
+      ]
+    },
+    "3ea0577598d9": {
+      "color": "rgb(38, 112, 77)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "svgFill": "none",
+      "overflow": [
+        "hidden",
+        "hidden"
+      ]
+    },
+    "559bd74e2f83": {
+      "color": "rgb(83, 98, 88)",
+      "fill": "rgba(0, 0, 0, 0)"
+    },
+    "75160d390ddc": {
+      "color": "rgb(83, 98, 88)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "svgFill": "none",
+      "overflow": [
+        "hidden",
+        "hidden"
+      ]
+    },
+    "957bdb6ce076": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "43.02px",
+        "500",
+        "43.8804px",
+        "-1.9359px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    },
+    "4327d32a2fba": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "border": [
+        "0px 0px 1px",
+        "none none solid",
+        "rgb(52, 68, 60) rgb(52, 68, 60) rgb(219, 221, 214)"
+      ],
+      "overflow": [
+        "auto",
+        "auto"
+      ]
+    },
+    "9c5dcd25e50b": {
+      "color": "rgb(38, 112, 77)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "15px",
+        "500",
+        "normal",
+        "normal",
+        "left"
+      ],
+      "faces": [
+        [
+          "Rubik Medium",
+          "Rubik-Medium",
+          true
+        ]
+      ]
+    },
+    "c9f542c528ee": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "15px",
+        "400",
+        "normal",
+        "normal",
+        "center"
+      ],
+      "faces": [
+        [
+          "Rubik",
+          "Rubik-Regular",
+          true
+        ]
+      ]
+    },
+    "397d1a72e6c2": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgb(255, 255, 255)",
+      "radius": "9px",
+      "border": [
+        "1px",
+        "solid",
+        "rgb(219, 221, 214)"
+      ]
+    },
+    "4a741addfc94": {
+      "color": "rgb(83, 98, 88)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "13px",
+        "400",
+        "normal",
+        "normal",
+        "start"
+      ],
+      "faces": [
+        [
+          "Rubik",
+          "Rubik-Regular",
+          true
+        ]
+      ]
+    },
+    "0633269925ab": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "27px",
+        "500",
+        "28.08px",
+        "-0.972px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    },
+    "7aa6ca56ab98": {
+      "color": "rgb(38, 112, 77)",
+      "fill": "rgba(0, 0, 0, 0)"
+    },
+    "701911aeb77a": {
+      "color": "rgb(38, 112, 77)",
+      "fill": "rgb(213, 229, 218)",
+      "radius": "3px",
+      "overflow": [
+        "hidden",
+        "hidden"
+      ]
+    },
+    "f02747107828": {
+      "color": "rgb(38, 112, 77)",
+      "fill": "rgb(38, 112, 77)"
+    },
+    "11a38c3f0f81": {
+      "color": "rgb(38, 112, 77)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "13px",
+        "400",
+        "normal",
+        "normal",
+        "start"
+      ],
+      "faces": [
+        [
+          "Rubik",
+          "Rubik-Regular",
+          true
+        ]
+      ]
+    },
+    "3f8c67da29cd": {
+      "color": "rgb(255, 255, 255)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "gradient": "linear-gradient(rgb(56, 120, 81), rgb(38, 112, 77) 58%, rgb(36, 99, 68))",
+      "shadow": "rgb(145, 182, 153) 0px 1px 0px 0px inset, rgb(32, 79, 54) 0px 2px 0px 0px",
+      "radius": "12px",
+      "border": [
+        "1px",
+        "solid",
+        "rgb(37, 90, 62)"
+      ],
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "16px",
+        "500",
+        "normal",
+        "normal",
+        "start"
+      ],
+      "faces": [
+        [
+          "Rubik Medium",
+          "Rubik-Medium",
+          true
+        ]
+      ]
+    },
+    "dc6ddd84fe64": {
+      "color": "rgb(255, 255, 255)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "svgFill": "none",
+      "overflow": [
+        "hidden",
+        "hidden"
+      ]
+    },
+    "dd989e391ef9": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgb(246, 246, 242)",
+      "radius": "5px",
+      "overflow": [
+        "hidden",
+        "hidden"
+      ]
+    },
+    "be43da9b141d": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "overflow": [
+        "clip",
+        "clip"
+      ]
+    },
+    "7879b41b9291": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "26px",
+        "500",
+        "28.6px",
+        "-0.91px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    },
+    "eba4d9235fdb": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgb(255, 255, 255)",
+      "radius": "7px",
+      "border": [
+        "1px",
+        "solid",
+        "rgb(219, 221, 214)"
+      ]
+    },
+    "76b137c0cf40": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgb(246, 246, 242)",
+      "radius": "4px",
+      "overflow": [
+        "hidden",
+        "hidden"
+      ]
+    },
+    "e8d65641e565": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "17.64px",
+        "600",
+        "19.404px",
+        "-0.3528px",
+        "left"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville-SemiBold",
+          false
+        ]
+      ]
+    },
+    "907b7e938572": {
+      "color": "rgb(83, 98, 88)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "12.5px",
+        "400",
+        "16px",
+        "normal",
+        "left"
+      ],
+      "faces": [
+        [
+          "Rubik",
+          "Rubik-Regular",
+          true
+        ]
+      ]
+    },
+    "06dd9f2383b1": {
+      "color": "rgb(38, 112, 77)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "12.5px",
+        "400",
+        "16px",
+        "normal",
+        "left"
+      ],
+      "faces": [
+        [
+          "Rubik",
+          "Rubik-Regular",
+          true
+        ]
+      ]
+    },
+    "6f0a68c7916d": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgb(255, 255, 255)",
+      "border": [
+        "1px 0px 0px",
+        "solid none none",
+        "rgb(219, 221, 214) rgb(52, 68, 60) rgb(52, 68, 60)"
+      ]
+    },
+    "3c8e6122d86e": {
+      "color": "rgb(38, 112, 77)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "\"Rubik Navigation\", -apple-system, \"system-ui\", sans-serif",
+        "15px",
+        "700",
+        "18px",
+        "normal",
+        "start"
+      ],
+      "faces": [
+        [
+          "Rubik",
+          "Rubik-Bold",
+          true
+        ]
+      ]
+    },
+    "2670a83e1791": {
+      "color": "rgb(38, 112, 77)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "svgFill": "rgb(0, 0, 0)",
+      "overflow": [
+        "hidden",
+        "hidden"
+      ]
+    },
+    "b35b7437f6cb": {
+      "color": "rgb(38, 112, 77)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "svgFill": "rgb(225, 241, 231)"
+    },
+    "87d98117bcd4": {
+      "color": "rgb(66, 89, 80)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "\"Rubik Navigation\", -apple-system, \"system-ui\", sans-serif",
+        "15px",
+        "700",
+        "18px",
+        "normal",
+        "start"
+      ],
+      "faces": [
+        [
+          "Rubik",
+          "Rubik-Bold",
+          true
+        ]
+      ]
+    },
+    "2b5cf713e35a": {
+      "color": "rgb(73, 96, 88)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "svgFill": "rgb(0, 0, 0)",
+      "overflow": [
+        "hidden",
+        "hidden"
+      ]
+    },
+    "28d42487a1f3": {
+      "color": "rgb(73, 96, 88)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "svgFill": "rgba(0, 0, 0, 0)"
+    },
+    "4faec0d2fed9": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "26px",
+        "500",
+        "normal",
+        "normal",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    },
+    "ed01468a2655": {
+      "color": "rgb(83, 98, 88)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "16px",
+        "400",
+        "24.8px",
+        "normal",
+        "start"
+      ],
+      "faces": [
+        [
+          "Rubik",
+          "Rubik-Regular",
+          true
+        ]
+      ]
+    },
+    "eebabc5dd2a5": {
+      "color": "rgb(38, 112, 77)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "radius": "5px",
+      "border": [
+        "1px",
+        "solid",
+        "rgb(38, 112, 77)"
+      ],
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "16px",
+        "500",
+        "normal",
+        "normal",
+        "start"
+      ],
+      "faces": [
+        [
+          "Rubik Medium",
+          "Rubik-Medium",
+          true
+        ]
+      ]
+    },
+    "115f38724802": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgb(231, 242, 235)",
+      "radius": "7px",
+      "border": [
+        "1px",
+        "solid",
+        "rgb(219, 221, 214)"
+      ]
+    },
+    "8fa7fff79b0d": {
+      "color": "rgb(83, 98, 88)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "radius": "4px",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "15px",
+        "400",
+        "normal",
+        "normal",
+        "center"
+      ],
+      "faces": [
+        [
+          "Rubik",
+          "Rubik-Regular",
+          true
+        ]
+      ]
+    },
+    "5e584630a035": {
+      "color": "rgb(255, 255, 255)",
+      "fill": "rgb(38, 112, 77)",
+      "radius": "4px",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "15px",
+        "500",
+        "normal",
+        "normal",
+        "center"
+      ],
+      "faces": [
+        [
+          "Rubik Medium",
+          "Rubik-Medium",
+          true
+        ]
+      ]
+    },
+    "ad11f3fbd632": {
+      "color": "rgb(83, 98, 88)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "14px",
+        "400",
+        "normal",
+        "normal",
+        "start"
+      ],
+      "faces": [
+        [
+          "Rubik",
+          "Rubik-Regular",
+          true
+        ]
+      ]
+    },
+    "f5ee594b31be": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgb(255, 255, 255)",
+      "radius": "8px",
+      "border": [
+        "1px",
+        "solid",
+        "rgb(219, 221, 214)"
+      ]
+    },
+    "8e6d10f71a6e": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "28px",
+        "600",
+        "29.96px",
+        "-0.84px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville-SemiBold",
+          false
+        ]
+      ]
+    },
+    "d93c303724cf": {
+      "color": "rgb(38, 112, 77)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "14px",
+        "500",
+        "normal",
+        "normal",
+        "start"
+      ],
+      "faces": [
+        [
+          "Rubik Medium",
+          "Rubik-Medium",
+          true
+        ]
+      ]
+    },
+    "9f06ff9bb00f": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "38px",
+        "500",
+        "38.76px",
+        "-1.71px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    },
+    "7dbc9bd10cb4": {
+      "color": "rgb(83, 98, 88)",
+      "fill": "rgb(213, 229, 218)",
+      "radius": "3px",
+      "overflow": [
+        "hidden",
+        "hidden"
+      ]
+    },
+    "e9e390ac60e5": {
+      "color": "rgb(83, 98, 88)",
+      "fill": "rgb(38, 112, 77)"
+    },
+    "906a06bd9c49": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgb(246, 246, 242)",
+      "radius": "4px"
+    },
+    "8cda9dcf8f8f": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "radius": "8px"
+    },
+    "244a0c7e8629": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "radius": "50%"
+    },
+    "dc6c0a4182a5": {
+      "color": "rgb(0, 0, 0)",
+      "fill": "rgb(219, 99, 9)",
+      "radius": "50%",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "14px",
+        "500",
+        "14px",
+        "normal",
+        "center"
+      ],
+      "faces": [
+        [
+          "Rubik Medium",
+          "Rubik-Medium",
+          true
+        ]
+      ]
+    },
+    "e00818a2ddab": {
+      "color": "rgb(255, 255, 255)",
+      "fill": "rgb(99, 41, 14)",
+      "radius": "50%",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "14px",
+        "500",
+        "14px",
+        "normal",
+        "center"
+      ],
+      "faces": [
+        [
+          "Rubik Medium",
+          "Rubik-Medium",
+          true
+        ]
+      ]
+    },
+    "b14b260bfa9c": {
+      "color": "rgb(0, 0, 0)",
+      "fill": "rgb(117, 125, 54)",
+      "radius": "50%",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "14px",
+        "500",
+        "14px",
+        "normal",
+        "center"
+      ],
+      "faces": [
+        [
+          "Rubik Medium",
+          "Rubik-Medium",
+          true
+        ]
+      ]
+    },
+    "4ff5dac98e08": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgb(241, 244, 233)",
+      "shadow": "rgb(38, 112, 77) 0px 0px 0px 2px inset",
+      "radius": "50%"
+    },
+    "50a99a936d6a": {
+      "color": "rgb(0, 0, 0)",
+      "fill": "rgb(235, 166, 26)",
+      "radius": "50%",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "14px",
+        "500",
+        "14px",
+        "normal",
+        "center"
+      ],
+      "faces": [
+        [
+          "Rubik Medium",
+          "Rubik-Medium",
+          true
+        ]
+      ]
+    },
+    "64f8ae925d7b": {
+      "color": "rgb(255, 255, 255)",
+      "fill": "rgb(91, 63, 22)",
+      "radius": "50%",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "14px",
+        "500",
+        "14px",
+        "normal",
+        "center"
+      ],
+      "faces": [
+        [
+          "Rubik Medium",
+          "Rubik-Medium",
+          true
+        ]
+      ]
+    },
+    "f9995476a57b": {
+      "color": "rgb(0, 0, 0)",
+      "fill": "rgb(211, 133, 25)",
+      "radius": "50%",
+      "typography": [
+        "Rubik, -apple-system, \"Segoe UI\", sans-serif",
+        "14px",
+        "500",
+        "14px",
+        "normal",
+        "center"
+      ],
+      "faces": [
+        [
+          "Rubik Medium",
+          "Rubik-Medium",
+          true
+        ]
+      ]
+    },
+    "6c36559ecc5a": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "44.932px",
+        "500",
+        "45.8306px",
+        "-2.02194px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    },
+    "e5a23748cce1": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "28.2px",
+        "500",
+        "29.328px",
+        "-1.0152px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    },
+    "4630ccbc1b5d": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "18.424px",
+        "600",
+        "20.2664px",
+        "-0.36848px",
+        "left"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville-SemiBold",
+          false
+        ]
+      ]
+    },
+    "44c168a5fa4a": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "39.48px",
+        "500",
+        "40.2696px",
+        "-1.7766px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    },
+    "1486a6e7252b": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "46.605px",
+        "500",
+        "47.5371px",
+        "-2.09722px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    },
+    "e769f502a234": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "29.25px",
+        "500",
+        "30.42px",
+        "-1.053px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    },
+    "7ac045f624c1": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "19.11px",
+        "600",
+        "21.021px",
+        "-0.3822px",
+        "left"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville-SemiBold",
+          false
+        ]
+      ]
+    },
+    "a4ad58668862": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "40.95px",
+        "500",
+        "41.769px",
+        "-1.84275px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    },
+    "39c6f5f6f3c0": {
+      "color": "rgb(52, 68, 60)",
+      "fill": "rgb(245, 245, 240)",
+      "shadow": "rgb(219, 221, 214) 0px 0px 0px 1px"
+    },
+    "02a4504c94d9": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "54px",
+        "500",
+        "55.08px",
+        "-2.43px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    },
+    "0d9689f8f620": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "36px",
+        "500",
+        "37.44px",
+        "-1.296px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    },
+    "d6e1274b87b7": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "20px",
+        "600",
+        "22px",
+        "-0.4px",
+        "left"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville-SemiBold",
+          false
+        ]
+      ]
+    },
+    "82ba67807390": {
+      "color": "rgb(35, 41, 37)",
+      "fill": "rgba(0, 0, 0, 0)",
+      "typography": [
+        "Baskerville, \"Baskerville Old Face\", Georgia, serif",
+        "46px",
+        "500",
+        "46.92px",
+        "-2.07px",
+        "start"
+      ],
+      "faces": [
+        [
+          "Baskerville",
+          "Baskerville",
+          false
+        ]
+      ]
+    }
+  },
+  "screens": {
+    "library-360": {
+      "viewport": [360, 800, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 360, 800],
+          "appearance": "a092979e8973"
+        },
+        "body": {
+          "box": [0, 0, 360, 733],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [0, 0, 360, 759.625],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [16.625, 0, 326.75, 76],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [16.625, 33.8906, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [49.625, 34.8906, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [16.625, 33.8906, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [309.375, 24.3906, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=library"
+        },
+        "icon:2": {
+          "box": [320.875, 35.8906, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [16.625, 80, 326.75, 43.875],
+          "appearance": "957bdb6ce076",
+          "text": "Library",
+          "textRects": [
+            [16.625, 76, 117.2969, 50]
+          ]
+        },
+        "filters": {
+          "box": [16.625, 135.875, 326.75, 46],
+          "appearance": "4327d32a2fba",
+          "aria-label": "Filter by category"
+        },
+        "button": {
+          "box": [16.625, 135.875, 44, 45],
+          "appearance": "9c5dcd25e50b",
+          "text": "All",
+          "textRects": [
+            [21.625, 149.375, 18.3594, 18]
+          ],
+          "aria-pressed": "true",
+          "after": {
+            "fill": "rgb(38, 112, 77)",
+            "width": "18px",
+            "height": "3px",
+            "left": "5px",
+            "bottom": "0px",
+            "radius": "3px"
+          }
+        },
+        "button:2": {
+          "box": [63.625, 135.875, 67.6875, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Animals",
+          "textRects": [
+            [69.625, 149.375, 55.6875, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:3": {
+          "box": [134.3125, 135.875, 59.4844, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Nature",
+          "textRects": [
+            [140.3125, 149.375, 47.4844, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:4": {
+          "box": [196.7969, 135.875, 65.0938, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Objects",
+          "textRects": [
+            [202.7969, 149.375, 53.0938, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:5": {
+          "box": [264.8906, 135.875, 70.4219, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Mandala",
+          "textRects": [
+            [270.8906, 149.375, 58.4219, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "hero": {
+          "box": [16.625, 196.875, 326.75, 166],
+          "appearance": "397d1a72e6c2"
+        },
+        "hero-copy": {
+          "box": [25.625, 205.875, 160.2031, 148],
+          "appearance": "29c539526ece"
+        },
+        "label": {
+          "box": [31.7344, 218.8281, 147.9844, 15],
+          "appearance": "4a741addfc94",
+          "text": "In progress",
+          "textRects": [
+            [31.7344, 218.8281, 67.75, 15]
+          ]
+        },
+        "h2": {
+          "box": [31.7344, 236.8281, 147.9844, 28.0781],
+          "appearance": "0633269925ab",
+          "text": "Sunflower",
+          "textRects": [
+            [31.7344, 234.8281, 101.5156, 31]
+          ]
+        },
+        "meter-line": {
+          "box": [31.7344, 271.9063, 147.9844, 15],
+          "appearance": "7aa6ca56ab98"
+        },
+        "meter": {
+          "box": [31.7344, 277.4063, 112.9844, 4],
+          "appearance": "701911aeb77a"
+        },
+        "b": {
+          "box": [31.7344, 277.4063, 37.6563, 4],
+          "appearance": "f02747107828"
+        },
+        "span": {
+          "box": [153.7188, 271.9063, 26, 15],
+          "appearance": "11a38c3f0f81",
+          "text": "33%",
+          "textRects": [
+            [153.7188, 271.9063, 26, 15]
+          ]
+        },
+        "primary": {
+          "box": [31.7344, 296.9063, 147.9844, 44],
+          "appearance": "3f8c67da29cd",
+          "text": "Continue",
+          "textRects": [
+            [45.7344, 309.4063, 70.5469, 19]
+          ],
+          "href": "?view=weave"
+        },
+        "icon:3": {
+          "box": [148.7188, 310.4063, 17, 17],
+          "appearance": "dc6ddd84fe64"
+        },
+        "hero-mat": {
+          "box": [193.8281, 205.875, 140.5469, 148],
+          "appearance": "dd989e391ef9"
+        },
+        "img": {
+          "box": [200.8281, 212.875, 126.5469, 134],
+          "appearance": "be43da9b141d",
+          "asset": "assets/sunflower-partial.webp",
+          "sourceSize": [600, 600],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "sectionhead": {
+          "box": [16.625, 379.875, 326.75, 28.5938],
+          "appearance": "29c539526ece"
+        },
+        "h2:2": {
+          "box": [16.625, 379.875, 132.625, 28.5938],
+          "appearance": "7879b41b9291",
+          "text": "Browse pieces",
+          "textRects": [
+            [16.625, 378.875, 132.625, 29]
+          ]
+        },
+        "quiet": {
+          "box": [292.8438, 386.6719, 50.5313, 15],
+          "appearance": "4a741addfc94",
+          "text": "4 pieces",
+          "textRects": [
+            [292.8438, 386.6719, 50.5313, 15]
+          ]
+        },
+        "grid": {
+          "box": [16.625, 418.4688, 326.75, 325.1563],
+          "appearance": "29c539526ece"
+        },
+        "piece-card": {
+          "box": [16.625, 418.4688, 158.375, 157.5781],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=cat&from=library"
+        },
+        "card-mat": {
+          "box": [21.625, 423.4688, 148.375, 95.1875],
+          "appearance": "76b137c0cf40"
+        },
+        "img:2": {
+          "box": [26.625, 428.4688, 138.375, 85.1875],
+          "appearance": "be43da9b141d",
+          "asset": "assets/cat-fresh.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy": {
+          "box": [21.625, 518.6563, 148.375, 52.3906],
+          "appearance": "29c539526ece"
+        },
+        "card-title": {
+          "box": [27.625, 525.6563, 136.375, 19.3906],
+          "appearance": "e8d65641e565",
+          "text": "Ginger Kitten",
+          "textRects": [
+            [27.625, 524.6563, 107.25, 20]
+          ]
+        },
+        "status": {
+          "box": [27.625, 549.0469, 136.375, 16],
+          "appearance": "907b7e938572",
+          "text": "Not started",
+          "textRects": [
+            [45.625, 549.0469, 65.9844, 15]
+          ]
+        },
+        "icon:4": {
+          "box": [27.625, 550.5469, 13, 13],
+          "appearance": "75160d390ddc"
+        },
+        "piece-card:2": {
+          "box": [185, 418.4688, 158.375, 157.5781],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=camera&from=library"
+        },
+        "card-mat:2": {
+          "box": [190, 423.4688, 148.375, 95.1875],
+          "appearance": "76b137c0cf40"
+        },
+        "img:3": {
+          "box": [195, 428.4688, 138.375, 85.1875],
+          "appearance": "be43da9b141d",
+          "asset": "assets/camera-complete.webp",
+          "sourceSize": [640, 640],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:2": {
+          "box": [190, 518.6563, 148.375, 52.3906],
+          "appearance": "29c539526ece"
+        },
+        "card-title:2": {
+          "box": [196, 525.6563, 136.375, 19.3906],
+          "appearance": "e8d65641e565",
+          "text": "Pocket Camera",
+          "textRects": [
+            [196, 524.6563, 119.7031, 20]
+          ]
+        },
+        "status:2": {
+          "box": [196, 549.0469, 136.375, 16],
+          "appearance": "06dd9f2383b1",
+          "text": "Completed",
+          "textRects": [
+            [214, 549.0469, 63.3906, 15]
+          ]
+        },
+        "icon:5": {
+          "box": [196, 550.5469, 13, 13],
+          "appearance": "3ea0577598d9"
+        },
+        "piece-card:3": {
+          "box": [16.625, 586.0469, 158.375, 157.5781],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=otter&from=library"
+        },
+        "card-mat:3": {
+          "box": [21.625, 591.0469, 148.375, 95.1875],
+          "appearance": "76b137c0cf40"
+        },
+        "img:4": {
+          "box": [26.625, 596.0469, 138.375, 85.1875],
+          "appearance": "be43da9b141d",
+          "asset": "assets/otter-partial.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:3": {
+          "box": [21.625, 686.2344, 148.375, 52.3906],
+          "appearance": "29c539526ece"
+        },
+        "card-title:3": {
+          "box": [27.625, 693.2344, 136.375, 19.3906],
+          "appearance": "e8d65641e565",
+          "text": "River Otter",
+          "textRects": [
+            [27.625, 692.2344, 89.1719, 20]
+          ]
+        },
+        "status:3": {
+          "box": [27.625, 716.625, 136.375, 16],
+          "appearance": "06dd9f2383b1",
+          "text": "33% woven",
+          "textRects": [
+            [45.625, 716.625, 65.375, 15]
+          ]
+        },
+        "icon:6": {
+          "box": [27.625, 718.125, 13, 13],
+          "appearance": "3ea0577598d9"
+        },
+        "piece-card:4": {
+          "box": [185, 586.0469, 158.375, 157.5781],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=lotus&from=library"
+        },
+        "card-mat:4": {
+          "box": [190, 591.0469, 148.375, 95.1875],
+          "appearance": "76b137c0cf40"
+        },
+        "img:5": {
+          "box": [195, 596.0469, 138.375, 85.1875],
+          "appearance": "be43da9b141d",
+          "asset": "assets/lotus-fresh.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:4": {
+          "box": [190, 686.2344, 148.375, 52.3906],
+          "appearance": "29c539526ece"
+        },
+        "card-title:4": {
+          "box": [196, 693.2344, 136.375, 19.3906],
+          "appearance": "e8d65641e565",
+          "text": "Lotus Mandala",
+          "textRects": [
+            [196, 692.2344, 118.9688, 20]
+          ]
+        },
+        "status:4": {
+          "box": [196, 716.625, 136.375, 16],
+          "appearance": "907b7e938572",
+          "text": "Not started",
+          "textRects": [
+            [214, 716.625, 65.9844, 15]
+          ]
+        },
+        "icon:7": {
+          "box": [196, 718.125, 13, 13],
+          "appearance": "75160d390ddc"
+        },
+        "footer": {
+          "box": [0, 733, 360, 67],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "active": {
+          "box": [12, 734, 112, 63],
+          "appearance": "3c8e6122d86e",
+          "text": "Library",
+          "textRects": [
+            [41, 773, 54, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [43.5, 740, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo": {
+          "box": [44.2656, 740.4844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        },
+        "a": {
+          "box": [124, 734, 112, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Daily",
+          "textRects": [
+            [161.4375, 773, 37.125, 18]
+          ],
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [155.5, 740, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:2": {
+          "box": [156.2656, 740.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "a:2": {
+          "box": [236, 734, 112, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Collection",
+          "textRects": [
+            [253.9219, 773, 76.1406, 18]
+          ],
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [267.5, 740, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:3": {
+          "box": [268.2656, 740.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        }
+      }
+    },
+    "daily-360": {
+      "viewport": [360, 800, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 360, 800],
+          "appearance": "a092979e8973"
+        },
+        "body": {
+          "box": [0, 0, 360, 733],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [0, 0, 360, 406.4688],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [16.625, 0, 326.75, 76],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [16.625, 33.8906, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [49.625, 34.8906, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [16.625, 33.8906, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [309.375, 24.3906, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=daily"
+        },
+        "icon:2": {
+          "box": [320.875, 35.8906, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [16.625, 80, 326.75, 43.875],
+          "appearance": "957bdb6ce076",
+          "text": "Daily",
+          "textRects": [
+            [16.625, 76, 84, 50]
+          ]
+        },
+        "calendar-empty": {
+          "box": [16.625, 147.875, 326.75, 174.5938],
+          "appearance": "eba4d9235fdb"
+        },
+        "icon:3": {
+          "box": [36.625, 174.875, 20, 20],
+          "appearance": "3ea0577598d9"
+        },
+        "h2": {
+          "box": [36.625, 208.875, 286.75, 29],
+          "appearance": "4faec0d2fed9",
+          "text": "No artwork scheduled",
+          "textRects": [
+            [36.625, 208.875, 228.9375, 29]
+          ]
+        },
+        "empty-text": {
+          "box": [36.625, 245.875, 286.75, 49.5938],
+          "appearance": "ed01468a2655",
+          "text": "You can choose a piece from the library.",
+          "textRects": [
+            [36.625, 247.875, 241.5781, 19],
+            [36.625, 272.6719, 50.1094, 19]
+          ]
+        },
+        "secondary": {
+          "box": [16.625, 346.4688, 326.75, 44],
+          "appearance": "eebabc5dd2a5",
+          "text": "Browse library",
+          "textRects": [
+            [30.625, 358.9688, 110.9063, 19]
+          ],
+          "href": "?view=library"
+        },
+        "icon:4": {
+          "box": [312.375, 359.9688, 17, 17],
+          "appearance": "3ea0577598d9"
+        },
+        "footer": {
+          "box": [0, 733, 360, 67],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "a": {
+          "box": [12, 734, 112, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Library",
+          "textRects": [
+            [41, 773, 54, 18]
+          ],
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [43.5, 740, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo": {
+          "box": [44.2656, 740.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "active": {
+          "box": [124, 734, 112, 63],
+          "appearance": "3c8e6122d86e",
+          "text": "Daily",
+          "textRects": [
+            [161.4375, 773, 37.125, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [155.5, 740, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo:2": {
+          "box": [156.2656, 740.4844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        },
+        "a:2": {
+          "box": [236, 734, 112, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Collection",
+          "textRects": [
+            [253.9219, 773, 76.1406, 18]
+          ],
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [267.5, 740, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:3": {
+          "box": [268.2656, 740.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        }
+      }
+    },
+    "collection-360": {
+      "viewport": [360, 800, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 360, 800],
+          "appearance": "a092979e8973"
+        },
+        "body": {
+          "box": [0, 0, 360, 733],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [0, 0, 360, 619.4219],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [16.625, 0, 326.75, 76],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [16.625, 33.8906, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [49.625, 34.8906, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [16.625, 33.8906, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [309.375, 24.3906, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=collection"
+        },
+        "icon:2": {
+          "box": [320.875, 35.8906, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [16.625, 80, 326.75, 43.875],
+          "appearance": "957bdb6ce076",
+          "text": "Collection",
+          "textRects": [
+            [16.625, 76, 158.5625, 50]
+          ]
+        },
+        "segment": {
+          "box": [16.625, 138.875, 326.75, 49],
+          "appearance": "115f38724802",
+          "aria-label": "Collection filter"
+        },
+        "button": {
+          "box": [20.625, 142.875, 157.875, 41],
+          "appearance": "8fa7fff79b0d",
+          "text": "In progress",
+          "textRects": [
+            [60.4688, 154.375, 78.1719, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:2": {
+          "box": [181.5, 142.875, 157.875, 41],
+          "appearance": "5e584630a035",
+          "text": "Completed",
+          "textRects": [
+            [221.0469, 154.375, 78.7656, 18]
+          ],
+          "aria-pressed": "true"
+        },
+        "pieces-count": {
+          "box": [16.625, 210.875, 326.75, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "1 finished piece",
+          "textRects": [
+            [16.625, 210.875, 99.125, 17]
+          ]
+        },
+        "widecard": {
+          "box": [16.625, 240.875, 326.75, 301.5469],
+          "appearance": "f5ee594b31be",
+          "href": "?view=piece&id=camera&from=collection"
+        },
+        "piece-mat": {
+          "box": [23.625, 247.875, 312.75, 205.5938],
+          "appearance": "76b137c0cf40"
+        },
+        "img": {
+          "box": [33.625, 257.875, 292.75, 185.5938],
+          "appearance": "be43da9b141d",
+          "asset": "assets/camera-complete.webp",
+          "sourceSize": [640, 640],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "widecopy": {
+          "box": [23.625, 453.4688, 312.75, 81.9531],
+          "appearance": "29c539526ece"
+        },
+        "h2": {
+          "box": [32.625, 467.4688, 294.75, 29.9531],
+          "appearance": "8e6d10f71a6e",
+          "text": "Pocket Camera",
+          "textRects": [
+            [32.625, 465.4688, 186.3594, 32]
+          ]
+        },
+        "piece-bottom": {
+          "box": [32.625, 506.4219, 294.75, 17],
+          "appearance": "559bd74e2f83"
+        },
+        "span": {
+          "box": [32.625, 506.4219, 49.5469, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "Objects",
+          "textRects": [
+            [32.625, 506.4219, 49.5469, 17]
+          ]
+        },
+        "inline": {
+          "box": [229.5781, 506.4219, 97.7969, 17],
+          "appearance": "d93c303724cf",
+          "text": "Open piece",
+          "textRects": [
+            [229.5781, 506.4219, 74.7969, 17]
+          ]
+        },
+        "icon:3": {
+          "box": [311.375, 506.9219, 16, 16],
+          "appearance": "3ea0577598d9"
+        },
+        "secondary": {
+          "box": [16.625, 559.4219, 326.75, 44],
+          "appearance": "eebabc5dd2a5",
+          "text": "Browse library",
+          "textRects": [
+            [30.625, 571.9219, 110.9063, 19]
+          ],
+          "href": "?view=library"
+        },
+        "icon:4": {
+          "box": [312.375, 572.9219, 17, 17],
+          "appearance": "3ea0577598d9"
+        },
+        "footer": {
+          "box": [0, 733, 360, 67],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "a": {
+          "box": [12, 734, 112, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Library",
+          "textRects": [
+            [41, 773, 54, 18]
+          ],
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [43.5, 740, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo": {
+          "box": [44.2656, 740.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "a:2": {
+          "box": [124, 734, 112, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Daily",
+          "textRects": [
+            [161.4375, 773, 37.125, 18]
+          ],
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [155.5, 740, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:2": {
+          "box": [156.2656, 740.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "active": {
+          "box": [236, 734, 112, 63],
+          "appearance": "3c8e6122d86e",
+          "text": "Collection",
+          "textRects": [
+            [253.9219, 773, 76.1406, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [267.5, 740, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo:3": {
+          "box": [268.2656, 740.4844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        }
+      }
+    },
+    "weave-360": {
+      "viewport": [360, 800, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 360, 800],
+          "appearance": "a092979e8973"
+        },
+        "weave-body": {
+          "box": [0, 0, 360, 800],
+          "appearance": "d6ff03f875d1"
+        },
+        "weave-main": {
+          "box": [0, 0, 360, 648.4063],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [20, 0, 320, 76],
+          "appearance": "29c539526ece"
+        },
+        "back": {
+          "box": [13, 24.3906, 71.5938, 44],
+          "appearance": "ad11f3fbd632",
+          "text": "Library",
+          "textRects": [
+            [39, 37.8906, 45.5938, 17]
+          ],
+          "href": "?view=library"
+        },
+        "icon": {
+          "box": [13, 36.3906, 20, 20],
+          "appearance": "75160d390ddc"
+        },
+        "tool": {
+          "box": [306, 24.3906, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&spool=4&from=weave"
+        },
+        "icon:2": {
+          "box": [317.5, 35.8906, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [20, 83, 320, 38.75],
+          "appearance": "9f06ff9bb00f",
+          "text": "Sunflower",
+          "textRects": [
+            [20, 80, 139.7969, 43]
+          ]
+        },
+        "weave-track": {
+          "box": [20, 133.75, 320, 29],
+          "appearance": "559bd74e2f83"
+        },
+        "span": {
+          "box": [20, 133.75, 121.7344, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "240 / 720 stitches",
+          "textRects": [
+            [20, 133.75, 121.7344, 17]
+          ]
+        },
+        "meter": {
+          "box": [20, 158.75, 320, 4],
+          "appearance": "7dbc9bd10cb4"
+        },
+        "b": {
+          "box": [20, 158.75, 106.6563, 4],
+          "appearance": "e9e390ac60e5"
+        },
+        "board-frame": {
+          "box": [16, 177.75, 328, 454.6563],
+          "appearance": "397d1a72e6c2"
+        },
+        "board": {
+          "box": [22, 183.75, 316, 442.6563],
+          "appearance": "906a06bd9c49",
+          "aria-label": "Sunflower with 240 of 720 stitches woven"
+        },
+        "img": {
+          "box": [31.4688, 197.0156, 297.0313, 416.0938],
+          "appearance": "be43da9b141d",
+          "asset": "assets/board.webp",
+          "sourceSize": [780, 780],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-tray": {
+          "box": [0, 648.4063, 360, 151.5938],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Yarn palette"
+        },
+        "spool-head": {
+          "box": [18, 663.4063, 324, 28.5938],
+          "appearance": "29c539526ece"
+        },
+        "h2": {
+          "box": [18, 663.4063, 109.3906, 28.5938],
+          "appearance": "7879b41b9291",
+          "text": "Yarn colors",
+          "textRects": [
+            [18, 662.4063, 109.3906, 29]
+          ]
+        },
+        "selection": {
+          "box": [242.0156, 670.2031, 99.9844, 15],
+          "appearance": "4a741addfc94",
+          "text": "Spool 4 selected",
+          "textRects": [
+            [242.0156, 670.2031, 99.9844, 15]
+          ]
+        },
+        "spools": {
+          "box": [13, 701, 334, 87],
+          "appearance": "29c539526ece"
+        },
+        "spool": {
+          "box": [13, 701, 52.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 1",
+          "aria-pressed": "false"
+        },
+        "spool-material": {
+          "box": [13, 704.8281, 52.3281, 52.3281],
+          "appearance": "244a0c7e8629"
+        },
+        "img:2": {
+          "box": [22.1563, 709.7969, 34, 42.375],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-1.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number": {
+          "box": [27.1563, 760.1563, 24, 24],
+          "appearance": "dc6c0a4182a5",
+          "text": "1",
+          "textRects": [
+            [34.6563, 763.1563, 8.9844, 17]
+          ]
+        },
+        "spool:2": {
+          "box": [69.3281, 701, 52.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 2",
+          "aria-pressed": "false"
+        },
+        "spool-material:2": {
+          "box": [69.3281, 704.8281, 52.3281, 52.3281],
+          "appearance": "244a0c7e8629"
+        },
+        "img:3": {
+          "box": [78.4844, 709.7969, 34, 42.375],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-2.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:2": {
+          "box": [83.4844, 760.1563, 24, 24],
+          "appearance": "e00818a2ddab",
+          "text": "2",
+          "textRects": [
+            [90.9844, 763.1563, 8.9844, 17]
+          ]
+        },
+        "spool:3": {
+          "box": [125.6563, 701, 52.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 3",
+          "aria-pressed": "false"
+        },
+        "spool-material:3": {
+          "box": [125.6563, 704.8281, 52.3281, 52.3281],
+          "appearance": "244a0c7e8629"
+        },
+        "img:4": {
+          "box": [134.8125, 709.7969, 34, 42.375],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-3.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:3": {
+          "box": [139.8125, 760.1563, 24, 24],
+          "appearance": "b14b260bfa9c",
+          "text": "3",
+          "textRects": [
+            [147.3125, 763.1563, 8.9844, 17]
+          ]
+        },
+        "spool:4": {
+          "box": [181.9844, 701, 52.3438, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 4",
+          "aria-pressed": "true"
+        },
+        "spool-material:4": {
+          "box": [181.9844, 704.8281, 52.3438, 52.3438],
+          "appearance": "4ff5dac98e08"
+        },
+        "img:5": {
+          "box": [189.4398, 707.6774, 37.4172, 46.6296],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-4.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:4": {
+          "box": [196.1563, 760.1719, 24, 24],
+          "appearance": "50a99a936d6a",
+          "text": "4",
+          "textRects": [
+            [203.6563, 763.1719, 8.9844, 17]
+          ]
+        },
+        "spool:5": {
+          "box": [238.3281, 701, 52.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 5",
+          "aria-pressed": "false"
+        },
+        "spool-material:5": {
+          "box": [238.3281, 704.8281, 52.3281, 52.3281],
+          "appearance": "244a0c7e8629"
+        },
+        "img:6": {
+          "box": [247.4844, 709.7969, 34, 42.375],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-5.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:5": {
+          "box": [252.4844, 760.1563, 24, 24],
+          "appearance": "64f8ae925d7b",
+          "text": "5",
+          "textRects": [
+            [259.9844, 763.1563, 8.9844, 17]
+          ]
+        },
+        "spool:6": {
+          "box": [294.6563, 701, 52.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 6",
+          "aria-pressed": "false"
+        },
+        "spool-material:6": {
+          "box": [294.6563, 704.8281, 52.3281, 52.3281],
+          "appearance": "244a0c7e8629"
+        },
+        "img:7": {
+          "box": [303.8125, 709.7969, 34, 42.375],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-6.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:6": {
+          "box": [308.8125, 760.1563, 24, 24],
+          "appearance": "f9995476a57b",
+          "text": "6",
+          "textRects": [
+            [316.3125, 763.1563, 8.9844, 17]
+          ]
+        }
+      }
+    },
+    "library-376": {
+      "viewport": [376, 668, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 376, 668],
+          "appearance": "a092979e8973"
+        },
+        "body": {
+          "box": [0, 0, 376, 608],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [0, 0, 376, 710.9219],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [17.3594, 0, 341.2813, 58],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [17.3594, 19, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [50.3594, 20, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [17.3594, 19, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [324.6406, 9.5, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=library"
+        },
+        "icon:2": {
+          "box": [336.1406, 21, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [17.3594, 62, 341.2813, 45.8281],
+          "appearance": "6c36559ecc5a",
+          "text": "Library",
+          "textRects": [
+            [17.3594, 59, 122.5156, 51]
+          ]
+        },
+        "filters": {
+          "box": [17.3594, 112.8281, 341.2813, 46],
+          "appearance": "4327d32a2fba",
+          "aria-label": "Filter by category"
+        },
+        "button": {
+          "box": [17.3594, 112.8281, 44, 45],
+          "appearance": "9c5dcd25e50b",
+          "text": "All",
+          "textRects": [
+            [22.3594, 126.3281, 18.3594, 18]
+          ],
+          "aria-pressed": "true",
+          "after": {
+            "fill": "rgb(38, 112, 77)",
+            "width": "18px",
+            "height": "3px",
+            "left": "5px",
+            "bottom": "0px",
+            "radius": "3px"
+          }
+        },
+        "button:2": {
+          "box": [64.3594, 112.8281, 67.6875, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Animals",
+          "textRects": [
+            [70.3594, 126.3281, 55.6875, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:3": {
+          "box": [135.0469, 112.8281, 59.4844, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Nature",
+          "textRects": [
+            [141.0469, 126.3281, 47.4844, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:4": {
+          "box": [197.5313, 112.8281, 65.0938, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Objects",
+          "textRects": [
+            [203.5313, 126.3281, 53.0938, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:5": {
+          "box": [265.625, 112.8281, 70.4219, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Mandala",
+          "textRects": [
+            [271.625, 126.3281, 58.4219, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "hero": {
+          "box": [17.3594, 173.8281, 341.2813, 166],
+          "appearance": "397d1a72e6c2"
+        },
+        "hero-copy": {
+          "box": [26.3594, 182.8281, 167.9531, 148],
+          "appearance": "29c539526ece"
+        },
+        "label": {
+          "box": [32.75, 195.1563, 155.1719, 15],
+          "appearance": "4a741addfc94",
+          "text": "In progress",
+          "textRects": [
+            [32.75, 195.1563, 67.75, 15]
+          ]
+        },
+        "h2": {
+          "box": [32.75, 213.1563, 155.1719, 29.3281],
+          "appearance": "e5a23748cce1",
+          "text": "Sunflower",
+          "textRects": [
+            [32.75, 211.1563, 106.0313, 32]
+          ]
+        },
+        "meter-line": {
+          "box": [32.75, 249.4844, 155.1719, 15],
+          "appearance": "7aa6ca56ab98"
+        },
+        "meter": {
+          "box": [32.75, 254.9844, 120.1719, 4],
+          "appearance": "701911aeb77a"
+        },
+        "b": {
+          "box": [32.75, 254.9844, 40.0469, 4],
+          "appearance": "f02747107828"
+        },
+        "span": {
+          "box": [161.9219, 249.4844, 26, 15],
+          "appearance": "11a38c3f0f81",
+          "text": "33%",
+          "textRects": [
+            [161.9219, 249.4844, 26, 15]
+          ]
+        },
+        "primary": {
+          "box": [32.75, 274.4844, 155.1719, 44],
+          "appearance": "3f8c67da29cd",
+          "text": "Continue",
+          "textRects": [
+            [46.75, 286.9844, 70.5469, 19]
+          ],
+          "href": "?view=weave"
+        },
+        "icon:3": {
+          "box": [156.9219, 287.9844, 17, 17],
+          "appearance": "dc6ddd84fe64"
+        },
+        "hero-mat": {
+          "box": [202.3125, 182.8281, 147.3281, 148],
+          "appearance": "dd989e391ef9"
+        },
+        "img": {
+          "box": [209.3125, 189.8281, 133.3281, 134],
+          "appearance": "be43da9b141d",
+          "asset": "assets/sunflower-partial.webp",
+          "sourceSize": [600, 600],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "sectionhead": {
+          "box": [17.3594, 353.8281, 341.2813, 28.5938],
+          "appearance": "29c539526ece"
+        },
+        "h2:2": {
+          "box": [17.3594, 353.8281, 132.625, 28.5938],
+          "appearance": "7879b41b9291",
+          "text": "Browse pieces",
+          "textRects": [
+            [17.3594, 352.8281, 132.625, 29]
+          ]
+        },
+        "quiet": {
+          "box": [308.1094, 360.625, 50.5313, 15],
+          "appearance": "4a741addfc94",
+          "text": "4 pieces",
+          "textRects": [
+            [308.1094, 360.625, 50.5313, 15]
+          ]
+        },
+        "grid": {
+          "box": [17.3594, 390.4219, 341.2813, 304.5],
+          "appearance": "29c539526ece"
+        },
+        "piece-card": {
+          "box": [17.3594, 390.4219, 165.6406, 147.25],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=cat&from=library"
+        },
+        "card-mat": {
+          "box": [22.3594, 395.4219, 155.6406, 84],
+          "appearance": "76b137c0cf40"
+        },
+        "img:2": {
+          "box": [27.3594, 400.4219, 145.6406, 74],
+          "appearance": "be43da9b141d",
+          "asset": "assets/cat-fresh.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy": {
+          "box": [22.3594, 479.4219, 155.6406, 53.25],
+          "appearance": "29c539526ece"
+        },
+        "card-title": {
+          "box": [28.3594, 486.4219, 143.6406, 20.25],
+          "appearance": "4630ccbc1b5d",
+          "text": "Ginger Kitten",
+          "textRects": [
+            [28.3594, 485.4219, 111.9844, 22]
+          ]
+        },
+        "status": {
+          "box": [28.3594, 510.6719, 143.6406, 16],
+          "appearance": "907b7e938572",
+          "text": "Not started",
+          "textRects": [
+            [46.3594, 510.6719, 65.9844, 15]
+          ]
+        },
+        "icon:4": {
+          "box": [28.3594, 512.1719, 13, 13],
+          "appearance": "75160d390ddc"
+        },
+        "piece-card:2": {
+          "box": [193, 390.4219, 165.6406, 147.25],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=camera&from=library"
+        },
+        "card-mat:2": {
+          "box": [198, 395.4219, 155.6406, 84],
+          "appearance": "76b137c0cf40"
+        },
+        "img:3": {
+          "box": [203, 400.4219, 145.6406, 74],
+          "appearance": "be43da9b141d",
+          "asset": "assets/camera-complete.webp",
+          "sourceSize": [640, 640],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:2": {
+          "box": [198, 479.4219, 155.6406, 53.25],
+          "appearance": "29c539526ece"
+        },
+        "card-title:2": {
+          "box": [204, 486.4219, 143.6406, 20.25],
+          "appearance": "4630ccbc1b5d",
+          "text": "Pocket Camera",
+          "textRects": [
+            [204, 485.4219, 125, 22]
+          ]
+        },
+        "status:2": {
+          "box": [204, 510.6719, 143.6406, 16],
+          "appearance": "06dd9f2383b1",
+          "text": "Completed",
+          "textRects": [
+            [222, 510.6719, 63.3906, 15]
+          ]
+        },
+        "icon:5": {
+          "box": [204, 512.1719, 13, 13],
+          "appearance": "3ea0577598d9"
+        },
+        "piece-card:3": {
+          "box": [17.3594, 547.6719, 165.6406, 147.25],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=otter&from=library"
+        },
+        "card-mat:3": {
+          "box": [22.3594, 552.6719, 155.6406, 84],
+          "appearance": "76b137c0cf40"
+        },
+        "img:4": {
+          "box": [27.3594, 557.6719, 145.6406, 74],
+          "appearance": "be43da9b141d",
+          "asset": "assets/otter-partial.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:3": {
+          "box": [22.3594, 636.6719, 155.6406, 53.25],
+          "appearance": "29c539526ece"
+        },
+        "card-title:3": {
+          "box": [28.3594, 643.6719, 143.6406, 20.25],
+          "appearance": "4630ccbc1b5d",
+          "text": "River Otter",
+          "textRects": [
+            [28.3594, 642.6719, 93.125, 22]
+          ]
+        },
+        "status:3": {
+          "box": [28.3594, 667.9219, 143.6406, 16],
+          "appearance": "06dd9f2383b1",
+          "text": "33% woven",
+          "textRects": [
+            [46.3594, 667.9219, 65.375, 15]
+          ]
+        },
+        "icon:6": {
+          "box": [28.3594, 669.4219, 13, 13],
+          "appearance": "3ea0577598d9"
+        },
+        "piece-card:4": {
+          "box": [193, 547.6719, 165.6406, 147.25],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=lotus&from=library"
+        },
+        "card-mat:4": {
+          "box": [198, 552.6719, 155.6406, 84],
+          "appearance": "76b137c0cf40"
+        },
+        "img:5": {
+          "box": [203, 557.6719, 145.6406, 74],
+          "appearance": "be43da9b141d",
+          "asset": "assets/lotus-fresh.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:4": {
+          "box": [198, 636.6719, 155.6406, 53.25],
+          "appearance": "29c539526ece"
+        },
+        "card-title:4": {
+          "box": [204, 643.6719, 143.6406, 20.25],
+          "appearance": "4630ccbc1b5d",
+          "text": "Lotus Mandala",
+          "textRects": [
+            [204, 642.6719, 124.2344, 22]
+          ]
+        },
+        "status:4": {
+          "box": [204, 667.9219, 143.6406, 16],
+          "appearance": "907b7e938572",
+          "text": "Not started",
+          "textRects": [
+            [222, 667.9219, 65.9844, 15]
+          ]
+        },
+        "icon:7": {
+          "box": [204, 669.4219, 13, 13],
+          "appearance": "75160d390ddc"
+        },
+        "footer": {
+          "box": [0, 608, 376, 60],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "active": {
+          "box": [12, 609, 117.3281, 56],
+          "appearance": "3c8e6122d86e",
+          "text": "Library",
+          "textRects": [
+            [43.6563, 644.5, 54, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [46.1563, 611.5, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo": {
+          "box": [46.9219, 611.9844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        },
+        "a": {
+          "box": [129.3281, 609, 117.3281, 56],
+          "appearance": "87d98117bcd4",
+          "text": "Daily",
+          "textRects": [
+            [169.4219, 644.5, 37.125, 18]
+          ],
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [163.4844, 611.5, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:2": {
+          "box": [164.25, 611.9844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "a:2": {
+          "box": [246.6563, 609, 117.3438, 56],
+          "appearance": "87d98117bcd4",
+          "text": "Collection",
+          "textRects": [
+            [267.25, 644.5, 76.1406, 18]
+          ],
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [280.8281, 611.5, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:3": {
+          "box": [281.5938, 611.9844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        }
+      }
+    },
+    "daily-376": {
+      "viewport": [376, 668, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 376, 668],
+          "appearance": "a092979e8973"
+        },
+        "body": {
+          "box": [0, 0, 376, 608],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [0, 0, 376, 365.625],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [17.3594, 0, 341.2813, 58],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [17.3594, 19, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [50.3594, 20, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [17.3594, 19, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [324.6406, 9.5, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=daily"
+        },
+        "icon:2": {
+          "box": [336.1406, 21, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [17.3594, 62, 341.2813, 45.8281],
+          "appearance": "6c36559ecc5a",
+          "text": "Daily",
+          "textRects": [
+            [17.3594, 59, 87.7188, 51]
+          ]
+        },
+        "calendar-empty": {
+          "box": [17.3594, 131.8281, 341.2813, 149.7969],
+          "appearance": "eba4d9235fdb"
+        },
+        "icon:3": {
+          "box": [37.3594, 158.8281, 20, 20],
+          "appearance": "3ea0577598d9"
+        },
+        "h2": {
+          "box": [37.3594, 192.8281, 301.2813, 29],
+          "appearance": "4faec0d2fed9",
+          "text": "No artwork scheduled",
+          "textRects": [
+            [37.3594, 192.8281, 228.9375, 29]
+          ]
+        },
+        "empty-text": {
+          "box": [37.3594, 229.8281, 301.2813, 24.7969],
+          "appearance": "ed01468a2655",
+          "text": "You can choose a piece from the library.",
+          "textRects": [
+            [37.3594, 231.8281, 295.5938, 19]
+          ]
+        },
+        "secondary": {
+          "box": [17.3594, 305.625, 341.2813, 44],
+          "appearance": "eebabc5dd2a5",
+          "text": "Browse library",
+          "textRects": [
+            [31.3594, 318.125, 110.9063, 19]
+          ],
+          "href": "?view=library"
+        },
+        "icon:4": {
+          "box": [327.6406, 319.125, 17, 17],
+          "appearance": "3ea0577598d9"
+        },
+        "footer": {
+          "box": [0, 608, 376, 60],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "a": {
+          "box": [12, 609, 117.3281, 56],
+          "appearance": "87d98117bcd4",
+          "text": "Library",
+          "textRects": [
+            [43.6563, 644.5, 54, 18]
+          ],
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [46.1563, 611.5, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo": {
+          "box": [46.9219, 611.9844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "active": {
+          "box": [129.3281, 609, 117.3281, 56],
+          "appearance": "3c8e6122d86e",
+          "text": "Daily",
+          "textRects": [
+            [169.4219, 644.5, 37.125, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [163.4844, 611.5, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo:2": {
+          "box": [164.25, 611.9844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        },
+        "a:2": {
+          "box": [246.6563, 609, 117.3438, 56],
+          "appearance": "87d98117bcd4",
+          "text": "Collection",
+          "textRects": [
+            [267.25, 644.5, 76.1406, 18]
+          ],
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [280.8281, 611.5, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:3": {
+          "box": [281.5938, 611.9844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        }
+      }
+    },
+    "collection-376": {
+      "viewport": [376, 668, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 376, 668],
+          "appearance": "a092979e8973"
+        },
+        "body": {
+          "box": [0, 0, 376, 608],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [0, 0, 376, 569.7813],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [17.3594, 0, 341.2813, 58],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [17.3594, 19, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [50.3594, 20, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [17.3594, 19, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [324.6406, 9.5, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=collection"
+        },
+        "icon:2": {
+          "box": [336.1406, 21, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [17.3594, 62, 341.2813, 45.8281],
+          "appearance": "6c36559ecc5a",
+          "text": "Collection",
+          "textRects": [
+            [17.3594, 59, 165.6094, 51]
+          ]
+        },
+        "segment": {
+          "box": [17.3594, 122.8281, 341.2813, 49],
+          "appearance": "115f38724802",
+          "aria-label": "Collection filter"
+        },
+        "button": {
+          "box": [21.3594, 126.8281, 165.1406, 41],
+          "appearance": "8fa7fff79b0d",
+          "text": "In progress",
+          "textRects": [
+            [64.8438, 138.3281, 78.1719, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:2": {
+          "box": [189.5, 126.8281, 165.1406, 41],
+          "appearance": "5e584630a035",
+          "text": "Completed",
+          "textRects": [
+            [232.6875, 138.3281, 78.7656, 18]
+          ],
+          "aria-pressed": "true"
+        },
+        "pieces-count": {
+          "box": [17.3594, 194.8281, 341.2813, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "1 finished piece",
+          "textRects": [
+            [17.3594, 194.8281, 99.125, 17]
+          ]
+        },
+        "widecard": {
+          "box": [17.3594, 224.8281, 341.2813, 267.9531],
+          "appearance": "f5ee594b31be",
+          "href": "?view=piece&id=camera&from=collection"
+        },
+        "piece-mat": {
+          "box": [24.3594, 231.8281, 327.2813, 172],
+          "appearance": "76b137c0cf40"
+        },
+        "img": {
+          "box": [34.3594, 241.8281, 307.2813, 152],
+          "appearance": "be43da9b141d",
+          "asset": "assets/camera-complete.webp",
+          "sourceSize": [640, 640],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "widecopy": {
+          "box": [24.3594, 403.8281, 327.2813, 81.9531],
+          "appearance": "29c539526ece"
+        },
+        "h2": {
+          "box": [33.3594, 417.8281, 309.2813, 29.9531],
+          "appearance": "8e6d10f71a6e",
+          "text": "Pocket Camera",
+          "textRects": [
+            [33.3594, 415.8281, 186.3594, 32]
+          ]
+        },
+        "piece-bottom": {
+          "box": [33.3594, 456.7813, 309.2813, 17],
+          "appearance": "559bd74e2f83"
+        },
+        "span": {
+          "box": [33.3594, 456.7813, 49.5469, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "Objects",
+          "textRects": [
+            [33.3594, 456.7813, 49.5469, 17]
+          ]
+        },
+        "inline": {
+          "box": [244.8438, 456.7813, 97.7969, 17],
+          "appearance": "d93c303724cf",
+          "text": "Open piece",
+          "textRects": [
+            [244.8438, 456.7813, 74.7969, 17]
+          ]
+        },
+        "icon:3": {
+          "box": [326.6406, 457.2813, 16, 16],
+          "appearance": "3ea0577598d9"
+        },
+        "secondary": {
+          "box": [17.3594, 509.7813, 341.2813, 44],
+          "appearance": "eebabc5dd2a5",
+          "text": "Browse library",
+          "textRects": [
+            [31.3594, 522.2813, 110.9063, 19]
+          ],
+          "href": "?view=library"
+        },
+        "icon:4": {
+          "box": [327.6406, 523.2813, 17, 17],
+          "appearance": "3ea0577598d9"
+        },
+        "footer": {
+          "box": [0, 608, 376, 60],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "a": {
+          "box": [12, 609, 117.3281, 56],
+          "appearance": "87d98117bcd4",
+          "text": "Library",
+          "textRects": [
+            [43.6563, 644.5, 54, 18]
+          ],
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [46.1563, 611.5, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo": {
+          "box": [46.9219, 611.9844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "a:2": {
+          "box": [129.3281, 609, 117.3281, 56],
+          "appearance": "87d98117bcd4",
+          "text": "Daily",
+          "textRects": [
+            [169.4219, 644.5, 37.125, 18]
+          ],
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [163.4844, 611.5, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:2": {
+          "box": [164.25, 611.9844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "active": {
+          "box": [246.6563, 609, 117.3438, 56],
+          "appearance": "3c8e6122d86e",
+          "text": "Collection",
+          "textRects": [
+            [267.25, 644.5, 76.1406, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [280.8281, 611.5, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo:3": {
+          "box": [281.5938, 611.9844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        }
+      }
+    },
+    "weave-376": {
+      "viewport": [376, 668, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 376, 668],
+          "appearance": "a092979e8973"
+        },
+        "weave-body": {
+          "box": [0, 0, 376, 668],
+          "appearance": "d6ff03f875d1"
+        },
+        "weave-main": {
+          "box": [0, 0, 376, 536.4063],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [20, 0, 336, 58],
+          "appearance": "29c539526ece"
+        },
+        "back": {
+          "box": [13, 9.5, 71.5938, 44],
+          "appearance": "ad11f3fbd632",
+          "text": "Library",
+          "textRects": [
+            [39, 23, 45.5938, 17]
+          ],
+          "href": "?view=library"
+        },
+        "icon": {
+          "box": [13, 21.5, 20, 20],
+          "appearance": "75160d390ddc"
+        },
+        "tool": {
+          "box": [322, 9.5, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&spool=4&from=weave"
+        },
+        "icon:2": {
+          "box": [333.5, 21, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [20, 65, 336, 40.2656],
+          "appearance": "44c168a5fa4a",
+          "text": "Sunflower",
+          "textRects": [
+            [20, 62, 145.2344, 45]
+          ]
+        },
+        "weave-track": {
+          "box": [20, 117.2656, 336, 29],
+          "appearance": "559bd74e2f83"
+        },
+        "span": {
+          "box": [20, 117.2656, 121.7344, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "240 / 720 stitches",
+          "textRects": [
+            [20, 117.2656, 121.7344, 17]
+          ]
+        },
+        "meter": {
+          "box": [20, 142.2656, 336, 4],
+          "appearance": "7dbc9bd10cb4"
+        },
+        "b": {
+          "box": [20, 142.2656, 111.9844, 4],
+          "appearance": "e9e390ac60e5"
+        },
+        "board-frame": {
+          "box": [16, 161.2656, 344, 359.1406],
+          "appearance": "397d1a72e6c2"
+        },
+        "board": {
+          "box": [22, 167.2656, 332, 347.1406],
+          "appearance": "906a06bd9c49",
+          "aria-label": "Sunflower with 240 of 720 stitches woven"
+        },
+        "img": {
+          "box": [31.9531, 177.6719, 312.0781, 326.2969],
+          "appearance": "be43da9b141d",
+          "asset": "assets/board.webp",
+          "sourceSize": [780, 780],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-tray": {
+          "box": [0, 536.4063, 376, 131.5938],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Yarn palette"
+        },
+        "spool-head": {
+          "box": [18, 546.4063, 340, 28.5938],
+          "appearance": "29c539526ece"
+        },
+        "h2": {
+          "box": [18, 546.4063, 109.3906, 28.5938],
+          "appearance": "7879b41b9291",
+          "text": "Yarn colors",
+          "textRects": [
+            [18, 545.4063, 109.3906, 29]
+          ]
+        },
+        "selection": {
+          "box": [258.0156, 553.2031, 99.9844, 15],
+          "appearance": "4a741addfc94",
+          "text": "Spool 4 selected",
+          "textRects": [
+            [258.0156, 553.2031, 99.9844, 15]
+          ]
+        },
+        "spools": {
+          "box": [13, 584, 350, 72],
+          "appearance": "29c539526ece"
+        },
+        "spool": {
+          "box": [13, 584, 55, 72],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 1",
+          "aria-pressed": "false"
+        },
+        "spool-material": {
+          "box": [17.5, 585, 46, 46],
+          "appearance": "244a0c7e8629"
+        },
+        "img:2": {
+          "box": [25.5469, 589.375, 29.8906, 37.25],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-1.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number": {
+          "box": [29.5, 633, 22, 22],
+          "appearance": "dc6c0a4182a5",
+          "text": "1",
+          "textRects": [
+            [36, 635, 8.9844, 17]
+          ]
+        },
+        "spool:2": {
+          "box": [72, 584, 55, 72],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 2",
+          "aria-pressed": "false"
+        },
+        "spool-material:2": {
+          "box": [76.5, 585, 46, 46],
+          "appearance": "244a0c7e8629"
+        },
+        "img:3": {
+          "box": [84.5469, 589.375, 29.8906, 37.25],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-2.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:2": {
+          "box": [88.5, 633, 22, 22],
+          "appearance": "e00818a2ddab",
+          "text": "2",
+          "textRects": [
+            [95, 635, 8.9844, 17]
+          ]
+        },
+        "spool:3": {
+          "box": [131, 584, 55, 72],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 3",
+          "aria-pressed": "false"
+        },
+        "spool-material:3": {
+          "box": [135.5, 585, 46, 46],
+          "appearance": "244a0c7e8629"
+        },
+        "img:4": {
+          "box": [143.5469, 589.375, 29.8906, 37.25],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-3.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:3": {
+          "box": [147.5, 633, 22, 22],
+          "appearance": "b14b260bfa9c",
+          "text": "3",
+          "textRects": [
+            [154, 635, 8.9844, 17]
+          ]
+        },
+        "spool:4": {
+          "box": [190, 584, 55, 72],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 4",
+          "aria-pressed": "true"
+        },
+        "spool-material:4": {
+          "box": [194.5, 585, 46, 46],
+          "appearance": "4ff5dac98e08"
+        },
+        "img:5": {
+          "box": [201.0523, 587.5125, 32.8797, 40.975],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-4.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:4": {
+          "box": [206.5, 633, 22, 22],
+          "appearance": "50a99a936d6a",
+          "text": "4",
+          "textRects": [
+            [213, 635, 8.9844, 17]
+          ]
+        },
+        "spool:5": {
+          "box": [249, 584, 55, 72],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 5",
+          "aria-pressed": "false"
+        },
+        "spool-material:5": {
+          "box": [253.5, 585, 46, 46],
+          "appearance": "244a0c7e8629"
+        },
+        "img:6": {
+          "box": [261.5469, 589.375, 29.8906, 37.25],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-5.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:5": {
+          "box": [265.5, 633, 22, 22],
+          "appearance": "64f8ae925d7b",
+          "text": "5",
+          "textRects": [
+            [272, 635, 8.9844, 17]
+          ]
+        },
+        "spool:6": {
+          "box": [308, 584, 55, 72],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 6",
+          "aria-pressed": "false"
+        },
+        "spool-material:6": {
+          "box": [312.5, 585, 46, 46],
+          "appearance": "244a0c7e8629"
+        },
+        "img:7": {
+          "box": [320.5469, 589.375, 29.8906, 37.25],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-6.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:6": {
+          "box": [324.5, 633, 22, 22],
+          "appearance": "f9995476a57b",
+          "text": "6",
+          "textRects": [
+            [331, 635, 8.9844, 17]
+          ]
+        }
+      }
+    },
+    "library-390": {
+      "viewport": [390, 844, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 390, 844],
+          "appearance": "a092979e8973"
+        },
+        "body": {
+          "box": [0, 0, 390, 777],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [0, 0, 390, 777],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [18.0156, 0, 353.9688, 76],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [18.0156, 34.3594, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [51.0156, 35.3594, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [18.0156, 34.3594, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [337.9844, 24.8594, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=library"
+        },
+        "icon:2": {
+          "box": [349.4844, 36.3594, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [18.0156, 80, 353.9688, 47.5313],
+          "appearance": "1486a6e7252b",
+          "text": "Library",
+          "textRects": [
+            [18.0156, 77, 127.0625, 53]
+          ]
+        },
+        "filters": {
+          "box": [18.0156, 139.5313, 353.9688, 46],
+          "appearance": "4327d32a2fba",
+          "aria-label": "Filter by category"
+        },
+        "button": {
+          "box": [18.0156, 139.5313, 44, 45],
+          "appearance": "9c5dcd25e50b",
+          "text": "All",
+          "textRects": [
+            [23.0156, 153.0313, 18.3594, 18]
+          ],
+          "aria-pressed": "true",
+          "after": {
+            "fill": "rgb(38, 112, 77)",
+            "width": "18px",
+            "height": "3px",
+            "left": "5px",
+            "bottom": "0px",
+            "radius": "3px"
+          }
+        },
+        "button:2": {
+          "box": [65.0156, 139.5313, 74.6875, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Animals",
+          "textRects": [
+            [74.5156, 153.0313, 55.6875, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:3": {
+          "box": [142.7031, 139.5313, 66.4844, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Nature",
+          "textRects": [
+            [152.2031, 153.0313, 47.4844, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:4": {
+          "box": [212.1875, 139.5313, 72.0938, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Objects",
+          "textRects": [
+            [221.6875, 153.0313, 53.0938, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:5": {
+          "box": [287.2813, 139.5313, 77.4219, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Mandala",
+          "textRects": [
+            [296.7813, 153.0313, 58.4219, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "hero": {
+          "box": [18.0156, 200.5313, 353.9688, 166],
+          "appearance": "397d1a72e6c2"
+        },
+        "hero-copy": {
+          "box": [27.0156, 209.5313, 174.7031, 148],
+          "appearance": "29c539526ece"
+        },
+        "label": {
+          "box": [33.6406, 221.3281, 161.4531, 15],
+          "appearance": "4a741addfc94",
+          "text": "In progress",
+          "textRects": [
+            [33.6406, 221.3281, 67.75, 15]
+          ]
+        },
+        "h2": {
+          "box": [33.6406, 239.3281, 161.4531, 30.4063],
+          "appearance": "e769f502a234",
+          "text": "Sunflower",
+          "textRects": [
+            [33.6406, 237.3281, 109.9688, 33]
+          ]
+        },
+        "meter-line": {
+          "box": [33.6406, 276.7344, 161.4531, 15],
+          "appearance": "7aa6ca56ab98"
+        },
+        "meter": {
+          "box": [33.6406, 282.2344, 126.4531, 4],
+          "appearance": "701911aeb77a"
+        },
+        "b": {
+          "box": [33.6406, 282.2344, 42.1406, 4],
+          "appearance": "f02747107828"
+        },
+        "span": {
+          "box": [169.0938, 276.7344, 26, 15],
+          "appearance": "11a38c3f0f81",
+          "text": "33%",
+          "textRects": [
+            [169.0938, 276.7344, 26, 15]
+          ]
+        },
+        "primary": {
+          "box": [33.6406, 301.7344, 161.4531, 44],
+          "appearance": "3f8c67da29cd",
+          "text": "Continue",
+          "textRects": [
+            [47.6406, 314.2344, 70.5469, 19]
+          ],
+          "href": "?view=weave"
+        },
+        "icon:3": {
+          "box": [164.0938, 315.2344, 17, 17],
+          "appearance": "dc6ddd84fe64"
+        },
+        "hero-mat": {
+          "box": [209.7188, 209.5313, 153.2656, 148],
+          "appearance": "dd989e391ef9"
+        },
+        "img": {
+          "box": [216.7188, 216.5313, 139.2656, 134],
+          "appearance": "be43da9b141d",
+          "asset": "assets/sunflower-partial.webp",
+          "sourceSize": [600, 600],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "sectionhead": {
+          "box": [18.0156, 383.5313, 353.9688, 28.5938],
+          "appearance": "29c539526ece"
+        },
+        "h2:2": {
+          "box": [18.0156, 383.5313, 132.625, 28.5938],
+          "appearance": "7879b41b9291",
+          "text": "Browse pieces",
+          "textRects": [
+            [18.0156, 382.5313, 132.625, 29]
+          ]
+        },
+        "quiet": {
+          "box": [321.4531, 390.3281, 50.5313, 15],
+          "appearance": "4a741addfc94",
+          "text": "4 pieces",
+          "textRects": [
+            [321.4531, 390.3281, 50.5313, 15]
+          ]
+        },
+        "grid": {
+          "box": [18.0156, 422.125, 353.9688, 338.875],
+          "appearance": "29c539526ece"
+        },
+        "piece-card": {
+          "box": [18.0156, 422.125, 171.9844, 164.4375],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=cat&from=library"
+        },
+        "card-mat": {
+          "box": [23.0156, 427.125, 161.9844, 100.4219],
+          "appearance": "76b137c0cf40"
+        },
+        "img:2": {
+          "box": [28.0156, 432.125, 151.9844, 90.4219],
+          "appearance": "be43da9b141d",
+          "asset": "assets/cat-fresh.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy": {
+          "box": [23.0156, 527.5469, 161.9844, 54.0156],
+          "appearance": "29c539526ece"
+        },
+        "card-title": {
+          "box": [29.0156, 534.5469, 149.9844, 21.0156],
+          "appearance": "7ac045f624c1",
+          "text": "Ginger Kitten",
+          "textRects": [
+            [29.0156, 533.5469, 116.1875, 22]
+          ]
+        },
+        "status": {
+          "box": [29.0156, 559.5625, 149.9844, 16],
+          "appearance": "907b7e938572",
+          "text": "Not started",
+          "textRects": [
+            [47.0156, 559.5625, 65.9844, 15]
+          ]
+        },
+        "icon:4": {
+          "box": [29.0156, 561.0625, 13, 13],
+          "appearance": "75160d390ddc"
+        },
+        "piece-card:2": {
+          "box": [200, 422.125, 171.9844, 164.4375],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=camera&from=library"
+        },
+        "card-mat:2": {
+          "box": [205, 427.125, 161.9844, 100.4219],
+          "appearance": "76b137c0cf40"
+        },
+        "img:3": {
+          "box": [210, 432.125, 151.9844, 90.4219],
+          "appearance": "be43da9b141d",
+          "asset": "assets/camera-complete.webp",
+          "sourceSize": [640, 640],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:2": {
+          "box": [205, 527.5469, 161.9844, 54.0156],
+          "appearance": "29c539526ece"
+        },
+        "card-title:2": {
+          "box": [211, 534.5469, 149.9844, 21.0156],
+          "appearance": "7ac045f624c1",
+          "text": "Pocket Camera",
+          "textRects": [
+            [211, 533.5469, 129.6719, 22]
+          ]
+        },
+        "status:2": {
+          "box": [211, 559.5625, 149.9844, 16],
+          "appearance": "06dd9f2383b1",
+          "text": "Completed",
+          "textRects": [
+            [229, 559.5625, 63.3906, 15]
+          ]
+        },
+        "icon:5": {
+          "box": [211, 561.0625, 13, 13],
+          "appearance": "3ea0577598d9"
+        },
+        "piece-card:3": {
+          "box": [18.0156, 596.5625, 171.9844, 164.4375],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=otter&from=library"
+        },
+        "card-mat:3": {
+          "box": [23.0156, 601.5625, 161.9844, 100.4219],
+          "appearance": "76b137c0cf40"
+        },
+        "img:4": {
+          "box": [28.0156, 606.5625, 151.9844, 90.4219],
+          "appearance": "be43da9b141d",
+          "asset": "assets/otter-partial.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:3": {
+          "box": [23.0156, 701.9844, 161.9844, 54.0156],
+          "appearance": "29c539526ece"
+        },
+        "card-title:3": {
+          "box": [29.0156, 708.9844, 149.9844, 21.0156],
+          "appearance": "7ac045f624c1",
+          "text": "River Otter",
+          "textRects": [
+            [29.0156, 707.9844, 96.6094, 22]
+          ]
+        },
+        "status:3": {
+          "box": [29.0156, 734, 149.9844, 16],
+          "appearance": "06dd9f2383b1",
+          "text": "33% woven",
+          "textRects": [
+            [47.0156, 734, 65.375, 15]
+          ]
+        },
+        "icon:6": {
+          "box": [29.0156, 735.5, 13, 13],
+          "appearance": "3ea0577598d9"
+        },
+        "piece-card:4": {
+          "box": [200, 596.5625, 171.9844, 164.4375],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=lotus&from=library"
+        },
+        "card-mat:4": {
+          "box": [205, 601.5625, 161.9844, 100.4219],
+          "appearance": "76b137c0cf40"
+        },
+        "img:5": {
+          "box": [210, 606.5625, 151.9844, 90.4219],
+          "appearance": "be43da9b141d",
+          "asset": "assets/lotus-fresh.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:4": {
+          "box": [205, 701.9844, 161.9844, 54.0156],
+          "appearance": "29c539526ece"
+        },
+        "card-title:4": {
+          "box": [211, 708.9844, 149.9844, 21.0156],
+          "appearance": "7ac045f624c1",
+          "text": "Lotus Mandala",
+          "textRects": [
+            [211, 707.9844, 128.8906, 22]
+          ]
+        },
+        "status:4": {
+          "box": [211, 734, 149.9844, 16],
+          "appearance": "907b7e938572",
+          "text": "Not started",
+          "textRects": [
+            [229, 734, 65.9844, 15]
+          ]
+        },
+        "icon:7": {
+          "box": [211, 735.5, 13, 13],
+          "appearance": "75160d390ddc"
+        },
+        "footer": {
+          "box": [0, 777, 390, 67],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "active": {
+          "box": [12, 778, 122, 63],
+          "appearance": "3c8e6122d86e",
+          "text": "Library",
+          "textRects": [
+            [46, 817, 54, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [48.5, 784, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo": {
+          "box": [49.2656, 784.4844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        },
+        "a": {
+          "box": [134, 778, 122, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Daily",
+          "textRects": [
+            [176.4375, 817, 37.125, 18]
+          ],
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [170.5, 784, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:2": {
+          "box": [171.2656, 784.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "a:2": {
+          "box": [256, 778, 122, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Collection",
+          "textRects": [
+            [278.9219, 817, 76.1406, 18]
+          ],
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [292.5, 784, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:3": {
+          "box": [293.2656, 784.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        }
+      }
+    },
+    "daily-390": {
+      "viewport": [390, 844, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 390, 844],
+          "appearance": "a092979e8973"
+        },
+        "body": {
+          "box": [0, 0, 390, 777],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [0, 0, 390, 385.3281],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [18.0156, 0, 353.9688, 76],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [18.0156, 34.3594, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [51.0156, 35.3594, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [18.0156, 34.3594, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [337.9844, 24.8594, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=daily"
+        },
+        "icon:2": {
+          "box": [349.4844, 36.3594, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [18.0156, 80, 353.9688, 47.5313],
+          "appearance": "1486a6e7252b",
+          "text": "Daily",
+          "textRects": [
+            [18.0156, 77, 90.9844, 53]
+          ]
+        },
+        "calendar-empty": {
+          "box": [18.0156, 151.5313, 353.9688, 149.7969],
+          "appearance": "eba4d9235fdb"
+        },
+        "icon:3": {
+          "box": [38.0156, 178.5313, 20, 20],
+          "appearance": "3ea0577598d9"
+        },
+        "h2": {
+          "box": [38.0156, 212.5313, 313.9688, 29],
+          "appearance": "4faec0d2fed9",
+          "text": "No artwork scheduled",
+          "textRects": [
+            [38.0156, 212.5313, 228.9375, 29]
+          ]
+        },
+        "empty-text": {
+          "box": [38.0156, 249.5313, 313.9688, 24.7969],
+          "appearance": "ed01468a2655",
+          "text": "You can choose a piece from the library.",
+          "textRects": [
+            [38.0156, 251.5313, 295.5938, 19]
+          ]
+        },
+        "secondary": {
+          "box": [18.0156, 325.3281, 353.9688, 44],
+          "appearance": "eebabc5dd2a5",
+          "text": "Browse library",
+          "textRects": [
+            [32.0156, 337.8281, 110.9063, 19]
+          ],
+          "href": "?view=library"
+        },
+        "icon:4": {
+          "box": [340.9844, 338.8281, 17, 17],
+          "appearance": "3ea0577598d9"
+        },
+        "footer": {
+          "box": [0, 777, 390, 67],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "a": {
+          "box": [12, 778, 122, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Library",
+          "textRects": [
+            [46, 817, 54, 18]
+          ],
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [48.5, 784, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo": {
+          "box": [49.2656, 784.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "active": {
+          "box": [134, 778, 122, 63],
+          "appearance": "3c8e6122d86e",
+          "text": "Daily",
+          "textRects": [
+            [176.4375, 817, 37.125, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [170.5, 784, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo:2": {
+          "box": [171.2656, 784.4844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        },
+        "a:2": {
+          "box": [256, 778, 122, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Collection",
+          "textRects": [
+            [278.9219, 817, 76.1406, 18]
+          ],
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [292.5, 784, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:3": {
+          "box": [293.2656, 784.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        }
+      }
+    },
+    "collection-390": {
+      "viewport": [390, 844, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 390, 844],
+          "appearance": "a092979e8973"
+        },
+        "body": {
+          "box": [0, 0, 390, 777],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [0, 0, 390, 634.3906],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [18.0156, 0, 353.9688, 76],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [18.0156, 34.3594, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [51.0156, 35.3594, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [18.0156, 34.3594, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [337.9844, 24.8594, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=collection"
+        },
+        "icon:2": {
+          "box": [349.4844, 36.3594, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [18.0156, 80, 353.9688, 47.5313],
+          "appearance": "1486a6e7252b",
+          "text": "Collection",
+          "textRects": [
+            [18.0156, 77, 171.7656, 53]
+          ]
+        },
+        "segment": {
+          "box": [18.0156, 142.5313, 353.9688, 49],
+          "appearance": "115f38724802",
+          "aria-label": "Collection filter"
+        },
+        "button": {
+          "box": [22.0156, 146.5313, 171.4844, 41],
+          "appearance": "8fa7fff79b0d",
+          "text": "In progress",
+          "textRects": [
+            [68.6719, 158.0313, 78.1719, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:2": {
+          "box": [196.5, 146.5313, 171.4844, 41],
+          "appearance": "5e584630a035",
+          "text": "Completed",
+          "textRects": [
+            [242.8594, 158.0313, 78.7656, 18]
+          ],
+          "aria-pressed": "true"
+        },
+        "pieces-count": {
+          "box": [18.0156, 214.5313, 353.9688, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "1 finished piece",
+          "textRects": [
+            [18.0156, 214.5313, 99.125, 17]
+          ]
+        },
+        "widecard": {
+          "box": [18.0156, 244.5313, 353.9688, 312.8594],
+          "appearance": "f5ee594b31be",
+          "href": "?view=piece&id=camera&from=collection"
+        },
+        "piece-mat": {
+          "box": [25.0156, 251.5313, 339.9688, 216.9063],
+          "appearance": "76b137c0cf40"
+        },
+        "img": {
+          "box": [35.0156, 261.5313, 319.9688, 196.9063],
+          "appearance": "be43da9b141d",
+          "asset": "assets/camera-complete.webp",
+          "sourceSize": [640, 640],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "widecopy": {
+          "box": [25.0156, 468.4375, 339.9688, 81.9531],
+          "appearance": "29c539526ece"
+        },
+        "h2": {
+          "box": [34.0156, 482.4375, 321.9688, 29.9531],
+          "appearance": "8e6d10f71a6e",
+          "text": "Pocket Camera",
+          "textRects": [
+            [34.0156, 480.4375, 186.3594, 32]
+          ]
+        },
+        "piece-bottom": {
+          "box": [34.0156, 521.3906, 321.9688, 17],
+          "appearance": "559bd74e2f83"
+        },
+        "span": {
+          "box": [34.0156, 521.3906, 49.5469, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "Objects",
+          "textRects": [
+            [34.0156, 521.3906, 49.5469, 17]
+          ]
+        },
+        "inline": {
+          "box": [258.1875, 521.3906, 97.7969, 17],
+          "appearance": "d93c303724cf",
+          "text": "Open piece",
+          "textRects": [
+            [258.1875, 521.3906, 74.7969, 17]
+          ]
+        },
+        "icon:3": {
+          "box": [339.9844, 521.8906, 16, 16],
+          "appearance": "3ea0577598d9"
+        },
+        "secondary": {
+          "box": [18.0156, 574.3906, 353.9688, 44],
+          "appearance": "eebabc5dd2a5",
+          "text": "Browse library",
+          "textRects": [
+            [32.0156, 586.8906, 110.9063, 19]
+          ],
+          "href": "?view=library"
+        },
+        "icon:4": {
+          "box": [340.9844, 587.8906, 17, 17],
+          "appearance": "3ea0577598d9"
+        },
+        "footer": {
+          "box": [0, 777, 390, 67],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "a": {
+          "box": [12, 778, 122, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Library",
+          "textRects": [
+            [46, 817, 54, 18]
+          ],
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [48.5, 784, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo": {
+          "box": [49.2656, 784.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "a:2": {
+          "box": [134, 778, 122, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Daily",
+          "textRects": [
+            [176.4375, 817, 37.125, 18]
+          ],
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [170.5, 784, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:2": {
+          "box": [171.2656, 784.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "active": {
+          "box": [256, 778, 122, 63],
+          "appearance": "3c8e6122d86e",
+          "text": "Collection",
+          "textRects": [
+            [278.9219, 817, 76.1406, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [292.5, 784, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo:3": {
+          "box": [293.2656, 784.4844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        }
+      }
+    },
+    "weave-390": {
+      "viewport": [390, 844, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 390, 844],
+          "appearance": "a092979e8973"
+        },
+        "weave-body": {
+          "box": [0, 0, 390, 844],
+          "appearance": "d6ff03f875d1"
+        },
+        "weave-main": {
+          "box": [0, 0, 390, 692.4063],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [20, 0, 350, 76],
+          "appearance": "29c539526ece"
+        },
+        "back": {
+          "box": [13, 24.8594, 71.5938, 44],
+          "appearance": "ad11f3fbd632",
+          "text": "Library",
+          "textRects": [
+            [39, 38.3594, 45.5938, 17]
+          ],
+          "href": "?view=library"
+        },
+        "icon": {
+          "box": [13, 36.8594, 20, 20],
+          "appearance": "75160d390ddc"
+        },
+        "tool": {
+          "box": [336, 24.8594, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&spool=4&from=weave"
+        },
+        "icon:2": {
+          "box": [347.5, 36.3594, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [20, 83, 350, 41.7656],
+          "appearance": "a4ad58668862",
+          "text": "Sunflower",
+          "textRects": [
+            [20, 80, 150.6406, 47]
+          ]
+        },
+        "weave-track": {
+          "box": [20, 136.7656, 350, 29],
+          "appearance": "559bd74e2f83"
+        },
+        "span": {
+          "box": [20, 136.7656, 121.7344, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "240 / 720 stitches",
+          "textRects": [
+            [20, 136.7656, 121.7344, 17]
+          ]
+        },
+        "meter": {
+          "box": [20, 161.7656, 350, 4],
+          "appearance": "7dbc9bd10cb4"
+        },
+        "b": {
+          "box": [20, 161.7656, 116.6563, 4],
+          "appearance": "e9e390ac60e5"
+        },
+        "board-frame": {
+          "box": [16, 180.7656, 358, 495.6406],
+          "appearance": "397d1a72e6c2"
+        },
+        "board": {
+          "box": [22, 186.7656, 346, 483.6406],
+          "appearance": "906a06bd9c49",
+          "aria-label": "Sunflower with 240 of 720 stitches woven"
+        },
+        "img": {
+          "box": [32.375, 201.2656, 325.2344, 454.6094],
+          "appearance": "be43da9b141d",
+          "asset": "assets/board.webp",
+          "sourceSize": [780, 780],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-tray": {
+          "box": [0, 692.4063, 390, 151.5938],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Yarn palette"
+        },
+        "spool-head": {
+          "box": [18, 707.4063, 354, 28.5938],
+          "appearance": "29c539526ece"
+        },
+        "h2": {
+          "box": [18, 707.4063, 109.3906, 28.5938],
+          "appearance": "7879b41b9291",
+          "text": "Yarn colors",
+          "textRects": [
+            [18, 706.4063, 109.3906, 29]
+          ]
+        },
+        "selection": {
+          "box": [272.0156, 714.2031, 99.9844, 15],
+          "appearance": "4a741addfc94",
+          "text": "Spool 4 selected",
+          "textRects": [
+            [272.0156, 714.2031, 99.9844, 15]
+          ]
+        },
+        "spools": {
+          "box": [13, 745, 364, 87],
+          "appearance": "29c539526ece"
+        },
+        "spool": {
+          "box": [13, 745, 57.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 1",
+          "aria-pressed": "false"
+        },
+        "spool-material": {
+          "box": [14.6563, 748, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:2": {
+          "box": [24.1094, 753.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-1.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number": {
+          "box": [29.6563, 805, 24, 24],
+          "appearance": "dc6c0a4182a5",
+          "text": "1",
+          "textRects": [
+            [37.1563, 808, 8.9844, 17]
+          ]
+        },
+        "spool:2": {
+          "box": [74.3281, 745, 57.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 2",
+          "aria-pressed": "false"
+        },
+        "spool-material:2": {
+          "box": [75.9844, 748, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:3": {
+          "box": [85.4375, 753.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-2.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:2": {
+          "box": [90.9844, 805, 24, 24],
+          "appearance": "e00818a2ddab",
+          "text": "2",
+          "textRects": [
+            [98.4844, 808, 8.9844, 17]
+          ]
+        },
+        "spool:3": {
+          "box": [135.6563, 745, 57.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 3",
+          "aria-pressed": "false"
+        },
+        "spool-material:3": {
+          "box": [137.3125, 748, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:4": {
+          "box": [146.7656, 753.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-3.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:3": {
+          "box": [152.3125, 805, 24, 24],
+          "appearance": "b14b260bfa9c",
+          "text": "3",
+          "textRects": [
+            [159.8125, 808, 8.9844, 17]
+          ]
+        },
+        "spool:4": {
+          "box": [196.9844, 745, 57.3438, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 4",
+          "aria-pressed": "true"
+        },
+        "spool-material:4": {
+          "box": [198.6563, 748, 54, 54],
+          "appearance": "4ff5dac98e08"
+        },
+        "img:5": {
+          "box": [206.3547, 750.9383, 38.6031, 48.1078],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-4.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:4": {
+          "box": [213.6563, 805, 24, 24],
+          "appearance": "50a99a936d6a",
+          "text": "4",
+          "textRects": [
+            [221.1563, 808, 8.9844, 17]
+          ]
+        },
+        "spool:5": {
+          "box": [258.3281, 745, 57.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 5",
+          "aria-pressed": "false"
+        },
+        "spool-material:5": {
+          "box": [259.9844, 748, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:6": {
+          "box": [269.4375, 753.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-5.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:5": {
+          "box": [274.9844, 805, 24, 24],
+          "appearance": "64f8ae925d7b",
+          "text": "5",
+          "textRects": [
+            [282.4844, 808, 8.9844, 17]
+          ]
+        },
+        "spool:6": {
+          "box": [319.6563, 745, 57.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 6",
+          "aria-pressed": "false"
+        },
+        "spool-material:6": {
+          "box": [321.3125, 748, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:7": {
+          "box": [330.7656, 753.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-6.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:6": {
+          "box": [336.3125, 805, 24, 24],
+          "appearance": "f9995476a57b",
+          "text": "6",
+          "textRects": [
+            [343.8125, 808, 8.9844, 17]
+          ]
+        }
+      }
+    },
+    "library-576": {
+      "viewport": [576, 768, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 576, 768],
+          "appearance": "39c6f5f6f3c0"
+        },
+        "body": {
+          "box": [0, 0, 576, 701],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [0, 0, 576, 840.4219],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [26.6094, 0, 522.7813, 71],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [26.6094, 31.0625, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [59.6094, 32.0625, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [26.6094, 31.0625, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [515.3906, 21.5625, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=library"
+        },
+        "icon:2": {
+          "box": [526.8906, 33.0625, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [26.6094, 75, 522.7813, 55.0781],
+          "appearance": "02a4504c94d9",
+          "text": "Library",
+          "textRects": [
+            [26.6094, 72, 147.2344, 61]
+          ]
+        },
+        "filters": {
+          "box": [26.6094, 142.0781, 522.7813, 46],
+          "appearance": "4327d32a2fba",
+          "aria-label": "Filter by category"
+        },
+        "button": {
+          "box": [26.6094, 142.0781, 44, 45],
+          "appearance": "9c5dcd25e50b",
+          "text": "All",
+          "textRects": [
+            [31.6094, 155.5781, 18.3594, 18]
+          ],
+          "aria-pressed": "true",
+          "after": {
+            "fill": "rgb(38, 112, 77)",
+            "width": "18px",
+            "height": "3px",
+            "left": "5px",
+            "bottom": "0px",
+            "radius": "3px"
+          }
+        },
+        "button:2": {
+          "box": [73.6094, 142.0781, 79.6875, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Animals",
+          "textRects": [
+            [85.6094, 155.5781, 55.6875, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:3": {
+          "box": [156.2969, 142.0781, 71.4844, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Nature",
+          "textRects": [
+            [168.2969, 155.5781, 47.4844, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:4": {
+          "box": [230.7813, 142.0781, 77.0938, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Objects",
+          "textRects": [
+            [242.7813, 155.5781, 53.0938, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:5": {
+          "box": [310.875, 142.0781, 82.4219, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Mandala",
+          "textRects": [
+            [322.875, 155.5781, 58.4219, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "hero": {
+          "box": [26.6094, 203.0781, 522.7813, 170],
+          "appearance": "397d1a72e6c2"
+        },
+        "hero-copy": {
+          "box": [35.6094, 212.0781, 264.625, 152],
+          "appearance": "29c539526ece"
+        },
+        "label": {
+          "box": [54.6094, 222.3594, 226.625, 15],
+          "appearance": "4a741addfc94",
+          "text": "In progress",
+          "textRects": [
+            [54.6094, 222.3594, 67.75, 15]
+          ]
+        },
+        "h2": {
+          "box": [54.6094, 240.3594, 226.625, 37.4375],
+          "appearance": "0d9689f8f620",
+          "text": "Sunflower",
+          "textRects": [
+            [54.6094, 238.3594, 135.3438, 41]
+          ]
+        },
+        "meter-line": {
+          "box": [54.6094, 284.7969, 226.625, 15],
+          "appearance": "7aa6ca56ab98"
+        },
+        "meter": {
+          "box": [54.6094, 290.2969, 191.625, 4],
+          "appearance": "701911aeb77a"
+        },
+        "b": {
+          "box": [54.6094, 290.2969, 63.8594, 4],
+          "appearance": "f02747107828"
+        },
+        "span": {
+          "box": [255.2344, 284.7969, 26, 15],
+          "appearance": "11a38c3f0f81",
+          "text": "33%",
+          "textRects": [
+            [255.2344, 284.7969, 26, 15]
+          ]
+        },
+        "primary": {
+          "box": [54.6094, 309.7969, 226.625, 44],
+          "appearance": "3f8c67da29cd",
+          "text": "Continue",
+          "textRects": [
+            [68.6094, 322.2969, 70.5469, 19]
+          ],
+          "href": "?view=weave"
+        },
+        "icon:3": {
+          "box": [250.2344, 323.2969, 17, 17],
+          "appearance": "dc6ddd84fe64"
+        },
+        "hero-mat": {
+          "box": [308.2344, 212.0781, 232.1563, 152],
+          "appearance": "dd989e391ef9"
+        },
+        "img": {
+          "box": [315.2344, 219.0781, 218.1563, 138],
+          "appearance": "be43da9b141d",
+          "asset": "assets/sunflower-partial.webp",
+          "sourceSize": [600, 600],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "sectionhead": {
+          "box": [26.6094, 390.0781, 522.7813, 28.5938],
+          "appearance": "29c539526ece"
+        },
+        "h2:2": {
+          "box": [26.6094, 390.0781, 132.625, 28.5938],
+          "appearance": "7879b41b9291",
+          "text": "Browse pieces",
+          "textRects": [
+            [26.6094, 389.0781, 132.625, 29]
+          ]
+        },
+        "quiet": {
+          "box": [498.8594, 396.875, 50.5313, 15],
+          "appearance": "4a741addfc94",
+          "text": "4 pieces",
+          "textRects": [
+            [498.8594, 396.875, 50.5313, 15]
+          ]
+        },
+        "grid": {
+          "box": [26.6094, 428.6719, 522.7813, 395.75],
+          "appearance": "29c539526ece"
+        },
+        "piece-card": {
+          "box": [26.6094, 428.6719, 256.3906, 192.875],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=cat&from=library"
+        },
+        "card-mat": {
+          "box": [31.6094, 433.6719, 246.3906, 122.875],
+          "appearance": "76b137c0cf40"
+        },
+        "img:2": {
+          "box": [36.6094, 438.6719, 236.3906, 112.875],
+          "appearance": "be43da9b141d",
+          "asset": "assets/cat-fresh.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy": {
+          "box": [31.6094, 556.5469, 246.3906, 60],
+          "appearance": "29c539526ece"
+        },
+        "card-title": {
+          "box": [42.6094, 565.5469, 224.3906, 22],
+          "appearance": "d6e1274b87b7",
+          "text": "Ginger Kitten",
+          "textRects": [
+            [42.6094, 564.5469, 121.5938, 23]
+          ]
+        },
+        "status": {
+          "box": [42.6094, 591.5469, 224.3906, 16],
+          "appearance": "907b7e938572",
+          "text": "Not started",
+          "textRects": [
+            [60.6094, 591.5469, 65.9844, 15]
+          ]
+        },
+        "icon:4": {
+          "box": [42.6094, 593.0469, 13, 13],
+          "appearance": "75160d390ddc"
+        },
+        "piece-card:2": {
+          "box": [293, 428.6719, 256.3906, 192.875],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=camera&from=library"
+        },
+        "card-mat:2": {
+          "box": [298, 433.6719, 246.3906, 122.875],
+          "appearance": "76b137c0cf40"
+        },
+        "img:3": {
+          "box": [303, 438.6719, 236.3906, 112.875],
+          "appearance": "be43da9b141d",
+          "asset": "assets/camera-complete.webp",
+          "sourceSize": [640, 640],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:2": {
+          "box": [298, 556.5469, 246.3906, 60],
+          "appearance": "29c539526ece"
+        },
+        "card-title:2": {
+          "box": [309, 565.5469, 224.3906, 22],
+          "appearance": "d6e1274b87b7",
+          "text": "Pocket Camera",
+          "textRects": [
+            [309, 564.5469, 135.7188, 23]
+          ]
+        },
+        "status:2": {
+          "box": [309, 591.5469, 224.3906, 16],
+          "appearance": "06dd9f2383b1",
+          "text": "Completed",
+          "textRects": [
+            [327, 591.5469, 63.3906, 15]
+          ]
+        },
+        "icon:5": {
+          "box": [309, 593.0469, 13, 13],
+          "appearance": "3ea0577598d9"
+        },
+        "piece-card:3": {
+          "box": [26.6094, 631.5469, 256.3906, 192.875],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=otter&from=library"
+        },
+        "card-mat:3": {
+          "box": [31.6094, 636.5469, 246.3906, 122.875],
+          "appearance": "76b137c0cf40"
+        },
+        "img:4": {
+          "box": [36.6094, 641.5469, 236.3906, 112.875],
+          "appearance": "be43da9b141d",
+          "asset": "assets/otter-partial.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:3": {
+          "box": [31.6094, 759.4219, 246.3906, 60],
+          "appearance": "29c539526ece"
+        },
+        "card-title:3": {
+          "box": [42.6094, 768.4219, 224.3906, 22],
+          "appearance": "d6e1274b87b7",
+          "text": "River Otter",
+          "textRects": [
+            [42.6094, 767.4219, 101.1094, 23]
+          ]
+        },
+        "status:3": {
+          "box": [42.6094, 794.4219, 224.3906, 16],
+          "appearance": "06dd9f2383b1",
+          "text": "33% woven",
+          "textRects": [
+            [60.6094, 794.4219, 65.375, 15]
+          ]
+        },
+        "icon:6": {
+          "box": [42.6094, 795.9219, 13, 13],
+          "appearance": "3ea0577598d9"
+        },
+        "piece-card:4": {
+          "box": [293, 631.5469, 256.3906, 192.875],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=lotus&from=library"
+        },
+        "card-mat:4": {
+          "box": [298, 636.5469, 246.3906, 122.875],
+          "appearance": "76b137c0cf40"
+        },
+        "img:5": {
+          "box": [303, 641.5469, 236.3906, 112.875],
+          "appearance": "be43da9b141d",
+          "asset": "assets/lotus-fresh.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:4": {
+          "box": [298, 759.4219, 246.3906, 60],
+          "appearance": "29c539526ece"
+        },
+        "card-title:4": {
+          "box": [309, 768.4219, 224.3906, 22],
+          "appearance": "d6e1274b87b7",
+          "text": "Lotus Mandala",
+          "textRects": [
+            [309, 767.4219, 134.8906, 23]
+          ]
+        },
+        "status:4": {
+          "box": [309, 794.4219, 224.3906, 16],
+          "appearance": "907b7e938572",
+          "text": "Not started",
+          "textRects": [
+            [327, 794.4219, 65.9844, 15]
+          ]
+        },
+        "icon:7": {
+          "box": [309, 795.9219, 13, 13],
+          "appearance": "75160d390ddc"
+        },
+        "footer": {
+          "box": [0, 701, 576, 67],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "active": {
+          "box": [12, 702, 184, 63],
+          "appearance": "3c8e6122d86e",
+          "text": "Library",
+          "textRects": [
+            [77, 741, 54, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [79.5, 708, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo": {
+          "box": [80.2656, 708.4844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        },
+        "a": {
+          "box": [196, 702, 184, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Daily",
+          "textRects": [
+            [269.4375, 741, 37.125, 18]
+          ],
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [263.5, 708, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:2": {
+          "box": [264.2656, 708.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "a:2": {
+          "box": [380, 702, 184, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Collection",
+          "textRects": [
+            [433.9219, 741, 76.1406, 18]
+          ],
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [447.5, 708, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:3": {
+          "box": [448.2656, 708.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        }
+      }
+    },
+    "daily-576": {
+      "viewport": [576, 768, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 576, 768],
+          "appearance": "39c6f5f6f3c0"
+        },
+        "body": {
+          "box": [0, 0, 576, 701],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [0, 0, 576, 387.875],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [26.6094, 0, 522.7813, 71],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [26.6094, 31.0625, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [59.6094, 32.0625, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [26.6094, 31.0625, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [515.3906, 21.5625, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=daily"
+        },
+        "icon:2": {
+          "box": [526.8906, 33.0625, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [26.6094, 75, 522.7813, 55.0781],
+          "appearance": "02a4504c94d9",
+          "text": "Daily",
+          "textRects": [
+            [26.6094, 72, 105.4219, 61]
+          ]
+        },
+        "calendar-empty": {
+          "box": [26.6094, 154.0781, 522.7813, 149.7969],
+          "appearance": "eba4d9235fdb"
+        },
+        "icon:3": {
+          "box": [46.6094, 181.0781, 20, 20],
+          "appearance": "3ea0577598d9"
+        },
+        "h2": {
+          "box": [46.6094, 215.0781, 482.7813, 29],
+          "appearance": "4faec0d2fed9",
+          "text": "No artwork scheduled",
+          "textRects": [
+            [46.6094, 215.0781, 228.9375, 29]
+          ]
+        },
+        "empty-text": {
+          "box": [46.6094, 252.0781, 482.7813, 24.7969],
+          "appearance": "ed01468a2655",
+          "text": "You can choose a piece from the library.",
+          "textRects": [
+            [46.6094, 254.0781, 295.5938, 19]
+          ]
+        },
+        "secondary": {
+          "box": [26.6094, 327.875, 522.7813, 44],
+          "appearance": "eebabc5dd2a5",
+          "text": "Browse library",
+          "textRects": [
+            [40.6094, 340.375, 110.9063, 19]
+          ],
+          "href": "?view=library"
+        },
+        "icon:4": {
+          "box": [518.3906, 341.375, 17, 17],
+          "appearance": "3ea0577598d9"
+        },
+        "footer": {
+          "box": [0, 701, 576, 67],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "a": {
+          "box": [12, 702, 184, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Library",
+          "textRects": [
+            [77, 741, 54, 18]
+          ],
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [79.5, 708, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo": {
+          "box": [80.2656, 708.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "active": {
+          "box": [196, 702, 184, 63],
+          "appearance": "3c8e6122d86e",
+          "text": "Daily",
+          "textRects": [
+            [269.4375, 741, 37.125, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [263.5, 708, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo:2": {
+          "box": [264.2656, 708.4844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        },
+        "a:2": {
+          "box": [380, 702, 184, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Collection",
+          "textRects": [
+            [433.9219, 741, 76.1406, 18]
+          ],
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [447.5, 708, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:3": {
+          "box": [448.2656, 708.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        }
+      }
+    },
+    "collection-576": {
+      "viewport": [576, 768, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 576, 768],
+          "appearance": "39c6f5f6f3c0"
+        },
+        "body": {
+          "box": [0, 0, 576, 701],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [0, 0, 576, 617.4063],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [26.6094, 0, 522.7813, 71],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [26.6094, 31.0625, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [59.6094, 32.0625, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [26.6094, 31.0625, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [515.3906, 21.5625, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=collection"
+        },
+        "icon:2": {
+          "box": [526.8906, 33.0625, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [26.6094, 75, 522.7813, 55.0781],
+          "appearance": "02a4504c94d9",
+          "text": "Collection",
+          "textRects": [
+            [26.6094, 72, 199.0313, 61]
+          ]
+        },
+        "segment": {
+          "box": [26.6094, 145.0781, 522.7813, 49],
+          "appearance": "115f38724802",
+          "aria-label": "Collection filter"
+        },
+        "button": {
+          "box": [30.6094, 149.0781, 255.8906, 41],
+          "appearance": "8fa7fff79b0d",
+          "text": "In progress",
+          "textRects": [
+            [119.4688, 160.5781, 78.1719, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:2": {
+          "box": [289.5, 149.0781, 255.8906, 41],
+          "appearance": "5e584630a035",
+          "text": "Completed",
+          "textRects": [
+            [378.0625, 160.5781, 78.7656, 18]
+          ],
+          "aria-pressed": "true"
+        },
+        "pieces-count": {
+          "box": [26.6094, 217.0781, 522.7813, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "1 finished piece",
+          "textRects": [
+            [26.6094, 217.0781, 99.125, 17]
+          ]
+        },
+        "widecard": {
+          "box": [26.6094, 247.0781, 522.7813, 293.3281],
+          "appearance": "f5ee594b31be",
+          "href": "?view=piece&id=camera&from=collection"
+        },
+        "piece-mat": {
+          "box": [33.6094, 254.0781, 508.7813, 197.375],
+          "appearance": "76b137c0cf40"
+        },
+        "img": {
+          "box": [43.6094, 264.0781, 488.7813, 177.375],
+          "appearance": "be43da9b141d",
+          "asset": "assets/camera-complete.webp",
+          "sourceSize": [640, 640],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "widecopy": {
+          "box": [33.6094, 451.4531, 508.7813, 81.9531],
+          "appearance": "29c539526ece"
+        },
+        "h2": {
+          "box": [42.6094, 465.4531, 490.7813, 29.9531],
+          "appearance": "8e6d10f71a6e",
+          "text": "Pocket Camera",
+          "textRects": [
+            [42.6094, 463.4531, 186.3594, 32]
+          ]
+        },
+        "piece-bottom": {
+          "box": [42.6094, 504.4063, 490.7813, 17],
+          "appearance": "559bd74e2f83"
+        },
+        "span": {
+          "box": [42.6094, 504.4063, 49.5469, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "Objects",
+          "textRects": [
+            [42.6094, 504.4063, 49.5469, 17]
+          ]
+        },
+        "inline": {
+          "box": [435.5938, 504.4063, 97.7969, 17],
+          "appearance": "d93c303724cf",
+          "text": "Open piece",
+          "textRects": [
+            [435.5938, 504.4063, 74.7969, 17]
+          ]
+        },
+        "icon:3": {
+          "box": [517.3906, 504.9063, 16, 16],
+          "appearance": "3ea0577598d9"
+        },
+        "secondary": {
+          "box": [26.6094, 557.4063, 522.7813, 44],
+          "appearance": "eebabc5dd2a5",
+          "text": "Browse library",
+          "textRects": [
+            [40.6094, 569.9063, 110.9063, 19]
+          ],
+          "href": "?view=library"
+        },
+        "icon:4": {
+          "box": [518.3906, 570.9063, 17, 17],
+          "appearance": "3ea0577598d9"
+        },
+        "footer": {
+          "box": [0, 701, 576, 67],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "a": {
+          "box": [12, 702, 184, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Library",
+          "textRects": [
+            [77, 741, 54, 18]
+          ],
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [79.5, 708, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo": {
+          "box": [80.2656, 708.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "a:2": {
+          "box": [196, 702, 184, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Daily",
+          "textRects": [
+            [269.4375, 741, 37.125, 18]
+          ],
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [263.5, 708, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:2": {
+          "box": [264.2656, 708.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "active": {
+          "box": [380, 702, 184, 63],
+          "appearance": "3c8e6122d86e",
+          "text": "Collection",
+          "textRects": [
+            [433.9219, 741, 76.1406, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [447.5, 708, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo:3": {
+          "box": [448.2656, 708.4844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        }
+      }
+    },
+    "weave-576": {
+      "viewport": [576, 768, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [0, 0, 576, 768],
+          "appearance": "39c6f5f6f3c0"
+        },
+        "weave-body": {
+          "box": [0, 0, 576, 768],
+          "appearance": "d6ff03f875d1"
+        },
+        "weave-main": {
+          "box": [0, 0, 576, 616.4063],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [29, 0, 518, 71],
+          "appearance": "29c539526ece"
+        },
+        "back": {
+          "box": [22, 21.5625, 71.5938, 44],
+          "appearance": "ad11f3fbd632",
+          "text": "Library",
+          "textRects": [
+            [48, 35.0625, 45.5938, 17]
+          ],
+          "href": "?view=library"
+        },
+        "icon": {
+          "box": [22, 33.5625, 20, 20],
+          "appearance": "75160d390ddc"
+        },
+        "tool": {
+          "box": [513, 21.5625, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&spool=4&from=weave"
+        },
+        "icon:2": {
+          "box": [524.5, 33.0625, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [29, 78, 518, 46.9063],
+          "appearance": "82ba67807390",
+          "text": "Sunflower",
+          "textRects": [
+            [29, 75, 169.2188, 52]
+          ]
+        },
+        "weave-track": {
+          "box": [29, 136.9063, 518, 29],
+          "appearance": "559bd74e2f83"
+        },
+        "span": {
+          "box": [29, 136.9063, 121.7344, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "240 / 720 stitches",
+          "textRects": [
+            [29, 136.9063, 121.7344, 17]
+          ]
+        },
+        "meter": {
+          "box": [29, 161.9063, 518, 4],
+          "appearance": "7dbc9bd10cb4"
+        },
+        "b": {
+          "box": [29, 161.9063, 172.6563, 4],
+          "appearance": "e9e390ac60e5"
+        },
+        "board-frame": {
+          "box": [25, 180.9063, 526, 419.5],
+          "appearance": "397d1a72e6c2"
+        },
+        "board": {
+          "box": [31, 186.9063, 514, 407.5],
+          "appearance": "906a06bd9c49",
+          "aria-label": "Sunflower with 240 of 720 stitches woven"
+        },
+        "img": {
+          "box": [46.4063, 199.125, 483.1563, 383.0469],
+          "appearance": "be43da9b141d",
+          "asset": "assets/board.webp",
+          "sourceSize": [780, 780],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-tray": {
+          "box": [0, 616.4063, 576, 151.5938],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Yarn palette"
+        },
+        "spool-head": {
+          "box": [33, 631.4063, 510, 28.5938],
+          "appearance": "29c539526ece"
+        },
+        "h2": {
+          "box": [33, 631.4063, 109.3906, 28.5938],
+          "appearance": "7879b41b9291",
+          "text": "Yarn colors",
+          "textRects": [
+            [33, 630.4063, 109.3906, 29]
+          ]
+        },
+        "selection": {
+          "box": [443.0156, 638.2031, 99.9844, 15],
+          "appearance": "4a741addfc94",
+          "text": "Spool 4 selected",
+          "textRects": [
+            [443.0156, 638.2031, 99.9844, 15]
+          ]
+        },
+        "spools": {
+          "box": [28, 669, 520, 87],
+          "appearance": "29c539526ece"
+        },
+        "spool": {
+          "box": [28, 669, 83.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 1",
+          "aria-pressed": "false"
+        },
+        "spool-material": {
+          "box": [42.6563, 672, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:2": {
+          "box": [52.1094, 677.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-1.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number": {
+          "box": [57.6563, 729, 24, 24],
+          "appearance": "dc6c0a4182a5",
+          "text": "1",
+          "textRects": [
+            [65.1563, 732, 8.9844, 17]
+          ]
+        },
+        "spool:2": {
+          "box": [115.3281, 669, 83.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 2",
+          "aria-pressed": "false"
+        },
+        "spool-material:2": {
+          "box": [129.9844, 672, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:3": {
+          "box": [139.4375, 677.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-2.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:2": {
+          "box": [144.9844, 729, 24, 24],
+          "appearance": "e00818a2ddab",
+          "text": "2",
+          "textRects": [
+            [152.4844, 732, 8.9844, 17]
+          ]
+        },
+        "spool:3": {
+          "box": [202.6563, 669, 83.3438, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 3",
+          "aria-pressed": "false"
+        },
+        "spool-material:3": {
+          "box": [217.3281, 672, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:4": {
+          "box": [226.7813, 677.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-3.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:3": {
+          "box": [232.3281, 729, 24, 24],
+          "appearance": "b14b260bfa9c",
+          "text": "3",
+          "textRects": [
+            [239.8281, 732, 8.9844, 17]
+          ]
+        },
+        "spool:4": {
+          "box": [290, 669, 83.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 4",
+          "aria-pressed": "true"
+        },
+        "spool-material:4": {
+          "box": [304.6563, 672, 54, 54],
+          "appearance": "4ff5dac98e08"
+        },
+        "img:5": {
+          "box": [312.3547, 674.9383, 38.6031, 48.1078],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-4.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:4": {
+          "box": [319.6563, 729, 24, 24],
+          "appearance": "50a99a936d6a",
+          "text": "4",
+          "textRects": [
+            [327.1563, 732, 8.9844, 17]
+          ]
+        },
+        "spool:5": {
+          "box": [377.3281, 669, 83.3281, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 5",
+          "aria-pressed": "false"
+        },
+        "spool-material:5": {
+          "box": [391.9844, 672, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:6": {
+          "box": [401.4375, 677.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-5.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:5": {
+          "box": [406.9844, 729, 24, 24],
+          "appearance": "64f8ae925d7b",
+          "text": "5",
+          "textRects": [
+            [414.4844, 732, 8.9844, 17]
+          ]
+        },
+        "spool:6": {
+          "box": [464.6563, 669, 83.3438, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 6",
+          "aria-pressed": "false"
+        },
+        "spool-material:6": {
+          "box": [479.3281, 672, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:7": {
+          "box": [488.7813, 677.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-6.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:6": {
+          "box": [494.3281, 729, 24, 24],
+          "appearance": "f9995476a57b",
+          "text": "6",
+          "textRects": [
+            [501.8281, 732, 8.9844, 17]
+          ]
+        }
+      }
+    },
+    "library-700": {
+      "viewport": [700, 740, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [15, 0, 670, 740],
+          "appearance": "39c6f5f6f3c0"
+        },
+        "body": {
+          "box": [15, 0, 670, 673],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [15, 0, 670, 831.4531],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [43, 0, 614, 71],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [43, 30.7656, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [76, 31.7656, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [43, 30.7656, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [623, 21.2656, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=library"
+        },
+        "icon:2": {
+          "box": [634.5, 32.7656, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [43, 75, 614, 55.0781],
+          "appearance": "02a4504c94d9",
+          "text": "Library",
+          "textRects": [
+            [43, 72, 147.2344, 61]
+          ]
+        },
+        "filters": {
+          "box": [43, 142.0781, 614, 46],
+          "appearance": "4327d32a2fba",
+          "aria-label": "Filter by category"
+        },
+        "button": {
+          "box": [43, 142.0781, 44, 45],
+          "appearance": "9c5dcd25e50b",
+          "text": "All",
+          "textRects": [
+            [48, 155.5781, 18.3594, 18]
+          ],
+          "aria-pressed": "true",
+          "after": {
+            "fill": "rgb(38, 112, 77)",
+            "width": "18px",
+            "height": "3px",
+            "left": "5px",
+            "bottom": "0px",
+            "radius": "3px"
+          }
+        },
+        "button:2": {
+          "box": [90, 142.0781, 79.6875, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Animals",
+          "textRects": [
+            [102, 155.5781, 55.6875, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:3": {
+          "box": [172.6875, 142.0781, 71.4844, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Nature",
+          "textRects": [
+            [184.6875, 155.5781, 47.4844, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:4": {
+          "box": [247.1719, 142.0781, 77.0938, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Objects",
+          "textRects": [
+            [259.1719, 155.5781, 53.0938, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:5": {
+          "box": [327.2656, 142.0781, 82.4219, 45],
+          "appearance": "c9f542c528ee",
+          "text": "Mandala",
+          "textRects": [
+            [339.2656, 155.5781, 58.4219, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "hero": {
+          "box": [43, 203.0781, 614, 170],
+          "appearance": "397d1a72e6c2"
+        },
+        "hero-copy": {
+          "box": [52, 212.0781, 313.2188, 152],
+          "appearance": "29c539526ece"
+        },
+        "label": {
+          "box": [71, 222.3594, 275.2188, 15],
+          "appearance": "4a741addfc94",
+          "text": "In progress",
+          "textRects": [
+            [71, 222.3594, 67.75, 15]
+          ]
+        },
+        "h2": {
+          "box": [71, 240.3594, 275.2188, 37.4375],
+          "appearance": "0d9689f8f620",
+          "text": "Sunflower",
+          "textRects": [
+            [71, 238.3594, 135.3438, 41]
+          ]
+        },
+        "meter-line": {
+          "box": [71, 284.7969, 275.2188, 15],
+          "appearance": "7aa6ca56ab98"
+        },
+        "meter": {
+          "box": [71, 290.2969, 240.2188, 4],
+          "appearance": "701911aeb77a"
+        },
+        "b": {
+          "box": [71, 290.2969, 80.0625, 4],
+          "appearance": "f02747107828"
+        },
+        "span": {
+          "box": [320.2188, 284.7969, 26, 15],
+          "appearance": "11a38c3f0f81",
+          "text": "33%",
+          "textRects": [
+            [320.2188, 284.7969, 26, 15]
+          ]
+        },
+        "primary": {
+          "box": [71, 309.7969, 275.2188, 44],
+          "appearance": "3f8c67da29cd",
+          "text": "Continue",
+          "textRects": [
+            [85, 322.2969, 70.5469, 19]
+          ],
+          "href": "?view=weave"
+        },
+        "icon:3": {
+          "box": [315.2188, 323.2969, 17, 17],
+          "appearance": "dc6ddd84fe64"
+        },
+        "hero-mat": {
+          "box": [373.2188, 212.0781, 274.7813, 152],
+          "appearance": "dd989e391ef9"
+        },
+        "img": {
+          "box": [380.2188, 219.0781, 260.7813, 138],
+          "appearance": "be43da9b141d",
+          "asset": "assets/sunflower-partial.webp",
+          "sourceSize": [600, 600],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "sectionhead": {
+          "box": [43, 390.0781, 614, 28.5938],
+          "appearance": "29c539526ece"
+        },
+        "h2:2": {
+          "box": [43, 390.0781, 132.625, 28.5938],
+          "appearance": "7879b41b9291",
+          "text": "Browse pieces",
+          "textRects": [
+            [43, 389.0781, 132.625, 29]
+          ]
+        },
+        "quiet": {
+          "box": [606.4688, 396.875, 50.5313, 15],
+          "appearance": "4a741addfc94",
+          "text": "4 pieces",
+          "textRects": [
+            [606.4688, 396.875, 50.5313, 15]
+          ]
+        },
+        "grid": {
+          "box": [43, 428.6719, 614, 386.7813],
+          "appearance": "29c539526ece"
+        },
+        "piece-card": {
+          "box": [43, 428.6719, 302, 188.3906],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=cat&from=library"
+        },
+        "card-mat": {
+          "box": [48, 433.6719, 292, 118.3906],
+          "appearance": "76b137c0cf40"
+        },
+        "img:2": {
+          "box": [53, 438.6719, 282, 108.3906],
+          "appearance": "be43da9b141d",
+          "asset": "assets/cat-fresh.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy": {
+          "box": [48, 552.0625, 292, 60],
+          "appearance": "29c539526ece"
+        },
+        "card-title": {
+          "box": [59, 561.0625, 270, 22],
+          "appearance": "d6e1274b87b7",
+          "text": "Ginger Kitten",
+          "textRects": [
+            [59, 560.0625, 121.5938, 23]
+          ]
+        },
+        "status": {
+          "box": [59, 587.0625, 270, 16],
+          "appearance": "907b7e938572",
+          "text": "Not started",
+          "textRects": [
+            [77, 587.0625, 65.9844, 15]
+          ]
+        },
+        "icon:4": {
+          "box": [59, 588.5625, 13, 13],
+          "appearance": "75160d390ddc"
+        },
+        "piece-card:2": {
+          "box": [355, 428.6719, 302, 188.3906],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=camera&from=library"
+        },
+        "card-mat:2": {
+          "box": [360, 433.6719, 292, 118.3906],
+          "appearance": "76b137c0cf40"
+        },
+        "img:3": {
+          "box": [365, 438.6719, 282, 108.3906],
+          "appearance": "be43da9b141d",
+          "asset": "assets/camera-complete.webp",
+          "sourceSize": [640, 640],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:2": {
+          "box": [360, 552.0625, 292, 60],
+          "appearance": "29c539526ece"
+        },
+        "card-title:2": {
+          "box": [371, 561.0625, 270, 22],
+          "appearance": "d6e1274b87b7",
+          "text": "Pocket Camera",
+          "textRects": [
+            [371, 560.0625, 135.7188, 23]
+          ]
+        },
+        "status:2": {
+          "box": [371, 587.0625, 270, 16],
+          "appearance": "06dd9f2383b1",
+          "text": "Completed",
+          "textRects": [
+            [389, 587.0625, 63.3906, 15]
+          ]
+        },
+        "icon:5": {
+          "box": [371, 588.5625, 13, 13],
+          "appearance": "3ea0577598d9"
+        },
+        "piece-card:3": {
+          "box": [43, 627.0625, 302, 188.3906],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=otter&from=library"
+        },
+        "card-mat:3": {
+          "box": [48, 632.0625, 292, 118.3906],
+          "appearance": "76b137c0cf40"
+        },
+        "img:4": {
+          "box": [53, 637.0625, 282, 108.3906],
+          "appearance": "be43da9b141d",
+          "asset": "assets/otter-partial.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:3": {
+          "box": [48, 750.4531, 292, 60],
+          "appearance": "29c539526ece"
+        },
+        "card-title:3": {
+          "box": [59, 759.4531, 270, 22],
+          "appearance": "d6e1274b87b7",
+          "text": "River Otter",
+          "textRects": [
+            [59, 758.4531, 101.1094, 23]
+          ]
+        },
+        "status:3": {
+          "box": [59, 785.4531, 270, 16],
+          "appearance": "06dd9f2383b1",
+          "text": "33% woven",
+          "textRects": [
+            [77, 785.4531, 65.375, 15]
+          ]
+        },
+        "icon:6": {
+          "box": [59, 786.9531, 13, 13],
+          "appearance": "3ea0577598d9"
+        },
+        "piece-card:4": {
+          "box": [355, 627.0625, 302, 188.3906],
+          "appearance": "eba4d9235fdb",
+          "href": "?view=piece&id=lotus&from=library"
+        },
+        "card-mat:4": {
+          "box": [360, 632.0625, 292, 118.3906],
+          "appearance": "76b137c0cf40"
+        },
+        "img:5": {
+          "box": [365, 637.0625, 282, 108.3906],
+          "appearance": "be43da9b141d",
+          "asset": "assets/lotus-fresh.webp",
+          "sourceSize": [440, 440],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "card-copy:4": {
+          "box": [360, 750.4531, 292, 60],
+          "appearance": "29c539526ece"
+        },
+        "card-title:4": {
+          "box": [371, 759.4531, 270, 22],
+          "appearance": "d6e1274b87b7",
+          "text": "Lotus Mandala",
+          "textRects": [
+            [371, 758.4531, 134.8906, 23]
+          ]
+        },
+        "status:4": {
+          "box": [371, 785.4531, 270, 16],
+          "appearance": "907b7e938572",
+          "text": "Not started",
+          "textRects": [
+            [389, 785.4531, 65.9844, 15]
+          ]
+        },
+        "icon:7": {
+          "box": [371, 786.9531, 13, 13],
+          "appearance": "75160d390ddc"
+        },
+        "footer": {
+          "box": [15, 673, 670, 67],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "active": {
+          "box": [27, 674, 215.3281, 63],
+          "appearance": "3c8e6122d86e",
+          "text": "Library",
+          "textRects": [
+            [107.6563, 713, 54, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [110.1563, 680, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo": {
+          "box": [110.9219, 680.4844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        },
+        "a": {
+          "box": [242.3281, 674, 215.3281, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Daily",
+          "textRects": [
+            [331.4219, 713, 37.125, 18]
+          ],
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [325.4844, 680, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:2": {
+          "box": [326.25, 680.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "a:2": {
+          "box": [457.6563, 674, 215.3281, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Collection",
+          "textRects": [
+            [527.25, 713, 76.1406, 18]
+          ],
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [540.8125, 680, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:3": {
+          "box": [541.5781, 680.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        }
+      }
+    },
+    "daily-700": {
+      "viewport": [700, 740, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [15, 0, 670, 740],
+          "appearance": "39c6f5f6f3c0"
+        },
+        "body": {
+          "box": [15, 0, 670, 673],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [15, 0, 670, 387.875],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [43, 0, 614, 71],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [43, 30.7656, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [76, 31.7656, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [43, 30.7656, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [623, 21.2656, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=daily"
+        },
+        "icon:2": {
+          "box": [634.5, 32.7656, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [43, 75, 614, 55.0781],
+          "appearance": "02a4504c94d9",
+          "text": "Daily",
+          "textRects": [
+            [43, 72, 105.4219, 61]
+          ]
+        },
+        "calendar-empty": {
+          "box": [43, 154.0781, 614, 149.7969],
+          "appearance": "eba4d9235fdb"
+        },
+        "icon:3": {
+          "box": [63, 181.0781, 20, 20],
+          "appearance": "3ea0577598d9"
+        },
+        "h2": {
+          "box": [63, 215.0781, 574, 29],
+          "appearance": "4faec0d2fed9",
+          "text": "No artwork scheduled",
+          "textRects": [
+            [63, 215.0781, 228.9375, 29]
+          ]
+        },
+        "empty-text": {
+          "box": [63, 252.0781, 574, 24.7969],
+          "appearance": "ed01468a2655",
+          "text": "You can choose a piece from the library.",
+          "textRects": [
+            [63, 254.0781, 295.5938, 19]
+          ]
+        },
+        "secondary": {
+          "box": [43, 327.875, 614, 44],
+          "appearance": "eebabc5dd2a5",
+          "text": "Browse library",
+          "textRects": [
+            [57, 340.375, 110.9063, 19]
+          ],
+          "href": "?view=library"
+        },
+        "icon:4": {
+          "box": [626, 341.375, 17, 17],
+          "appearance": "3ea0577598d9"
+        },
+        "footer": {
+          "box": [15, 673, 670, 67],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "a": {
+          "box": [27, 674, 215.3281, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Library",
+          "textRects": [
+            [107.6563, 713, 54, 18]
+          ],
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [110.1563, 680, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo": {
+          "box": [110.9219, 680.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "active": {
+          "box": [242.3281, 674, 215.3281, 63],
+          "appearance": "3c8e6122d86e",
+          "text": "Daily",
+          "textRects": [
+            [331.4219, 713, 37.125, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [325.4844, 680, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo:2": {
+          "box": [326.25, 680.4844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        },
+        "a:2": {
+          "box": [457.6563, 674, 215.3281, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Collection",
+          "textRects": [
+            [527.25, 713, 76.1406, 18]
+          ],
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [540.8125, 680, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:3": {
+          "box": [541.5781, 680.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        }
+      }
+    },
+    "collection-700": {
+      "viewport": [700, 740, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [15, 0, 670, 740],
+          "appearance": "39c6f5f6f3c0"
+        },
+        "body": {
+          "box": [15, 0, 670, 673],
+          "appearance": "d6ff03f875d1"
+        },
+        "shell": {
+          "box": [15, 0, 670, 610.2031],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [43, 0, 614, 71],
+          "appearance": "29c539526ece"
+        },
+        "brand": {
+          "box": [43, 30.7656, 130.2031, 25],
+          "appearance": "278b844d3de9",
+          "text": "YarnScapes",
+          "textRects": [
+            [76, 31.7656, 97.2031, 22]
+          ]
+        },
+        "icon": {
+          "box": [43, 30.7656, 25, 25],
+          "appearance": "3ea0577598d9"
+        },
+        "tool": {
+          "box": [623, 21.2656, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&from=collection"
+        },
+        "icon:2": {
+          "box": [634.5, 32.7656, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [43, 75, 614, 55.0781],
+          "appearance": "02a4504c94d9",
+          "text": "Collection",
+          "textRects": [
+            [43, 72, 199.0313, 61]
+          ]
+        },
+        "segment": {
+          "box": [43, 145.0781, 614, 49],
+          "appearance": "115f38724802",
+          "aria-label": "Collection filter"
+        },
+        "button": {
+          "box": [47, 149.0781, 301.5, 41],
+          "appearance": "8fa7fff79b0d",
+          "text": "In progress",
+          "textRects": [
+            [158.6563, 160.5781, 78.1719, 18]
+          ],
+          "aria-pressed": "false"
+        },
+        "button:2": {
+          "box": [351.5, 149.0781, 301.5, 41],
+          "appearance": "5e584630a035",
+          "text": "Completed",
+          "textRects": [
+            [462.8594, 160.5781, 78.7656, 18]
+          ],
+          "aria-pressed": "true"
+        },
+        "pieces-count": {
+          "box": [43, 217.0781, 614, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "1 finished piece",
+          "textRects": [
+            [43, 217.0781, 99.125, 17]
+          ]
+        },
+        "widecard": {
+          "box": [43, 247.0781, 614, 286.125],
+          "appearance": "f5ee594b31be",
+          "href": "?view=piece&id=camera&from=collection"
+        },
+        "piece-mat": {
+          "box": [50, 254.0781, 600, 190.1719],
+          "appearance": "76b137c0cf40"
+        },
+        "img": {
+          "box": [60, 264.0781, 580, 170.1719],
+          "appearance": "be43da9b141d",
+          "asset": "assets/camera-complete.webp",
+          "sourceSize": [640, 640],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "widecopy": {
+          "box": [50, 444.25, 600, 81.9531],
+          "appearance": "29c539526ece"
+        },
+        "h2": {
+          "box": [59, 458.25, 582, 29.9531],
+          "appearance": "8e6d10f71a6e",
+          "text": "Pocket Camera",
+          "textRects": [
+            [59, 456.25, 186.3594, 32]
+          ]
+        },
+        "piece-bottom": {
+          "box": [59, 497.2031, 582, 17],
+          "appearance": "559bd74e2f83"
+        },
+        "span": {
+          "box": [59, 497.2031, 49.5469, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "Objects",
+          "textRects": [
+            [59, 497.2031, 49.5469, 17]
+          ]
+        },
+        "inline": {
+          "box": [543.2031, 497.2031, 97.7969, 17],
+          "appearance": "d93c303724cf",
+          "text": "Open piece",
+          "textRects": [
+            [543.2031, 497.2031, 74.7969, 17]
+          ]
+        },
+        "icon:3": {
+          "box": [625, 497.7031, 16, 16],
+          "appearance": "3ea0577598d9"
+        },
+        "secondary": {
+          "box": [43, 550.2031, 614, 44],
+          "appearance": "eebabc5dd2a5",
+          "text": "Browse library",
+          "textRects": [
+            [57, 562.7031, 110.9063, 19]
+          ],
+          "href": "?view=library"
+        },
+        "icon:4": {
+          "box": [626, 563.7031, 17, 17],
+          "appearance": "3ea0577598d9"
+        },
+        "footer": {
+          "box": [15, 673, 670, 67],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Main navigation"
+        },
+        "a": {
+          "box": [27, 674, 215.3281, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Library",
+          "textRects": [
+            [107.6563, 713, 54, 18]
+          ],
+          "href": "?view=library"
+        },
+        "nav-art": {
+          "box": [110.1563, 680, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo": {
+          "box": [110.9219, 680.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "a:2": {
+          "box": [242.3281, 674, 215.3281, 63],
+          "appearance": "87d98117bcd4",
+          "text": "Daily",
+          "textRects": [
+            [331.4219, 713, 37.125, 18]
+          ],
+          "href": "?view=daily"
+        },
+        "nav-art:2": {
+          "box": [325.4844, 680, 49, 31],
+          "appearance": "2b5cf713e35a"
+        },
+        "nav-art-halo:2": {
+          "box": [326.25, 680.4844, 47.4688, 30.0313],
+          "appearance": "28d42487a1f3"
+        },
+        "active": {
+          "box": [457.6563, 674, 215.3281, 63],
+          "appearance": "3c8e6122d86e",
+          "text": "Collection",
+          "textRects": [
+            [527.25, 713, 76.1406, 18]
+          ],
+          "aria-current": "page",
+          "href": "?view=collection"
+        },
+        "nav-art:3": {
+          "box": [540.8125, 680, 49, 31],
+          "appearance": "2670a83e1791"
+        },
+        "nav-art-halo:3": {
+          "box": [541.5781, 680.4844, 47.4688, 30.0313],
+          "appearance": "b35b7437f6cb"
+        }
+      }
+    },
+    "weave-700": {
+      "viewport": [700, 740, 2],
+      "safeInsets": [0, 0, 0, 0],
+      "nodes": {
+        "app": {
+          "box": [15, 0, 670, 740],
+          "appearance": "39c6f5f6f3c0"
+        },
+        "weave-body": {
+          "box": [15, 0, 670, 740],
+          "appearance": "d6ff03f875d1"
+        },
+        "weave-main": {
+          "box": [15, 0, 670, 588.4063],
+          "appearance": "29c539526ece"
+        },
+        "mast": {
+          "box": [44, 0, 612, 71],
+          "appearance": "29c539526ece"
+        },
+        "back": {
+          "box": [37, 21.2656, 71.5938, 44],
+          "appearance": "ad11f3fbd632",
+          "text": "Library",
+          "textRects": [
+            [63, 34.7656, 45.5938, 17]
+          ],
+          "href": "?view=library"
+        },
+        "icon": {
+          "box": [37, 33.2656, 20, 20],
+          "appearance": "75160d390ddc"
+        },
+        "tool": {
+          "box": [622, 21.2656, 44, 44],
+          "appearance": "559bd74e2f83",
+          "aria-label": "Settings",
+          "href": "?view=settings&spool=4&from=weave"
+        },
+        "icon:2": {
+          "box": [633.5, 32.7656, 21, 21],
+          "appearance": "75160d390ddc"
+        },
+        "title": {
+          "box": [44, 78, 612, 46.9063],
+          "appearance": "82ba67807390",
+          "text": "Sunflower",
+          "textRects": [
+            [44, 75, 169.2188, 52]
+          ]
+        },
+        "weave-track": {
+          "box": [44, 136.9063, 612, 29],
+          "appearance": "559bd74e2f83"
+        },
+        "span": {
+          "box": [44, 136.9063, 121.7344, 17],
+          "appearance": "ad11f3fbd632",
+          "text": "240 / 720 stitches",
+          "textRects": [
+            [44, 136.9063, 121.7344, 17]
+          ]
+        },
+        "meter": {
+          "box": [44, 161.9063, 612, 4],
+          "appearance": "7dbc9bd10cb4"
+        },
+        "b": {
+          "box": [44, 161.9063, 203.9844, 4],
+          "appearance": "e9e390ac60e5"
+        },
+        "board-frame": {
+          "box": [40, 180.9063, 620, 391.5],
+          "appearance": "397d1a72e6c2"
+        },
+        "board": {
+          "box": [46, 186.9063, 608, 379.5],
+          "appearance": "906a06bd9c49",
+          "aria-label": "Sunflower with 240 of 720 stitches woven"
+        },
+        "img": {
+          "box": [64.2344, 198.2813, 571.5156, 356.7188],
+          "appearance": "be43da9b141d",
+          "asset": "assets/board.webp",
+          "sourceSize": [780, 780],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-tray": {
+          "box": [15, 588.4063, 670, 151.5938],
+          "appearance": "6f0a68c7916d",
+          "aria-label": "Yarn palette"
+        },
+        "spool-head": {
+          "box": [48, 603.4063, 604, 28.5938],
+          "appearance": "29c539526ece"
+        },
+        "h2": {
+          "box": [48, 603.4063, 109.3906, 28.5938],
+          "appearance": "7879b41b9291",
+          "text": "Yarn colors",
+          "textRects": [
+            [48, 602.4063, 109.3906, 29]
+          ]
+        },
+        "selection": {
+          "box": [552.0156, 610.2031, 99.9844, 15],
+          "appearance": "4a741addfc94",
+          "text": "Spool 4 selected",
+          "textRects": [
+            [552.0156, 610.2031, 99.9844, 15]
+          ]
+        },
+        "spools": {
+          "box": [43, 641, 614, 87],
+          "appearance": "29c539526ece"
+        },
+        "spool": {
+          "box": [43, 641, 99, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 1",
+          "aria-pressed": "false"
+        },
+        "spool-material": {
+          "box": [65.5, 644, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:2": {
+          "box": [74.9531, 649.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-1.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number": {
+          "box": [80.5, 701, 24, 24],
+          "appearance": "dc6c0a4182a5",
+          "text": "1",
+          "textRects": [
+            [88, 704, 8.9844, 17]
+          ]
+        },
+        "spool:2": {
+          "box": [146, 641, 99, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 2",
+          "aria-pressed": "false"
+        },
+        "spool-material:2": {
+          "box": [168.5, 644, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:3": {
+          "box": [177.9531, 649.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-2.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:2": {
+          "box": [183.5, 701, 24, 24],
+          "appearance": "e00818a2ddab",
+          "text": "2",
+          "textRects": [
+            [191, 704, 8.9844, 17]
+          ]
+        },
+        "spool:3": {
+          "box": [249, 641, 99, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 3",
+          "aria-pressed": "false"
+        },
+        "spool-material:3": {
+          "box": [271.5, 644, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:4": {
+          "box": [280.9531, 649.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-3.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:3": {
+          "box": [286.5, 701, 24, 24],
+          "appearance": "b14b260bfa9c",
+          "text": "3",
+          "textRects": [
+            [294, 704, 8.9844, 17]
+          ]
+        },
+        "spool:4": {
+          "box": [352, 641, 99, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 4",
+          "aria-pressed": "true"
+        },
+        "spool-material:4": {
+          "box": [374.5, 644, 54, 54],
+          "appearance": "4ff5dac98e08"
+        },
+        "img:5": {
+          "box": [382.1984, 646.9383, 38.6031, 48.1078],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-4.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:4": {
+          "box": [389.5, 701, 24, 24],
+          "appearance": "50a99a936d6a",
+          "text": "4",
+          "textRects": [
+            [397, 704, 8.9844, 17]
+          ]
+        },
+        "spool:5": {
+          "box": [455, 641, 99, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 5",
+          "aria-pressed": "false"
+        },
+        "spool-material:5": {
+          "box": [477.5, 644, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:6": {
+          "box": [486.9531, 649.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-5.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:5": {
+          "box": [492.5, 701, 24, 24],
+          "appearance": "64f8ae925d7b",
+          "text": "5",
+          "textRects": [
+            [500, 704, 8.9844, 17]
+          ]
+        },
+        "spool:6": {
+          "box": [558, 641, 99, 87],
+          "appearance": "8cda9dcf8f8f",
+          "aria-label": "Select spool 6",
+          "aria-pressed": "false"
+        },
+        "spool-material:6": {
+          "box": [580.5, 644, 54, 54],
+          "appearance": "244a0c7e8629"
+        },
+        "img:7": {
+          "box": [589.9531, 649.125, 35.0938, 43.7344],
+          "appearance": "be43da9b141d",
+          "asset": "assets/spool-6.webp",
+          "sourceSize": [125, 200],
+          "fit": [
+            "contain",
+            "50% 50%"
+          ]
+        },
+        "spool-number:6": {
+          "box": [595.5, 701, 24, 24],
+          "appearance": "f9995476a57b",
+          "text": "6",
+          "textRects": [
+            [603, 704, 8.9844, 17]
+          ]
+        }
+      }
+    }
+  },
+  "browser": "Chrome/159.0.8154.59",
+  "tokens": {
+    "paper": "#f5f5f0",
+    "surface": "#ffffff",
+    "mat": "#f6f6f2",
+    "heading": "#232925",
+    "ink": "#34443c",
+    "muted": "#536258",
+    "accent": "#26704d",
+    "pressed": "#205c40",
+    "on-accent": "#ffffff",
+    "tint": "#e7f2eb",
+    "progress-track": "#d5e5da",
+    "line": "#dbddd6"
+  }
+}

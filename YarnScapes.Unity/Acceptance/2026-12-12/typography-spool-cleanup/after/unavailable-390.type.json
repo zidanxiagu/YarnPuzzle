@@ -1,0 +1,498 @@
+{
+    "screenshotSHA256": "e040afcb3a8a5d059d3e7a4c58fa6da54a5e712b4a9fc484421351b7a7b3a289",
+    "buildGUID": "d678010448b14b30802b622a50745a65",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "Label",
+            "owner": "Category_All",
+            "text": "All",
+            "asset": "Rubik-Medium",
+            "ink": "26704D00",
+            "fontSize": 30.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 46.03125,
+                "y": 293.0,
+                "width": 78.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Label",
+            "owner": "Category_Animal",
+            "text": "Animals",
+            "asset": "Rubik-Regular",
+            "ink": "34443C00",
+            "fontSize": 30.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 149.03125,
+                "y": 293.0,
+                "width": 130.375,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Label",
+            "owner": "Category_Mandala",
+            "text": "Mandala",
+            "asset": "Rubik-Regular",
+            "ink": "34443C00",
+            "fontSize": 30.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 593.5625,
+                "y": 293.0,
+                "width": 135.84375,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Label",
+            "owner": "Category_Nature",
+            "text": "Nature",
+            "asset": "Rubik-Regular",
+            "ink": "34443C00",
+            "fontSize": 30.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 304.40625,
+                "y": 293.0,
+                "width": 113.96875,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Label",
+            "owner": "Category_New",
+            "text": "New",
+            "asset": "Rubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 30.0,
+            "generatedLines": 0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 768.96875,
+                "y": 293.0,
+                "width": 82.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Label",
+            "owner": "Category_Objects",
+            "text": "Objects",
+            "asset": "Rubik-Regular",
+            "ink": "34443C00",
+            "fontSize": 30.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 443.375,
+                "y": 293.0,
+                "width": 125.1875,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "ContinueLast",
+            "text": "Continue",
+            "asset": "Rubik-Medium",
+            "ink": "FFFFFFFF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 95.28125,
+                "y": 595.53125,
+                "width": 214.90625,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DialogMessage",
+            "owner": "DialogBody",
+            "text": "This artwork is not available on this device yet.",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 32.0,
+            "generatedLines": 2,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 72.0,
+                "y": 778.0,
+                "width": 636.0,
+                "height": 76.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DialogTitle",
+            "owner": "DialogBody",
+            "text": "Artwork unavailable",
+            "asset": "PageRubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 44.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 72.0,
+                "y": 706.0,
+                "width": 636.0,
+                "height": 56.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "DialogCancel",
+            "text": "Got it",
+            "asset": "PageRubik-Medium",
+            "ink": "FFFFFFFF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 100.0,
+                "y": 890.0,
+                "width": 580.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "resume-heading",
+            "owner": "FeaturedArtwork",
+            "text": "In progress",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 67.28125,
+                "y": 427.53125,
+                "width": 322.90625,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "resume-percent",
+            "owner": "FeaturedArtwork",
+            "text": "33%",
+            "asset": "Rubik-Regular",
+            "ink": "26704DFF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 334.1875,
+                "y": 539.53125,
+                "width": 56.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "resume-title",
+            "owner": "FeaturedArtwork",
+            "text": "Sunflower",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 44.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 67.28125,
+                "y": 469.53125,
+                "width": 322.90625,
+                "height": 56.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000001",
+            "text": "Not started",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 94.03125,
+                "y": 1098.375,
+                "width": 263.96875,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000001",
+            "text": "Ginger Kitten",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 58.03125,
+                "y": 1050.375,
+                "width": 299.96875,
+                "height": 40.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000002",
+            "text": "33% woven",
+            "asset": "Rubik-Regular",
+            "ink": "26704DFF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 94.03125,
+                "y": 1449.21875,
+                "width": 263.96875,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000002",
+            "text": "River Otter",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 58.03125,
+                "y": 1401.21875,
+                "width": 299.96875,
+                "height": 40.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000003",
+            "text": "Completed",
+            "asset": "Rubik-Regular",
+            "ink": "26704DFF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 458.0,
+                "y": 1098.375,
+                "width": 263.96875,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000003",
+            "text": "Pocket Camera",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 422.0,
+                "y": 1050.375,
+                "width": 299.96875,
+                "height": 40.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000008",
+            "text": "Not started",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 458.0,
+                "y": 1449.21875,
+                "width": 263.96875,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000008",
+            "text": "Lotus Mandala",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 422.0,
+                "y": 1401.21875,
+                "width": 299.96875,
+                "height": 40.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "BrandName",
+            "owner": "LibraryBody",
+            "text": "YarnScapes",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 38.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 114.03125,
+                "y": 74.71875,
+                "width": 272.0,
+                "height": 38.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "LibraryTitle",
+            "owner": "LibraryBody",
+            "text": "Library",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 82.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 160.0,
+                "width": 707.9375,
+                "height": 83.53125
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceCount",
+            "owner": "LibraryBody",
+            "text": "14 pieces",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 618.96875,
+                "y": 755.53125,
+                "width": 125.0,
+                "height": 50.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "gallery-heading",
+            "owner": "LibraryBody",
+            "text": "Browse pieces",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 40.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 755.53125,
+                "width": 570.9375,
+                "height": 50.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-daily-label",
+            "owner": "TabDaily",
+            "text": "Daily",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 268.0,
+                "y": 1634.0,
+                "width": 244.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-home-label",
+            "owner": "TabLibrary",
+            "text": "Library",
+            "asset": "Rubik-Bold",
+            "ink": "26704D00",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1634.0,
+                "width": 244.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-collection-label",
+            "owner": "TabMy",
+            "text": "Collection",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 512.0,
+                "y": 1634.0,
+                "width": 244.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

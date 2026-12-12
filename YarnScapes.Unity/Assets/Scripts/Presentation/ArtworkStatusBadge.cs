@@ -9,25 +9,34 @@ namespace YarnScapes.Presentation
     // A footer within the existing thumbnail slot keeps the status off the artwork.
     public sealed class ArtworkStatusBadge : MonoBehaviour
     {
-        public const float Height = 38;
+        public const float Height = 52;
         public string LevelId { get; private set; }
         public ArtworkProgressState State { get; private set; }
         public int Percentage { get; private set; }
         public string Caption { get; private set; }
+
+        internal static int Percent(LevelProgressRecord record)
+        {
+            if (record == null) return 0;
+            if (record.completed) return 100;
+            if (record.filledCells <= 0 || record.totalCells <= 0) return 0;
+            return Mathf.Clamp(Mathf.RoundToInt(100f * record.filledCells / record.totalCells), 1, 99);
+        }
 
         public static ArtworkStatusBadge Create(Transform viewport, string levelId, LevelProgressRecord progress, bool available)
         {
             var state = !available ? ArtworkProgressState.Unavailable :
                 progress?.completed == true ? ArtworkProgressState.Completed :
                 progress != null && progress.filledCells > 0 ? ArtworkProgressState.InProgress : ArtworkProgressState.NotStarted;
-            var percentage = state == ArtworkProgressState.Completed ? 100 : state == ArtworkProgressState.InProgress ?
-                Mathf.Clamp(Mathf.RoundToInt(100f * progress.filledCells / Mathf.Max(1, progress.totalCells)), 1, 99) : 0;
+            var percentage = available ? Percent(progress) : 0;
             var caption = state == ArtworkProgressState.Completed ? "Completed" :
                 state == ArtworkProgressState.InProgress ? "In progress · " + percentage + "%" :
                 state == ArtworkProgressState.Unavailable ? "Coming soon" : "Not started";
             var face = state == ArtworkProgressState.Completed ? YarnTheme.Hex(0xD8F8EA) :
-                state == ArtworkProgressState.InProgress ? YarnTheme.Hex(0xFFE49A) : YarnTheme.Ivory;
-            var ink = state == ArtworkProgressState.Completed ? YarnTheme.Hex(0x087B5A) : YarnTheme.Ink;
+                state == ArtworkProgressState.InProgress ? YarnTheme.Hex(0xFFE49A) :
+                state == ArtworkProgressState.NotStarted ? YarnTheme.Hex(0xE4E7EB) : YarnTheme.Ivory;
+            var ink = state == ArtworkProgressState.Completed ? YarnTheme.CompletedInk :
+                state == ArtworkProgressState.NotStarted ? YarnTheme.Hex(0x515E6C) : YarnTheme.Ink;
 
             var artwork = viewport.Find("Art") as RectTransform;
             if (artwork != null) artwork.offsetMin = new Vector2(artwork.offsetMin.x, Height);
@@ -44,13 +53,18 @@ namespace YarnScapes.Presentation
             content.SetParent(footer.transform, false);
             content.anchorMin = content.anchorMax = content.pivot = new Vector2(.5f, .5f);
             content.anchoredPosition = Vector2.zero;
-            var label = FrameworkUI.Label(content, caption, 23, 0, 0, 1, 1, ink, TextAnchor.MiddleCenter, true);
+            var label = FrameworkUI.Label(content, caption, 33, 0, 0, 1, 1, ink, TextAnchor.MiddleCenter, true);
             label.gameObject.name = "StatusLabel";
             label.horizontalOverflow = HorizontalWrapMode.Overflow;
             label.verticalOverflow = VerticalWrapMode.Overflow;
             var width = label.preferredWidth + 32;
             content.sizeDelta = new Vector2(width, Height);
             FrameworkUI.Place(label.rectTransform, 32 / width, 0, (width - 32) / width, 1);
+            if (state == ArtworkProgressState.Unavailable)
+            {
+                FrameworkUI.Place(label.rectTransform, 0, 0, 1, 1);
+                return badge;
+            }
             var kind = state == ArtworkProgressState.Completed ? YarnIconKind.Check :
                 state == ArtworkProgressState.InProgress ? YarnIconKind.Yarn : YarnIconKind.Play;
             var icon = FrameworkUI.Icon(content, kind, 0, .18f, 24 / width, .64f, ink);

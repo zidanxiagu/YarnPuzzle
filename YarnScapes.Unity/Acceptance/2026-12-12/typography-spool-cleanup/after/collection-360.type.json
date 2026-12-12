@@ -1,0 +1,226 @@
+{
+    "screenshotSHA256": "0e9493174121d16d58cd4ac8f7ae230f3e7191d67524121e3c8885da1d1c10f7",
+    "buildGUID": "d678010448b14b30802b622a50745a65",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "Caption",
+            "owner": "BrowseLibrary",
+            "text": "Browse library",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 61.25,
+                "y": 1103.6875,
+                "width": 551.5,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "BrandName",
+            "owner": "CollectionScrollBody",
+            "text": "YarnScapes",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 38.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 111.25,
+                "y": 73.78125,
+                "width": 272.0,
+                "height": 38.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "heading",
+            "owner": "CollectionScrollBody",
+            "text": "Collection",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 76.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 33.25,
+                "y": 160.0,
+                "width": 653.5,
+                "height": 77.5
+            },
+            "isSpool": false
+        },
+        {
+            "id": "summary",
+            "owner": "CollectionScrollBody",
+            "text": "1 finished piece",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 33.25,
+                "y": 411.5,
+                "width": 653.5,
+                "height": 34.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceAction",
+            "owner": "LevelCard_level_90000003",
+            "text": "Open piece",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 458.75,
+                "y": 997.6875,
+                "width": 150.0,
+                "height": 34.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceCategory",
+            "owner": "LevelCard_level_90000003",
+            "text": "Objects",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 65.25,
+                "y": 997.6875,
+                "width": 373.5,
+                "height": 34.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000003",
+            "text": "Pocket Camera",
+            "asset": "PageRubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 44.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 65.25,
+                "y": 924.6875,
+                "width": 589.5,
+                "height": 56.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "MyCompleted",
+            "text": "Completed",
+            "asset": "PageRubik-Medium",
+            "ink": "FFFFFFFF",
+            "fontSize": 30.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 363.0,
+                "y": 275.0,
+                "width": 315.75,
+                "height": 82.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "MyInProgress",
+            "text": "In progress",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 30.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 41.25,
+                "y": 275.0,
+                "width": 315.75,
+                "height": 82.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-daily-label",
+            "owner": "TabDaily",
+            "text": "Daily",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 248.0,
+                "y": 1546.0,
+                "width": 224.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-home-label",
+            "owner": "TabLibrary",
+            "text": "Library",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1546.0,
+                "width": 224.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-collection-label",
+            "owner": "TabMy",
+            "text": "Collection",
+            "asset": "Rubik-Bold",
+            "ink": "26704D00",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 472.0,
+                "y": 1546.0,
+                "width": 224.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

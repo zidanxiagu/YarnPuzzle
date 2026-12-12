@@ -1,0 +1,486 @@
+{
+    "screenshotSHA256": "b4972dac5d722698966d7a5f8a04488f2e246cb9a700a7847715f0949095a09b",
+    "buildGUID": "15e463a8031e44a2a7e1a913fc1c9863",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "Label",
+            "owner": "Category_All",
+            "text": "All",
+            "asset": "Rubik-Medium",
+            "ink": "26704D00",
+            "fontSize": 30.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 43.25,
+                "y": 297.0,
+                "width": 78.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Label",
+            "owner": "Category_Animal",
+            "text": "Animals",
+            "asset": "Rubik-Regular",
+            "ink": "34443C00",
+            "fontSize": 30.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 139.25,
+                "y": 297.0,
+                "width": 123.375,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Label",
+            "owner": "Category_Mandala",
+            "text": "Mandala",
+            "asset": "Rubik-Regular",
+            "ink": "34443C00",
+            "fontSize": 30.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 541.78125,
+                "y": 297.0,
+                "width": 128.84375,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Label",
+            "owner": "Category_Nature",
+            "text": "Nature",
+            "asset": "Rubik-Regular",
+            "ink": "34443C00",
+            "fontSize": 30.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 280.625,
+                "y": 297.0,
+                "width": 106.96875,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Label",
+            "owner": "Category_New",
+            "text": "New",
+            "asset": "Rubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 30.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 705.25,
+                "y": 297.0,
+                "width": 75.5,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Label",
+            "owner": "Category_Objects",
+            "text": "Objects",
+            "asset": "Rubik-Regular",
+            "ink": "34443C00",
+            "fontSize": 30.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 405.59375,
+                "y": 297.0,
+                "width": 118.1875,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "ContinueLast",
+            "text": "Continue",
+            "asset": "Rubik-Medium",
+            "ink": "FFFFFFFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 91.46875,
+                "y": 593.8125,
+                "width": 187.96875,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DialogMessage",
+            "owner": "DialogBody",
+            "text": "Your progress has been saved.",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 30.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 72.0,
+                "y": 733.0,
+                "width": 576.0,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DialogTitle",
+            "owner": "DialogBody",
+            "text": "Leave the game?",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 54.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 72.0,
+                "y": 647.0,
+                "width": 576.0,
+                "height": 74.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "DialogCancel",
+            "text": "Cancel",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 98.0,
+                "y": 861.0,
+                "width": 224.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "DialogConfirm",
+            "text": "Leave",
+            "asset": "PageRubik-Medium",
+            "ink": "FFFFFFFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 396.0,
+                "y": 861.0,
+                "width": 224.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "resume-heading",
+            "owner": "FeaturedArtwork",
+            "text": "In progress",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 26.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 63.46875,
+                "y": 437.65625,
+                "width": 295.96875,
+                "height": 30.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "resume-percent",
+            "owner": "FeaturedArtwork",
+            "text": "33%",
+            "asset": "Rubik-Regular",
+            "ink": "26704DFF",
+            "fontSize": 26.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 307.4375,
+                "y": 543.8125,
+                "width": 52.0,
+                "height": 30.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "resume-title",
+            "owner": "FeaturedArtwork",
+            "text": "Sunflower",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 54.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 63.46875,
+                "y": 473.65625,
+                "width": 295.96875,
+                "height": 56.15625
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000001",
+            "text": "Not started",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 25.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 91.25,
+                "y": 1098.09375,
+                "width": 236.75,
+                "height": 32.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000001",
+            "text": "Ginger Kitten",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 35.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 55.25,
+                "y": 1051.3125,
+                "width": 272.75,
+                "height": 38.78125
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000002",
+            "text": "33% woven",
+            "asset": "Rubik-Regular",
+            "ink": "26704DFF",
+            "fontSize": 25.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 91.25,
+                "y": 1433.25,
+                "width": 236.75,
+                "height": 32.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000002",
+            "text": "River Otter",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 35.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 55.25,
+                "y": 1386.46875,
+                "width": 272.75,
+                "height": 38.78125
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000003",
+            "text": "Completed",
+            "asset": "Rubik-Regular",
+            "ink": "26704DFF",
+            "fontSize": 25.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 428.0,
+                "y": 1098.09375,
+                "width": 236.75,
+                "height": 32.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000003",
+            "text": "Pocket Camera",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 35.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 392.0,
+                "y": 1051.3125,
+                "width": 272.75,
+                "height": 38.78125
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000008",
+            "text": "Not started",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 25.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 428.0,
+                "y": 1433.25,
+                "width": 236.75,
+                "height": 32.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000008",
+            "text": "Lotus Mandala",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 35.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 392.0,
+                "y": 1386.46875,
+                "width": 272.75,
+                "height": 38.78125
+            },
+            "isSpool": false
+        },
+        {
+            "id": "BrandName",
+            "owner": "LibraryBody",
+            "text": "YarnScapes",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 38.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 111.25,
+                "y": 73.78125,
+                "width": 272.0,
+                "height": 38.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "LibraryTitle",
+            "owner": "LibraryBody",
+            "text": "Library",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 86.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 33.25,
+                "y": 160.0,
+                "width": 653.5,
+                "height": 87.75
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceCount",
+            "owner": "LibraryBody",
+            "text": "14 pieces",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 26.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 570.75,
+                "y": 759.75,
+                "width": 116.0,
+                "height": 57.1875
+            },
+            "isSpool": false
+        },
+        {
+            "id": "gallery-heading",
+            "owner": "LibraryBody",
+            "text": "Browse pieces",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 52.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 33.25,
+                "y": 759.75,
+                "width": 525.5,
+                "height": 57.1875
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-daily-label",
+            "owner": "TabDaily",
+            "text": "Daily",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 248.0,
+                "y": 1546.0,
+                "width": 224.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-home-label",
+            "owner": "TabLibrary",
+            "text": "Library",
+            "asset": "Rubik-Bold",
+            "ink": "26704D00",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1546.0,
+                "width": 224.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-collection-label",
+            "owner": "TabMy",
+            "text": "Collection",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 472.0,
+                "y": 1546.0,
+                "width": 224.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

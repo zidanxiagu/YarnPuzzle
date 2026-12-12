@@ -6,18 +6,22 @@ using WeaveKit.Core;
 
 namespace WeaveKit.Unity
 {
-    public sealed class PixelBoardRenderer : MonoBehaviour, IBoardViewportTarget
+    public sealed class PixelBoardRenderer : MonoBehaviour, IBoardViewportTarget, IBoardZoomFeedback
     {
         public const float BoardSize = 960f;
+        public const int MaxConcurrentRoutes = 4;
         private GridDefinition level;
         private BoardViewSettings settings;
         private BoardState state;
-        private FillSession session;
         private IRegionRoutePlanner routePlanner;
-        private RegionPlayback playback;
+        private readonly RegionPlayback[] playbacks = new RegionPlayback[MaxConcurrentRoutes];
+        private bool cancelling;
         private Color[] palette;
         private PixelCellView[] cells;
         private BatchedBoardGraphic[] unfilledBatches, restoredBatches, numberBatches;
+        private int cellsPerBatch = BatchedBoardGraphic.CellsPerBatch;
+        private BatchedBoardGraphic[] unselectedNumberBatches = Array.Empty<BatchedBoardGraphic>();
+        private float zoomFade;
         private bool[] geometryReady;
         private readonly Queue<int> pendingGeometry = new Queue<int>();
         public bool IsRestoringGeometry => pendingGeometry.Count > 0;
@@ -32,13 +36,29 @@ namespace WeaveKit.Unity
         private ArtworkReveal artworkReveal;
         public bool UsesArtworkReveal => artworkReveal != null;
         public ArtworkReveal ArtworkView => artworkReveal;
+        // The slot stays associated with one spool until that route ends or is cancelled.
+        public event Action<int, int, int> RouteStarted; // slot, color, seed
+        public event Action<int, int, float> RouteStitchProgressed; // slot, cell, phase
+        public event Action<int, int> RouteStitchReached; // slot, cell
+        public event Action<int, int> RouteEnded; // slot, color
+        public event Action<int, int> RouteCancelled; // slot, color
         public event Action<int> StitchStarted;
         public event Action<int> StitchReached;
+        public event Action<int, float> StitchProgressed;
         public event Action FillEnded;
         public event Action FillCancelled;
         public int FilledCount => state?.FilledCount ?? 0;
         public int TotalCount => state?.TotalCount ?? 0;
-        public bool IsFilling => playback != null && playback.IsPlaying;
+        public int ActiveRouteCount
+        {
+            get
+            {
+                int count = 0;
+                foreach (var route in playbacks) if (route != null && route.IsPlaying) count++;
+                return count;
+            }
+        }
+        public bool IsFilling => ActiveRouteCount > 0;
         public int Width => level.Width;
         public int Height => level.Height;
         public int SelectedColor => selectedColor;
@@ -57,15 +77,11 @@ namespace WeaveKit.Unity
                 throw new ArgumentOutOfRangeException(nameof(viewSettings.Width));
             level = definition; settings = viewSettings; palette = (Color[])settings.Palette.Clone();
             fallback = settings.FallbackSprite; cellClicked = clicked;
-            this.routePlanner = routePlanner ?? new DepthFirstRegionRoutePlanner();
-            state = new BoardState(level); session = new FillSession(state, this.routePlanner);
-            playback = gameObject.AddComponent<RegionPlayback>();
-            playback.Initialize(session, settings.RouteStepSeconds);
-            playback.Started += index => StitchStarted?.Invoke(index);
-            playback.Reached += index => StitchReached?.Invoke(index);
-            playback.CellFilled += index => FillVisual(index, true);
-            playback.Completed += () => FillEnded?.Invoke();
-            playback.Cancelled += () => FillCancelled?.Invoke();
+            this.routePlanner = routePlanner;
+            if (this.routePlanner == null)
+                this.routePlanner = settings.KnitStitches ? (IRegionRoutePlanner)new KnitRegionRoutePlanner() : new DepthFirstRegionRoutePlanner();
+            state = new BoardState(level);
+            for (int slot = 0; slot < playbacks.Length; slot++) CreatePlayback(slot);
             UsesReferenceYarnMaterial = settings.SmoothFilledTexture;
             Rect.anchorMin = Rect.anchorMax = Rect.pivot = new Vector2(.5f, .5f);
             Rect.sizeDelta = new Vector2(settings.Width, settings.Width * level.Height / level.Width);
@@ -103,7 +119,16 @@ namespace WeaveKit.Unity
                 artRect.offsetMin = artRect.offsetMax = Vector2.zero;
                 artworkReveal = artwork.GetComponent<ArtworkReveal>();
                 artworkReveal.Initialize(level, state, settings);
-                numberBatches = BuildBatches(surface.transform, BatchedBoardGraphic.Layer.Numbers);
+                if (settings.KnitStitches)
+                {
+                    // Four keyline quads and one ink quad per digit must fit in a UGUI mesh.
+                    int maxDigits = level.ColorCount.ToString().Length;
+                    cellsPerBatch = Mathf.Min(cellsPerBatch, 64999 / (20 * maxDigits));
+                    unselectedNumberBatches = BuildBatches(surface.transform, BatchedBoardGraphic.Layer.UnselectedNumbers);
+                    foreach (var batch in unselectedNumberBatches) batch.enabled = false;
+                }
+                var labelLayer = settings.KnitStitches ? BatchedBoardGraphic.Layer.SelectedNumbers : BatchedBoardGraphic.Layer.Numbers;
+                numberBatches = BuildBatches(surface.transform, labelLayer);
                 foreach (var batch in numberBatches) batch.enabled = false;
             }
             else if (UsesPlushGeometry)
@@ -126,7 +151,7 @@ namespace WeaveKit.Unity
         }
         private BatchedBoardGraphic[] BuildBatches(Transform parent, BatchedBoardGraphic.Layer layer)
         {
-            var count = (level.Cells.Count + BatchedBoardGraphic.CellsPerBatch - 1) / BatchedBoardGraphic.CellsPerBatch;
+            var count = (level.Cells.Count + cellsPerBatch - 1) / cellsPerBatch;
             var result = new BatchedBoardGraphic[count];
             for (var i = 0; i < count; i++)
             {
@@ -135,7 +160,7 @@ namespace WeaveKit.Unity
                 var graphic = go.GetComponent<BatchedBoardGraphic>();
                 graphic.rectTransform.anchorMin = Vector2.zero; graphic.rectTransform.anchorMax = Vector2.one;
                 graphic.rectTransform.offsetMin = graphic.rectTransform.offsetMax = Vector2.zero;
-                graphic.Initialize(level, state, geometryReady, settings, layer, i * BatchedBoardGraphic.CellsPerBatch);
+                graphic.Initialize(level, state, geometryReady, settings, layer, i * cellsPerBatch, cellsPerBatch);
                 result[i] = graphic;
             }
             return result;
@@ -144,6 +169,7 @@ namespace WeaveKit.Unity
         {
             var size = settings.Width / level.Width;
             var font = settings.Font;
+            var longNumberScales = level.ColorCount >= 100 ? new float[level.ColorCount] : null;
             for (var i = 0; i < cells.Length; i++)
             {
                 // Transparent cells still have grid coordinates, but need no UI objects.
@@ -167,7 +193,21 @@ namespace WeaveKit.Unity
                 label.raycastTarget = false;
                 label.rectTransform.anchorMin = label.rectTransform.anchorMax = new Vector2(.5f, .5f);
                 label.rectTransform.sizeDelta = Vector2.one * size * glyphScale;
-                label.rectTransform.localScale = Vector3.one / glyphScale;
+                int colorIndex = level.Cells[i];
+                float scale = 1f / glyphScale;
+                if (colorIndex >= 99 && font != null)
+                {
+                    if (longNumberScales[colorIndex] == 0)
+                    {
+                        label.fontStyle = settings.NumberFontStyle;
+                        label.text = (colorIndex + 1).ToString();
+                        // UGUI rounds the centered line to atlas pixels on both ends.
+                        float advance = label.preferredWidth + 2f;
+                        longNumberScales[colorIndex] = Mathf.Min(scale, size * .96f / advance);
+                    }
+                    scale = longNumberScales[colorIndex];
+                }
+                label.rectTransform.localScale = Vector3.one * scale;
                 cells[i] = go.GetComponent<PixelCellView>();
                 cells[i].Initialize(i, image, label, null, null);
             }
@@ -183,8 +223,64 @@ namespace WeaveKit.Unity
         }
         public IReadOnlyList<int> ConnectedRoute(int seed, int color)
             => routePlanner.Build(state, seed, color);
-        public bool TryFill(int index, int color) => playback.TryPlay(index, color);
+        private void CreatePlayback(int slot)
+        {
+            var route = playbacks[slot] = gameObject.AddComponent<RegionPlayback>();
+            route.Initialize(new FillSession(state, routePlanner), settings.RouteStepSeconds, settings.KnitStitches);
+            route.Started += seed =>
+            {
+                RouteStarted?.Invoke(slot, route.ColorIndex, seed);
+                StitchStarted?.Invoke(seed);
+            };
+            route.StitchProgressed += (cell, phase) =>
+            {
+                if (artworkReveal != null) artworkReveal.SetActiveStitch(slot, cell, phase);
+                RouteStitchProgressed?.Invoke(slot, cell, phase);
+                StitchProgressed?.Invoke(cell, phase);
+            };
+            route.CellFilled += cell => FillVisual(cell, true);
+            route.Reached += cell =>
+            {
+                RouteStitchReached?.Invoke(slot, cell);
+                StitchReached?.Invoke(cell);
+            };
+            route.Completed += () =>
+            {
+                ClearStitch(slot);
+                RouteEnded?.Invoke(slot, route.ColorIndex);
+                if (!IsFilling) FillEnded?.Invoke();
+            };
+            route.Cancelled += () =>
+            {
+                ClearStitch(slot);
+                RouteCancelled?.Invoke(slot, route.ColorIndex);
+                if (!IsFilling) FillCancelled?.Invoke();
+            };
+        }
+
+        public bool TryFill(int index, int color)
+        {
+            if (!isActiveAndEnabled || cancelling) return false;
+            foreach (var route in playbacks)
+                if (route != null && !route.IsPlaying) return route.TryPlay(index, color);
+            return false;
+        }
+
+        public void CancelFills()
+        {
+            if (cancelling) return;
+            cancelling = true;
+            try
+            {
+                foreach (var route in playbacks) if (route != null) route.Cancel();
+            }
+            finally { cancelling = false; }
+        }
+
         public int FindUnfilled(int color) => state.FindUnfilled(color);
+        public bool IsReserved(int index) => state.IsReserved(index);
+        public int AvailableCount(int color) => state.AvailableCount(color);
+        public int FindAvailable(int color) => state.FindAvailable(color);
         public int Remaining(int color) => state.Remaining(color);
         public Vector3 CellWorldPosition(int index)
         {
@@ -198,7 +294,7 @@ namespace WeaveKit.Unity
         public void RestoreProgress(int[] indices) => RestoreProgress(indices, false);
         public void RestoreProgress(int[] indices, bool deferGeometry)
         {
-            foreach (var index in session.Restore(indices))
+            foreach (var index in state.Restore(indices))
             {
                 if (deferGeometry && UsesPlushGeometry) pendingGeometry.Enqueue(index);
                 else FillVisual(index, false);
@@ -213,18 +309,24 @@ namespace WeaveKit.Unity
             do { FillVisual(pendingGeometry.Dequeue(), false); }
             while (pendingGeometry.Count > 0 && System.Diagnostics.Stopwatch.GetTimestamp() - started < budget);
         }
+        private void ClearStitch(int slot)
+        {
+            if (settings.KnitStitches && artworkReveal != null) artworkReveal.SetActiveStitch(slot, -1, 0);
+        }
+
         private void FillVisual(int index, bool animate)
         {
             if (UsesArtworkReveal)
             {
                 artworkReveal.RevealCell(index);
-                numberBatches[index / BatchedBoardGraphic.CellsPerBatch].SetVerticesDirty();
+                var labels = unselectedNumberBatches.Length > 0 && level.Cells[index] != selectedColor ? unselectedNumberBatches : numberBatches;
+                labels[index / cellsPerBatch].SetVerticesDirty();
             }
             else if (UsesPlushGeometry)
             {
                 plushBoard.Fill(index, animate);
                 geometryReady[index] = true;
-                var batch = index / BatchedBoardGraphic.CellsPerBatch;
+                var batch = index / cellsPerBatch;
                 unfilledBatches[batch].SetVerticesDirty();
                 restoredBatches[batch].SetVerticesDirty();
                 numberBatches[batch].SetVerticesDirty();
@@ -237,7 +339,7 @@ namespace WeaveKit.Unity
         }
         public void ResetBoard()
         {
-            playback.Cancel(); session.Reset();
+            CancelFills(); state.Reset();
             pendingGeometry.Clear();
             if (UsesPlushGeometry) { plushBoard.Clear(); Array.Clear(geometryReady, 0, geometryReady.Length); }
             if (cells != null) foreach (var cell in cells) if (cell != null) cell.ResetAnimation();
@@ -246,11 +348,29 @@ namespace WeaveKit.Unity
         public void SelectColor(int color)
         {
             if (color < 0 || color >= level.ColorCount) throw new ArgumentOutOfRangeException(nameof(color));
-            if (IsFilling) return;
             selectedColor = color; RefreshUnfilled();
         }
         public void SetNumberVisibility(bool visible)
-        { if (showNumbers == visible) return; showNumbers = visible; RefreshUnfilled(); }
+        {
+            if (showNumbers == visible) return;
+            showNumbers = visible;
+            if (numberBatches == null)
+            {
+                RefreshUnfilled();
+                return;
+            }
+            foreach (var batch in numberBatches) batch.enabled = visible;
+            foreach (var batch in unselectedNumberBatches) batch.enabled = visible;
+        }
+        public void SetViewZoom(float zoom)
+        {
+            if (unselectedNumberBatches.Length == 0) return;
+            artworkReveal.SetOverviewZoom(zoom);
+            float fade = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(1, 3.5f, zoom));
+            if (Mathf.Approximately(fade, zoomFade)) return;
+            zoomFade = fade;
+            artworkReveal.SetUnselectedFade(.45f * fade);
+        }
         public Color GetColor(int index) => palette[index];
         private bool Paintable(int i) => level.IsPaintable(i);
         private void RefreshUnfilled()
@@ -258,21 +378,22 @@ namespace WeaveKit.Unity
             if (UsesArtworkReveal)
             {
                 artworkReveal.Refresh(selectedColor);
-                foreach (var batch in numberBatches) { batch.enabled = showNumbers; batch.Refresh(selectedColor); }
+                foreach (var batch in numberBatches) batch.Refresh(selectedColor);
+                foreach (var batch in unselectedNumberBatches) batch.Refresh(selectedColor);
                 return;
             }
             if (unfilledBatches != null)
             {
                 foreach (var batch in unfilledBatches) batch.Refresh(selectedColor);
                 foreach (var batch in restoredBatches) batch.Refresh(selectedColor);
-                foreach (var batch in numberBatches) { batch.enabled = showNumbers; batch.Refresh(selectedColor); }
+                foreach (var batch in numberBatches) batch.Refresh(selectedColor);
                 return;
             }
             for (var i = 0; i < cells.Length; i++)
             {
                 if (!Paintable(i) || state.IsFilled(i)) continue;
                 var selected = level.Cells[i] == selectedColor;
-                cells[i].SetUnfilled(SpriteAt(unfilledSprites, i), selected ? settings.SelectedCellTint : Color.white, showNumbers ? (level.Cells[i] + 1).ToString() : "");
+                cells[i].SetUnfilled(SpriteAt(unfilledSprites, i), selected ? settings.SelectedCellTint : Color.white, showNumbers ? (level.Cells[i] + 1).ToString() : "", settings.NumberFontStyle);
                 cells[i].SetLabelColor(selected ? settings.SelectedNumberColor : settings.NumberColor);
             }
         }
@@ -296,10 +417,11 @@ namespace WeaveKit.Unity
             }
             return result;
         }
-        private void OnDisable() { if (playback != null) playback.Cancel(); }
+        private void OnDisable() => CancelFills();
         private void OnDestroy()
         {
-            if (playback != null) { playback.Cancel(); DestroyOwned(playback); }
+            CancelFills();
+            foreach (var route in playbacks) if (route != null) DestroyOwned(route);
             if (plushBoard != null) DestroyOwned(plushBoard);
             pendingGeometry.Clear();
             if (gridSurface != null) DestroyOwned(gridSurface);

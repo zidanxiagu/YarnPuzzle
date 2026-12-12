@@ -1,0 +1,1482 @@
+{
+  "unity": "2022.3.62f2",
+  "font": "Rubik-Bold",
+  "method": "Mesh extents from Unity UGUI OnPopulateMesh, including the four unselected glyph keyline copies. Local vertex coordinates are measured from stitch centre. Flat fallback uses its actual Text mesh and local scale. Three logical cell widths with ten labels each and three render paths. Dedicated isolated project; no user save accessed.",
+  "catalogPaletteSizes": [
+    3,
+    4,
+    5,
+    4,
+    6,
+    6,
+    3,
+    5,
+    5,
+    7,
+    5,
+    7,
+    5,
+    5
+  ],
+  "results": {
+    "total": 90,
+    "fitBefore": 54,
+    "fitAfter": 90,
+    "singleAndDoubleDigitSamplesWithIdenticalBoundsAndVertexCounts": 54
+  },
+  "playMode": "PASS. Fit hides numbers; at 1.15x and after zooming in all unworked stitches have numbers. Switching spools exchanges white and outlined charcoal glyphs. Playback, cancellation, reset and restore preserve all labels, including four-digit numbers inside their stitch.",
+  "playModeCoverage": [
+    "Fit and 1.14x hide labels; 1.15x through 8x show unworked cells",
+    "Selected/unselected opacity, color, keyline counts and glyph boundaries across spool switches",
+    "Parallel fill, cancellation, reset and restored indices",
+    "Three- and four-digit synthetic palette labels included; the live catalog has three to seven palette entries per level"
+  ],
+  "sources": {
+    "Packages/com.weavekit.runtime/Runtime/Unity/BatchedBoardGraphic.cs": "e3798c44ff85e95d9241387e984711e288d7fddfdd7f1204151a51488fdecdc4",
+    "Packages/com.weavekit.runtime/Runtime/Unity/PixelBoardRenderer.cs": "809564d669d89e26955dc24affa7a446dab77f9dc0a7e2a2313c2bc9d0130f58",
+    "Assets/Editor/KnitNumberVerification.cs": "eaf1c0e3065bdadc946618cf97d8fd22cf877b912acc13c86d4bb5663d9850ce",
+    "Assets/Resources/Fonts/Rubik-Bold.ttf": "2d6393d64232ea3e0eeff79165d80df61c0859213abdd638b0ec1e81d21098dc"
+  },
+  "samples": [
+    {
+      "cellWidth": 8.0,
+      "label": 1,
+      "layer": "SelectedNumbers",
+      "vertices": 4,
+      "before": [
+        -1.4166666269302368,
+        1.25
+      ],
+      "after": [
+        -1.4166666269302368,
+        1.25
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 1,
+      "layer": "UnselectedNumbers",
+      "vertices": 20,
+      "before": [
+        -1.8566665649414062,
+        1.690000057220459
+      ],
+      "after": [
+        -1.8566665649414062,
+        1.690000057220459
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 1,
+      "layer": "Flat",
+      "vertices": 4,
+      "before": [
+        -1.5,
+        1.1666667461395264
+      ],
+      "after": [
+        -1.5,
+        1.1666667461395264
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 8,
+      "layer": "SelectedNumbers",
+      "vertices": 4,
+      "before": [
+        -1.75,
+        1.75
+      ],
+      "after": [
+        -1.75,
+        1.75
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 8,
+      "layer": "UnselectedNumbers",
+      "vertices": 20,
+      "before": [
+        -2.190000057220459,
+        2.190000057220459
+      ],
+      "after": [
+        -2.190000057220459,
+        2.190000057220459
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 8,
+      "layer": "Flat",
+      "vertices": 4,
+      "before": [
+        -1.8333333730697632,
+        1.6666667461395264
+      ],
+      "after": [
+        -1.8333333730697632,
+        1.6666667461395264
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 10,
+      "layer": "SelectedNumbers",
+      "vertices": 8,
+      "before": [
+        -3.1666667461395264,
+        3.0
+      ],
+      "after": [
+        -3.1666667461395264,
+        3.0
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 10,
+      "layer": "UnselectedNumbers",
+      "vertices": 40,
+      "before": [
+        -3.6066668033599854,
+        3.440000057220459
+      ],
+      "after": [
+        -3.6066668033599854,
+        3.440000057220459
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 10,
+      "layer": "Flat",
+      "vertices": 8,
+      "before": [
+        -3.1666667461395264,
+        3.0
+      ],
+      "after": [
+        -3.1666667461395264,
+        3.0
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 12,
+      "layer": "SelectedNumbers",
+      "vertices": 8,
+      "before": [
+        -3.0833334922790527,
+        2.9166665077209473
+      ],
+      "after": [
+        -3.0833334922790527,
+        2.9166665077209473
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 12,
+      "layer": "UnselectedNumbers",
+      "vertices": 40,
+      "before": [
+        -3.5233335494995117,
+        3.3566665649414062
+      ],
+      "after": [
+        -3.5233335494995117,
+        3.3566665649414062
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 12,
+      "layer": "Flat",
+      "vertices": 8,
+      "before": [
+        -3.1666667461395264,
+        2.8333334922790527
+      ],
+      "after": [
+        -3.1666667461395264,
+        2.8333334922790527
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 88,
+      "layer": "SelectedNumbers",
+      "vertices": 8,
+      "before": [
+        -3.5,
+        3.5
+      ],
+      "after": [
+        -3.5,
+        3.5
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 88,
+      "layer": "UnselectedNumbers",
+      "vertices": 40,
+      "before": [
+        -3.940000057220459,
+        3.940000057220459
+      ],
+      "after": [
+        -3.940000057220459,
+        3.940000057220459
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 88,
+      "layer": "Flat",
+      "vertices": 8,
+      "before": [
+        -3.5,
+        3.5
+      ],
+      "after": [
+        -3.5,
+        3.5
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 99,
+      "layer": "SelectedNumbers",
+      "vertices": 8,
+      "before": [
+        -3.5,
+        3.3333334922790527
+      ],
+      "after": [
+        -3.5,
+        3.3333334922790527
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 99,
+      "layer": "UnselectedNumbers",
+      "vertices": 40,
+      "before": [
+        -3.940000057220459,
+        3.7733335494995117
+      ],
+      "after": [
+        -3.940000057220459,
+        3.7733335494995117
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 99,
+      "layer": "Flat",
+      "vertices": 8,
+      "before": [
+        -3.5,
+        3.3333334922790527
+      ],
+      "after": [
+        -3.5,
+        3.3333334922790527
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 100,
+      "layer": "SelectedNumbers",
+      "vertices": 12,
+      "before": [
+        -4.916666507720947,
+        4.75
+      ],
+      "after": [
+        -3.5192983150482178,
+        3.3999998569488525
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 100,
+      "layer": "UnselectedNumbers",
+      "vertices": 60,
+      "before": [
+        -5.356666564941406,
+        5.190000057220459
+      ],
+      "after": [
+        -3.9592983722686768,
+        3.8399999141693115
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 100,
+      "layer": "Flat",
+      "vertices": 12,
+      "before": [
+        -5.0,
+        4.6666669845581055
+      ],
+      "after": [
+        -3.9050848484039307,
+        3.6447458267211914
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 888,
+      "layer": "SelectedNumbers",
+      "vertices": 12,
+      "before": [
+        -5.25,
+        5.25
+      ],
+      "after": [
+        -3.3999996185302734,
+        3.3999998569488525
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 888,
+      "layer": "UnselectedNumbers",
+      "vertices": 60,
+      "before": [
+        -5.690000057220459,
+        5.690000057220459
+      ],
+      "after": [
+        -3.8399996757507324,
+        3.8399999141693115
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 888,
+      "layer": "Flat",
+      "vertices": 12,
+      "before": [
+        -5.333333492279053,
+        5.1666669845581055
+      ],
+      "after": [
+        -3.7809228897094727,
+        3.662769079208374
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 1000,
+      "layer": "SelectedNumbers",
+      "vertices": 16,
+      "before": [
+        -6.666666507720947,
+        6.5
+      ],
+      "after": [
+        -3.4871792793273926,
+        3.3999998569488525
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 1000,
+      "layer": "UnselectedNumbers",
+      "vertices": 80,
+      "before": [
+        -7.106666564941406,
+        6.940000057220459
+      ],
+      "after": [
+        -3.9271793365478516,
+        3.8399999141693115
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 1000,
+      "layer": "Flat",
+      "vertices": 16,
+      "before": [
+        -6.6666669845581055,
+        6.5
+      ],
+      "after": [
+        -3.8400001525878906,
+        3.74399995803833
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 8888,
+      "layer": "SelectedNumbers",
+      "vertices": 16,
+      "before": [
+        -7.0,
+        7.0
+      ],
+      "after": [
+        -3.3999998569488525,
+        3.3999998569488525
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 8888,
+      "layer": "UnselectedNumbers",
+      "vertices": 80,
+      "before": [
+        -7.440000057220459,
+        7.440000057220459
+      ],
+      "after": [
+        -3.8399999141693115,
+        3.8399999141693115
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 8.0,
+      "label": 8888,
+      "layer": "Flat",
+      "vertices": 16,
+      "before": [
+        -7.0,
+        7.0
+      ],
+      "after": [
+        -3.750697612762451,
+        3.750697612762451
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 1,
+      "layer": "SelectedNumbers",
+      "vertices": 4,
+      "before": [
+        -2.6666667461395264,
+        2.1666667461395264
+      ],
+      "after": [
+        -2.6666667461395264,
+        2.1666667461395264
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 1,
+      "layer": "UnselectedNumbers",
+      "vertices": 20,
+      "before": [
+        -3.5466666221618652,
+        3.0466666221618652
+      ],
+      "after": [
+        -3.5466666221618652,
+        3.0466666221618652
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 1,
+      "layer": "Flat",
+      "vertices": 4,
+      "before": [
+        -2.6666667461395264,
+        2.1666667461395264
+      ],
+      "after": [
+        -2.6666667461395264,
+        2.1666667461395264
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 8,
+      "layer": "SelectedNumbers",
+      "vertices": 4,
+      "before": [
+        -3.25,
+        3.25
+      ],
+      "after": [
+        -3.25,
+        3.25
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 8,
+      "layer": "UnselectedNumbers",
+      "vertices": 20,
+      "before": [
+        -4.130000114440918,
+        4.130000114440918
+      ],
+      "after": [
+        -4.130000114440918,
+        4.130000114440918
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 8,
+      "layer": "Flat",
+      "vertices": 4,
+      "before": [
+        -3.3333334922790527,
+        3.1666667461395264
+      ],
+      "after": [
+        -3.3333334922790527,
+        3.1666667461395264
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 10,
+      "layer": "SelectedNumbers",
+      "vertices": 8,
+      "before": [
+        -6.0833330154418945,
+        5.75
+      ],
+      "after": [
+        -6.0833330154418945,
+        5.75
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 10,
+      "layer": "UnselectedNumbers",
+      "vertices": 40,
+      "before": [
+        -6.9633331298828125,
+        6.630000114440918
+      ],
+      "after": [
+        -6.9633331298828125,
+        6.630000114440918
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 10,
+      "layer": "Flat",
+      "vertices": 8,
+      "before": [
+        -6.1666669845581055,
+        5.6666669845581055
+      ],
+      "after": [
+        -6.1666669845581055,
+        5.6666669845581055
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 12,
+      "layer": "SelectedNumbers",
+      "vertices": 8,
+      "before": [
+        -6.0,
+        5.5
+      ],
+      "after": [
+        -6.0,
+        5.5
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 12,
+      "layer": "UnselectedNumbers",
+      "vertices": 40,
+      "before": [
+        -6.880000114440918,
+        6.380000114440918
+      ],
+      "after": [
+        -6.880000114440918,
+        6.380000114440918
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 12,
+      "layer": "Flat",
+      "vertices": 8,
+      "before": [
+        -6.0,
+        5.5
+      ],
+      "after": [
+        -6.0,
+        5.5
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 88,
+      "layer": "SelectedNumbers",
+      "vertices": 8,
+      "before": [
+        -6.6666669845581055,
+        6.666666507720947
+      ],
+      "after": [
+        -6.6666669845581055,
+        6.666666507720947
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 88,
+      "layer": "UnselectedNumbers",
+      "vertices": 40,
+      "before": [
+        -7.546667098999023,
+        7.546666622161865
+      ],
+      "after": [
+        -7.546667098999023,
+        7.546666622161865
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 88,
+      "layer": "Flat",
+      "vertices": 8,
+      "before": [
+        -6.6666669845581055,
+        6.6666669845581055
+      ],
+      "after": [
+        -6.6666669845581055,
+        6.6666669845581055
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 99,
+      "layer": "SelectedNumbers",
+      "vertices": 8,
+      "before": [
+        -6.5,
+        6.5
+      ],
+      "after": [
+        -6.5,
+        6.5
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 99,
+      "layer": "UnselectedNumbers",
+      "vertices": 40,
+      "before": [
+        -7.380000114440918,
+        7.380000114440918
+      ],
+      "after": [
+        -7.380000114440918,
+        7.380000114440918
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 99,
+      "layer": "Flat",
+      "vertices": 8,
+      "before": [
+        -6.5,
+        6.5
+      ],
+      "after": [
+        -6.5,
+        6.5
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 100,
+      "layer": "SelectedNumbers",
+      "vertices": 12,
+      "before": [
+        -9.5,
+        9.166666984558105
+      ],
+      "after": [
+        -6.921428203582764,
+        6.6785712242126465
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 100,
+      "layer": "UnselectedNumbers",
+      "vertices": 60,
+      "before": [
+        -10.380000114440918,
+        10.046667098999023
+      ],
+      "after": [
+        -7.801428318023682,
+        7.5585713386535645
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 100,
+      "layer": "Flat",
+      "vertices": 12,
+      "before": [
+        -9.5,
+        9.166666984558105
+      ],
+      "after": [
+        -7.679999828338623,
+        7.410525798797607
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 888,
+      "layer": "SelectedNumbers",
+      "vertices": 12,
+      "before": [
+        -10.083333015441895,
+        10.083333015441895
+      ],
+      "after": [
+        -6.6894307136535645,
+        6.689431190490723
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 888,
+      "layer": "UnselectedNumbers",
+      "vertices": 60,
+      "before": [
+        -10.963333129882812,
+        10.963333129882812
+      ],
+      "after": [
+        -7.569430828094482,
+        7.569431304931641
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 888,
+      "layer": "Flat",
+      "vertices": 12,
+      "before": [
+        -10.166666984558105,
+        10.0
+      ],
+      "after": [
+        -7.49567985534668,
+        7.372799873352051
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 1000,
+      "layer": "SelectedNumbers",
+      "vertices": 16,
+      "before": [
+        -12.916666984558105,
+        12.583333015441895
+      ],
+      "after": [
+        -6.888889312744141,
+        6.711110591888428
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 1000,
+      "layer": "UnselectedNumbers",
+      "vertices": 80,
+      "before": [
+        -13.796667098999023,
+        13.463333129882812
+      ],
+      "after": [
+        -7.768889427185059,
+        7.591110706329346
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 1000,
+      "layer": "Flat",
+      "vertices": 16,
+      "before": [
+        -13.0,
+        12.5
+      ],
+      "after": [
+        -7.729548454284668,
+        7.432258129119873
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 8888,
+      "layer": "SelectedNumbers",
+      "vertices": 16,
+      "before": [
+        -13.5,
+        13.5
+      ],
+      "after": [
+        -6.717073440551758,
+        6.7170729637146
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 8888,
+      "layer": "UnselectedNumbers",
+      "vertices": 80,
+      "before": [
+        -14.380000114440918,
+        14.380000114440918
+      ],
+      "after": [
+        -7.597073554992676,
+        7.597073078155518
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 16.0,
+      "label": 8888,
+      "layer": "Flat",
+      "vertices": 16,
+      "before": [
+        -13.5,
+        13.5
+      ],
+      "after": [
+        -7.49493932723999,
+        7.49493932723999
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 1,
+      "layer": "SelectedNumbers",
+      "vertices": 4,
+      "before": [
+        -5.083333492279053,
+        4.0833330154418945
+      ],
+      "after": [
+        -5.083333492279053,
+        4.0833330154418945
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 1,
+      "layer": "UnselectedNumbers",
+      "vertices": 20,
+      "before": [
+        -6.8433332443237305,
+        5.8433332443237305
+      ],
+      "after": [
+        -6.8433332443237305,
+        5.8433332443237305
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 1,
+      "layer": "Flat",
+      "vertices": 4,
+      "before": [
+        -5.1666669845581055,
+        4.0
+      ],
+      "after": [
+        -5.1666669845581055,
+        4.0
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 8,
+      "layer": "SelectedNumbers",
+      "vertices": 4,
+      "before": [
+        -6.25,
+        6.25
+      ],
+      "after": [
+        -6.25,
+        6.25
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 8,
+      "layer": "UnselectedNumbers",
+      "vertices": 20,
+      "before": [
+        -8.010000228881836,
+        8.010000228881836
+      ],
+      "after": [
+        -8.010000228881836,
+        8.010000228881836
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 8,
+      "layer": "Flat",
+      "vertices": 4,
+      "before": [
+        -6.333333492279053,
+        6.1666669845581055
+      ],
+      "after": [
+        -6.333333492279053,
+        6.1666669845581055
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 10,
+      "layer": "SelectedNumbers",
+      "vertices": 8,
+      "before": [
+        -12.083333015441895,
+        11.25
+      ],
+      "after": [
+        -12.083333015441895,
+        11.25
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 10,
+      "layer": "UnselectedNumbers",
+      "vertices": 40,
+      "before": [
+        -13.84333324432373,
+        13.010000228881836
+      ],
+      "after": [
+        -13.84333324432373,
+        13.010000228881836
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 10,
+      "layer": "Flat",
+      "vertices": 8,
+      "before": [
+        -12.166666984558105,
+        11.166666984558105
+      ],
+      "after": [
+        -12.166666984558105,
+        11.166666984558105
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 12,
+      "layer": "SelectedNumbers",
+      "vertices": 8,
+      "before": [
+        -11.75,
+        11.083333015441895
+      ],
+      "after": [
+        -11.75,
+        11.083333015441895
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 12,
+      "layer": "UnselectedNumbers",
+      "vertices": 40,
+      "before": [
+        -13.510000228881836,
+        12.84333324432373
+      ],
+      "after": [
+        -13.510000228881836,
+        12.84333324432373
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 12,
+      "layer": "Flat",
+      "vertices": 8,
+      "before": [
+        -11.833333969116211,
+        11.0
+      ],
+      "after": [
+        -11.833333969116211,
+        11.0
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 88,
+      "layer": "SelectedNumbers",
+      "vertices": 8,
+      "before": [
+        -13.166666030883789,
+        13.166666984558105
+      ],
+      "after": [
+        -13.166666030883789,
+        13.166666984558105
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 88,
+      "layer": "UnselectedNumbers",
+      "vertices": 40,
+      "before": [
+        -14.926666259765625,
+        14.926667213439941
+      ],
+      "after": [
+        -14.926666259765625,
+        14.926667213439941
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 88,
+      "layer": "Flat",
+      "vertices": 8,
+      "before": [
+        -13.166666984558105,
+        13.166666984558105
+      ],
+      "after": [
+        -13.166666984558105,
+        13.166666984558105
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 99,
+      "layer": "SelectedNumbers",
+      "vertices": 8,
+      "before": [
+        -12.833333969116211,
+        12.666666030883789
+      ],
+      "after": [
+        -12.833333969116211,
+        12.666666030883789
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 99,
+      "layer": "UnselectedNumbers",
+      "vertices": 40,
+      "before": [
+        -14.593334197998047,
+        14.426666259765625
+      ],
+      "after": [
+        -14.593334197998047,
+        14.426666259765625
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 99,
+      "layer": "Flat",
+      "vertices": 8,
+      "before": [
+        -12.833333969116211,
+        12.666666984558105
+      ],
+      "after": [
+        -12.833333969116211,
+        12.666666984558105
+      ],
+      "fitBefore": true,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 100,
+      "layer": "SelectedNumbers",
+      "vertices": 12,
+      "before": [
+        -19.08333396911621,
+        18.25
+      ],
+      "after": [
+        -13.59999942779541,
+        13.006113052368164
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 100,
+      "layer": "UnselectedNumbers",
+      "vertices": 60,
+      "before": [
+        -20.843334197998047,
+        20.010000228881836
+      ],
+      "after": [
+        -15.359999656677246,
+        14.76611328125
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 100,
+      "layer": "Flat",
+      "vertices": 12,
+      "before": [
+        -19.166667938232422,
+        18.166667938232422
+      ],
+      "after": [
+        -15.293505668640137,
+        14.495583534240723
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 888,
+      "layer": "SelectedNumbers",
+      "vertices": 12,
+      "before": [
+        -20.08333396911621,
+        20.08333396911621
+      ],
+      "after": [
+        -13.16305160522461,
+        13.16305160522461
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 888,
+      "layer": "UnselectedNumbers",
+      "vertices": 60,
+      "before": [
+        -21.843334197998047,
+        21.843334197998047
+      ],
+      "after": [
+        -14.923051834106445,
+        14.923051834106445
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 888,
+      "layer": "Flat",
+      "vertices": 12,
+      "before": [
+        -20.166667938232422,
+        20.0
+      ],
+      "after": [
+        -14.809242248535156,
+        14.68685245513916
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 1000,
+      "layer": "SelectedNumbers",
+      "vertices": 16,
+      "before": [
+        -26.08333396911621,
+        25.25
+      ],
+      "after": [
+        -13.59999942779541,
+        13.16549301147461
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 1000,
+      "layer": "UnselectedNumbers",
+      "vertices": 80,
+      "before": [
+        -27.843334197998047,
+        27.010000228881836
+      ],
+      "after": [
+        -15.359999656677246,
+        14.925493240356445
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 1000,
+      "layer": "Flat",
+      "vertices": 16,
+      "before": [
+        -26.166667938232422,
+        25.166667938232422
+      ],
+      "after": [
+        -15.311238288879395,
+        14.726095199584961
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 8888,
+      "layer": "SelectedNumbers",
+      "vertices": 16,
+      "before": [
+        -27.0,
+        27.0
+      ],
+      "after": [
+        -13.27228832244873,
+        13.27228832244873
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 8888,
+      "layer": "UnselectedNumbers",
+      "vertices": 80,
+      "before": [
+        -28.760000228881836,
+        28.760000228881836
+      ],
+      "after": [
+        -15.032288551330566,
+        15.032288551330566
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    },
+    {
+      "cellWidth": 32.0,
+      "label": 8888,
+      "layer": "Flat",
+      "vertices": 16,
+      "before": [
+        -27.0,
+        27.0
+      ],
+      "after": [
+        -14.90011978149414,
+        14.90011978149414
+      ],
+      "fitBefore": false,
+      "fitAfter": true
+    }
+  ]
+}

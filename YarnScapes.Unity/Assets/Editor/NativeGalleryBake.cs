@@ -9,7 +9,7 @@ using UnityEditor.SceneManagement;
 using UnityEngine.SceneManagement;
 using UnityEngine;
 using WeaveKit.Unity;
-using YarnScapes.Infrastructure;
+using YarnScapes.Core;
 using YarnScapes.Presentation;
 
 namespace YarnScapes.Editor
@@ -18,7 +18,12 @@ namespace YarnScapes.Editor
     // No neutral-light overlay, resizing-dependent stitch pitch or AI redraw.
     public static class NativeGalleryBake
     {
-        public const string Folder="Assets/Resources/NativeGallery";
+        public const string Folder="Library/YarnScapes/LegacyNativeGallery";
+        private const string Archive = "Design/Archive/RetiredGallery";
+        internal static string ChartPath(string id) => Path.Combine(Archive, "Levels", id + ".json");
+        internal static LevelDefinition ArchivedLevel(string id) => JsonUtility.FromJson<LevelDefinition>(File.ReadAllText(ChartPath(id)));
+        private static string[] ArchivedIds() => JsonUtility.FromJson<Manifest>(File.ReadAllText(Path.Combine(Archive, "NativeGallery/manifest.json")))
+            .entries.Select(entry => entry.level).ToArray();
         private static Queue<string> pending;
         private static Action finished;
         private static string fingerprint;
@@ -28,7 +33,7 @@ namespace YarnScapes.Editor
         private static string Hash(byte[] data){using(var sha=SHA256.Create())return BitConverter.ToString(sha.ComputeHash(data)).Replace("-","").ToLowerInvariant();}
         private static string Fingerprint()
         {
-            var paths=Directory.GetFiles("Assets/Resources/Levels","*.json").Concat(Directory.GetFiles("Packages/com.weavekit.runtime/Runtime/Resources/WeaveKit/Wool","*.*").Where(p=>p.EndsWith(".shader")||p.EndsWith(".cginc")||p.EndsWith(".png"))).Concat(new[]{
+            var paths=ArchivedIds().Select(ChartPath).Concat(Directory.GetFiles("Packages/com.weavekit.runtime/Runtime/Resources/WeaveKit/Wool","*.*").Where(p=>p.EndsWith(".shader")||p.EndsWith(".cginc")||p.EndsWith(".png"))).Concat(new[]{
                 "Assets/Editor/NativeGalleryBake.cs","Assets/Scripts/Presentation/CozyYarnPalette.cs","Assets/Scripts/Presentation/YarnScapesComposition.cs",
                 "Packages/com.weavekit.runtime/Runtime/Unity/PlushYarnBoard.cs"}).OrderBy(p=>p);
             return Hash(Encoding.UTF8.GetBytes(string.Join("\n",paths.Select(p=>p+":"+Hash(File.ReadAllBytes(p))))));
@@ -37,9 +42,9 @@ namespace YarnScapes.Editor
         {
             var path=Folder+"/manifest.json";if(!File.Exists(path))return false;
             var manifest=JsonUtility.FromJson<Manifest>(File.ReadAllText(path));
-            return manifest!=null&&manifest.fingerprint==Fingerprint()&&new FrameworkRepository().Catalog.levels.Where(x=>x.available).All(x=>File.Exists(Folder+"/"+x.levelId+".png"));
+            return manifest!=null&&manifest.fingerprint==Fingerprint()&&ArchivedIds().All(id=>File.Exists(Folder+"/"+id+".png"));
         }
-        [MenuItem("YarnScapes/Material Study/Preview Native Knit")]
+        [MenuItem("YarnScapes/Legacy Material Studies/Preview Archived Native Knit")]
         public static void Preview()
         {
             Start(null);sampleOnly=true;
@@ -48,8 +53,8 @@ namespace YarnScapes.Editor
         public static void Start(Action continuation)
         {
             if(pending!=null)throw new InvalidOperationException("Native thumbnail baking is already running.");
-            Directory.CreateDirectory(Folder);Directory.CreateDirectory(ThemeVerification.Output);
-            pending=new Queue<string>(new FrameworkRepository().Catalog.levels.Where(x=>x.available).Select(x=>x.levelId));
+            Directory.CreateDirectory(Folder);
+            pending=new Queue<string>(ArchivedIds());
             sampleOnly=false;total=pending.Count;completed=0;entries.Clear();finished=continuation;fingerprint=Fingerprint();
             EditorApplication.update+=Next;
         }
@@ -60,11 +65,11 @@ namespace YarnScapes.Editor
                 if(pending.Count==0)
                 {
                     if(!sampleOnly)File.WriteAllText(Folder+"/manifest.json",JsonUtility.ToJson(new Manifest{fingerprint=fingerprint,entries=entries.ToArray()},true));
-                    pending=null;EditorApplication.update-=Next;EditorUtility.ClearProgressBar();AssetDatabase.Refresh();
+                    pending=null;EditorApplication.update-=Next;EditorUtility.ClearProgressBar();
                     var callback=finished;finished=null;EditorApplication.delayCall+=()=>callback?.Invoke();return;
                 }
                 var id=pending.Dequeue();EditorUtility.DisplayProgressBar("Native wool thumbnails",id,completed/(float)total);
-                var level=new ResourcesLevelRepository().Load(id);
+                var level=ArchivedLevel(id);
                 var scene=EditorSceneManager.NewPreviewScene();
                 var host=new GameObject("NativeGalleryBake_"+id,typeof(RectTransform),typeof(PlushYarnBoard));
                 SceneManager.MoveGameObjectToScene(host,scene);
@@ -74,19 +79,18 @@ namespace YarnScapes.Editor
                     board.Initialize(YarnScapesComposition.Grid(level),YarnScapesComposition.Palette(level),YarnScapesComposition.WoolAssets());
                     for(var i=0;i<level.cells.Length;i++)if(level.cells[i]>=0)board.Fill(i,false);
                     var image=board.CaptureTexture(1536);
-                    if(sampleOnly)board.SaveFrontProof(ThemeVerification.Output+"/"+id+"-macro.png",4,1024);
+                    if(sampleOnly)board.SaveFrontProof(Folder+"/"+id+"-macro.png",4,1024);
                     var path=Folder+"/"+id+".png";File.WriteAllBytes(path,image.EncodeToPNG());UnityEngine.Object.DestroyImmediate(image);
-                    entries.Add(new Entry{level=id,gridWidth=level.width,gridHeight=level.height,sourceSha256=Hash(File.ReadAllBytes("Assets/Resources/Levels/"+id+".json")),pngSha256=Hash(File.ReadAllBytes(path))});
+                    entries.Add(new Entry{level=id,gridWidth=level.width,gridHeight=level.height,sourceSha256=Hash(File.ReadAllBytes(ChartPath(id))),pngSha256=Hash(File.ReadAllBytes(path))});
                 }
                 finally {UnityEngine.Object.DestroyImmediate(host);EditorSceneManager.ClosePreviewScene(scene);}
-                AssetDatabase.ImportAsset(Folder+"/"+id+".png",ImportAssetOptions.ForceSynchronousImport);
                 completed++;
-                File.WriteAllText(ThemeVerification.Output+"/bake-progress.json",JsonUtility.ToJson(new Progress{completed=completed,total=total,current=id},true));
+                File.WriteAllText(Folder+"/bake-progress.json",JsonUtility.ToJson(new Progress{completed=completed,total=total,current=id},true));
             }
             catch(Exception error)
             {
                 pending=null;finished=null;EditorApplication.update-=Next;EditorUtility.ClearProgressBar();
-                File.WriteAllText(ThemeVerification.Output+"/bake-error.txt",error.ToString());Debug.LogException(error);
+                File.WriteAllText(Folder+"/bake-error.txt",error.ToString());Debug.LogException(error);
             }
         }
         [Serializable] private sealed class Progress {public int completed,total;public string current;}

@@ -1,0 +1,214 @@
+{
+    "screenshotSHA256": "19607de241e836c0e7ac56971a7f6a9c0821576ed76bc6a10788fe1d666fa550",
+    "buildGUID": "15e463a8031e44a2a7e1a913fc1c9863",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "BrandName",
+            "owner": "CollectionScrollBody",
+            "text": "YarnScapes",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 38.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 114.03125,
+                "y": 74.71875,
+                "width": 272.0,
+                "height": 38.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "heading",
+            "owner": "CollectionScrollBody",
+            "text": "Collection",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 93.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 160.0,
+                "width": 707.9375,
+                "height": 95.0625
+            },
+            "isSpool": false
+        },
+        {
+            "id": "summary",
+            "owner": "CollectionScrollBody",
+            "text": "2 pieces in progress",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 429.0625,
+                "width": 707.9375,
+                "height": 34.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000002",
+            "text": "River Otter",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 56.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 68.03125,
+                "y": 1611.09375,
+                "width": 643.9375,
+                "height": 59.90625
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceAction",
+            "owner": "LevelCard_level_90000006",
+            "text": "Continue",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 28.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 543.96875,
+                "y": 1041.78125,
+                "width": 122.0,
+                "height": 34.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceCategory",
+            "owner": "LevelCard_level_90000006",
+            "text": "Nature",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 68.03125,
+                "y": 1041.78125,
+                "width": 455.9375,
+                "height": 34.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000006",
+            "text": "Sunflower",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 56.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 68.03125,
+                "y": 961.375,
+                "width": 643.9375,
+                "height": 59.90625
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "MyCompleted",
+            "text": "Completed",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 30.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 393.0,
+                "y": 292.5625,
+                "width": 342.96875,
+                "height": 82.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "MyInProgress",
+            "text": "In progress",
+            "asset": "PageRubik-Medium",
+            "ink": "FFFFFFFF",
+            "fontSize": 30.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 44.03125,
+                "y": 292.5625,
+                "width": 342.96875,
+                "height": 82.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-daily-label",
+            "owner": "TabDaily",
+            "text": "Daily",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 268.0,
+                "y": 1634.0,
+                "width": 244.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-home-label",
+            "owner": "TabLibrary",
+            "text": "Library",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1634.0,
+                "width": 244.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-collection-label",
+            "owner": "TabMy",
+            "text": "Collection",
+            "asset": "Rubik-Bold",
+            "ink": "26704D00",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 512.0,
+                "y": 1634.0,
+                "width": 244.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

@@ -1,0 +1,207 @@
+{
+  "source": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly.html",
+  "sourceSha256": "28382f40e3bb636952443aceb9e5d0cc5e461a32ca8df0993e25afabbec39244",
+  "browser": "Chrome/159.0.8154.59",
+  "frames": [
+    {
+      "file": "settings-360.png",
+      "page": "settings",
+      "query": "view=settings&from=library",
+      "title": "Settings",
+      "width": 360,
+      "height": 800,
+      "dpr": 2,
+      "sha256": "b1ebf24f6e7c845435eb8a0c6f7b519d7393b36eee75213755188f903dd85b50"
+    },
+    {
+      "file": "complete-360.png",
+      "page": "complete",
+      "query": "view=piece&id=camera&from=collection",
+      "title": "Pocket Camera",
+      "width": 360,
+      "height": 800,
+      "dpr": 2,
+      "sha256": "db3719accba30acf5da83bd83ffdf0907a6de9fafeeab373f1acdcaab41fce23"
+    },
+    {
+      "file": "collection-ongoing-360.png",
+      "page": "collection-ongoing",
+      "query": "view=collection&group=ongoing",
+      "title": "Collection",
+      "width": 360,
+      "height": 800,
+      "dpr": 2,
+      "sha256": "65b7a5ae6b268334820553b8c1bcc9efe6e678714d2bcfaf4d1732bfb0dd0a79"
+    },
+    {
+      "file": "game-settings-360.png",
+      "page": "game-settings",
+      "query": "view=settings&from=weave",
+      "title": "Settings",
+      "width": 360,
+      "height": 800,
+      "dpr": 2,
+      "sha256": "0fb7f6026cdf291b133d5f83236a0029716e1284d7ea86928be9cbe5a2aa0f3f"
+    },
+    {
+      "file": "settings-376.png",
+      "page": "settings",
+      "query": "view=settings&from=library",
+      "title": "Settings",
+      "width": 376,
+      "height": 668,
+      "dpr": 2,
+      "sha256": "5e39a9c2cd94ec6802e287ef6aa70fb7beefb3090acf00a7e0f0d2d7fe7294bf"
+    },
+    {
+      "file": "complete-376.png",
+      "page": "complete",
+      "query": "view=piece&id=camera&from=collection",
+      "title": "Pocket Camera",
+      "width": 376,
+      "height": 668,
+      "dpr": 2,
+      "sha256": "12f79308d7b19afeeb29c3a087bbe73889b0d3c1cadc3797769a9b318caf3723"
+    },
+    {
+      "file": "collection-ongoing-376.png",
+      "page": "collection-ongoing",
+      "query": "view=collection&group=ongoing",
+      "title": "Collection",
+      "width": 376,
+      "height": 668,
+      "dpr": 2,
+      "sha256": "a12c569fbfaca629a1bca3dec046c59bba13e91c967b7447452fd95114bb770d"
+    },
+    {
+      "file": "game-settings-376.png",
+      "page": "game-settings",
+      "query": "view=settings&from=weave",
+      "title": "Settings",
+      "width": 376,
+      "height": 668,
+      "dpr": 2,
+      "sha256": "7260db1ef9b8367ae3914f46bb2811e052711572080ca14f222ebb96186a5ade"
+    },
+    {
+      "file": "settings-390.png",
+      "page": "settings",
+      "query": "view=settings&from=library",
+      "title": "Settings",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "sha256": "806703efc943ddb4bdb8ffeb8d4108c55aa430f95d96c6a2b80ea6e28dfaefd3"
+    },
+    {
+      "file": "complete-390.png",
+      "page": "complete",
+      "query": "view=piece&id=camera&from=collection",
+      "title": "Pocket Camera",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "sha256": "feea536e212a27df9f8449501d22ed9a03288de01ccbbb8015b6cc75ac364fd2"
+    },
+    {
+      "file": "collection-ongoing-390.png",
+      "page": "collection-ongoing",
+      "query": "view=collection&group=ongoing",
+      "title": "Collection",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "sha256": "a0882065fa5d6da78be07bbeeb9ceeff67746c400de3e62b05ba5d4a6bc605db"
+    },
+    {
+      "file": "game-settings-390.png",
+      "page": "game-settings",
+      "query": "view=settings&from=weave",
+      "title": "Settings",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "sha256": "74f7e3b33304beab4148a1c7a8aac416b6982cd32150354e49c8ceecbf9087bb"
+    },
+    {
+      "file": "settings-576.png",
+      "page": "settings",
+      "query": "view=settings&from=library",
+      "title": "Settings",
+      "width": 576,
+      "height": 768,
+      "dpr": 2,
+      "sha256": "2d61f06773fe3e58b7b4e930b860254ae4ee3f92cb529a93b79e1fd4d839ea3d"
+    },
+    {
+      "file": "complete-576.png",
+      "page": "complete",
+      "query": "view=piece&id=camera&from=collection",
+      "title": "Pocket Camera",
+      "width": 576,
+      "height": 768,
+      "dpr": 2,
+      "sha256": "6018756cf919a97294cfb1594e7c36618368920660421df97ddef226fc7f4d1e"
+    },
+    {
+      "file": "collection-ongoing-576.png",
+      "page": "collection-ongoing",
+      "query": "view=collection&group=ongoing",
+      "title": "Collection",
+      "width": 576,
+      "height": 768,
+      "dpr": 2,
+      "sha256": "3cc2bf573831fc192099a0804d389f84f8fe21188767a856100ffd8e4438789f"
+    },
+    {
+      "file": "game-settings-576.png",
+      "page": "game-settings",
+      "query": "view=settings&from=weave",
+      "title": "Settings",
+      "width": 576,
+      "height": 768,
+      "dpr": 2,
+      "sha256": "47cd3843b49695d52ea973d8bc713414ceb98a643e2b2c7aafa7a92ea2d3acc5"
+    },
+    {
+      "file": "settings-700.png",
+      "page": "settings",
+      "query": "view=settings&from=library",
+      "title": "Settings",
+      "width": 700,
+      "height": 740,
+      "dpr": 2,
+      "sha256": "603e93b05498411bb1cdc10f31da3fc68ce4a95cae8f5145b813f7e428f749bb"
+    },
+    {
+      "file": "complete-700.png",
+      "page": "complete",
+      "query": "view=piece&id=camera&from=collection",
+      "title": "Pocket Camera",
+      "width": 700,
+      "height": 740,
+      "dpr": 2,
+      "sha256": "57f4791c44aee4d971c370d4b6abfb7b05b5aa52f8c250e8e162e64de895c2ba"
+    },
+    {
+      "file": "collection-ongoing-700.png",
+      "page": "collection-ongoing",
+      "query": "view=collection&group=ongoing",
+      "title": "Collection",
+      "width": 700,
+      "height": 740,
+      "dpr": 2,
+      "sha256": "ff3381b9d20cb75bd815e7a95c4bbbe312ec73c32bf1e0b0b5cdf1adc717d1e5"
+    },
+    {
+      "file": "game-settings-700.png",
+      "page": "game-settings",
+      "query": "view=settings&from=weave",
+      "title": "Settings",
+      "width": 700,
+      "height": 740,
+      "dpr": 2,
+      "sha256": "c0f5f2fc44027a4762d1bd250d7b85a7c844e0e19dc0f85748a526d206d93fef"
+    }
+  ]
+}

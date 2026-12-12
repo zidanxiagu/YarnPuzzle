@@ -1,0 +1,117 @@
+{
+    "captureSHA256": "bbc44ebca110d45919b44ad5c77da76e5cf56f741a60d09627f25e59dae7b7ce",
+    "buildGUID": "d678010448b14b30802b622a50745a65",
+    "page": "weave",
+    "width": 780,
+    "height": 1688,
+    "controls": [
+        {
+            "id": "BackHome",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 26.0,
+                "y": 49.71875,
+                "width": 252.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "Color_1",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 26.0,
+                "y": 1520.0,
+                "width": 114.65625,
+                "height": 152.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "Color_2",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 148.65625,
+                "y": 1520.0,
+                "width": 114.65625,
+                "height": 152.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "Color_3",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 271.3125,
+                "y": 1520.0,
+                "width": 114.6875,
+                "height": 152.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "Color_4",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 394.0,
+                "y": 1520.0,
+                "width": 114.65625,
+                "height": 152.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "Color_5",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 516.65625,
+                "y": 1520.0,
+                "width": 114.65625,
+                "height": 152.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "Color_6",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 639.3125,
+                "y": 1520.0,
+                "width": 114.6875,
+                "height": 152.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "GameSettings",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 668.0,
+                "y": 45.71875,
+                "width": 96.0,
+                "height": 96.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "SettingsIcon",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 686.0,
+                "y": 63.71875,
+                "width": 60.0,
+                "height": 60.0
+            },
+            "button": false,
+            "reachable": false
+        }
+    ]
+}

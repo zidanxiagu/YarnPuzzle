@@ -1,0 +1,196 @@
+{
+  "id": "approved-warm-2026-12-12",
+  "fixtureId": "warm-sunflower-240-v1",
+  "dpr": 2,
+  "viewports": [
+    {
+      "width": 360,
+      "height": 800,
+      "safeInsets": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "width": 376,
+      "height": 668,
+      "safeInsets": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "safeInsets": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "width": 576,
+      "height": 768,
+      "safeInsets": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "width": 700,
+      "height": 740,
+      "safeInsets": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "states": {
+    "library": {
+      "category": "All",
+      "resumeTitle": "Sunflower",
+      "progressPercent": 33
+    },
+    "daily": {
+      "empty": true
+    },
+    "collection": {
+      "group": "completed",
+      "completedCount": 1
+    },
+    "weave": {
+      "title": "Sunflower",
+      "filled": 240,
+      "total": 720,
+      "selectedSpool": 4,
+      "levelId": "level_90000006",
+      "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341"
+    }
+  },
+  "dependencies": {
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly.html": "28382f40e3bb636952443aceb9e5d0cc5e461a32ca8df0993e25afabbec39244",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-nav.css": "7a71b925be38aa307db38d8a428758a5f9c90050fb68bfaf9dc63e468bbf1eda",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-nav.js": "0dc4a03cd4b6cad60b258a9b71c6ab1d19d7c85fcf87aeb653169c360faf52c8",
+    "Assets/Resources/Fonts/Rubik-Bold.ttf": "2d6393d64232ea3e0eeff79165d80df61c0859213abdd638b0ec1e81d21098dc",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/board-1.webp": "7c9225c92636f1b426e06fa9d5dcedc088a3927ddb6a482aa650fac1ff50ac6e",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/board-2.webp": "f0c9984f5c93a2531f65e53dc1ff528a3a4189d3773457d9ab7d8d50d54034de",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/board-3.webp": "4f7297018818bdaa55153650074cfe6c3aba2202ce1c1beaa7ded93dae07ea78",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/board-5.webp": "4cb7d112e922e9b8450075919cfd98a01ddb28cb1689b4628bd85ee8c087b18b",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/board-6.webp": "53c739618aab7eea6f84757ab9a41f8960afaa6fb48633414c29a701f74371c7",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/board.webp": "2d74d219a623fbcee745ff73a63000a3c96e39c65b952312aa48aa93ff0a28c7",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/camera-complete.webp": "71b25a6c617b4defd7106f72c211aeb722cc27ec0c822b21d4756e6b84084c8d",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/cat-fresh.webp": "c33523bb3c7dd8ee300e14e278b4a000d1eccf5a17f5ed3649b94732dd9c0244",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/lotus-fresh.webp": "da77aa8f65439d825b879e8977da094e300f1339b7bdb4e3ed2fa65a5ca1332e",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/otter-partial.webp": "8c2aee0a5653ae510e1b8d0b9bf2dc8a447d645b39ee208dd097892d6eb2b567",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/spool-1.webp": "dc8d0d82035dddae3bcf816c11f9bb98a8ee0034bbc1704a1c8c44355044f229",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/spool-2.webp": "afa771ac6ea7b72b99fd2a62df226cb8275c4cacce92fab103813bab7c9fbee2",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/spool-3.webp": "955e2e5915f73de0da13d2bb312dba392c5ebdbdbb720945bbdda97b9035c4f9",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/spool-4.webp": "40fa294788968d44769ced9dc301380fb1c5fc9fc28b2775b773b92db9f8d039",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/spool-5.webp": "6af9687047991667893e74d5504d92da66c1526a8a93608506e141ea55ccdb5b",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/spool-6.webp": "958205847e15d10b722f43385b8f9e6d1b3419af40310c2c1b50981ed270404f",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/sunflower-partial.webp": "8f4889564c4b38664be310c6c348e171f910398f4add10f456c5dc4eb89b5f6e",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/rubik-medium.woff2": "36c5e6d076ed626cfdedaf2209714f352325cea3e5c7307496075c8009712677",
+    "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/rubik.woff2": "6a93792b56d66123b25b59b12dd32669ee7176000b555ae1c8130ad1b4c43c1c",
+    "Design/UIFidelity/ApprovedWarm/layout.json": "0f76f4e113bb91f7fc8be757dd2a3863c8803237758b7f0e675bc334ff78823a",
+    "Assets/Resources/Fonts/Rubik-Regular.ttf": "cc6a4222027f8e57ff86a50c5ba88f12326d7223bde9bf6531538633ebad3343",
+    "Assets/Resources/Fonts/Rubik-Medium.ttf": "d73c60557ccc500ea9828bcc34437e7ea7a0d05f1c60c87be85790ebe8e62dbc"
+  },
+  "screens": {
+    "library-360": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-library-360.webp",
+      "sha256": "3724a43d95213ecf4fda523135c04b79ac29700d2bcfbb35f4838c1ab02fca7f"
+    },
+    "library-376": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-library-376.webp",
+      "sha256": "5b0af706bc5174b1fe2a539369509fa77e4d135c856eaf616974faacca8abbfa"
+    },
+    "library-390": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-library-390.webp",
+      "sha256": "881c60223efb992d44f3dacb3b5f12b20508c2331cd53ddb7ac2abda928aa6f0"
+    },
+    "library-576": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-library-576.webp",
+      "sha256": "33a2a498be08a330a63ba0002e5e9d02b4667c7826c40651b037aebe226a0674"
+    },
+    "library-700": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-library-700.webp",
+      "sha256": "12b424a5149ef5c18df99ba06805782c591fd2599b336b2d8e0e49654375937b"
+    },
+    "daily-360": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-daily-360.webp",
+      "sha256": "fbd077b15ede81f2c2a6404edaed61509c92df169e1de952001bfdc15ef164ee"
+    },
+    "daily-376": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-daily-376.webp",
+      "sha256": "5168459d2a1378a33ddfcbd7af26fb3722bd9759268680c48f9112f32fbabdbf"
+    },
+    "daily-390": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-daily-390.webp",
+      "sha256": "5195d56d3c8dbef9eddabf22b44aa8243b9999e17c0a73a13248a24dfce24734"
+    },
+    "daily-576": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-daily-576.webp",
+      "sha256": "d3bbde9fb7210b619e6f6aa2753697ea6bb5bd92a92dbbfc7ee3320830702d77"
+    },
+    "daily-700": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-daily-700.webp",
+      "sha256": "fd1ffe9b392b2b9d57a2007f1b68ed5c74a37ca87499d79586b2eb189d8eb8c0"
+    },
+    "collection-360": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-collection-360.webp",
+      "sha256": "10c9ecaa836f6355f0dd6ac4f510336e0df4f7b28bd48d3375169370ec69ed53"
+    },
+    "collection-376": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-collection-376.webp",
+      "sha256": "1092fe566094122329d1f7b39eae5fd3c334e360193c4f9ac828b22579a2fa1f"
+    },
+    "collection-390": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-collection-390.webp",
+      "sha256": "8c5eb46e4507fe98e590e7695aa93b9658e6be58334694b516b95bcb0f45e666"
+    },
+    "collection-576": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-collection-576.webp",
+      "sha256": "6899fffdb55f3322ac7214ed417f5f7bf3e9d918aee3b8cb134a97bcd105bf3d"
+    },
+    "collection-700": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-collection-700.webp",
+      "sha256": "fc3a4737a2819c2aa081bc29994968cfd42c5d70044b24bf9cb81af123cea9fa"
+    },
+    "weave-360": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-weave-360.webp",
+      "sha256": "92b4303317d25d0467da34a6d908eb3e9892d267ec3a8725ce23e6cb84014e53"
+    },
+    "weave-376": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-weave-376.webp",
+      "sha256": "5cd116f738eadf21672fd4de5d13a90e9711eb896d7473153e3d04460482d674"
+    },
+    "weave-390": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-weave-390.webp",
+      "sha256": "c58423bae8518bd2049407e04c4eeef544fa7814251ebd4629fc2353ea210d26"
+    },
+    "weave-576": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-weave-576.webp",
+      "sha256": "f484d0697c9b6b7524327ffdea8d6d757ddc2b8a34c818713e910e8bb3f8fe9d"
+    },
+    "weave-700": {
+      "path": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-weave-700.webp",
+      "sha256": "e34e959eb0625c8a8a4e2a4b8bb06682573f6dbaf1e9278f46ef379d4186c0a4"
+    }
+  },
+  "scene": "Bootstrap",
+  "fixtureSource": {
+    "archive": "Acceptance/2026-12-12/gallery-progress/evidence.zip",
+    "member": "after/390x844/flower-partial.tsv",
+    "memberSha256": "91ea0ded1f97bcc16368d4a5b941678748d240114f1e34a96fe7e6753e4940ab",
+    "indexEncoding": "filled TSV field from level_90000006: ascending zero-based row-major indices, comma-separated ASCII, no trailing newline"
+  }
+}

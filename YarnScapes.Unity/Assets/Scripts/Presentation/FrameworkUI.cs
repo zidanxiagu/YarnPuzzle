@@ -41,6 +41,15 @@ namespace YarnScapes.Presentation
             var panel=Panel(parent,name,color??Color.white,x,y,w,h);panel.sprite=UIArtV2.Paper;panel.type=Image.Type.Sliced;
             panel.gameObject.AddComponent<PanelSoftShadow>();return panel;
         }
+        public static Image ModalShade(RectTransform safeFrame, string name, out RectTransform safeContent)
+        {
+            var canvas = safeFrame.GetComponentInParent<Canvas>().rootCanvas;
+            var shade = Panel(canvas.transform, name, new Color(.06f, .15f, .28f, .48f));
+            safeContent = new GameObject("DialogSafeArea", typeof(RectTransform)).GetComponent<RectTransform>();
+            safeContent.SetParent(shade.transform, false);
+            safeContent.gameObject.AddComponent<ReferenceArtboard>().Fit();
+            return shade;
+        }
         public static Text Label(Transform parent,string value,int size,float x,float y,float w,float h,Color? color=null,TextAnchor align=TextAnchor.MiddleLeft,bool bold=false)
         {
             var go=new GameObject("Text",typeof(RectTransform),typeof(ReferenceLabel));go.transform.SetParent(parent,false);
@@ -52,6 +61,7 @@ namespace YarnScapes.Presentation
         {
             var panel=Panel(parent,name,Color.clear,x,y,w,h);
             var button=panel.gameObject.AddComponent<Button>();button.targetGraphic=panel;button.transition=Selectable.Transition.None;
+            WarmButtonMotion.Attach(button);
             var faceObject=new GameObject("Surface",typeof(RectTransform),typeof(CanvasRenderer),typeof(ToySurface));faceObject.transform.SetParent(panel.transform,false);
             Place(faceObject.GetComponent<RectTransform>(),0,0,1,1);
             var surface=faceObject.GetComponent<ToySurface>();surface.raycastTarget=false;
@@ -64,8 +74,7 @@ namespace YarnScapes.Presentation
             var feedback=panel.gameObject.AddComponent<ThemeButtonFeedback>();feedback.Surface=surface;
             if(!string.IsNullOrEmpty(caption))
             {
-                var label=Label(panel.transform,caption,primary?40:30,.04f,.07f,.92f,.86f,primary?YarnTheme.Ivory:selected?Color.white:Ink,TextAnchor.MiddleCenter,true);
-                if(primary){var shadow=label.gameObject.AddComponent<Shadow>();shadow.effectColor=new Color(.5f,.12f,.09f,.35f);shadow.effectDistance=new Vector2(0,-2);}
+                Label(panel.transform,caption,primary?43:38,.04f,.07f,.92f,.86f,Ink,TextAnchor.MiddleCenter,true);
             }
             if(action!=null)button.onClick.AddListener(()=>action());return button;
         }
@@ -80,7 +89,7 @@ namespace YarnScapes.Presentation
         }
         public static void ActionIcon(Button button,YarnIconKind kind)
         {
-            Icon(button.transform,kind,.06f,.24f,.1f,.52f,YarnTheme.Ivory);
+            Icon(button.transform,kind,.06f,.24f,.1f,.52f,Ink);
             var text=button.GetComponentInChildren<Text>();if(text!=null)Place(text.rectTransform,.18f,.07f,.76f,.86f);
         }
         public static void Brand(Transform parent,float x,float y,float w,float h)

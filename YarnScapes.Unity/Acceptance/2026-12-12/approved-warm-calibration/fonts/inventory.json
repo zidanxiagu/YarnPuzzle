@@ -1,0 +1,21 @@
+{
+  "scope": "Readable project and developer design workspaces, user font directories and font purchase materials. This is a local inventory, not a search of external accounts.",
+  "host": {"os": "macOS 26.7.3", "build": "25G342"},
+  "directories": ["project and sibling workspaces under Nexis", "Desktop", "Documents", "Downloads", "~/Library/Fonts", "/Library/Fonts"],
+  "excludedGeneratedDirectories": [".git", "node_modules", "Library/Artifacts", "Library/PackageCache", "obj", "build", "Build", "Builds", "Logs"],
+  "entriesEnumerated": 374337,
+  "fontFilesWithMetadataRead": 631,
+  "distinctFontFileHashes": 494,
+  "fontsWithBaskervilleFamilyStyleOrPostScriptName": 0,
+  "purchaseOrLicenseNamedFiles": 753,
+  "purchaseOrLicenseNamedFilesSearchableAsUTF8Under5MB": 723,
+  "searchableDocumentsNamingBaskerville": 0,
+  "zipOrApkDirectoryListingsChecked": 196,
+  "archiveEntriesNamedForBaskervilleOrPublisherLicense": 0,
+  "limits": "Archive indexes were inspected by name. This does not assert that every third-party compiled asset, binary contract or unindexed archive was decoded.",
+  "systemReference": "/System/Library/Fonts/Supplemental/Baskerville.ttc",
+  "userDecision": "No matching distribution authorization currently held; retain the approved faces.",
+  "projectAssets": ["Fredoka Medium, SemiBold, Bold", "Rubik Regular, Medium, Bold"],
+  "otherKnownProjectFontArtifacts": ["Rubik review WOFF2 files", "historical fixed-caption experiment"],
+  "distributionStatus": "BLOCKED_NO_APP_EMBEDDING_AUTHORIZATION"
+}

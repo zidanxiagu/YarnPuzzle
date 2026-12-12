@@ -1,0 +1,141 @@
+{
+    "captureSHA256": "4dfc0eccf3eca365226733fde2ca26bcdfc90fb1b1903ff17f957254b3a1a823",
+    "buildGUID": "d678010448b14b30802b622a50745a65",
+    "page": "collection-ongoing",
+    "width": 1400,
+    "height": 1480,
+    "controls": [
+        {
+            "id": "BrandName",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 164.0,
+                "y": 67.53125,
+                "width": 272.0,
+                "height": 38.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "BrandYarn",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 84.0,
+                "y": 52.53125,
+                "width": 68.0,
+                "height": 68.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "LevelCard_level_90000002",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 1070.15625,
+                "width": 1228.0,
+                "height": 568.34375
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "LevelCard_level_90000006",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 477.8125,
+                "width": 1228.0,
+                "height": 568.34375
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "MyCompleted",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 703.0,
+                "y": 281.8125,
+                "width": 603.0,
+                "height": 82.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "MyInProgress",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 94.0,
+                "y": 281.8125,
+                "width": 603.0,
+                "height": 82.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "OpenSettings",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 1242.0,
+                "y": 38.53125,
+                "width": 96.0,
+                "height": 96.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "SettingsIcon",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 1260.0,
+                "y": 56.53125,
+                "width": 60.0,
+                "height": 60.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "TabDaily",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 484.65625,
+                "y": 1348.0,
+                "width": 430.65625,
+                "height": 126.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "TabLibrary",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 54.0,
+                "y": 1348.0,
+                "width": 430.65625,
+                "height": 126.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "TabMy",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 915.3125,
+                "y": 1348.0,
+                "width": 430.6875,
+                "height": 126.0
+            },
+            "button": true,
+            "reachable": true
+        }
+    ]
+}

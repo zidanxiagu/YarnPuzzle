@@ -1,0 +1,48 @@
+{
+  "buildGUID": "e1a339b4af2340edaa3a5db2e23309a9",
+  "independentColdStarts": 2,
+  "isolatedSavePerStart": true,
+  "allFiveFullFramesAndRecordsIdentical": true,
+  "cases": [
+    {
+      "case": "library-360",
+      "firstSha256": "2b774fa22ad7aad7c1c048f1b52dda3c8aa4f5b736e6e975b10aa77e5da83258",
+      "repeatSha256": "2b774fa22ad7aad7c1c048f1b52dda3c8aa4f5b736e6e975b10aa77e5da83258",
+      "pngIdentical": true,
+      "metadataIdentical": true,
+      "interactionTraceIdentical": true
+    },
+    {
+      "case": "library-376",
+      "firstSha256": "c430a0bf2bbaf37e0e1141bf1101d5839f70e4d284bd15bb71ec51c0a4325e11",
+      "repeatSha256": "c430a0bf2bbaf37e0e1141bf1101d5839f70e4d284bd15bb71ec51c0a4325e11",
+      "pngIdentical": true,
+      "metadataIdentical": true,
+      "interactionTraceIdentical": true
+    },
+    {
+      "case": "library-390",
+      "firstSha256": "6308881469d43060f3ce69cebac63799cd4986cc573a5ab5415fe265c767e77b",
+      "repeatSha256": "6308881469d43060f3ce69cebac63799cd4986cc573a5ab5415fe265c767e77b",
+      "pngIdentical": true,
+      "metadataIdentical": true,
+      "interactionTraceIdentical": true
+    },
+    {
+      "case": "library-576",
+      "firstSha256": "f3b2e42a820398ce51fb42628b96c557a43586c2a900ce14e5e077ac34c9277c",
+      "repeatSha256": "f3b2e42a820398ce51fb42628b96c557a43586c2a900ce14e5e077ac34c9277c",
+      "pngIdentical": true,
+      "metadataIdentical": true,
+      "interactionTraceIdentical": true
+    },
+    {
+      "case": "library-700",
+      "firstSha256": "f70a5fafb9854e38a58db2ad4cd33109af56ac693f718859e3dcbc67f575c915",
+      "repeatSha256": "f70a5fafb9854e38a58db2ad4cd33109af56ac693f718859e3dcbc67f575c915",
+      "pngIdentical": true,
+      "metadataIdentical": true,
+      "interactionTraceIdentical": true
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+    "screenshotSHA256": "9552becdadea75a6c1dce04582a16b6eced5fe95b223c92ccbbffd94304f8219",
+    "buildGUID": "d678010448b14b30802b622a50745a65",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "Caption",
+            "owner": "BrowseLibrary",
+            "text": "Browse library",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 61.25,
+                "y": 644.5,
+                "width": 551.5,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DailyDescription0",
+            "owner": "DailyEmpty",
+            "text": "You can choose a piece from the",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 73.25,
+                "y": 469.5,
+                "width": 573.5,
+                "height": 44.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DailyDescription1",
+            "owner": "DailyEmpty",
+            "text": "library.",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 73.25,
+                "y": 513.5,
+                "width": 573.5,
+                "height": 44.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DailyStatus",
+            "owner": "DailyEmpty",
+            "text": "No artwork scheduled",
+            "asset": "PageRubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 40.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 73.25,
+                "y": 405.5,
+                "width": 573.5,
+                "height": 52.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "BrandName",
+            "owner": "DailyScrollBody",
+            "text": "YarnScapes",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 38.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 111.25,
+                "y": 73.78125,
+                "width": 272.0,
+                "height": 38.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "heading",
+            "owner": "DailyScrollBody",
+            "text": "Daily",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 76.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 33.25,
+                "y": 160.0,
+                "width": 653.5,
+                "height": 77.5
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-daily-label",
+            "owner": "TabDaily",
+            "text": "Daily",
+            "asset": "Rubik-Bold",
+            "ink": "26704D00",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 248.0,
+                "y": 1546.0,
+                "width": 224.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-home-label",
+            "owner": "TabLibrary",
+            "text": "Library",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1546.0,
+                "width": 224.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-collection-label",
+            "owner": "TabMy",
+            "text": "Collection",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 472.0,
+                "y": 1546.0,
+                "width": 224.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

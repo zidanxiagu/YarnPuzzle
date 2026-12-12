@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>图库 · 确认稿与 Unity 实屏</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f0;color:#232925;font:16px/1.55 system-ui,sans-serif}
+main{max-width:1160px;margin:auto;padding:32px 22px 48px}h1{margin:0;font-size:clamp(26px,4vw,40px);line-height:1.2}
+p{margin:8px 0 18px}.context{color:#526157}a{color:#205c40;text-underline-offset:3px}
+.controls{display:flex;align-items:end;flex-wrap:wrap;gap:12px 20px;border-block:1px solid #d8dcd5;padding:16px 0}
+label{display:grid;gap:4px;font-weight:650}select{min-height:42px;padding:5px 12px;border:1px solid #b8c1ba;border-radius:8px;background:white;color:inherit;font:inherit}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}figure{margin:0;background:white;border:1px solid #dbddd6;border-radius:10px;overflow:hidden}
+figcaption{padding:10px 14px;font-weight:700;border-bottom:1px solid #dbddd6}figure a{display:flex;justify-content:center;align-items:center;min-height:78px;padding:8px}
+figure img{display:block;max-width:100%;width:auto;height:auto;max-height:75vh}.component img{max-height:none}
+.metric{font-variant-numeric:tabular-nums;font-weight:650}.notes{margin-top:22px;border-top:1px solid #dbddd6;padding-top:14px}
+nav{display:flex;gap:7px 18px;flex-wrap:wrap}noscript{display:block;margin-top:1rem}
+@media(max-width:620px){main{padding:20px 12px}.pair{gap:6px}figure a{padding:2px}figcaption{padding:7px;font-size:14px}select{max-width:90vw}}
+</style>
+<main>
+  <h1>图库 · 确认稿与 Unity 实屏</h1>
+  <p class="context">图库整页来自本轮重新构建的 macOS 游戏。分类栏和底栏图标取自另一份独立运行的 Unity Player 样板。</p>
+  <div class="controls">
+    <label>查看内容<select id="mode"><option value="game">图库整页 · 施工前游戏</option><option value="categories">图库分类栏 · 隔离样板</option><option value="nav">底栏三枚图标 · 隔离样板</option></select></label>
+    <label>逻辑屏幕尺寸<select id="viewport"></select></label>
+  </div>
+  <p aria-live="polite"><span class="metric" id="count"></span> <a id="diff" hidden>查看四倍差异图</a> <a id="native" hidden>查看样板整帧</a><br><span class="context" id="detail"></span></p>
+  <section class="pair" id="pair">
+    <figure><figcaption>确认稿</figcaption><a id="designLink"><img id="design" alt="确认稿，点击查看原尺寸"></a></figure>
+    <figure><figcaption id="actualTitle">游戏实屏</figcaption><a id="actualLink"><img id="actual" alt="Unity 原生画面，点击查看原尺寸"></a></figure>
+  </section>
+  <div class="notes"><p>标题沿用 Baskerville 常规与半粗。当前缺少可随游戏分发的授权，两组控件单独验收。</p>
+  <nav><a href="../categories/result.json">分类栏与点击记录</a><a href="../nav/result.json">全部底栏图标测量</a><a href="../player-controls/result.json">独立 Player 复验</a><a href="../fonts/headings.json">字体预检</a></nav></div>
+  <noscript><a href="../game/library-390.png">查看 390 × 844 游戏实屏</a></noscript>
+</main>
+<script src="gallery-data.js"></script>
+<script>
+const ui = id => document.getElementById(id);
+const cases = window.galleryReview.cases;
+for (const entry of cases) ui('viewport').add(new Option(entry.width+' × '+entry.height, String(entry.width)));
+ui('viewport').value = '390';
+const notes = {
+  game:'同一存档，Sunflower 进度 33%，All 分类。像素差按整幅原尺寸 RGBA 计算。',
+  categories:'比较完整分类栏。All 选中，包含五个标签、下划线圆角和分隔线。',
+  nav:'按原顺序并列三个图标槽，图库选中，每日和收藏未选中。此处只测图标。'
+};
+function refresh(){
+  const entry = cases.find(c => c.width === Number(ui('viewport').value));
+  const mode = ui('mode').value, frame = entry[mode];
+  ui('pair').classList.toggle('component',mode !== 'game');
+  ui('actualTitle').textContent = mode === 'game' ? '正式游戏实屏 · 施工前' : '独立 Player 实屏 · 控件区域';
+  for (const id of ['design','actual']) { ui(id).src = frame[id]; ui(id+'Link').href = frame[id]; }
+  ui('count').textContent = frame.changed.toLocaleString()+' 个不同像素 / '+frame.pixels.toLocaleString()+' 个受检像素';
+  ui('detail').textContent = notes[mode]; ui('diff').hidden = !frame.difference;
+  if (frame.difference) ui('diff').href = frame.difference; else ui('diff').removeAttribute('href');
+  ui('native').hidden = !frame.nativeFrame;
+  if (frame.nativeFrame) ui('native').href = frame.nativeFrame; else ui('native').removeAttribute('href');
+}
+ui('viewport').addEventListener('change',refresh); ui('mode').addEventListener('change',refresh); refresh();
+</script>
+</html>

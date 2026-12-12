@@ -1,0 +1,117 @@
+{
+    "captureSHA256": "b73956d6e730cf39c25e51e3d11a9fff7b3df11b3d4efbb3ea9a7933f7df1175",
+    "buildGUID": "f88ab437d8c24263994899526a2954c6",
+    "page": "daily",
+    "width": 752,
+    "height": 1336,
+    "controls": [
+        {
+            "id": "BrandName",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 100.71875,
+                "y": 44.0,
+                "width": 272.0,
+                "height": 38.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "BrandYarn",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 34.71875,
+                "y": 38.0,
+                "width": 50.0,
+                "height": 50.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "BrowseLibrary",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 34.71875,
+                "y": 611.25,
+                "width": 682.5625,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "OpenDailyCalendar",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 50.71875,
+                "y": 293.65625,
+                "width": 88.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "OpenSettings",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 649.28125,
+                "y": 19.0,
+                "width": 88.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "SettingsIcon",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 672.28125,
+                "y": 42.0,
+                "width": 42.0,
+                "height": 42.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "TabDaily",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 258.65625,
+                "y": 1218.0,
+                "width": 234.65625,
+                "height": 112.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "TabLibrary",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1218.0,
+                "width": 234.65625,
+                "height": 112.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "TabMy",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 493.3125,
+                "y": 1218.0,
+                "width": 234.6875,
+                "height": 112.0
+            },
+            "button": true,
+            "reachable": true
+        }
+    ]
+}

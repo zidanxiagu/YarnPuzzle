@@ -1,0 +1,574 @@
+{
+  "cases": [
+    {
+      "width": 360,
+      "height": 800,
+      "density": 2,
+      "left": 16.625,
+      "top": 135.875,
+      "stripWidth": 326.75,
+      "stripHeight": 46,
+      "tabs": [
+        {
+          "caption": "All",
+          "left": 0.0,
+          "width": 44,
+          "height": 45,
+          "textLeft": 5.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 18
+        },
+        {
+          "caption": "Animals",
+          "left": 47.0,
+          "width": 67.6875,
+          "height": 45,
+          "textLeft": 6.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 55.6875
+        },
+        {
+          "caption": "Nature",
+          "left": 117.6875,
+          "width": 59.4844,
+          "height": 45,
+          "textLeft": 6.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 47.4844
+        },
+        {
+          "caption": "Objects",
+          "left": 180.1719,
+          "width": 65.0938,
+          "height": 45,
+          "textLeft": 6.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 53.0938
+        },
+        {
+          "caption": "Mandala",
+          "left": 248.2656,
+          "width": 70.4219,
+          "height": 45,
+          "textLeft": 6.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 58.4219
+        }
+      ],
+      "buttons": [
+        {
+          "role": "library",
+          "bounds": [
+            12,
+            734,
+            112,
+            63
+          ],
+          "x": 44,
+          "y": 740,
+          "compare": [
+            87,
+            1480,
+            185,
+            1542
+          ]
+        },
+        {
+          "role": "daily",
+          "bounds": [
+            124,
+            734,
+            112,
+            63
+          ],
+          "x": 156,
+          "y": 740,
+          "compare": [
+            311,
+            1480,
+            409,
+            1542
+          ]
+        },
+        {
+          "role": "collection",
+          "bounds": [
+            236,
+            734,
+            112,
+            63
+          ],
+          "x": 268,
+          "y": 740,
+          "compare": [
+            535,
+            1480,
+            633,
+            1542
+          ]
+        }
+      ]
+    },
+    {
+      "width": 376,
+      "height": 668,
+      "density": 2,
+      "left": 17.3594,
+      "top": 112.8281,
+      "stripWidth": 341.2813,
+      "stripHeight": 46,
+      "tabs": [
+        {
+          "caption": "All",
+          "left": 0.0,
+          "width": 44,
+          "height": 45,
+          "textLeft": 5.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 18
+        },
+        {
+          "caption": "Animals",
+          "left": 46.99999999999999,
+          "width": 67.6875,
+          "height": 45,
+          "textLeft": 6.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 55.6875
+        },
+        {
+          "caption": "Nature",
+          "left": 117.6875,
+          "width": 59.4844,
+          "height": 45,
+          "textLeft": 6.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 47.4844
+        },
+        {
+          "caption": "Objects",
+          "left": 180.1719,
+          "width": 65.0938,
+          "height": 45,
+          "textLeft": 6.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 53.0938
+        },
+        {
+          "caption": "Mandala",
+          "left": 248.2656,
+          "width": 70.4219,
+          "height": 45,
+          "textLeft": 6.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 58.4219
+        }
+      ],
+      "buttons": [
+        {
+          "role": "library",
+          "bounds": [
+            12,
+            609,
+            117.3281,
+            56
+          ],
+          "x": 46,
+          "y": 612,
+          "compare": [
+            92,
+            1223,
+            191,
+            1285
+          ]
+        },
+        {
+          "role": "daily",
+          "bounds": [
+            129.3281,
+            609,
+            117.3281,
+            56
+          ],
+          "x": 163,
+          "y": 612,
+          "compare": [
+            326,
+            1223,
+            425,
+            1285
+          ]
+        },
+        {
+          "role": "collection",
+          "bounds": [
+            246.6563,
+            609,
+            117.3438,
+            56
+          ],
+          "x": 281,
+          "y": 612,
+          "compare": [
+            561,
+            1223,
+            660,
+            1285
+          ]
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "density": 2,
+      "left": 18.0156,
+      "top": 139.5313,
+      "stripWidth": 353.9688,
+      "stripHeight": 46,
+      "tabs": [
+        {
+          "caption": "All",
+          "left": 0.0,
+          "width": 44,
+          "height": 45,
+          "textLeft": 5.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 18
+        },
+        {
+          "caption": "Animals",
+          "left": 47.00000000000001,
+          "width": 74.6875,
+          "height": 45,
+          "textLeft": 9.5,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 55.6875
+        },
+        {
+          "caption": "Nature",
+          "left": 124.6875,
+          "width": 66.4844,
+          "height": 45,
+          "textLeft": 9.5,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 47.4844
+        },
+        {
+          "caption": "Objects",
+          "left": 194.1719,
+          "width": 72.0938,
+          "height": 45,
+          "textLeft": 9.5,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 53.0938
+        },
+        {
+          "caption": "Mandala",
+          "left": 269.2657,
+          "width": 77.4219,
+          "height": 45,
+          "textLeft": 9.5,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 58.4219
+        }
+      ],
+      "buttons": [
+        {
+          "role": "library",
+          "bounds": [
+            12,
+            778,
+            122,
+            63
+          ],
+          "x": 49,
+          "y": 784,
+          "compare": [
+            97,
+            1568,
+            195,
+            1630
+          ]
+        },
+        {
+          "role": "daily",
+          "bounds": [
+            134,
+            778,
+            122,
+            63
+          ],
+          "x": 171,
+          "y": 784,
+          "compare": [
+            341,
+            1568,
+            439,
+            1630
+          ]
+        },
+        {
+          "role": "collection",
+          "bounds": [
+            256,
+            778,
+            122,
+            63
+          ],
+          "x": 293,
+          "y": 784,
+          "compare": [
+            585,
+            1568,
+            683,
+            1630
+          ]
+        }
+      ]
+    },
+    {
+      "width": 576,
+      "height": 768,
+      "density": 2,
+      "left": 26.6094,
+      "top": 142.0781,
+      "stripWidth": 522.7813,
+      "stripHeight": 46,
+      "tabs": [
+        {
+          "caption": "All",
+          "left": 0.0,
+          "width": 44,
+          "height": 45,
+          "textLeft": 5.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 18
+        },
+        {
+          "caption": "Animals",
+          "left": 46.99999999999999,
+          "width": 79.6875,
+          "height": 45,
+          "textLeft": 12.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 55.6875
+        },
+        {
+          "caption": "Nature",
+          "left": 129.6875,
+          "width": 71.4844,
+          "height": 45,
+          "textLeft": 12.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 47.4844
+        },
+        {
+          "caption": "Objects",
+          "left": 204.1719,
+          "width": 77.0938,
+          "height": 45,
+          "textLeft": 12.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 53.0938
+        },
+        {
+          "caption": "Mandala",
+          "left": 284.2656,
+          "width": 82.4219,
+          "height": 45,
+          "textLeft": 12.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 58.4219
+        }
+      ],
+      "buttons": [
+        {
+          "role": "library",
+          "bounds": [
+            12,
+            702,
+            184,
+            63
+          ],
+          "x": 80,
+          "y": 708,
+          "compare": [
+            159,
+            1416,
+            257,
+            1478
+          ]
+        },
+        {
+          "role": "daily",
+          "bounds": [
+            196,
+            702,
+            184,
+            63
+          ],
+          "x": 264,
+          "y": 708,
+          "compare": [
+            527,
+            1416,
+            625,
+            1478
+          ]
+        },
+        {
+          "role": "collection",
+          "bounds": [
+            380,
+            702,
+            184,
+            63
+          ],
+          "x": 448,
+          "y": 708,
+          "compare": [
+            895,
+            1416,
+            993,
+            1478
+          ]
+        }
+      ]
+    },
+    {
+      "width": 700,
+      "height": 740,
+      "density": 2,
+      "left": 28,
+      "top": 142.0781,
+      "stripWidth": 614,
+      "stripHeight": 46,
+      "tabs": [
+        {
+          "caption": "All",
+          "left": 0,
+          "width": 44,
+          "height": 45,
+          "textLeft": 5,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 18
+        },
+        {
+          "caption": "Animals",
+          "left": 47,
+          "width": 79.6875,
+          "height": 45,
+          "textLeft": 12,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 55.6875
+        },
+        {
+          "caption": "Nature",
+          "left": 129.6875,
+          "width": 71.4844,
+          "height": 45,
+          "textLeft": 12.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 47.4844
+        },
+        {
+          "caption": "Objects",
+          "left": 204.1719,
+          "width": 77.0938,
+          "height": 45,
+          "textLeft": 12.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 53.0938
+        },
+        {
+          "caption": "Mandala",
+          "left": 284.2656,
+          "width": 82.4219,
+          "height": 45,
+          "textLeft": 12.0,
+          "textTop": 13.5,
+          "textHeight": 18,
+          "underlineWidth": 58.4219
+        }
+      ],
+      "buttons": [
+        {
+          "role": "library",
+          "bounds": [
+            27,
+            674,
+            215.3281,
+            63
+          ],
+          "x": 110,
+          "y": 680,
+          "compare": [
+            220,
+            1360,
+            319,
+            1422
+          ]
+        },
+        {
+          "role": "daily",
+          "bounds": [
+            242.3281,
+            674,
+            215.3281,
+            63
+          ],
+          "x": 325,
+          "y": 680,
+          "compare": [
+            650,
+            1360,
+            749,
+            1422
+          ]
+        },
+        {
+          "role": "collection",
+          "bounds": [
+            457.6563,
+            674,
+            215.3281,
+            63
+          ],
+          "x": 541,
+          "y": 680,
+          "compare": [
+            1081,
+            1360,
+            1180,
+            1422
+          ]
+        }
+      ]
+    }
+  ]
+}

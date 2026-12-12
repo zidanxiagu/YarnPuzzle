@@ -9,9 +9,12 @@ namespace YarnScapes.Presentation
         public static readonly Color Muted = Hex(0x52718E);
         public static readonly Color Sky = Hex(0xDFF3FF);
         public static readonly Color Paper = Hex(0xF8FCFF);
+        public static readonly Color GalleryBackground = Hex(0xF6F3ED);
         public static readonly Color Border = Hex(0xB5DDF3);
         public static readonly Color Coral = Hex(0xF66B55);
         public static readonly Color CoralBase = Hex(0xB8342C);
+        public static readonly Color Destructive = Hex(0xA22928);
+        public static readonly Color CompletedInk = Hex(0x087B5A);
         public static readonly Color Ivory = Hex(0xFFF7E6);
         public static readonly Color Honey = Hex(0xFFC847);
         public static readonly Color HoneyBase = Hex(0xD39218);

@@ -1,0 +1,165 @@
+{
+    "captureSHA256": "7f15a170489f8aea5b9cb5d59b71c157dd9d3225f70673233310a9d1d43769f9",
+    "buildGUID": "f88ab437d8c24263994899526a2954c6",
+    "page": "game-settings",
+    "width": 720,
+    "height": 1600,
+    "controls": [
+        {
+            "id": "BackHome",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 26.0,
+                "y": 48.78125,
+                "width": 252.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Color_1",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 26.0,
+                "y": 1402.0,
+                "width": 104.65625,
+                "height": 174.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Color_2",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 138.65625,
+                "y": 1402.0,
+                "width": 104.65625,
+                "height": 174.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Color_3",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 251.3125,
+                "y": 1402.0,
+                "width": 104.6875,
+                "height": 174.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Color_4",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 364.0,
+                "y": 1402.0,
+                "width": 104.65625,
+                "height": 174.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Color_5",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 476.65625,
+                "y": 1402.0,
+                "width": 104.65625,
+                "height": 174.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Color_6",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 589.3125,
+                "y": 1402.0,
+                "width": 104.6875,
+                "height": 174.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "GameAutoSwitch",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 33.25,
+                "y": 551.75,
+                "width": 653.5,
+                "height": 140.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "GameMusic",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 33.25,
+                "y": 271.75,
+                "width": 653.5,
+                "height": 140.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "GameSettings",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 612.0,
+                "y": 48.78125,
+                "width": 88.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "GameSettingsBack",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 19.25,
+                "y": 48.78125,
+                "width": 252.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "GameSound",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 33.25,
+                "y": 411.75,
+                "width": 653.5,
+                "height": 140.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "SettingsIcon",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 635.0,
+                "y": 71.78125,
+                "width": 42.0,
+                "height": 42.0
+            },
+            "button": false,
+            "reachable": false
+        }
+    ]
+}

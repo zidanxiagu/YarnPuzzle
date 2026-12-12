@@ -21,11 +21,10 @@ namespace YarnScapes.Presentation
 
         public void Begin(bool soundEnabled)
         {
-            Stop();
-            if (!soundEnabled || voice.clip == null) return;
+            if (!soundEnabled || voice.clip == null) { Stop(); return; }
             weaving = true;
             voice.volume = Volume;
-            voice.Play();
+            if (!voice.isPlaying) voice.Play();
         }
 
         // A short release avoids an audio click and finishes inside the thread's visual fade.

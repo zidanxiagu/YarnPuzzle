@@ -1,0 +1,141 @@
+{
+    "screenshotSHA256": "91f720f204ee605752727facc43b46d4d8d1c13bb5ab5eb2b604694ba7e4d561",
+    "buildGUID": "d678010448b14b30802b622a50745a65",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "SettingName",
+            "owner": "Setting_AutoColor",
+            "text": "Auto-select next color",
+            "asset": "PageRubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 547.53125,
+                "width": 609.9375,
+                "height": 138.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "SettingName",
+            "owner": "Setting_Available",
+            "text": "Only playable artwork",
+            "asset": "PageRubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 827.53125,
+                "width": 609.9375,
+                "height": 138.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "SettingName",
+            "owner": "Setting_Music",
+            "text": "Music",
+            "asset": "PageRubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 267.53125,
+                "width": 609.9375,
+                "height": 138.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "SettingName",
+            "owner": "Setting_ShowCompleted",
+            "text": "Show completed artwork",
+            "asset": "PageRubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 687.53125,
+                "width": 609.9375,
+                "height": 138.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "SettingName",
+            "owner": "Setting_Sound",
+            "text": "Weaving sounds",
+            "asset": "PageRubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 407.53125,
+                "width": 609.9375,
+                "height": 138.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "BackLabel",
+            "owner": "SettingsBack",
+            "text": "Library",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 74.03125,
+                "y": 49.71875,
+                "width": 200.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "heading",
+            "owner": "SettingsScrollBody",
+            "text": "Settings",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 82.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 160.0,
+                "width": 707.9375,
+                "height": 83.53125
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

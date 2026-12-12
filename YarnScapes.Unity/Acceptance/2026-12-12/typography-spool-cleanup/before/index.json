@@ -1,0 +1,8413 @@
+{
+  "buildGUID": "afc9509dbdd14b11b17519e87d95855f",
+  "cases": [
+    {
+      "id": "library-360",
+      "page": "library",
+      "title": "图库",
+      "width": 360,
+      "height": 800,
+      "image": "before/library-360.png",
+      "meta": "before/library-360.json",
+      "bounds": "before/library-360.controls.json",
+      "sha256": "df754078c9499fc880123681a14ac17f2d2cef6100378fc7c5c45469f7db4ae2",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            31.25,
+            58.78125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              35,
+              61,
+              99,
+              123
+            ],
+            "inkPixels": 2588,
+            "bounds": [
+              35,
+              61,
+              99,
+              124
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "Category_All": {
+          "rect": [
+            33.25,
+            271.75,
+            88.0,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Animal": {
+          "rect": [
+            127.25,
+            271.75,
+            135.375,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Mandala": {
+          "rect": [
+            529.78125,
+            271.75,
+            140.84375,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Nature": {
+          "rect": [
+            268.625,
+            271.75,
+            118.96875,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Objects": {
+          "rect": [
+            393.59375,
+            271.75,
+            130.1875,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ContinueLast": {
+          "rect": [
+            63.46875,
+            593.8125,
+            295.96875,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 1984
+          }
+        },
+        "LevelCard_level_90000001": {
+          "rect": [
+            33.25,
+            836.9375,
+            316.75,
+            315.15625
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000002": {
+          "rect": [
+            33.25,
+            1172.09375,
+            316.75,
+            315.15625
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000003": {
+          "rect": [
+            370.0,
+            836.9375,
+            316.75,
+            315.15625
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000008": {
+          "rect": [
+            370.0,
+            1172.09375,
+            316.75,
+            315.15625
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            614.75,
+            44.78125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            632.75,
+            62.78125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              639,
+              68,
+              686,
+              116
+            ],
+            "inkPixels": 1143,
+            "bounds": [
+              639,
+              68,
+              686,
+              117
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            248.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            472.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "daily-360",
+      "page": "daily",
+      "title": "每日",
+      "width": 360,
+      "height": 800,
+      "image": "before/daily-360.png",
+      "meta": "before/daily-360.json",
+      "bounds": "before/daily-360.controls.json",
+      "sha256": "15a4efaf6b10f98c6d3a5459322a567f22c06a3de2c64f25daabbdd6106a37db",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            31.25,
+            58.78125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              35,
+              61,
+              99,
+              123
+            ],
+            "inkPixels": 2588,
+            "bounds": [
+              35,
+              61,
+              99,
+              124
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            33.25,
+            692.9375,
+            653.5,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3864
+          }
+        },
+        "OpenDailyCalendar": {
+          "rect": [
+            49.25,
+            325.75,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            614.75,
+            44.78125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            632.75,
+            62.78125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              639,
+              68,
+              686,
+              116
+            ],
+            "inkPixels": 1143,
+            "bounds": [
+              639,
+              68,
+              686,
+              117
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            248.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            472.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-360",
+      "page": "collection",
+      "title": "收藏 · 已完成",
+      "width": 360,
+      "height": 800,
+      "image": "before/collection-360.png",
+      "meta": "before/collection-360.json",
+      "bounds": "before/collection-360.controls.json",
+      "sha256": "c3330f34c866a3cd04f88a431e6fe64d874bc05a20a2a4249b339c7b3f377a86",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            31.25,
+            58.78125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              35,
+              61,
+              99,
+              123
+            ],
+            "inkPixels": 2588,
+            "bounds": [
+              35,
+              61,
+              99,
+              124
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            33.25,
+            1118.84375,
+            653.5,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3864
+          }
+        },
+        "LevelCard_level_90000003": {
+          "rect": [
+            33.25,
+            481.75,
+            653.5,
+            603.09375
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyCompleted": {
+          "rect": [
+            363.0,
+            285.75,
+            315.75,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            41.25,
+            285.75,
+            315.75,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            614.75,
+            44.78125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            632.75,
+            62.78125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              639,
+              68,
+              686,
+              116
+            ],
+            "inkPixels": 1143,
+            "bounds": [
+              639,
+              68,
+              686,
+              117
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            248.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            472.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "weave-360",
+      "page": "weave",
+      "title": "编织",
+      "width": 360,
+      "height": 800,
+      "image": "before/weave-360.png",
+      "meta": "before/weave-360.json",
+      "bounds": "before/weave-360.controls.json",
+      "sha256": "faa297237a82c119b99785127c5c9a86b292c507155446d8d39717ac62964d87",
+      "controls": {
+        "BackHome": {
+          "rect": [
+            26.0,
+            48.78125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_1": {
+          "rect": [
+            26.0,
+            1402.0,
+            104.65625,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_2": {
+          "rect": [
+            138.65625,
+            1402.0,
+            104.65625,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_3": {
+          "rect": [
+            251.3125,
+            1402.0,
+            104.6875,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_4": {
+          "rect": [
+            364.0,
+            1402.0,
+            104.65625,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_5": {
+          "rect": [
+            476.65625,
+            1402.0,
+            104.65625,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_6": {
+          "rect": [
+            589.3125,
+            1402.0,
+            104.6875,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSettings": {
+          "rect": [
+            608.0,
+            44.78125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            626.0,
+            62.78125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              632,
+              68,
+              680,
+              116
+            ],
+            "inkPixels": 1154,
+            "bounds": [
+              632,
+              68,
+              680,
+              117
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "settings-360",
+      "page": "settings",
+      "title": "设置",
+      "width": 360,
+      "height": 800,
+      "image": "before/settings-360.png",
+      "meta": "before/settings-360.json",
+      "bounds": "before/settings-360.controls.json",
+      "sha256": "fd9bc92fc37e55ba0cda547db34bddabe07addce03d97065266904d088af8e02",
+      "controls": {
+        "Setting_AutoColor": {
+          "rect": [
+            33.25,
+            551.75,
+            653.5,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Available": {
+          "rect": [
+            33.25,
+            831.75,
+            653.5,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Music": {
+          "rect": [
+            33.25,
+            271.75,
+            653.5,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_ShowCompleted": {
+          "rect": [
+            33.25,
+            691.75,
+            653.5,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Sound": {
+          "rect": [
+            33.25,
+            411.75,
+            653.5,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsBack": {
+          "rect": [
+            19.25,
+            48.78125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "complete-360",
+      "page": "complete",
+      "title": "作品详情 / 完成",
+      "width": 360,
+      "height": 800,
+      "image": "before/complete-360.png",
+      "meta": "before/complete-360.json",
+      "bounds": "before/complete-360.controls.json",
+      "sha256": "9fcda32368c613a21826981e67b6413ed3291926f8a7e403271fa58b184a6b7f",
+      "controls": {
+        "CompleteBack": {
+          "rect": [
+            19.25,
+            48.78125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "CompleteHome": {
+          "rect": [
+            33.25,
+            1113.75,
+            653.5,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3864
+          }
+        },
+        "NextArtwork": {
+          "rect": [
+            33.25,
+            1223.75,
+            318.75,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2112
+          }
+        },
+        "OpenSettings": {
+          "rect": [
+            614.75,
+            44.78125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ReplayArtwork": {
+          "rect": [
+            368.0,
+            1223.75,
+            318.75,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2096
+          }
+        },
+        "SettingsIcon": {
+          "rect": [
+            632.75,
+            62.78125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              639,
+              68,
+              686,
+              116
+            ],
+            "inkPixels": 1143,
+            "bounds": [
+              639,
+              68,
+              686,
+              117
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            248.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            472.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-ongoing-360",
+      "page": "collection-ongoing",
+      "title": "收藏 · 进行中",
+      "width": 360,
+      "height": 800,
+      "image": "before/collection-ongoing-360.png",
+      "meta": "before/collection-ongoing-360.json",
+      "bounds": "before/collection-ongoing-360.controls.json",
+      "sha256": "d3968c192cebfc14c4269d9e711d056cfcbbdfbc42387429f0a0156b88e75463",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            31.25,
+            58.78125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              35,
+              61,
+              99,
+              123
+            ],
+            "inkPixels": 2588,
+            "bounds": [
+              35,
+              61,
+              99,
+              124
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "LevelCard_level_90000002": {
+          "rect": [
+            33.25,
+            1108.84375,
+            653.5,
+            603.09375
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000006": {
+          "rect": [
+            33.25,
+            481.75,
+            653.5,
+            603.09375
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyCompleted": {
+          "rect": [
+            363.0,
+            285.75,
+            315.75,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            41.25,
+            285.75,
+            315.75,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            614.75,
+            44.78125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            632.75,
+            62.78125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              639,
+              68,
+              686,
+              116
+            ],
+            "inkPixels": 1143,
+            "bounds": [
+              639,
+              68,
+              686,
+              117
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            248.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            472.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "game-settings-360",
+      "page": "game-settings",
+      "title": "编织设置",
+      "width": 360,
+      "height": 800,
+      "image": "before/game-settings-360.png",
+      "meta": "before/game-settings-360.json",
+      "bounds": "before/game-settings-360.controls.json",
+      "sha256": "1f18e0ecc3bad7917f603e05cfd5349bcede5fed3ad17a5c0dbb6197add06f94",
+      "controls": {
+        "GameAutoSwitch": {
+          "rect": [
+            33.25,
+            551.75,
+            653.5,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameMusic": {
+          "rect": [
+            33.25,
+            271.75,
+            653.5,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSettingsBack": {
+          "rect": [
+            19.25,
+            48.78125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSound": {
+          "rect": [
+            33.25,
+            411.75,
+            653.5,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "calendar-360",
+      "page": "calendar",
+      "title": "日历展开",
+      "width": 360,
+      "height": 800,
+      "image": "before/calendar-360.png",
+      "meta": "before/calendar-360.json",
+      "bounds": "before/calendar-360.controls.json",
+      "sha256": "4bf4afdcbe9ff1894d5ddaac5b2980630fbe20957f63c6205d98c0fa0f86283d",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            31.25,
+            58.78125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              35,
+              61,
+              99,
+              123
+            ],
+            "inkPixels": 2588,
+            "bounds": [
+              35,
+              61,
+              99,
+              124
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            33.25,
+            1165.75,
+            653.5,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3864
+          }
+        },
+        "CloseDailyCalendar": {
+          "rect": [
+            33.25,
+            1057.75,
+            653.5,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "NextMonth": {
+          "rect": [
+            598.75,
+            283.75,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            614.75,
+            44.78125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "PreviousMonth": {
+          "rect": [
+            33.25,
+            283.75,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            632.75,
+            62.78125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              639,
+              68,
+              686,
+              116
+            ],
+            "inkPixels": 1143,
+            "bounds": [
+              639,
+              68,
+              686,
+              117
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            248.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            472.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-empty-360",
+      "page": "collection-empty",
+      "title": "收藏 · 空态",
+      "width": 360,
+      "height": 800,
+      "image": "before/collection-empty-360.png",
+      "meta": "before/collection-empty-360.json",
+      "bounds": "before/collection-empty-360.controls.json",
+      "sha256": "0a8f4c62538bbde4961deca07bb3344623683e85c3cce788d08109fad52bf8ee",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            31.25,
+            58.78125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              35,
+              61,
+              99,
+              123
+            ],
+            "inkPixels": 2588,
+            "bounds": [
+              35,
+              61,
+              99,
+              124
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            33.25,
+            671.75,
+            653.5,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3864
+          }
+        },
+        "MyCompleted": {
+          "rect": [
+            363.0,
+            285.75,
+            315.75,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            41.25,
+            285.75,
+            315.75,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            614.75,
+            44.78125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            632.75,
+            62.78125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              639,
+              68,
+              686,
+              116
+            ],
+            "inkPixels": 1143,
+            "bounds": [
+              639,
+              68,
+              686,
+              117
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            248.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            472.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "replay-confirm-360",
+      "page": "replay-confirm",
+      "title": "重玩确认",
+      "width": 360,
+      "height": 800,
+      "image": "before/replay-confirm-360.png",
+      "meta": "before/replay-confirm-360.json",
+      "bounds": "before/replay-confirm-360.controls.json",
+      "sha256": "e1d6778bc8145f8f8fd0cd5dbab77df9b439c1520f13bd871c6082ceb562d2e0",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            72.0,
+            861.0,
+            280.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 1872
+          }
+        },
+        "DialogConfirm": {
+          "rect": [
+            368.0,
+            861.0,
+            280.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 1872
+          }
+        }
+      }
+    },
+    {
+      "id": "exit-confirm-360",
+      "page": "exit-confirm",
+      "title": "退出确认",
+      "width": 360,
+      "height": 800,
+      "image": "before/exit-confirm-360.png",
+      "meta": "before/exit-confirm-360.json",
+      "bounds": "before/exit-confirm-360.controls.json",
+      "sha256": "b4972dac5d722698966d7a5f8a04488f2e246cb9a700a7847715f0949095a09b",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            72.0,
+            861.0,
+            280.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 1872
+          }
+        },
+        "DialogConfirm": {
+          "rect": [
+            368.0,
+            861.0,
+            280.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 1904
+          }
+        }
+      }
+    },
+    {
+      "id": "save-error-360",
+      "page": "save-error",
+      "title": "保存失败",
+      "width": 360,
+      "height": 800,
+      "image": "before/save-error-360.png",
+      "meta": "before/save-error-360.json",
+      "bounds": "before/save-error-360.controls.json",
+      "sha256": "1de676e446297c2ea151ebe94624924a3f6c0c0964982f29cbea10b049484163",
+      "controls": {
+        "RetrySave": {
+          "rect": [
+            368.0,
+            861.0,
+            280.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 1904
+          }
+        },
+        "StayHere": {
+          "rect": [
+            72.0,
+            861.0,
+            280.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 1872
+          }
+        }
+      }
+    },
+    {
+      "id": "unavailable-360",
+      "page": "unavailable",
+      "title": "作品不可用",
+      "width": 360,
+      "height": 800,
+      "image": "before/unavailable-360.png",
+      "meta": "before/unavailable-360.json",
+      "bounds": "before/unavailable-360.controls.json",
+      "sha256": "b317dd7ca4f2cdf7564edf7f7822d0bdbb0a60f0ce45b11433e71dca60063327",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            72.0,
+            861.0,
+            576.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3472
+          }
+        }
+      }
+    },
+    {
+      "id": "finished-now-360",
+      "page": "finished-now",
+      "title": "刚刚完成",
+      "width": 360,
+      "height": 800,
+      "image": "before/finished-now-360.png",
+      "meta": "before/finished-now-360.json",
+      "bounds": "before/finished-now-360.controls.json",
+      "sha256": "c2c48d0330ca747f2c8605d2ddc32715149d0ceb8a662f380367e5b173a1cd08",
+      "controls": {
+        "CompleteBack": {
+          "rect": [
+            19.25,
+            48.78125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "CompleteHome": {
+          "rect": [
+            33.25,
+            1253.75,
+            653.5,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3864
+          }
+        },
+        "NextArtwork": {
+          "rect": [
+            33.25,
+            1363.75,
+            318.75,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2112
+          }
+        },
+        "OpenSettings": {
+          "rect": [
+            614.75,
+            44.78125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ReplayArtwork": {
+          "rect": [
+            368.0,
+            1363.75,
+            318.75,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2096
+          }
+        },
+        "SettingsIcon": {
+          "rect": [
+            632.75,
+            62.78125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              639,
+              68,
+              686,
+              116
+            ],
+            "inkPixels": 1143,
+            "bounds": [
+              639,
+              68,
+              686,
+              117
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            248.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            472.0,
+            1468.0,
+            224.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "startup-360",
+      "page": "startup",
+      "title": "启动品牌页",
+      "width": 360,
+      "height": 800,
+      "image": "before/startup-360.png",
+      "meta": "before/startup-360.json",
+      "bounds": "before/startup-360.controls.json",
+      "sha256": "ec0f24f9f34d73eb1ef6b66ebb0d22fbb1020c431a7f0426454caaa20eeecedb",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            296.0,
+            668.0,
+            128.0,
+            128.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              304,
+              672,
+              423,
+              789
+            ],
+            "inkPixels": 8723,
+            "bounds": [
+              304,
+              672,
+              423,
+              789
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "library-376",
+      "page": "library",
+      "title": "图库",
+      "width": 376,
+      "height": 668,
+      "image": "before/library-376.png",
+      "meta": "before/library-376.json",
+      "bounds": "before/library-376.controls.json",
+      "sha256": "a12363a7f1fc5222cfad4b2613894d746b5a4a0e0e597ee3c64ca5a268800ad0",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            32.71875,
+            29.0,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              37,
+              31,
+              100,
+              93
+            ],
+            "inkPixels": 2570,
+            "bounds": [
+              37,
+              31,
+              101,
+              94
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "Category_All": {
+          "rect": [
+            34.71875,
+            225.65625,
+            88.0,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Animal": {
+          "rect": [
+            128.71875,
+            225.65625,
+            135.375,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Mandala": {
+          "rect": [
+            531.25,
+            225.65625,
+            140.84375,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Nature": {
+          "rect": [
+            270.09375,
+            225.65625,
+            118.96875,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Objects": {
+          "rect": [
+            395.0625,
+            225.65625,
+            130.1875,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ContinueLast": {
+          "rect": [
+            65.5,
+            548.96875,
+            310.34375,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2048
+          }
+        },
+        "LevelCard_level_90000001": {
+          "rect": [
+            34.71875,
+            780.84375,
+            331.28125,
+            294.5
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000002": {
+          "rect": [
+            34.71875,
+            1095.34375,
+            331.28125,
+            294.5
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000003": {
+          "rect": [
+            386.0,
+            780.84375,
+            331.28125,
+            294.5
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000008": {
+          "rect": [
+            386.0,
+            1095.34375,
+            331.28125,
+            294.5
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            645.28125,
+            15.0,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            663.28125,
+            33.0,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "inkPixels": 1151,
+            "bounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            258.65625,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            493.3125,
+            1218.0,
+            234.6875,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "daily-376",
+      "page": "daily",
+      "title": "每日",
+      "width": 376,
+      "height": 668,
+      "image": "before/daily-376.png",
+      "meta": "before/daily-376.json",
+      "bounds": "before/daily-376.controls.json",
+      "sha256": "d16cdd3ca7faf3a286c95d315de8fdfed877882113336d16a3aecda30abbd4d9",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            32.71875,
+            29.0,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              37,
+              31,
+              100,
+              93
+            ],
+            "inkPixels": 2570,
+            "bounds": [
+              37,
+              31,
+              101,
+              94
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            34.71875,
+            611.25,
+            682.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4024
+          }
+        },
+        "OpenDailyCalendar": {
+          "rect": [
+            50.71875,
+            293.65625,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            645.28125,
+            15.0,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            663.28125,
+            33.0,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "inkPixels": 1151,
+            "bounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            258.65625,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            493.3125,
+            1218.0,
+            234.6875,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-376",
+      "page": "collection",
+      "title": "收藏 · 已完成",
+      "width": 376,
+      "height": 668,
+      "image": "before/collection-376.png",
+      "meta": "before/collection-376.json",
+      "bounds": "before/collection-376.controls.json",
+      "sha256": "ebd17cb887836b71dd6f5d5fdeb09b371364bd39a4e63826ce565339dcd59112",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            32.71875,
+            29.0,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              37,
+              31,
+              100,
+              93
+            ],
+            "inkPixels": 2570,
+            "bounds": [
+              37,
+              31,
+              101,
+              94
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            34.71875,
+            1019.5625,
+            682.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4024
+          }
+        },
+        "LevelCard_level_90000003": {
+          "rect": [
+            34.71875,
+            449.65625,
+            682.5625,
+            535.90625
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyCompleted": {
+          "rect": [
+            379.0,
+            253.65625,
+            330.28125,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            42.71875,
+            253.65625,
+            330.28125,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            645.28125,
+            15.0,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            663.28125,
+            33.0,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "inkPixels": 1151,
+            "bounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            258.65625,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            493.3125,
+            1218.0,
+            234.6875,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "weave-376",
+      "page": "weave",
+      "title": "编织",
+      "width": 376,
+      "height": 668,
+      "image": "before/weave-376.png",
+      "meta": "before/weave-376.json",
+      "bounds": "before/weave-376.controls.json",
+      "sha256": "6afa63739bee1edcf52d4f257b4dd0db213e82e7f89430e65c34212c32453fe6",
+      "controls": {
+        "BackHome": {
+          "rect": [
+            26.0,
+            19.0,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_1": {
+          "rect": [
+            26.0,
+            1168.0,
+            110.0,
+            144.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_2": {
+          "rect": [
+            144.0,
+            1168.0,
+            110.0,
+            144.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_3": {
+          "rect": [
+            262.0,
+            1168.0,
+            110.0,
+            144.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_4": {
+          "rect": [
+            380.0,
+            1168.0,
+            110.0,
+            144.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_5": {
+          "rect": [
+            498.0,
+            1168.0,
+            110.0,
+            144.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_6": {
+          "rect": [
+            616.0,
+            1168.0,
+            110.0,
+            144.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSettings": {
+          "rect": [
+            640.0,
+            15.0,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            658.0,
+            33.0,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              664,
+              38,
+              712,
+              87
+            ],
+            "inkPixels": 1163,
+            "bounds": [
+              664,
+              38,
+              712,
+              87
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "settings-376",
+      "page": "settings",
+      "title": "设置",
+      "width": 376,
+      "height": 668,
+      "image": "before/settings-376.png",
+      "meta": "before/settings-376.json",
+      "bounds": "before/settings-376.controls.json",
+      "sha256": "da89abbb34185326946c876bb30dc0c2014fe2e96f8d8a4f410c476b16b87a05",
+      "controls": {
+        "Setting_AutoColor": {
+          "rect": [
+            34.71875,
+            505.65625,
+            682.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Available": {
+          "rect": [
+            34.71875,
+            785.65625,
+            682.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Music": {
+          "rect": [
+            34.71875,
+            225.65625,
+            682.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_ShowCompleted": {
+          "rect": [
+            34.71875,
+            645.65625,
+            682.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Sound": {
+          "rect": [
+            34.71875,
+            365.65625,
+            682.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsBack": {
+          "rect": [
+            20.71875,
+            19.0,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "complete-376",
+      "page": "complete",
+      "title": "作品详情 / 完成",
+      "width": 376,
+      "height": 668,
+      "image": "before/complete-376.png",
+      "meta": "before/complete-376.json",
+      "bounds": "before/complete-376.controls.json",
+      "sha256": "a716ae19ca3c4878eda24a6485c1bb34c227c0daa00f4ac5496c730967fc2f31",
+      "controls": {
+        "CompleteBack": {
+          "rect": [
+            20.71875,
+            19.0,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "CompleteHome": {
+          "rect": [
+            34.71875,
+            970.7762451171875,
+            682.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4024
+          }
+        },
+        "NextArtwork": {
+          "rect": [
+            34.71875,
+            1080.7762451171875,
+            333.28125,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2184
+          }
+        },
+        "OpenSettings": {
+          "rect": [
+            645.28125,
+            15.0,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ReplayArtwork": {
+          "rect": [
+            384.0,
+            1080.7762451171875,
+            333.28125,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2168
+          }
+        },
+        "SettingsIcon": {
+          "rect": [
+            663.28125,
+            33.0,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "inkPixels": 1151,
+            "bounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            258.65625,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            493.3125,
+            1218.0,
+            234.6875,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-ongoing-376",
+      "page": "collection-ongoing",
+      "title": "收藏 · 进行中",
+      "width": 376,
+      "height": 668,
+      "image": "before/collection-ongoing-376.png",
+      "meta": "before/collection-ongoing-376.json",
+      "bounds": "before/collection-ongoing-376.controls.json",
+      "sha256": "a9f50e591ca73d7f49dd73850ca4fe736aadddb15b5084d485f59de8d89408b1",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            32.71875,
+            29.0,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              37,
+              31,
+              100,
+              93
+            ],
+            "inkPixels": 2570,
+            "bounds": [
+              37,
+              31,
+              101,
+              94
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "LevelCard_level_90000002": {
+          "rect": [
+            34.71875,
+            1009.5625,
+            682.5625,
+            535.90625
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000006": {
+          "rect": [
+            34.71875,
+            449.65625,
+            682.5625,
+            535.90625
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyCompleted": {
+          "rect": [
+            379.0,
+            253.65625,
+            330.28125,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            42.71875,
+            253.65625,
+            330.28125,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            645.28125,
+            15.0,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            663.28125,
+            33.0,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "inkPixels": 1151,
+            "bounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            258.65625,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            493.3125,
+            1218.0,
+            234.6875,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "game-settings-376",
+      "page": "game-settings",
+      "title": "编织设置",
+      "width": 376,
+      "height": 668,
+      "image": "before/game-settings-376.png",
+      "meta": "before/game-settings-376.json",
+      "bounds": "before/game-settings-376.controls.json",
+      "sha256": "b31e257632ffc19744ce470c82cbe1d4a5d0646e6eaa08c2e84b2c050e94585c",
+      "controls": {
+        "GameAutoSwitch": {
+          "rect": [
+            34.71875,
+            505.65625,
+            682.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameMusic": {
+          "rect": [
+            34.71875,
+            225.65625,
+            682.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSettingsBack": {
+          "rect": [
+            20.71875,
+            19.0,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSound": {
+          "rect": [
+            34.71875,
+            365.65625,
+            682.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "calendar-376",
+      "page": "calendar",
+      "title": "日历展开",
+      "width": 376,
+      "height": 668,
+      "image": "before/calendar-376.png",
+      "meta": "before/calendar-376.json",
+      "bounds": "before/calendar-376.controls.json",
+      "sha256": "f94b054faff6ca5dc9014b4cf444f13c387c81164340018453146ef0b7de0414",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            32.71875,
+            29.0,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              37,
+              31,
+              100,
+              93
+            ],
+            "inkPixels": 2570,
+            "bounds": [
+              37,
+              31,
+              101,
+              94
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            34.71875,
+            1133.65625,
+            682.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4024
+          }
+        },
+        "CloseDailyCalendar": {
+          "rect": [
+            34.71875,
+            1025.65625,
+            682.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "NextMonth": {
+          "rect": [
+            629.28125,
+            251.65625,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            645.28125,
+            15.0,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "PreviousMonth": {
+          "rect": [
+            34.71875,
+            251.65625,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            663.28125,
+            33.0,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "inkPixels": 1151,
+            "bounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            258.65625,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            493.3125,
+            1218.0,
+            234.6875,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-empty-376",
+      "page": "collection-empty",
+      "title": "收藏 · 空态",
+      "width": 376,
+      "height": 668,
+      "image": "before/collection-empty-376.png",
+      "meta": "before/collection-empty-376.json",
+      "bounds": "before/collection-empty-376.controls.json",
+      "sha256": "cdec5012c9c0a284ad1c5815b78ee9cecc268787daaacf082758eeedfee290c3",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            32.71875,
+            29.0,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              37,
+              31,
+              100,
+              93
+            ],
+            "inkPixels": 2570,
+            "bounds": [
+              37,
+              31,
+              101,
+              94
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            34.71875,
+            639.65625,
+            682.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4024
+          }
+        },
+        "MyCompleted": {
+          "rect": [
+            379.0,
+            253.65625,
+            330.28125,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            42.71875,
+            253.65625,
+            330.28125,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            645.28125,
+            15.0,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            663.28125,
+            33.0,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "inkPixels": 1151,
+            "bounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            258.65625,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            493.3125,
+            1218.0,
+            234.6875,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "replay-confirm-376",
+      "page": "replay-confirm",
+      "title": "重玩确认",
+      "width": 376,
+      "height": 668,
+      "image": "before/replay-confirm-376.png",
+      "meta": "before/replay-confirm-376.json",
+      "bounds": "before/replay-confirm-376.controls.json",
+      "sha256": "f7b53a90ea0983e4078474e53c5525805a9bbd981330e7356422fea8d1fd78bb",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            72.0,
+            729.0,
+            296.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 1968
+          }
+        },
+        "DialogConfirm": {
+          "rect": [
+            384.0,
+            729.0,
+            296.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 1968
+          }
+        }
+      }
+    },
+    {
+      "id": "exit-confirm-376",
+      "page": "exit-confirm",
+      "title": "退出确认",
+      "width": 376,
+      "height": 668,
+      "image": "before/exit-confirm-376.png",
+      "meta": "before/exit-confirm-376.json",
+      "bounds": "before/exit-confirm-376.controls.json",
+      "sha256": "c55a94d33d38c4c697b0ac4ca38e3daac7fdfa987cda44c06b8b0fe6552b697a",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            72.0,
+            729.0,
+            296.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 1968
+          }
+        },
+        "DialogConfirm": {
+          "rect": [
+            384.0,
+            729.0,
+            296.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2000
+          }
+        }
+      }
+    },
+    {
+      "id": "save-error-376",
+      "page": "save-error",
+      "title": "保存失败",
+      "width": 376,
+      "height": 668,
+      "image": "before/save-error-376.png",
+      "meta": "before/save-error-376.json",
+      "bounds": "before/save-error-376.controls.json",
+      "sha256": "7500c608fd213925824cf121852fab62dd2008eb3c224f1239b0c784eb80dbdf",
+      "controls": {
+        "RetrySave": {
+          "rect": [
+            384.0,
+            729.0,
+            296.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2000
+          }
+        },
+        "StayHere": {
+          "rect": [
+            72.0,
+            729.0,
+            296.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 1968
+          }
+        }
+      }
+    },
+    {
+      "id": "unavailable-376",
+      "page": "unavailable",
+      "title": "作品不可用",
+      "width": 376,
+      "height": 668,
+      "image": "before/unavailable-376.png",
+      "meta": "before/unavailable-376.json",
+      "bounds": "before/unavailable-376.controls.json",
+      "sha256": "cd39d95c69b30a3f5303d7d1b4f1742832605b0521bafba087fd55c0c99783a2",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            72.0,
+            729.0,
+            608.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3648
+          }
+        }
+      }
+    },
+    {
+      "id": "finished-now-376",
+      "page": "finished-now",
+      "title": "刚刚完成",
+      "width": 376,
+      "height": 668,
+      "image": "before/finished-now-376.png",
+      "meta": "before/finished-now-376.json",
+      "bounds": "before/finished-now-376.controls.json",
+      "sha256": "31e35f1b082f61c888a37bdbbe5e7a31e8a4de20d9082c01e95723cca06380f5",
+      "controls": {
+        "CompleteBack": {
+          "rect": [
+            20.71875,
+            19.0,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "CompleteHome": {
+          "rect": [
+            34.71875,
+            1110.7762451171875,
+            682.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4024
+          }
+        },
+        "NextArtwork": {
+          "rect": [
+            34.71875,
+            1220.7762451171875,
+            333.28125,
+            92.0
+          ],
+          "hit": false,
+          "button": true,
+          "straightEdge": {
+            "isolated": 2,
+            "samples": 2184
+          }
+        },
+        "OpenSettings": {
+          "rect": [
+            645.28125,
+            15.0,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ReplayArtwork": {
+          "rect": [
+            384.0,
+            1220.7762451171875,
+            333.28125,
+            88.0
+          ],
+          "hit": false,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2168
+          }
+        },
+        "SettingsIcon": {
+          "rect": [
+            663.28125,
+            33.0,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "inkPixels": 1151,
+            "bounds": [
+              670,
+              38,
+              717,
+              87
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            258.65625,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1218.0,
+            234.65625,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            493.3125,
+            1218.0,
+            234.6875,
+            112.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "startup-376",
+      "page": "startup",
+      "title": "启动品牌页",
+      "width": 376,
+      "height": 668,
+      "image": "before/startup-376.png",
+      "meta": "before/startup-376.json",
+      "bounds": "before/startup-376.controls.json",
+      "sha256": "c7308a4a80222028aed715714e6f81b24cb1d18b5c44bfcc68b73b59a9619d46",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            312.0,
+            536.0,
+            128.0,
+            128.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              320,
+              540,
+              439,
+              657
+            ],
+            "inkPixels": 8723,
+            "bounds": [
+              320,
+              540,
+              439,
+              657
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "library-390",
+      "page": "library",
+      "title": "图库",
+      "width": 390,
+      "height": 844,
+      "image": "before/library-390.png",
+      "meta": "before/library-390.json",
+      "bounds": "before/library-390.controls.json",
+      "sha256": "24a577c9214ffdb08216b2c98b748f7efb55c65e570e175e960d23bbea4bf439",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            34.03125,
+            59.71875,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              38,
+              62,
+              102,
+              124
+            ],
+            "inkPixels": 2580,
+            "bounds": [
+              38,
+              61,
+              102,
+              124
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "Category_All": {
+          "rect": [
+            36.03125,
+            279.0625,
+            88.0,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Animal": {
+          "rect": [
+            130.03125,
+            279.0625,
+            149.375,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Mandala": {
+          "rect": [
+            574.5625,
+            279.0625,
+            154.84375,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Nature": {
+          "rect": [
+            285.40625,
+            279.0625,
+            132.96875,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Objects": {
+          "rect": [
+            424.375,
+            279.0625,
+            144.1875,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ContinueLast": {
+          "rect": [
+            67.28125,
+            603.46875,
+            322.90625,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2120
+          }
+        },
+        "LevelCard_level_90000001": {
+          "rect": [
+            36.03125,
+            844.25,
+            343.96875,
+            328.875
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000002": {
+          "rect": [
+            36.03125,
+            1193.125,
+            343.96875,
+            328.875
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000003": {
+          "rect": [
+            400.0,
+            844.25,
+            343.96875,
+            328.875
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000008": {
+          "rect": [
+            400.0,
+            1193.125,
+            343.96875,
+            328.875
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            671.96875,
+            45.71875,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            689.96875,
+            63.71875,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              696,
+              69,
+              743,
+              117
+            ],
+            "inkPixels": 1157,
+            "bounds": [
+              696,
+              69,
+              744,
+              118
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            268.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            512.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "daily-390",
+      "page": "daily",
+      "title": "每日",
+      "width": 390,
+      "height": 844,
+      "image": "before/daily-390.png",
+      "meta": "before/daily-390.json",
+      "bounds": "before/daily-390.controls.json",
+      "sha256": "83101dadf3844cd48f60024aa63023181ba0457710f38b640d313abc3dbb471b",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            34.03125,
+            59.71875,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              38,
+              62,
+              102,
+              124
+            ],
+            "inkPixels": 2580,
+            "bounds": [
+              38,
+              61,
+              102,
+              124
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            36.03125,
+            650.65625,
+            707.9375,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4152
+          }
+        },
+        "OpenDailyCalendar": {
+          "rect": [
+            52.03125,
+            333.0625,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            671.96875,
+            45.71875,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            689.96875,
+            63.71875,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              696,
+              69,
+              743,
+              117
+            ],
+            "inkPixels": 1157,
+            "bounds": [
+              696,
+              69,
+              744,
+              118
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            268.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            512.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-390",
+      "page": "collection",
+      "title": "收藏 · 已完成",
+      "width": 390,
+      "height": 844,
+      "image": "before/collection-390.png",
+      "meta": "before/collection-390.json",
+      "bounds": "before/collection-390.controls.json",
+      "sha256": "6e5f2c8cfb67c2ec68644098de58a30c9496061a791c9fd9ed55810b1f4e6b66",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            34.03125,
+            59.71875,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              38,
+              62,
+              102,
+              124
+            ],
+            "inkPixels": 2580,
+            "bounds": [
+              38,
+              61,
+              102,
+              124
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            36.03125,
+            1148.78125,
+            707.9375,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4152
+          }
+        },
+        "LevelCard_level_90000003": {
+          "rect": [
+            36.03125,
+            489.0625,
+            707.9375,
+            625.71875
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyCompleted": {
+          "rect": [
+            393.0,
+            293.0625,
+            342.96875,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            44.03125,
+            293.0625,
+            342.96875,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            671.96875,
+            45.71875,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            689.96875,
+            63.71875,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              696,
+              69,
+              743,
+              117
+            ],
+            "inkPixels": 1157,
+            "bounds": [
+              696,
+              69,
+              744,
+              118
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            268.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            512.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "weave-390",
+      "page": "weave",
+      "title": "编织",
+      "width": 390,
+      "height": 844,
+      "image": "before/weave-390.png",
+      "meta": "before/weave-390.json",
+      "bounds": "before/weave-390.controls.json",
+      "sha256": "2726876091bb9a898c47b3e4e8306611094344612cd6abee84c0e30343729583",
+      "controls": {
+        "BackHome": {
+          "rect": [
+            26.0,
+            49.71875,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_1": {
+          "rect": [
+            26.0,
+            1490.0,
+            114.65625,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_2": {
+          "rect": [
+            148.65625,
+            1490.0,
+            114.65625,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_3": {
+          "rect": [
+            271.3125,
+            1490.0,
+            114.6875,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_4": {
+          "rect": [
+            394.0,
+            1490.0,
+            114.65625,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_5": {
+          "rect": [
+            516.65625,
+            1490.0,
+            114.65625,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_6": {
+          "rect": [
+            639.3125,
+            1490.0,
+            114.6875,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSettings": {
+          "rect": [
+            668.0,
+            45.71875,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            686.0,
+            63.71875,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              692,
+              69,
+              740,
+              117
+            ],
+            "inkPixels": 1157,
+            "bounds": [
+              692,
+              69,
+              740,
+              118
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "settings-390",
+      "page": "settings",
+      "title": "设置",
+      "width": 390,
+      "height": 844,
+      "image": "before/settings-390.png",
+      "meta": "before/settings-390.json",
+      "bounds": "before/settings-390.controls.json",
+      "sha256": "c2ffcbab5c23b6419f9b0f0994438ea101ac1b55f314863adbe5fe782b063f44",
+      "controls": {
+        "Setting_AutoColor": {
+          "rect": [
+            36.03125,
+            559.0625,
+            707.9375,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Available": {
+          "rect": [
+            36.03125,
+            839.0625,
+            707.9375,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Music": {
+          "rect": [
+            36.03125,
+            279.0625,
+            707.9375,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_ShowCompleted": {
+          "rect": [
+            36.03125,
+            699.0625,
+            707.9375,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Sound": {
+          "rect": [
+            36.03125,
+            419.0625,
+            707.9375,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsBack": {
+          "rect": [
+            22.03125,
+            49.71875,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "complete-390",
+      "page": "complete",
+      "title": "作品详情 / 完成",
+      "width": 390,
+      "height": 844,
+      "image": "before/complete-390.png",
+      "meta": "before/complete-390.json",
+      "bounds": "before/complete-390.controls.json",
+      "sha256": "c49450d910c8f7422ea2ae6b460cd11989a76a48037eb18ca2e9f121c1415582",
+      "controls": {
+        "CompleteBack": {
+          "rect": [
+            22.03125,
+            49.71875,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "CompleteHome": {
+          "rect": [
+            36.03125,
+            1158.0224609375,
+            707.9375,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4152
+          }
+        },
+        "NextArtwork": {
+          "rect": [
+            36.03125,
+            1268.0224609375,
+            345.96875,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2248
+          }
+        },
+        "OpenSettings": {
+          "rect": [
+            671.96875,
+            45.71875,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ReplayArtwork": {
+          "rect": [
+            398.0,
+            1268.0224609375,
+            345.96875,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2232
+          }
+        },
+        "SettingsIcon": {
+          "rect": [
+            689.96875,
+            63.71875,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              696,
+              69,
+              743,
+              117
+            ],
+            "inkPixels": 1157,
+            "bounds": [
+              696,
+              69,
+              744,
+              118
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            268.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            512.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-ongoing-390",
+      "page": "collection-ongoing",
+      "title": "收藏 · 进行中",
+      "width": 390,
+      "height": 844,
+      "image": "before/collection-ongoing-390.png",
+      "meta": "before/collection-ongoing-390.json",
+      "bounds": "before/collection-ongoing-390.controls.json",
+      "sha256": "19607de241e836c0e7ac56971a7f6a9c0821576ed76bc6a10788fe1d666fa550",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            34.03125,
+            59.71875,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              38,
+              62,
+              102,
+              124
+            ],
+            "inkPixels": 2580,
+            "bounds": [
+              38,
+              61,
+              102,
+              124
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "LevelCard_level_90000002": {
+          "rect": [
+            36.03125,
+            1138.78125,
+            707.9375,
+            625.71875
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000006": {
+          "rect": [
+            36.03125,
+            489.0625,
+            707.9375,
+            625.71875
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyCompleted": {
+          "rect": [
+            393.0,
+            293.0625,
+            342.96875,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            44.03125,
+            293.0625,
+            342.96875,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            671.96875,
+            45.71875,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            689.96875,
+            63.71875,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              696,
+              69,
+              743,
+              117
+            ],
+            "inkPixels": 1157,
+            "bounds": [
+              696,
+              69,
+              744,
+              118
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            268.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            512.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "game-settings-390",
+      "page": "game-settings",
+      "title": "编织设置",
+      "width": 390,
+      "height": 844,
+      "image": "before/game-settings-390.png",
+      "meta": "before/game-settings-390.json",
+      "bounds": "before/game-settings-390.controls.json",
+      "sha256": "e777b8b6210d5832d09be68b548e7cacb76877d8abbd9fd239777cbd3fbd5f5b",
+      "controls": {
+        "GameAutoSwitch": {
+          "rect": [
+            36.03125,
+            559.0625,
+            707.9375,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameMusic": {
+          "rect": [
+            36.03125,
+            279.0625,
+            707.9375,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSettingsBack": {
+          "rect": [
+            22.03125,
+            49.71875,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSound": {
+          "rect": [
+            36.03125,
+            419.0625,
+            707.9375,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "calendar-390",
+      "page": "calendar",
+      "title": "日历展开",
+      "width": 390,
+      "height": 844,
+      "image": "before/calendar-390.png",
+      "meta": "before/calendar-390.json",
+      "bounds": "before/calendar-390.controls.json",
+      "sha256": "fdcedc938b84a44ffa2164dcd969a3d9752d1d824060001253bb153f507214d9",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            34.03125,
+            59.71875,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              38,
+              62,
+              102,
+              124
+            ],
+            "inkPixels": 2580,
+            "bounds": [
+              38,
+              61,
+              102,
+              124
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            36.03125,
+            1173.0625,
+            707.9375,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4152
+          }
+        },
+        "CloseDailyCalendar": {
+          "rect": [
+            36.03125,
+            1065.0625,
+            707.9375,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "NextMonth": {
+          "rect": [
+            655.96875,
+            291.0625,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            671.96875,
+            45.71875,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "PreviousMonth": {
+          "rect": [
+            36.03125,
+            291.0625,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            689.96875,
+            63.71875,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              696,
+              69,
+              743,
+              117
+            ],
+            "inkPixels": 1157,
+            "bounds": [
+              696,
+              69,
+              744,
+              118
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            268.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            512.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-empty-390",
+      "page": "collection-empty",
+      "title": "收藏 · 空态",
+      "width": 390,
+      "height": 844,
+      "image": "before/collection-empty-390.png",
+      "meta": "before/collection-empty-390.json",
+      "bounds": "before/collection-empty-390.controls.json",
+      "sha256": "5aa8944d54e00aa60d1434bc8711cfe8cef8e635c120bb35e0964f41e53701e8",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            34.03125,
+            59.71875,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              38,
+              62,
+              102,
+              124
+            ],
+            "inkPixels": 2580,
+            "bounds": [
+              38,
+              61,
+              102,
+              124
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            36.03125,
+            679.0625,
+            707.9375,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4152
+          }
+        },
+        "MyCompleted": {
+          "rect": [
+            393.0,
+            293.0625,
+            342.96875,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            44.03125,
+            293.0625,
+            342.96875,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            671.96875,
+            45.71875,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            689.96875,
+            63.71875,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              696,
+              69,
+              743,
+              117
+            ],
+            "inkPixels": 1157,
+            "bounds": [
+              696,
+              69,
+              744,
+              118
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            268.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            512.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "replay-confirm-390",
+      "page": "replay-confirm",
+      "title": "重玩确认",
+      "width": 390,
+      "height": 844,
+      "image": "before/replay-confirm-390.png",
+      "meta": "before/replay-confirm-390.json",
+      "bounds": "before/replay-confirm-390.controls.json",
+      "sha256": "ac5f1e6bc9e001adeaf95ee80aa50ca1d13552948b96ab19129335ae5686345c",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            72.0,
+            905.0,
+            310.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2032
+          }
+        },
+        "DialogConfirm": {
+          "rect": [
+            398.0,
+            905.0,
+            310.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2032
+          }
+        }
+      }
+    },
+    {
+      "id": "exit-confirm-390",
+      "page": "exit-confirm",
+      "title": "退出确认",
+      "width": 390,
+      "height": 844,
+      "image": "before/exit-confirm-390.png",
+      "meta": "before/exit-confirm-390.json",
+      "bounds": "before/exit-confirm-390.controls.json",
+      "sha256": "c03f56284e9b613aa4eff7e358a61c8b88dbce0aea6dad3fa2e562ae50d8464e",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            72.0,
+            905.0,
+            310.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2032
+          }
+        },
+        "DialogConfirm": {
+          "rect": [
+            398.0,
+            905.0,
+            310.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2064
+          }
+        }
+      }
+    },
+    {
+      "id": "save-error-390",
+      "page": "save-error",
+      "title": "保存失败",
+      "width": 390,
+      "height": 844,
+      "image": "before/save-error-390.png",
+      "meta": "before/save-error-390.json",
+      "bounds": "before/save-error-390.controls.json",
+      "sha256": "19d1c4ca59f334bbf9cdecf326c1d06f94031df1e4339f6016d3cd743dec75aa",
+      "controls": {
+        "RetrySave": {
+          "rect": [
+            398.0,
+            905.0,
+            310.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2064
+          }
+        },
+        "StayHere": {
+          "rect": [
+            72.0,
+            905.0,
+            310.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2032
+          }
+        }
+      }
+    },
+    {
+      "id": "unavailable-390",
+      "page": "unavailable",
+      "title": "作品不可用",
+      "width": 390,
+      "height": 844,
+      "image": "before/unavailable-390.png",
+      "meta": "before/unavailable-390.json",
+      "bounds": "before/unavailable-390.controls.json",
+      "sha256": "0438ca43d9456ee9fc1f58702799729c9c27f0dfe07f820e059a7b813917575b",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            72.0,
+            905.0,
+            636.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3792
+          }
+        }
+      }
+    },
+    {
+      "id": "finished-now-390",
+      "page": "finished-now",
+      "title": "刚刚完成",
+      "width": 390,
+      "height": 844,
+      "image": "before/finished-now-390.png",
+      "meta": "before/finished-now-390.json",
+      "bounds": "before/finished-now-390.controls.json",
+      "sha256": "0649dfca1540b995778c760efd70f4c0cfe4acbb025357654d50d28124a6e5a0",
+      "controls": {
+        "CompleteBack": {
+          "rect": [
+            22.03125,
+            49.71875,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "CompleteHome": {
+          "rect": [
+            36.03125,
+            1298.0224609375,
+            707.9375,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4152
+          }
+        },
+        "NextArtwork": {
+          "rect": [
+            36.03125,
+            1408.0224609375,
+            345.96875,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2248
+          }
+        },
+        "OpenSettings": {
+          "rect": [
+            671.96875,
+            45.71875,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ReplayArtwork": {
+          "rect": [
+            398.0,
+            1408.0224609375,
+            345.96875,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2232
+          }
+        },
+        "SettingsIcon": {
+          "rect": [
+            689.96875,
+            63.71875,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              696,
+              69,
+              743,
+              117
+            ],
+            "inkPixels": 1157,
+            "bounds": [
+              696,
+              69,
+              744,
+              118
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            268.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            512.0,
+            1556.0,
+            244.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "startup-390",
+      "page": "startup",
+      "title": "启动品牌页",
+      "width": 390,
+      "height": 844,
+      "image": "before/startup-390.png",
+      "meta": "before/startup-390.json",
+      "bounds": "before/startup-390.controls.json",
+      "sha256": "17ea807a50bb2c50d2739e8a32d16eda149888fd53e7a54a33cebdb3360a105d",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            326.0,
+            712.0,
+            128.0,
+            128.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              334,
+              716,
+              453,
+              833
+            ],
+            "inkPixels": 8723,
+            "bounds": [
+              334,
+              716,
+              453,
+              833
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "library-576",
+      "page": "library",
+      "title": "图库",
+      "width": 576,
+      "height": 768,
+      "image": "before/library-576.png",
+      "meta": "before/library-576.json",
+      "bounds": "before/library-576.controls.json",
+      "sha256": "bb829d04cf51c5f822e4b766d63acf03002bc82b97a7126417b1d5530094c1c3",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            51.21875,
+            53.125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              55,
+              55,
+              119,
+              117
+            ],
+            "inkPixels": 2603,
+            "bounds": [
+              55,
+              55,
+              119,
+              118
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "Category_All": {
+          "rect": [
+            53.21875,
+            284.15625,
+            88.0,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Animal": {
+          "rect": [
+            147.21875,
+            284.15625,
+            159.375,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Mandala": {
+          "rect": [
+            621.75,
+            284.15625,
+            164.84375,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Nature": {
+          "rect": [
+            312.59375,
+            284.15625,
+            142.96875,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Objects": {
+          "rect": [
+            461.5625,
+            284.15625,
+            154.1875,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ContinueLast": {
+          "rect": [
+            109.21875,
+            619.59375,
+            453.25,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2808
+          }
+        },
+        "LevelCard_level_90000001": {
+          "rect": [
+            53.21875,
+            857.34375,
+            512.78125,
+            385.75
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000002": {
+          "rect": [
+            53.21875,
+            1263.09375,
+            512.78125,
+            385.75
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000003": {
+          "rect": [
+            586.0,
+            857.34375,
+            512.78125,
+            385.75
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000008": {
+          "rect": [
+            586.0,
+            1263.09375,
+            512.78125,
+            385.75
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            1026.78125,
+            39.125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1044.78125,
+            57.125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1051,
+              63,
+              1098,
+              111
+            ],
+            "inkPixels": 1154,
+            "bounds": [
+              1051,
+              62,
+              1099,
+              111
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            392.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            760.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "daily-576",
+      "page": "daily",
+      "title": "每日",
+      "width": 576,
+      "height": 768,
+      "image": "before/daily-576.png",
+      "meta": "before/daily-576.json",
+      "bounds": "before/daily-576.controls.json",
+      "sha256": "28c0d1b2651d241239642d776419d629fb39fed358515f8a4050fafd9d4ec412",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            51.21875,
+            53.125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              55,
+              55,
+              119,
+              117
+            ],
+            "inkPixels": 2603,
+            "bounds": [
+              55,
+              55,
+              119,
+              118
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            53.21875,
+            655.75,
+            1045.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 5928
+          }
+        },
+        "OpenDailyCalendar": {
+          "rect": [
+            69.21875,
+            338.15625,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            1026.78125,
+            39.125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1044.78125,
+            57.125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1051,
+              63,
+              1098,
+              111
+            ],
+            "inkPixels": 1154,
+            "bounds": [
+              1051,
+              62,
+              1099,
+              111
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            392.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            760.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-576",
+      "page": "collection",
+      "title": "收藏 · 已完成",
+      "width": 576,
+      "height": 768,
+      "image": "before/collection-576.png",
+      "meta": "before/collection-576.json",
+      "bounds": "before/collection-576.controls.json",
+      "sha256": "0fccd46706fea27b0181913e6cc0e6b606196a670582df5f55bd98d7c2cb7c8d",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            51.21875,
+            53.125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              55,
+              55,
+              119,
+              117
+            ],
+            "inkPixels": 2603,
+            "bounds": [
+              55,
+              55,
+              119,
+              118
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            53.21875,
+            1114.8125,
+            1045.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 5928
+          }
+        },
+        "LevelCard_level_90000003": {
+          "rect": [
+            53.21875,
+            494.15625,
+            1045.5625,
+            586.65625
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyCompleted": {
+          "rect": [
+            579.0,
+            298.15625,
+            511.78125,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            61.21875,
+            298.15625,
+            511.78125,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            1026.78125,
+            39.125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1044.78125,
+            57.125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1051,
+              63,
+              1098,
+              111
+            ],
+            "inkPixels": 1154,
+            "bounds": [
+              1051,
+              62,
+              1099,
+              111
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            392.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            760.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "weave-576",
+      "page": "weave",
+      "title": "编织",
+      "width": 576,
+      "height": 768,
+      "image": "before/weave-576.png",
+      "meta": "before/weave-576.json",
+      "bounds": "before/weave-576.controls.json",
+      "sha256": "fa87b7c12670c083bfc92680933c04785a07d8b45bf8e7a5d685887171d0c781",
+      "controls": {
+        "BackHome": {
+          "rect": [
+            44.0,
+            43.125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_1": {
+          "rect": [
+            56.0,
+            1338.0,
+            166.65625,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_2": {
+          "rect": [
+            230.65625,
+            1338.0,
+            166.65625,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_3": {
+          "rect": [
+            405.3125,
+            1338.0,
+            166.6875,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_4": {
+          "rect": [
+            580.0,
+            1338.0,
+            166.65625,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_5": {
+          "rect": [
+            754.65625,
+            1338.0,
+            166.65625,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_6": {
+          "rect": [
+            929.3125,
+            1338.0,
+            166.6875,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSettings": {
+          "rect": [
+            1022.0,
+            39.125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1040.0,
+            57.125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1046,
+              63,
+              1094,
+              111
+            ],
+            "inkPixels": 1167,
+            "bounds": [
+              1046,
+              62,
+              1094,
+              111
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "settings-576",
+      "page": "settings",
+      "title": "设置",
+      "width": 576,
+      "height": 768,
+      "image": "before/settings-576.png",
+      "meta": "before/settings-576.json",
+      "bounds": "before/settings-576.controls.json",
+      "sha256": "58e1d86042f90f76832302e5a351603472c738479a242fb66deaf186be9d81e8",
+      "controls": {
+        "Setting_AutoColor": {
+          "rect": [
+            53.21875,
+            564.15625,
+            1045.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Available": {
+          "rect": [
+            53.21875,
+            844.15625,
+            1045.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Music": {
+          "rect": [
+            53.21875,
+            284.15625,
+            1045.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_ShowCompleted": {
+          "rect": [
+            53.21875,
+            704.15625,
+            1045.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Sound": {
+          "rect": [
+            53.21875,
+            424.15625,
+            1045.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsBack": {
+          "rect": [
+            39.21875,
+            43.125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "complete-576",
+      "page": "complete",
+      "title": "作品详情 / 完成",
+      "width": 576,
+      "height": 768,
+      "image": "before/complete-576.png",
+      "meta": "before/complete-576.json",
+      "bounds": "before/complete-576.controls.json",
+      "sha256": "bf23e41177c2b709e059311f91ca6e98a682c7ccb5be77a45f057333c59849fe",
+      "controls": {
+        "CompleteBack": {
+          "rect": [
+            39.21875,
+            43.125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "CompleteHome": {
+          "rect": [
+            53.21875,
+            1099.2762451171875,
+            1045.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 5928
+          }
+        },
+        "NextArtwork": {
+          "rect": [
+            53.21875,
+            1209.2762451171875,
+            514.78125,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3136
+          }
+        },
+        "OpenSettings": {
+          "rect": [
+            1026.78125,
+            39.125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ReplayArtwork": {
+          "rect": [
+            584.0,
+            1209.2762451171875,
+            514.78125,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3120
+          }
+        },
+        "SettingsIcon": {
+          "rect": [
+            1044.78125,
+            57.125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1051,
+              63,
+              1098,
+              111
+            ],
+            "inkPixels": 1154,
+            "bounds": [
+              1051,
+              62,
+              1099,
+              111
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            392.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            760.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-ongoing-576",
+      "page": "collection-ongoing",
+      "title": "收藏 · 进行中",
+      "width": 576,
+      "height": 768,
+      "image": "before/collection-ongoing-576.png",
+      "meta": "before/collection-ongoing-576.json",
+      "bounds": "before/collection-ongoing-576.controls.json",
+      "sha256": "fa25d8efbe43668c217cb60c797d4a9973b533d28b0a76ba17c35c57c56879c8",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            51.21875,
+            53.125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              55,
+              55,
+              119,
+              117
+            ],
+            "inkPixels": 2603,
+            "bounds": [
+              55,
+              55,
+              119,
+              118
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "LevelCard_level_90000002": {
+          "rect": [
+            53.21875,
+            1104.8125,
+            1045.5625,
+            586.65625
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000006": {
+          "rect": [
+            53.21875,
+            494.15625,
+            1045.5625,
+            586.65625
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyCompleted": {
+          "rect": [
+            579.0,
+            298.15625,
+            511.78125,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            61.21875,
+            298.15625,
+            511.78125,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            1026.78125,
+            39.125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1044.78125,
+            57.125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1051,
+              63,
+              1098,
+              111
+            ],
+            "inkPixels": 1154,
+            "bounds": [
+              1051,
+              62,
+              1099,
+              111
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            392.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            760.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "game-settings-576",
+      "page": "game-settings",
+      "title": "编织设置",
+      "width": 576,
+      "height": 768,
+      "image": "before/game-settings-576.png",
+      "meta": "before/game-settings-576.json",
+      "bounds": "before/game-settings-576.controls.json",
+      "sha256": "e00731a9bc1746a18785720806a47c2322e594d4cf8613b8ded21e5668de3a6c",
+      "controls": {
+        "GameAutoSwitch": {
+          "rect": [
+            53.21875,
+            564.15625,
+            1045.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameMusic": {
+          "rect": [
+            53.21875,
+            284.15625,
+            1045.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSettingsBack": {
+          "rect": [
+            39.21875,
+            43.125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSound": {
+          "rect": [
+            53.21875,
+            424.15625,
+            1045.5625,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "calendar-576",
+      "page": "calendar",
+      "title": "日历展开",
+      "width": 576,
+      "height": 768,
+      "image": "before/calendar-576.png",
+      "meta": "before/calendar-576.json",
+      "bounds": "before/calendar-576.controls.json",
+      "sha256": "e80c4af78b6346ef15c543f0fa05abd2a92c3829e5c0e03ac8da86db398a79d0",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            51.21875,
+            53.125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              55,
+              55,
+              119,
+              117
+            ],
+            "inkPixels": 2603,
+            "bounds": [
+              55,
+              55,
+              119,
+              118
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            53.21875,
+            1178.15625,
+            1045.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 5928
+          }
+        },
+        "CloseDailyCalendar": {
+          "rect": [
+            53.21875,
+            1070.15625,
+            1045.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "NextMonth": {
+          "rect": [
+            1010.78125,
+            296.15625,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            1026.78125,
+            39.125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "PreviousMonth": {
+          "rect": [
+            53.21875,
+            296.15625,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1044.78125,
+            57.125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1051,
+              63,
+              1098,
+              111
+            ],
+            "inkPixels": 1154,
+            "bounds": [
+              1051,
+              62,
+              1099,
+              111
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            392.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            760.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-empty-576",
+      "page": "collection-empty",
+      "title": "收藏 · 空态",
+      "width": 576,
+      "height": 768,
+      "image": "before/collection-empty-576.png",
+      "meta": "before/collection-empty-576.json",
+      "bounds": "before/collection-empty-576.controls.json",
+      "sha256": "5414e70074987d3f06005dc1b6cc6044d27f12c1cc459e3771b3f4e521f639b6",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            51.21875,
+            53.125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              55,
+              55,
+              119,
+              117
+            ],
+            "inkPixels": 2603,
+            "bounds": [
+              55,
+              55,
+              119,
+              118
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            53.21875,
+            684.15625,
+            1045.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 5928
+          }
+        },
+        "MyCompleted": {
+          "rect": [
+            579.0,
+            298.15625,
+            511.78125,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            61.21875,
+            298.15625,
+            511.78125,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            1026.78125,
+            39.125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1044.78125,
+            57.125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1051,
+              63,
+              1098,
+              111
+            ],
+            "inkPixels": 1154,
+            "bounds": [
+              1051,
+              62,
+              1099,
+              111
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            392.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            760.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "replay-confirm-576",
+      "page": "replay-confirm",
+      "title": "重玩确认",
+      "width": 576,
+      "height": 768,
+      "image": "before/replay-confirm-576.png",
+      "meta": "before/replay-confirm-576.json",
+      "bounds": "before/replay-confirm-576.controls.json",
+      "sha256": "e03c149b94855730c7480a95ca1ba6167a1d22936510b4e47fea16d347864ad0",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            236.0,
+            829.0,
+            332.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2160
+          }
+        },
+        "DialogConfirm": {
+          "rect": [
+            584.0,
+            829.0,
+            332.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2160
+          }
+        }
+      }
+    },
+    {
+      "id": "exit-confirm-576",
+      "page": "exit-confirm",
+      "title": "退出确认",
+      "width": 576,
+      "height": 768,
+      "image": "before/exit-confirm-576.png",
+      "meta": "before/exit-confirm-576.json",
+      "bounds": "before/exit-confirm-576.controls.json",
+      "sha256": "35e74f5615748369844a9978b6f005402c2aab03dddc8ec4acab29104c62f0ce",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            236.0,
+            829.0,
+            332.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2160
+          }
+        },
+        "DialogConfirm": {
+          "rect": [
+            584.0,
+            829.0,
+            332.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2192
+          }
+        }
+      }
+    },
+    {
+      "id": "save-error-576",
+      "page": "save-error",
+      "title": "保存失败",
+      "width": 576,
+      "height": 768,
+      "image": "before/save-error-576.png",
+      "meta": "before/save-error-576.json",
+      "bounds": "before/save-error-576.controls.json",
+      "sha256": "97582a20224df85ecf5984e21574cc8871f49a52ed77a5e3f146dd914aec5410",
+      "controls": {
+        "RetrySave": {
+          "rect": [
+            584.0,
+            829.0,
+            332.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2192
+          }
+        },
+        "StayHere": {
+          "rect": [
+            236.0,
+            829.0,
+            332.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2160
+          }
+        }
+      }
+    },
+    {
+      "id": "unavailable-576",
+      "page": "unavailable",
+      "title": "作品不可用",
+      "width": 576,
+      "height": 768,
+      "image": "before/unavailable-576.png",
+      "meta": "before/unavailable-576.json",
+      "bounds": "before/unavailable-576.controls.json",
+      "sha256": "82a50c7364ee200f6c66cf3740a73fe3383b4c32a343a7115359d2d5d107026b",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            236.0,
+            829.0,
+            680.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4016
+          }
+        }
+      }
+    },
+    {
+      "id": "finished-now-576",
+      "page": "finished-now",
+      "title": "刚刚完成",
+      "width": 576,
+      "height": 768,
+      "image": "before/finished-now-576.png",
+      "meta": "before/finished-now-576.json",
+      "bounds": "before/finished-now-576.controls.json",
+      "sha256": "e72c60a5144209566f12f0cd5c30e5fc6015e7362ba5ec99b8683e14e744f879",
+      "controls": {
+        "CompleteBack": {
+          "rect": [
+            39.21875,
+            43.125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "CompleteHome": {
+          "rect": [
+            53.21875,
+            1239.2762451171875,
+            1045.5625,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 5928
+          }
+        },
+        "NextArtwork": {
+          "rect": [
+            53.21875,
+            1349.2762451171875,
+            514.78125,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3136
+          }
+        },
+        "OpenSettings": {
+          "rect": [
+            1026.78125,
+            39.125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ReplayArtwork": {
+          "rect": [
+            584.0,
+            1349.2762451171875,
+            514.78125,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 4,
+            "samples": 3120
+          }
+        },
+        "SettingsIcon": {
+          "rect": [
+            1044.78125,
+            57.125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1051,
+              63,
+              1098,
+              111
+            ],
+            "inkPixels": 1154,
+            "bounds": [
+              1051,
+              62,
+              1099,
+              111
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            392.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            24.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            760.0,
+            1404.0,
+            368.0,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "startup-576",
+      "page": "startup",
+      "title": "启动品牌页",
+      "width": 576,
+      "height": 768,
+      "image": "before/startup-576.png",
+      "meta": "before/startup-576.json",
+      "bounds": "before/startup-576.controls.json",
+      "sha256": "42749cdce546938c2cabd6097ed1d908e5d4ffc0ed27de0c71039dda5d5c3b60",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            512.0,
+            636.0,
+            128.0,
+            128.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              520,
+              640,
+              639,
+              757
+            ],
+            "inkPixels": 8723,
+            "bounds": [
+              520,
+              640,
+              639,
+              757
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "library-700",
+      "page": "library",
+      "title": "图库",
+      "width": 700,
+      "height": 740,
+      "image": "before/library-700.png",
+      "meta": "before/library-700.json",
+      "bounds": "before/library-700.controls.json",
+      "sha256": "dc80cf144318679de5b7712e3170f8e598edaff2bfb1e54b2ee6ea4e047db00e",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            84.0,
+            52.53125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              88,
+              54,
+              152,
+              117
+            ],
+            "inkPixels": 2582,
+            "bounds": [
+              88,
+              54,
+              152,
+              117
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "Category_All": {
+          "rect": [
+            86.0,
+            284.15625,
+            88.0,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Animal": {
+          "rect": [
+            180.0,
+            284.15625,
+            159.375,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Mandala": {
+          "rect": [
+            654.53125,
+            284.15625,
+            164.84375,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Nature": {
+          "rect": [
+            345.375,
+            284.15625,
+            142.96875,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Category_Objects": {
+          "rect": [
+            494.34375,
+            284.15625,
+            154.1875,
+            90.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ContinueLast": {
+          "rect": [
+            142.0,
+            619.59375,
+            550.4375,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3312
+          }
+        },
+        "LevelCard_level_90000001": {
+          "rect": [
+            86.0,
+            857.34375,
+            604.0,
+            376.78125
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000002": {
+          "rect": [
+            86.0,
+            1254.125,
+            604.0,
+            376.78125
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000003": {
+          "rect": [
+            710.0,
+            857.34375,
+            604.0,
+            376.78125
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000008": {
+          "rect": [
+            710.0,
+            1254.125,
+            604.0,
+            376.78125
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            1242.0,
+            38.53125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1260.0,
+            56.53125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "inkPixels": 1161,
+            "bounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            484.65625,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            54.0,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            915.3125,
+            1348.0,
+            430.6875,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "daily-700",
+      "page": "daily",
+      "title": "每日",
+      "width": 700,
+      "height": 740,
+      "image": "before/daily-700.png",
+      "meta": "before/daily-700.json",
+      "bounds": "before/daily-700.controls.json",
+      "sha256": "f6165c78f6a9723946244de56032892aade614d4944ba4c5e358495a29d44434",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            84.0,
+            52.53125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              88,
+              54,
+              152,
+              117
+            ],
+            "inkPixels": 2582,
+            "bounds": [
+              88,
+              54,
+              152,
+              117
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            86.0,
+            655.75,
+            1228.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 6888
+          }
+        },
+        "OpenDailyCalendar": {
+          "rect": [
+            102.0,
+            338.15625,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            1242.0,
+            38.53125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1260.0,
+            56.53125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "inkPixels": 1161,
+            "bounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            484.65625,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            54.0,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            915.3125,
+            1348.0,
+            430.6875,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-700",
+      "page": "collection",
+      "title": "收藏 · 已完成",
+      "width": 700,
+      "height": 740,
+      "image": "before/collection-700.png",
+      "meta": "before/collection-700.json",
+      "bounds": "before/collection-700.controls.json",
+      "sha256": "d7ddd57ecc958db0b06f60bbb5d751a20dc3bcf77985db48012fc707cb566812",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            84.0,
+            52.53125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              88,
+              54,
+              152,
+              117
+            ],
+            "inkPixels": 2582,
+            "bounds": [
+              88,
+              54,
+              152,
+              117
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            86.0,
+            1100.40625,
+            1228.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 6888
+          }
+        },
+        "LevelCard_level_90000003": {
+          "rect": [
+            86.0,
+            494.15625,
+            1228.0,
+            572.25
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyCompleted": {
+          "rect": [
+            703.0,
+            298.15625,
+            603.0,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            94.0,
+            298.15625,
+            603.0,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            1242.0,
+            38.53125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1260.0,
+            56.53125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "inkPixels": 1161,
+            "bounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            484.65625,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            54.0,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            915.3125,
+            1348.0,
+            430.6875,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "weave-700",
+      "page": "weave",
+      "title": "编织",
+      "width": 700,
+      "height": 740,
+      "image": "before/weave-700.png",
+      "meta": "before/weave-700.json",
+      "bounds": "before/weave-700.controls.json",
+      "sha256": "13334e7def821c5edf1c25f668a389857bc4ace4307327fa6e6e34a9dab18508",
+      "controls": {
+        "BackHome": {
+          "rect": [
+            74.0,
+            42.53125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_1": {
+          "rect": [
+            86.0,
+            1282.0,
+            198.0,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_2": {
+          "rect": [
+            292.0,
+            1282.0,
+            198.0,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_3": {
+          "rect": [
+            498.0,
+            1282.0,
+            198.0,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_4": {
+          "rect": [
+            704.0,
+            1282.0,
+            198.0,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_5": {
+          "rect": [
+            910.0,
+            1282.0,
+            198.0,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Color_6": {
+          "rect": [
+            1116.0,
+            1282.0,
+            198.0,
+            174.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSettings": {
+          "rect": [
+            1240.0,
+            38.53125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1258.0,
+            56.53125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1264,
+              62,
+              1312,
+              110
+            ],
+            "inkPixels": 1161,
+            "bounds": [
+              1264,
+              62,
+              1312,
+              110
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "settings-700",
+      "page": "settings",
+      "title": "设置",
+      "width": 700,
+      "height": 740,
+      "image": "before/settings-700.png",
+      "meta": "before/settings-700.json",
+      "bounds": "before/settings-700.controls.json",
+      "sha256": "4d65f4f9dd9b1d918097444ae6216bcee0bda4c4f91bda48574d5bae6f42d361",
+      "controls": {
+        "Setting_AutoColor": {
+          "rect": [
+            86.0,
+            564.15625,
+            1228.0,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Available": {
+          "rect": [
+            86.0,
+            844.15625,
+            1228.0,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Music": {
+          "rect": [
+            86.0,
+            284.15625,
+            1228.0,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_ShowCompleted": {
+          "rect": [
+            86.0,
+            704.15625,
+            1228.0,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "Setting_Sound": {
+          "rect": [
+            86.0,
+            424.15625,
+            1228.0,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsBack": {
+          "rect": [
+            72.0,
+            42.53125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "complete-700",
+      "page": "complete",
+      "title": "作品详情 / 完成",
+      "width": 700,
+      "height": 740,
+      "image": "before/complete-700.png",
+      "meta": "before/complete-700.json",
+      "bounds": "before/complete-700.controls.json",
+      "sha256": "963640fd581e75248a652acc8c959f6af6970ecb18a48341807e87c0bb7e0761",
+      "controls": {
+        "CompleteBack": {
+          "rect": [
+            72.0,
+            42.53125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "CompleteHome": {
+          "rect": [
+            86.0,
+            1075.7562255859375,
+            1228.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 6888
+          }
+        },
+        "NextArtwork": {
+          "rect": [
+            86.0,
+            1185.7562255859375,
+            606.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3624
+          }
+        },
+        "OpenSettings": {
+          "rect": [
+            1242.0,
+            38.53125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ReplayArtwork": {
+          "rect": [
+            708.0,
+            1185.7562255859375,
+            606.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3608
+          }
+        },
+        "SettingsIcon": {
+          "rect": [
+            1260.0,
+            56.53125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "inkPixels": 1161,
+            "bounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            484.65625,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            54.0,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            915.3125,
+            1348.0,
+            430.6875,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-ongoing-700",
+      "page": "collection-ongoing",
+      "title": "收藏 · 进行中",
+      "width": 700,
+      "height": 740,
+      "image": "before/collection-ongoing-700.png",
+      "meta": "before/collection-ongoing-700.json",
+      "bounds": "before/collection-ongoing-700.controls.json",
+      "sha256": "8e2d442752f2cf7ed3fd3ce96743d740154129c2854ae4f43984ee0c1e1f7708",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            84.0,
+            52.53125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              88,
+              54,
+              152,
+              117
+            ],
+            "inkPixels": 2582,
+            "bounds": [
+              88,
+              54,
+              152,
+              117
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "LevelCard_level_90000002": {
+          "rect": [
+            86.0,
+            1090.40625,
+            1228.0,
+            572.25
+          ],
+          "hit": true,
+          "button": true
+        },
+        "LevelCard_level_90000006": {
+          "rect": [
+            86.0,
+            494.15625,
+            1228.0,
+            572.25
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyCompleted": {
+          "rect": [
+            703.0,
+            298.15625,
+            603.0,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            94.0,
+            298.15625,
+            603.0,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            1242.0,
+            38.53125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1260.0,
+            56.53125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "inkPixels": 1161,
+            "bounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            484.65625,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            54.0,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            915.3125,
+            1348.0,
+            430.6875,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "game-settings-700",
+      "page": "game-settings",
+      "title": "编织设置",
+      "width": 700,
+      "height": 740,
+      "image": "before/game-settings-700.png",
+      "meta": "before/game-settings-700.json",
+      "bounds": "before/game-settings-700.controls.json",
+      "sha256": "27e2088ca974ed7787c80f90cbc494e8ba897bf2fb5b944bb8dfa2e2a6480a3f",
+      "controls": {
+        "GameAutoSwitch": {
+          "rect": [
+            86.0,
+            564.15625,
+            1228.0,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameMusic": {
+          "rect": [
+            86.0,
+            284.15625,
+            1228.0,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSettingsBack": {
+          "rect": [
+            72.0,
+            42.53125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "GameSound": {
+          "rect": [
+            86.0,
+            424.15625,
+            1228.0,
+            140.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "calendar-700",
+      "page": "calendar",
+      "title": "日历展开",
+      "width": 700,
+      "height": 740,
+      "image": "before/calendar-700.png",
+      "meta": "before/calendar-700.json",
+      "bounds": "before/calendar-700.controls.json",
+      "sha256": "6d12d001a739bf3a05d9d3e905f22f16b37d144f7cd3046ed4008663c5139f21",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            84.0,
+            52.53125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              88,
+              54,
+              152,
+              117
+            ],
+            "inkPixels": 2582,
+            "bounds": [
+              88,
+              54,
+              152,
+              117
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            86.0,
+            1178.15625,
+            1228.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 6888
+          }
+        },
+        "CloseDailyCalendar": {
+          "rect": [
+            86.0,
+            1070.15625,
+            1228.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "NextMonth": {
+          "rect": [
+            1226.0,
+            296.15625,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            1242.0,
+            38.53125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "PreviousMonth": {
+          "rect": [
+            86.0,
+            296.15625,
+            88.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1260.0,
+            56.53125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "inkPixels": 1161,
+            "bounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            484.65625,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            54.0,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            915.3125,
+            1348.0,
+            430.6875,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "collection-empty-700",
+      "page": "collection-empty",
+      "title": "收藏 · 空态",
+      "width": 700,
+      "height": 740,
+      "image": "before/collection-empty-700.png",
+      "meta": "before/collection-empty-700.json",
+      "bounds": "before/collection-empty-700.controls.json",
+      "sha256": "004cc9af34fcaa4af4ac80eb8f20e75e5c80854fe64334de9a98c6f913464826",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            84.0,
+            52.53125,
+            68.0,
+            68.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              88,
+              54,
+              152,
+              117
+            ],
+            "inkPixels": 2582,
+            "bounds": [
+              88,
+              54,
+              152,
+              117
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        },
+        "BrowseLibrary": {
+          "rect": [
+            86.0,
+            684.15625,
+            1228.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 6888
+          }
+        },
+        "MyCompleted": {
+          "rect": [
+            703.0,
+            298.15625,
+            603.0,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "MyInProgress": {
+          "rect": [
+            94.0,
+            298.15625,
+            603.0,
+            82.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "OpenSettings": {
+          "rect": [
+            1242.0,
+            38.53125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "SettingsIcon": {
+          "rect": [
+            1260.0,
+            56.53125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "inkPixels": 1161,
+            "bounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            484.65625,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            54.0,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            915.3125,
+            1348.0,
+            430.6875,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "replay-confirm-700",
+      "page": "replay-confirm",
+      "title": "重玩确认",
+      "width": 700,
+      "height": 740,
+      "image": "before/replay-confirm-700.png",
+      "meta": "before/replay-confirm-700.json",
+      "bounds": "before/replay-confirm-700.controls.json",
+      "sha256": "01a2c5ffcbd1c5eeda3c80e579e22c3fc255b361abbf09dd1e9f9745592e3ece",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            360.0,
+            801.0,
+            332.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2160
+          }
+        },
+        "DialogConfirm": {
+          "rect": [
+            708.0,
+            801.0,
+            332.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2160
+          }
+        }
+      }
+    },
+    {
+      "id": "exit-confirm-700",
+      "page": "exit-confirm",
+      "title": "退出确认",
+      "width": 700,
+      "height": 740,
+      "image": "before/exit-confirm-700.png",
+      "meta": "before/exit-confirm-700.json",
+      "bounds": "before/exit-confirm-700.controls.json",
+      "sha256": "0abe4fa74d7cebf14ac5d26af839cfad7b46b79d29742225cde90b0ad40c7df5",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            360.0,
+            801.0,
+            332.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2160
+          }
+        },
+        "DialogConfirm": {
+          "rect": [
+            708.0,
+            801.0,
+            332.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2192
+          }
+        }
+      }
+    },
+    {
+      "id": "save-error-700",
+      "page": "save-error",
+      "title": "保存失败",
+      "width": 700,
+      "height": 740,
+      "image": "before/save-error-700.png",
+      "meta": "before/save-error-700.json",
+      "bounds": "before/save-error-700.controls.json",
+      "sha256": "983fc7c501b9f5eebb07792f797e987f43ac652015d390fd8d9f3d79936c08ea",
+      "controls": {
+        "RetrySave": {
+          "rect": [
+            708.0,
+            801.0,
+            332.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2192
+          }
+        },
+        "StayHere": {
+          "rect": [
+            360.0,
+            801.0,
+            332.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 2160
+          }
+        }
+      }
+    },
+    {
+      "id": "unavailable-700",
+      "page": "unavailable",
+      "title": "作品不可用",
+      "width": 700,
+      "height": 740,
+      "image": "before/unavailable-700.png",
+      "meta": "before/unavailable-700.json",
+      "bounds": "before/unavailable-700.controls.json",
+      "sha256": "10ce185d7aaa4d7fbb25291e5fe00a971fdab901360979a7b7df41e32d689d31",
+      "controls": {
+        "DialogCancel": {
+          "rect": [
+            360.0,
+            801.0,
+            680.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 4016
+          }
+        }
+      }
+    },
+    {
+      "id": "finished-now-700",
+      "page": "finished-now",
+      "title": "刚刚完成",
+      "width": 700,
+      "height": 740,
+      "image": "before/finished-now-700.png",
+      "meta": "before/finished-now-700.json",
+      "bounds": "before/finished-now-700.controls.json",
+      "sha256": "3a3f333ccdd45bc0d9386d98650619d44292bd0e10c27290d10f27ad6ece842d",
+      "controls": {
+        "CompleteBack": {
+          "rect": [
+            72.0,
+            42.53125,
+            252.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "CompleteHome": {
+          "rect": [
+            86.0,
+            1215.7562255859375,
+            1228.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 6888
+          }
+        },
+        "NextArtwork": {
+          "rect": [
+            86.0,
+            1325.7562255859375,
+            606.0,
+            92.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 1,
+            "samples": 3624
+          }
+        },
+        "OpenSettings": {
+          "rect": [
+            1242.0,
+            38.53125,
+            96.0,
+            96.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "ReplayArtwork": {
+          "rect": [
+            708.0,
+            1325.7562255859375,
+            606.0,
+            88.0
+          ],
+          "hit": true,
+          "button": true,
+          "straightEdge": {
+            "isolated": 0,
+            "samples": 3608
+          }
+        },
+        "SettingsIcon": {
+          "rect": [
+            1260.0,
+            56.53125,
+            60.0,
+            60.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "inkPixels": 1161,
+            "bounds": [
+              1266,
+              62,
+              1314,
+              110
+            ],
+            "hueBands": [
+              120
+            ]
+          }
+        },
+        "TabDaily": {
+          "rect": [
+            484.65625,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabLibrary": {
+          "rect": [
+            54.0,
+            1348.0,
+            430.65625,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        },
+        "TabMy": {
+          "rect": [
+            915.3125,
+            1348.0,
+            430.6875,
+            126.0
+          ],
+          "hit": true,
+          "button": true
+        }
+      }
+    },
+    {
+      "id": "startup-700",
+      "page": "startup",
+      "title": "启动品牌页",
+      "width": 700,
+      "height": 740,
+      "image": "before/startup-700.png",
+      "meta": "before/startup-700.json",
+      "bounds": "before/startup-700.controls.json",
+      "sha256": "7dca7709d18d3391b85c71fb0bed1928626a7342d35b9e467927090a93318208",
+      "controls": {
+        "BrandYarn": {
+          "rect": [
+            636.0,
+            608.0,
+            128.0,
+            128.0
+          ],
+          "hit": false,
+          "button": false,
+          "ink": {
+            "strongInkBounds": [
+              644,
+              612,
+              763,
+              729
+            ],
+            "inkPixels": 8723,
+            "bounds": [
+              644,
+              612,
+              763,
+              729
+            ],
+            "hueBands": [
+              0,
+              30,
+              90,
+              120,
+              150
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "flows": [
+    {
+      "width": 360,
+      "passed": 38,
+      "file": "before/flow-360.json"
+    },
+    {
+      "width": 376,
+      "passed": 38,
+      "file": "before/flow-376.json"
+    },
+    {
+      "width": 390,
+      "passed": 38,
+      "file": "before/flow-390.json"
+    },
+    {
+      "width": 576,
+      "passed": 38,
+      "file": "before/flow-576.json"
+    },
+    {
+      "width": 700,
+      "passed": 38,
+      "file": "before/flow-700.json"
+    }
+  ],
+  "referenceLock": "bc689067bdbfc2ef254c06e99751971fe9816f5e109e80edeaa3098863ea2c96"
+}

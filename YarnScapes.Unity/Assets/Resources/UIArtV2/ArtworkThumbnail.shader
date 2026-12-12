@@ -4,6 +4,7 @@ Shader "YarnScapes/UI/ArtworkThumbnail"
     {
         [PerRendererData] _MainTex("Approved artwork",2D)="white"{}
         _ArtFit("Centered complete artwork size",Vector)=(.55,.94,0,0)
+        _Saturation("Artwork saturation",Range(0,1))=1
         _EdgeBand("Border fabric sampling width",Range(.005,.1))=.035
         _StencilComp("Stencil comparison",Float)=8
         _Stencil("Stencil ID",Float)=0
@@ -30,7 +31,7 @@ Shader "YarnScapes/UI/ArtworkThumbnail"
             #include "UnityUI.cginc"
             sampler2D _MainTex;
             float4 _ArtFit, _ClipRect;
-            float _EdgeBand;
+            float _EdgeBand, _Saturation;
             struct appdata {float4 vertex:POSITION;float2 uv:TEXCOORD0;fixed4 color:COLOR;};
             struct v2f {float4 pos:SV_POSITION;float2 uv:TEXCOORD0;float4 world:TEXCOORD1;fixed4 color:COLOR;};
             v2f vert(appdata v) {v2f o;o.world=v.vertex;o.pos=UnityObjectToClipPos(v.vertex);o.uv=v.uv;o.color=v.color;return o;}
@@ -64,6 +65,8 @@ Shader "YarnScapes/UI/ArtworkThumbnail"
                 if(source.y<0||source.y>1)band.y=FabricBand(saturate(source),float2(0,source.y<0?1:-1));
                 source=float2(BorderCoordinate(source.x,band.x),BorderCoordinate(source.y,band.y));
                 fixed4 color=tex2D(_MainTex,source)*i.color;
+                float gray=dot(color.rgb,float3(.299,.587,.114));
+                color.rgb=lerp(gray.xxx,color.rgb,_Saturation);
                 #ifdef UNITY_UI_CLIP_RECT
                 color.a*=UnityGet2DClipping(i.world.xy,_ClipRect);
                 #endif

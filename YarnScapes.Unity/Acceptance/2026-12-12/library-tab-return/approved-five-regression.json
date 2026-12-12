@@ -1,0 +1,71 @@
+{
+  "reference": "../warm-library-game/actual",
+  "scope": "Fixed Bootstrap Player vs previous approved-layout game captures, same fixture, runtime viewport scale",
+  "cases": [
+    {
+      "image": "library-360.png",
+      "pixelSize": [
+        720,
+        1600
+      ],
+      "buildGuid": "562a3d8c6664429295532fe076f0c7f3",
+      "previousPngSha256": "2b774fa22ad7aad7c1c048f1b52dda3c8aa4f5b736e6e975b10aa77e5da83258",
+      "newPngSha256": "2b774fa22ad7aad7c1c048f1b52dda3c8aa4f5b736e6e975b10aa77e5da83258",
+      "exactPixels": true,
+      "passedInteractions": 14,
+      "totalInteractions": 14
+    },
+    {
+      "image": "library-376.png",
+      "pixelSize": [
+        752,
+        1336
+      ],
+      "buildGuid": "562a3d8c6664429295532fe076f0c7f3",
+      "previousPngSha256": "c430a0bf2bbaf37e0e1141bf1101d5839f70e4d284bd15bb71ec51c0a4325e11",
+      "newPngSha256": "c430a0bf2bbaf37e0e1141bf1101d5839f70e4d284bd15bb71ec51c0a4325e11",
+      "exactPixels": true,
+      "passedInteractions": 24,
+      "totalInteractions": 24
+    },
+    {
+      "image": "library-390.png",
+      "pixelSize": [
+        780,
+        1688
+      ],
+      "buildGuid": "562a3d8c6664429295532fe076f0c7f3",
+      "previousPngSha256": "6308881469d43060f3ce69cebac63799cd4986cc573a5ab5415fe265c767e77b",
+      "newPngSha256": "6308881469d43060f3ce69cebac63799cd4986cc573a5ab5415fe265c767e77b",
+      "exactPixels": true,
+      "passedInteractions": 14,
+      "totalInteractions": 14
+    },
+    {
+      "image": "library-576.png",
+      "pixelSize": [
+        1152,
+        1536
+      ],
+      "buildGuid": "562a3d8c6664429295532fe076f0c7f3",
+      "previousPngSha256": "f3b2e42a820398ce51fb42628b96c557a43586c2a900ce14e5e077ac34c9277c",
+      "newPngSha256": "f3b2e42a820398ce51fb42628b96c557a43586c2a900ce14e5e077ac34c9277c",
+      "exactPixels": true,
+      "passedInteractions": 14,
+      "totalInteractions": 14
+    },
+    {
+      "image": "library-700.png",
+      "pixelSize": [
+        1400,
+        1480
+      ],
+      "buildGuid": "562a3d8c6664429295532fe076f0c7f3",
+      "previousPngSha256": "f70a5fafb9854e38a58db2ad4cd33109af56ac693f718859e3dcbc67f575c915",
+      "newPngSha256": "f70a5fafb9854e38a58db2ad4cd33109af56ac693f718859e3dcbc67f575c915",
+      "exactPixels": true,
+      "passedInteractions": 14,
+      "totalInteractions": 14
+    }
+  ]
+}

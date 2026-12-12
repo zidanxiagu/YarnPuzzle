@@ -1,0 +1,41 @@
+{
+    "source": "unity-bootstrap",
+    "fixtureId": "warm-sunflower-240-v1",
+    "captureMethod": "ScreenCapture.CaptureScreenshotAsTexture",
+    "page": "weave",
+    "sha256": "3eefa4a6720242e86204d54c40a82b3a88fe1bab6aa32938200fd40aea9dc78e",
+    "unityVersion": "2022.3.62f2",
+    "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+    "scene": "Bootstrap",
+    "graphicsDevice": "Apple M1 Max",
+    "dpr": 2,
+    "logicalWidth": 700,
+    "logicalHeight": 740,
+    "pixelWidth": 1400,
+    "pixelHeight": 1480,
+    "referenceOverlayVisible": false,
+    "safeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1400.0,
+        "height": 1480.0
+    },
+    "state": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "Sunflower",
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "empty": false
+    }
+}

@@ -1,0 +1,278 @@
+{
+    "screenshotSHA256": "1f18e0ecc3bad7917f603e05cfd5349bcede5fed3ad17a5c0dbb6197add06f94",
+    "buildGUID": "15e463a8031e44a2a7e1a913fc1c9863",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "BackLabel",
+            "owner": "BackHome",
+            "text": "Library",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 78.0,
+                "y": 48.78125,
+                "width": 200.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Number",
+            "owner": "Color_1",
+            "text": "1",
+            "asset": "WarmSpoolFiguresMedium",
+            "ink": "000000FF",
+            "fontSize": 14.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 54.3125,
+                "y": 1517.3125,
+                "width": 48.0,
+                "height": 48.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_2",
+            "text": "2",
+            "asset": "WarmSpoolFiguresMedium",
+            "ink": "FFFFFFFF",
+            "fontSize": 14.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 166.96875,
+                "y": 1517.3125,
+                "width": 48.0,
+                "height": 48.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_3",
+            "text": "3",
+            "asset": "WarmSpoolFiguresMedium",
+            "ink": "000000FF",
+            "fontSize": 14.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 279.65625,
+                "y": 1517.34375,
+                "width": 48.0,
+                "height": 48.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_4",
+            "text": "4",
+            "asset": "WarmSpoolFiguresMedium",
+            "ink": "000000FF",
+            "fontSize": 14.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 392.3125,
+                "y": 1517.3125,
+                "width": 48.0,
+                "height": 48.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_5",
+            "text": "5",
+            "asset": "WarmSpoolFiguresMedium",
+            "ink": "FFFFFFFF",
+            "fontSize": 14.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 504.96875,
+                "y": 1517.3125,
+                "width": 48.0,
+                "height": 48.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_6",
+            "text": "6",
+            "asset": "WarmSpoolFiguresMedium",
+            "ink": "000000FF",
+            "fontSize": 14.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 617.65625,
+                "y": 1517.34375,
+                "width": 48.0,
+                "height": 48.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "SettingName",
+            "owner": "GameAutoSwitch",
+            "text": "Auto-select next color",
+            "asset": "PageRubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 33.25,
+                "y": 551.75,
+                "width": 555.5,
+                "height": 138.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "SettingName",
+            "owner": "GameMusic",
+            "text": "Music",
+            "asset": "PageRubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 33.25,
+                "y": 271.75,
+                "width": 555.5,
+                "height": 138.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "BackLabel",
+            "owner": "GameSettingsBack",
+            "text": "Weaving",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 71.25,
+                "y": 48.78125,
+                "width": 200.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "SettingName",
+            "owner": "GameSound",
+            "text": "Weaving sounds",
+            "asset": "PageRubik-Regular",
+            "ink": "34443CFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 33.25,
+                "y": 411.75,
+                "width": 555.5,
+                "height": 138.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "SelectedSpool",
+            "owner": "PaletteHeader",
+            "text": "Spool 2 selected",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 26.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 372.9599914550781,
+                "y": 1326.8125,
+                "width": 311.0400085449219,
+                "height": 57.1875
+            },
+            "isSpool": false
+        },
+        {
+            "id": "YarnColors",
+            "owner": "PaletteHeader",
+            "text": "Yarn colors",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 52.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.0,
+                "y": 1324.8125,
+                "width": 362.8800048828125,
+                "height": 57.1875
+            },
+            "isSpool": false
+        },
+        {
+            "id": "heading",
+            "owner": "SettingsScrollBody",
+            "text": "Settings",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 86.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 33.25,
+                "y": 160.0,
+                "width": 653.5,
+                "height": 87.75
+            },
+            "isSpool": false
+        },
+        {
+            "id": "StitchProgress",
+            "owner": "WeaveChrome",
+            "text": "240 / 720 stitches",
+            "asset": "WarmProgressFiguresRegular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 40.0,
+                "y": 267.5,
+                "width": 640.0,
+                "height": 34.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "WeaveTitle",
+            "owner": "WeaveChrome",
+            "text": "Sunflower",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 76.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 40.0,
+                "y": 164.0,
+                "width": 640.0,
+                "height": 77.5
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 1296.8125,
+        "width": 720.0,
+        "height": 303.1875
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 44.0,
+        "y": 367.5,
+        "width": 632.0,
+        "height": 885.3125
+    }
+}

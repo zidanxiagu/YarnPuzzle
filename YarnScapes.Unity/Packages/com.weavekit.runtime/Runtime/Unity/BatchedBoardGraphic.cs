@@ -10,7 +10,7 @@ namespace WeaveKit.Unity
     public sealed class BatchedBoardGraphic : MaskableGraphic
     {
         public const int CellsPerBatch = 1024;
-        public enum Layer { Unfilled, Restored, Numbers }
+        public enum Layer { Unfilled, Restored, Numbers, SelectedNumbers, UnselectedNumbers }
         private GridDefinition grid;
         private BoardState state;
         private bool[] geometryReady;
@@ -22,16 +22,23 @@ namespace WeaveKit.Unity
         private bool populating;
         private readonly UIVertex[] quad = new UIVertex[4];
         private string[] labels;
+        private bool IsNumberLayer => layer == Layer.Numbers || layer == Layer.SelectedNumbers || layer == Layer.UnselectedNumbers;
 
-        public override Texture mainTexture => layer == Layer.Numbers && font != null
+        public override Texture mainTexture => IsNumberLayer && font != null
             ? font.material.mainTexture : atlas != null ? atlas
             : settings?.FallbackSprite != null ? settings.FallbackSprite.texture : base.mainTexture;
 
         public void Initialize(GridDefinition definition, BoardState progress, bool[] rendered,
             BoardViewSettings options, Layer kind, int first)
         {
+            Initialize(definition, progress, rendered, options, kind, first, CellsPerBatch);
+        }
+
+        internal void Initialize(GridDefinition definition, BoardState progress, bool[] rendered,
+            BoardViewSettings options, Layer kind, int first, int batchSize)
+        {
             grid = definition; state = progress; geometryReady = rendered; settings = options;
-            layer = kind; start = first; end = Mathf.Min(first + CellsPerBatch, grid.Cells.Count);
+            layer = kind; start = first; end = Mathf.Min(first + batchSize, grid.Cells.Count);
             font = options.Font;
             // The temporary restored surface uses the same gray knit with the display dye,
             // so its colors agree with the final wool even when the source art uses other dyes.
@@ -53,7 +60,7 @@ namespace WeaveKit.Unity
         protected override void OnDisable() { Font.textureRebuilt -= FontRebuilt; base.OnDisable(); }
         private void FontRebuilt(Font changed)
         {
-            if (changed != font || layer != Layer.Numbers || populating || !IsActive()) return;
+            if (changed != font || !IsNumberLayer || populating || !IsActive()) return;
             if (CanvasUpdateRegistry.IsRebuildingGraphics() || CanvasUpdateRegistry.IsRebuildingLayout()) UpdateGeometry();
             else SetAllDirty();
         }
@@ -65,14 +72,16 @@ namespace WeaveKit.Unity
             var rect = rectTransform.rect;
             var width = rect.width / grid.Width;
             var height = rect.height / grid.Height;
+            var keyline = layer == Layer.SelectedNumbers || layer == Layer.UnselectedNumbers ? Mathf.Min(width, height) * .055f : 0f;
+            var numberWidth = width * .96f - 2f * keyline;
             var fontSize = Mathf.Max(1, Mathf.RoundToInt(settings.Width / grid.Width * .64f * 6));
             populating = true;
             try
             {
-                if (layer == Layer.Numbers)
+                if (IsNumberLayer)
                 {
                     if (font == null) return;
-                    font.RequestCharactersInTexture("0123456789", fontSize, FontStyle.Bold);
+                    font.RequestCharactersInTexture("0123456789", fontSize, settings.NumberFontStyle);
                 }
                 for (var index = start; index < end; index++)
                 {
@@ -85,10 +94,12 @@ namespace WeaveKit.Unity
                     var x = index % grid.Width; var y = index / grid.Width;
                     var left = rect.xMin + x * width; var top = rect.yMax - y * height;
                     var isSelected = grid.Cells[index] == selected;
-                    if (layer == Layer.Numbers)
+                    if (IsNumberLayer)
                     {
-                        AddNumber(vh, labels[grid.Cells[index]], fontSize, left + width * .5f, top - height * .5f,
-                            isSelected ? settings.SelectedNumberColor : settings.NumberColor);
+                        if ((layer == Layer.SelectedNumbers && !isSelected) || (layer == Layer.UnselectedNumbers && isSelected)) continue;
+                        AddNumber(vh, labels[grid.Cells[index]], fontSize, numberWidth, left + width * .5f, top - height * .5f,
+                            isSelected ? settings.SelectedNumberColor : settings.NumberColor,
+                            layer == Layer.UnselectedNumbers ? keyline : 0f);
                         continue;
                     }
                     var tint = layer == Layer.Restored ? settings.Palette[grid.Cells[index]]
@@ -110,22 +121,40 @@ namespace WeaveKit.Unity
             finally { populating = false; }
         }
 
-        private void AddNumber(VertexHelper vh, string text, int size, float centerX, float centerY, Color tint)
+        private void AddNumber(VertexHelper vh, string text, int size, float availableWidth, float centerX, float centerY, Color tint, float outline)
         {
             var advance = 0f; var minY = int.MaxValue; var maxY = int.MinValue;
             foreach (var c in text)
-                if (font.GetCharacterInfo(c, out var glyph, size, FontStyle.Bold))
+                if (font.GetCharacterInfo(c, out var glyph, size, settings.NumberFontStyle))
                 { advance += glyph.advance; minY = Mathf.Min(minY, glyph.minY); maxY = Mathf.Max(maxY, glyph.maxY); }
-            if (minY == int.MaxValue) return;
-            var x = centerX - advance / 12f;
-            var baseline = centerY - (minY + maxY) / 12f;
+            if (minY == int.MaxValue || availableWidth <= 0) return;
+            // Keep one atlas size across the board. Only wide labels shrink, and switching
+            // spools preserves their size because both states reserve the same keyline space.
+            var divisor = text.Length > 2 ? Mathf.Max(6f, advance / availableWidth) : 6f;
+            var x = centerX - advance / (2f * divisor);
+            var baseline = centerY - (minY + maxY) / (2f * divisor);
             foreach (var c in text)
-                if (font.GetCharacterInfo(c, out var glyph, size, FontStyle.Bold))
+                if (font.GetCharacterInfo(c, out var glyph, size, settings.NumberFontStyle))
                 {
-                    AddQuad(vh, x + glyph.minX / 6f, baseline + glyph.minY / 6f,
-                        x + glyph.maxX / 6f, baseline + glyph.maxY / 6f, tint,
-                        glyph.uvBottomLeft, glyph.uvTopLeft, glyph.uvTopRight, glyph.uvBottomRight);
-                    x += glyph.advance / 6f;
+                    float left = x + glyph.minX / divisor, right = x + glyph.maxX / divisor;
+                    float bottom = baseline + glyph.minY / divisor, top = baseline + glyph.maxY / divisor;
+                    // A local light keyline separates dark ink from shadows in the wool.
+                    // Only the glyph silhouette is redrawn; gaps in the number still show the fabric.
+                    if (outline > 0)
+                    {
+                        AddGlyph(-outline, 0f, Color.white);
+                        AddGlyph(outline, 0f, Color.white);
+                        AddGlyph(0f, -outline, Color.white);
+                        AddGlyph(0f, outline, Color.white);
+                    }
+                    AddGlyph(0f, 0f, tint);
+
+                    void AddGlyph(float dx, float dy, Color color)
+                    {
+                        AddQuad(vh, left + dx, bottom + dy, right + dx, top + dy, color,
+                            glyph.uvBottomLeft, glyph.uvTopLeft, glyph.uvTopRight, glyph.uvBottomRight);
+                    }
+                    x += glyph.advance / divisor;
                 }
         }
 

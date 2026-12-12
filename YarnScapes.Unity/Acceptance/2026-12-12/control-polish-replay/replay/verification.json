@@ -1,0 +1,77 @@
+{
+  "unityVersion": "2022.3.62f2",
+  "scene": "Bootstrap",
+  "playerBuildGUID": "c128b3f1ab6344f0aaa57351d5c26182",
+  "source": "Assets/Scripts/Presentation/WarmSpoolNumerals.cs",
+  "rootCause": "The procedural spool-number MaskableGraphic had no declared CanvasRenderer dependency. Editor UGUI RectMask2D clipped the new graphic during board initialization and attempted EnableRectClipping on a missing component.",
+  "fix": "The number component now declares RequireComponent(typeof(CanvasRenderer)), so each instance has its renderer before any clipping or mesh update.",
+  "controls": [
+    "TabMy",
+    "MyCompleted",
+    "LevelCard_level_90000003",
+    "ReplayArtwork",
+    "DialogCancel",
+    "ReplayArtwork",
+    "DialogConfirm",
+    "Color_5",
+    "tap board cell 508",
+    "BackHome",
+    "MyInProgress",
+    "LevelCard_level_90000003",
+    "BackHome"
+  ],
+  "tests": {
+    "editorUnfixedExit": 2,
+    "editorFixedExit": 0,
+    "standaloneFixedExit": 0,
+    "componentRegressionChecks": 8
+  },
+  "logs": {
+    "user-editor": {
+      "matchingExceptionCountAtRead": 17584
+    },
+    "isolated-editor-before": {
+      "matchingExceptionCountAtRead": 9
+    },
+    "isolated-editor-after": {
+      "matchingExceptionCountAtRead": 0
+    },
+    "isolated-player": {
+      "matchingExceptionCountAtRead": 0
+    },
+    "previous-standard-player": {
+      "matchingExceptionCountAtRead": 0
+    }
+  },
+  "isolatedDiskResults": {
+    "after": {
+      "level_90000006": {
+        "completed": false,
+        "filledCount": 240,
+        "indexDigest": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341"
+      },
+      "level_90000003": {
+        "completed": false,
+        "filledCount": 1,
+        "indexDigest": "ecac903ea62dc1d5446a88330af0a17ce89c7787e5aaf450113a4a426813e3cc"
+      }
+    },
+    "player": {
+      "level_90000006": {
+        "completed": false,
+        "filledCount": 240,
+        "indexDigest": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341"
+      },
+      "level_90000003": {
+        "completed": false,
+        "filledCount": 1,
+        "indexDigest": "ecac903ea62dc1d5446a88330af0a17ce89c7787e5aaf450113a4a426813e3cc"
+      }
+    }
+  },
+  "isolation": "The two editor runs used the same temporary project and Play Mode Game View. The before/after builds differ only by the production RequireComponent fix. Each run seeded a separate capture fixture. Player tests also used an isolated fixture. The default user save was not opened.",
+  "reproduceStandalone": "--approved-warm-output <fresh directory> --warm-replay-review",
+  "reproduceEditorComponent": "YarnScapes.Editor.UIGraphicDependencyVerification.Verify",
+  "editorProbe": "In the disposable project, allow only the explicit --warm-replay-review branch in the existing standalone capture guard, and return its exit code using EditorApplication.Exit. The existing LibraryTabGameViewProof.Run opened Bootstrap in an actual Unity Game View. The Play Mode driver used EventSystem raycasts and complete down/up/click events.",
+  "existingObjects": "WarmSpoolNumerals.OnEnable also repairs legacy instances before the base MaskableGraphic registers clipping. See live-editor-recovery.json for actual Editor reload and same-domain outcomes."
+}

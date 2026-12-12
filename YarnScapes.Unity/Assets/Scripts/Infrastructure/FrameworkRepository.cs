@@ -29,8 +29,11 @@ namespace YarnScapes.Infrastructure
         public CatalogLevel Find(string id) => id != null && levels.TryGetValue(id, out var item) ? item : null;
         public IEnumerable<CatalogLevel> Category(string name, bool onlyAvailable)
         {
-            var category = Catalog.categories.FirstOrDefault(x => x.name == name);
+            bool entireLibrary = name == "All";
+            var category = Catalog.categories.FirstOrDefault(x => x.name == (entireLibrary ? Config.defaultCategory : name));
             var result = category == null ? Catalog.levels : category.levelIds.Select(Find).Where(x => x != null);
+            if (entireLibrary && category != null)
+                result = result.Concat(Catalog.levels).GroupBy(level => level.levelId).Select(group => group.First());
             return result.Where(x => !onlyAvailable || x.available);
         }
         public CatalogLevel NextAvailable(string id, string category)

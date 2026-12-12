@@ -1,0 +1,88 @@
+{
+  "viewportLogical": [
+    376,
+    668
+  ],
+  "screenPixels": [
+    752,
+    1336
+  ],
+  "title": "Sunflower with Butterflies in the Garden",
+  "method": "macOS Vision accurate English recognition on native screenshot crops of the WeaveTitle RectTransform. The progress gap is measured from its lower edge to the StitchProgress RectTransform.",
+  "captures": {
+    "before": {
+      "buildGUID": "faadb5ebe0834583a2e1846231b67e38",
+      "screenshotSHA256": "c8782200172a5bbac1c51fdd3ffb1e7626bf229f9916c4620b102330df05d868",
+      "screenshotCrop": "before.png",
+      "cropSHA256": "7ac21674d58fd26bdb0c059467cacf7f8c9bd143c06f5e60a56e4aede5d141d2",
+      "recognizedTitleLines": [
+        "Sunflower with",
+        "Butterflies in the"
+      ],
+      "lastWord": "the",
+      "titleBoundsPixels": {
+        "x": 40.0,
+        "y": 128.0,
+        "width": 672.0,
+        "height": 161.0625
+      },
+      "progressBoundsPixels": {
+        "x": 40.0,
+        "y": 315.0625,
+        "width": 672.0,
+        "height": 34.0
+      },
+      "gapPhysicalPixels": 26.0
+    },
+    "mac-coretext": {
+      "buildGUID": "3b22095cc3074f6492ceddbbe26123e9",
+      "screenshotSHA256": "979d0caefd46c116b91b11fa0364f27f8c7a4b13e7517aff773b5a3c03ef7e89",
+      "screenshotCrop": "mac-coretext.png",
+      "cropSHA256": "4d01f52383e1978dc1266fb981118d3184f4210824e52f57f49f88b81f3b0b03",
+      "recognizedTitleLines": [
+        "Sunflower with",
+        "Butterflies in the",
+        "Garden"
+      ],
+      "lastWord": "Garden",
+      "titleBoundsPixels": {
+        "x": 40.0,
+        "y": 128.0,
+        "width": 672.0,
+        "height": 272.0
+      },
+      "progressBoundsPixels": {
+        "x": 40.0,
+        "y": 426.0,
+        "width": 672.0,
+        "height": 34.0
+      },
+      "gapPhysicalPixels": 26.0
+    },
+    "shipping-rubik": {
+      "buildGUID": "407bd6edd24040e4af01d4812911cd15",
+      "screenshotSHA256": "6b82e1adb94b3c10c50baeb0db511cd99821a7166b5af7d9b0cc82bac908953d",
+      "screenshotCrop": "shipping-rubik.png",
+      "cropSHA256": "7011b928bc8dd0e6679529227b62646d7f19a1a12f04ea4017ca8ec9b6dc803f",
+      "recognizedTitleLines": [
+        "Sunflower with",
+        "Butterflies in the",
+        "Garden"
+      ],
+      "lastWord": "Garden",
+      "titleBoundsPixels": {
+        "x": 40.0,
+        "y": 128.0,
+        "width": 672.0,
+        "height": 281.0
+      },
+      "progressBoundsPixels": {
+        "x": 40.0,
+        "y": 435.0,
+        "width": 672.0,
+        "height": 34.0
+      },
+      "gapPhysicalPixels": 26.0
+    }
+  }
+}

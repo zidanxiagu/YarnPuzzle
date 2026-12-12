@@ -1,0 +1,47 @@
+@font-face {
+  font-family: "Rubik Navigation";
+  src: url("../../../../Assets/Resources/Fonts/Rubik-Bold.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+.footer a,
+.footer a.active {
+  gap: 2px;
+  font-family: "Rubik Navigation", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 15px;
+  line-height: 18px;
+  font-weight: 700;
+  color: #425950;
+}
+
+.footer .nav-art {
+  display: block;
+  flex: none;
+  width: 49px;
+  height: 31px;
+  color: #496058;
+}
+
+.footer .nav-art-halo {
+  fill: transparent;
+}
+
+.footer a.active,
+.footer a.active .nav-art {
+  color: var(--accent);
+}
+
+.footer a.active::before {
+  content: none;
+}
+
+.footer a.active .nav-art-halo {
+  fill: #e1f1e7;
+}
+
+.footer a:focus-visible {
+  border-radius: 8px;
+  outline-offset: -3px;
+}

@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "id": "library-390",
+      "width": 780,
+      "height": 1688,
+      "glyphs": [
+        {
+          "asset": "library-active",
+          "x": 98,
+          "y": 1568,
+          "crop": [
+            97,
+            1568,
+            195,
+            1630
+          ]
+        }
+      ]
+    }
+  ]
+}

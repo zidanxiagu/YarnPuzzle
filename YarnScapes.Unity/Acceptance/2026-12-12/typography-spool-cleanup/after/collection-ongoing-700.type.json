@@ -1,0 +1,209 @@
+{
+    "screenshotSHA256": "4dfc0eccf3eca365226733fde2ca26bcdfc90fb1b1903ff17f957254b3a1a823",
+    "buildGUID": "d678010448b14b30802b622a50745a65",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "BrandName",
+            "owner": "CollectionScrollBody",
+            "text": "YarnScapes",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 38.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 164.0,
+                "y": 67.53125,
+                "width": 272.0,
+                "height": 38.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "heading",
+            "owner": "CollectionScrollBody",
+            "text": "Collection",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 92.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 150.0,
+                "width": 1228.0,
+                "height": 93.8125
+            },
+            "isSpool": false
+        },
+        {
+            "id": "summary",
+            "owner": "CollectionScrollBody",
+            "text": "2 pieces in progress",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 86.0,
+                "y": 417.8125,
+                "width": 1228.0,
+                "height": 34.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceAction",
+            "owner": "LevelCard_level_90000006",
+            "text": "Continue",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 1114.0,
+                "y": 973.15625,
+                "width": 122.0,
+                "height": 34.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceCategory",
+            "owner": "LevelCard_level_90000006",
+            "text": "Nature",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 118.0,
+                "y": 973.15625,
+                "width": 976.0,
+                "height": 34.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000006",
+            "text": "Sunflower",
+            "asset": "PageRubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 44.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 118.0,
+                "y": 900.15625,
+                "width": 1164.0,
+                "height": 56.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "MyCompleted",
+            "text": "Completed",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 30.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 703.0,
+                "y": 281.3125,
+                "width": 603.0,
+                "height": 82.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "MyInProgress",
+            "text": "In progress",
+            "asset": "PageRubik-Medium",
+            "ink": "FFFFFFFF",
+            "fontSize": 30.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 94.0,
+                "y": 281.3125,
+                "width": 603.0,
+                "height": 82.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-daily-label",
+            "owner": "TabDaily",
+            "text": "Daily",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 484.65625,
+                "y": 1426.0,
+                "width": 430.65625,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-home-label",
+            "owner": "TabLibrary",
+            "text": "Library",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 54.0,
+                "y": 1426.0,
+                "width": 430.65625,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-collection-label",
+            "owner": "TabMy",
+            "text": "Collection",
+            "asset": "Rubik-Bold",
+            "ink": "26704D00",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 915.3125,
+                "y": 1426.0,
+                "width": 430.6875,
+                "height": 36.0
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

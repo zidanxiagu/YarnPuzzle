@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>作品完成动画 · YarnScapes</title>
+<link rel="stylesheet" href="media/rubik.css"><link rel="stylesheet" href="review.css"></head><body>
+<main><header><p class="brand">YarnScapes</p><h1>作品完成动画</h1><p class="intro">A 版已选。穿针实录配木管与拨弦。</p></header>
+<div class="choices" role="group" aria-label="选择结算方案">
+<button class="choice" data-id="a" aria-pressed="true"><img src="media/peak-a.jpg" alt="镜头拉远后的整幅织片和两侧彩带"><span><b>A　收紧最后一针</b><small>已选 · 4.60 秒</small></span></button>
+<button class="choice" data-id="b" aria-pressed="false"><img src="media/peak-b.jpg" alt="作品周围的三簇彩色线花"><span><b>B　线轴开花</b><small>3.40 秒</small></span></button>
+<button class="choice" data-id="c" aria-pressed="false"><img src="media/peak-c.jpg" alt="织物固定在布面收藏册中"><span><b>C　缝进收藏册</b><small>3.55 秒</small></span></button></div>
+<section class="work"><div class="player"><canvas id="view" width="780" height="1688" role="img" aria-label="橘猫作品结算动效样稿"></canvas></div>
+<div class="notes"><h2 id="name"></h2><p id="description"></p>
+<div class="transport"><button id="play" class="primary">播放</button><button id="tail">看尾段</button><button id="again">重播</button><button id="skip">跳到结果</button></div>
+<label class="timeline"><span>时间</span><input type="range" id="scrub" min="0" max="3" step="0.01" value="0"><output id="time">0.00 s</output></label>
+<div class="opts"><label><input type="checkbox" id="sound">声音</label><label><input type="checkbox" id="reduce">减弱动态</label><label>速度 <select id="speed"><option value="1">1×</option><option value="0.5">0.5×</option></select></label></div>
+<h3>分镜与节奏</h3><div id="beats" role="group" aria-label="跳到对应分镜"></div>
+<dl><dt>声音与触感</dt><dd id="senses"></dd><dt>适用场景</dt><dd id="use"></dd></dl>
+<a id="movie">打开带声音的视频</a>　<a href="wave-demo.html" id="waveDemo">用不同图片试波浪</a>　<a href="media/three-together.mp4">三版并排播放（静音）</a>
+<details id="auditions" class="auditions" hidden><summary>单独试听与波动对比</summary>
+<nav aria-label="已选音效与波动对比"><a href="media/a-needle.wav">单听穿针</a><a href="media/a-cloth-finale.mp4">结算尾段 · 木管与拨弦</a><a href="media/a-wave-comparison.mp4">上版与本版波动对比</a></nav>
+<p>穿针取样自 joesgarage 和 alisss77 的现场录音，经剪辑和均衡处理。奖励音使用 CC0 乐器单音编曲。<a href="https://freesound.org/people/joesgarage/sounds/563779/">刺绣录音</a> · <a href="https://freesound.org/people/alisss77/sounds/409164/">抽线录音</a> · <a href="https://github.com/sgossner/VSCO-2-CE">乐器采样库</a></p></details></div></section>
+<section class="rules"><h2>完成与收录规则</h2><div class="rulegrid"><article><h3>最后一针落定</h3><p>针数从 534 到 535，立即显示满进度。正式实现应先保存完成记录，保存成功后显示收录状态；保存失败留在作品上重试。</p></article><article><h3>把操作权交回玩家</h3><p>动效可跳过。跳过后停止后续声音和振动，直接到结算页。玩家可静看完整作品，再选下一幅或查看收藏。</p></article><article><h3>重织与减弱动态</h3><p>重织仍有收针反馈，同一作品只占一个收藏位。减弱动态用约 0.35 秒静态淡换，保留成品，关闭推镜、织片抖动、彩带和振动。</p></article></div><p class="foot">独立概念样稿。声音可试听，触感为真机实现建议；样稿使用原作品和模拟收录状态。</p></section>
+</main><script src="media/kitten-pixels.js"></script><script src="stage.js"></script><script src="ribbons.js"></script><script src="cloth.js"></script><script src="a.js"></script><script src="b.js"></script><script src="c.js"></script><script src="review.js"></script></body></html>

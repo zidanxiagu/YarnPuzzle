@@ -1,0 +1,90 @@
+{
+  "scope": "Real Bootstrap. Ordinary macOS Player with shipping fallback fonts; separate fixed-resolution Unity Editor play-mode input on two high-DPI presets.",
+  "shippingBuildGUID": "303e32a1c0e2408a830ded058014c31b",
+  "shippingCaptures": 80,
+  "shippingInteractions": 150,
+  "release": [
+    {
+      "width": 360,
+      "height": 800,
+      "passed": 30,
+      "raw": "runtime/release-flow-360.json",
+      "fonts": [
+        "Rubik Medium (fallback)",
+        "Rubik Bold (fallback)"
+      ]
+    },
+    {
+      "width": 376,
+      "height": 668,
+      "passed": 30,
+      "raw": "runtime/release-flow-376.json",
+      "fonts": [
+        "Rubik Medium (fallback)",
+        "Rubik Bold (fallback)"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "passed": 30,
+      "raw": "runtime/release-flow-390.json",
+      "fonts": [
+        "Rubik Medium (fallback)",
+        "Rubik Bold (fallback)"
+      ]
+    },
+    {
+      "width": 576,
+      "height": 768,
+      "passed": 30,
+      "raw": "runtime/release-flow-576.json",
+      "fonts": [
+        "Rubik Medium (fallback)",
+        "Rubik Bold (fallback)"
+      ]
+    },
+    {
+      "width": 700,
+      "height": 740,
+      "passed": 30,
+      "raw": "runtime/release-flow-700.json",
+      "fonts": [
+        "Rubik Medium (fallback)",
+        "Rubik Bold (fallback)"
+      ]
+    }
+  ],
+  "highResolutionEditor": [
+    {
+      "width": 1080,
+      "height": 2340,
+      "logicalViewport": {
+        "x": 360.0,
+        "y": 780.0
+      },
+      "canvasScale": 3.0,
+      "contentWidthFraction": 1.0,
+      "visibleCards": 4,
+      "returnTrips": 4,
+      "allPngsIdentical": true,
+      "secondaryScaleAndFooterMatch": true,
+      "raw": "runtime/editor-1080x2340.json"
+    },
+    {
+      "width": 2160,
+      "height": 4680,
+      "logicalViewport": {
+        "x": 360.0,
+        "y": 780.0
+      },
+      "canvasScale": 6.0,
+      "contentWidthFraction": 1.0,
+      "visibleCards": 4,
+      "returnTrips": 4,
+      "allPngsIdentical": true,
+      "secondaryScaleAndFooterMatch": true,
+      "raw": "runtime/editor-2160x4680.json"
+    }
+  ]
+}

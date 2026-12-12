@@ -1,0 +1,33 @@
+{
+    "captureSHA256": "17ea807a50bb2c50d2739e8a32d16eda149888fd53e7a54a33cebdb3360a105d",
+    "buildGUID": "afc9509dbdd14b11b17519e87d95855f",
+    "page": "startup",
+    "width": 780,
+    "height": 1688,
+    "controls": [
+        {
+            "id": "BrandName",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 856.0,
+                "width": 780.0,
+                "height": 90.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "BrandYarn",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 326.0,
+                "y": 712.0,
+                "width": 128.0,
+                "height": 128.0
+            },
+            "button": false,
+            "reachable": false
+        }
+    ]
+}

@@ -1,0 +1,101 @@
+{
+  "buildGUID": "ee30d1d5a0b7421e850dad3b94c4c0c7",
+  "unityVersion": "2022.3.62f2",
+  "scene": "Bootstrap",
+  "nativeSize": [
+    780,
+    1688
+  ],
+  "checks": 26,
+  "scenesWithCoverage": 8,
+  "activeControlsPerState": {
+    "library": 35,
+    "settings": 6,
+    "dialog": 37,
+    "daily": 6,
+    "collection": 8,
+    "completed": 8,
+    "weave": 8,
+    "game-settings": 12
+  },
+  "screenshots": {
+    "primary-rest": {
+      "sha256": "d865a29615ff67d6699c7466a0e97ffa82f5537d4f6d2086c94ed4eed9b7d1f3",
+      "width": 780,
+      "height": 1688
+    },
+    "primary-held": {
+      "sha256": "38ced604edc4e1b28e02cf25f0c869fd3a5e4277a6a519a1007757453ed11954",
+      "width": 780,
+      "height": 1688
+    },
+    "spool-rest": {
+      "sha256": "bbc44ebca110d45919b44ad5c77da76e5cf56f741a60d09627f25e59dae7b7ce",
+      "width": 780,
+      "height": 1688
+    },
+    "spool-held": {
+      "sha256": "cc3abecc3d012bf6289a132e54493e911f4ec1950713b6cfa210cc91d8db245f",
+      "width": 780,
+      "height": 1688
+    },
+    "spool-rebound": {
+      "sha256": "af2cfb6757fa884deda993686096505ea09ba0ab0d45dc52623d173a2160aafd",
+      "width": 780,
+      "height": 1688
+    },
+    "spool-released": {
+      "sha256": "bbc44ebca110d45919b44ad5c77da76e5cf56f741a60d09627f25e59dae7b7ce",
+      "width": 780,
+      "height": 1688
+    }
+  },
+  "rgbaDifferences": {
+    "primary-held": {
+      "pixels": 29108,
+      "physicalBox": [
+        68,
+        596,
+        390,
+        689
+      ]
+    },
+    "spool-held": {
+      "pixels": 6978,
+      "physicalBox": [
+        398,
+        1520,
+        506,
+        1663
+      ]
+    },
+    "spool-rebound": {
+      "pixels": 4411,
+      "physicalBox": [
+        421,
+        1520,
+        481,
+        1664
+      ]
+    },
+    "spool-released": {
+      "pixels": 0,
+      "physicalBox": null
+    }
+  },
+  "cropBoxes": {
+    "primary": [
+      60,
+      588,
+      398,
+      697
+    ],
+    "spool": [
+      390,
+      1512,
+      514,
+      1672
+    ]
+  },
+  "logSha256": "bfda25320b3ac0f83482e992b492ac82b5c742ef1f73652f62750440894a3da2"
+}

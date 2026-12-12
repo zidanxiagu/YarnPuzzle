@@ -71,9 +71,9 @@ namespace YarnScapes.Presentation
         {
             image.color=Color.clear;var view=Add(image.transform,page,new Rect(0,0,941,1672),0,6);view.EraseChildren(page,"background",true);
         }
-        public static void Spool(RectTransform parent,Color dye)
+        public static WoundSpoolGraphic Spool(RectTransform parent,Color dye)
         {
-            WoundSpoolGraphic.Create(parent,dye);
+            return WoundSpoolGraphic.Create(parent,dye);
         }
         public static void Progress(Image track,string page,string id,Image fill)
         {

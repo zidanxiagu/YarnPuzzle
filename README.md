@@ -48,13 +48,12 @@ Unity 缓存、自动生成的工程文件、用户设置和构建输出不纳�
 ## 当前设计状态
 
 - **UI 框架已获用户确认（2026-11-19）。** 保留原有脚手架、素材契约和严格像素门禁作为历史测量工具，不将 UI 确认等同于所有美术逐像素一致。
-- **103 张已确认的新关卡图已接入（2026-11-20）。** 首页、继续编织、每日页、收藏和完成页直接显示同一组 PNG；游戏画布按原关卡格子进度显露同一张图，完成区域不再用旧毛线材质或染色重建。原始关卡数据、颜色索引和存档格式保留。
-  [新图与原图预览](aigc/level-art-style-2026-11-19/index.html) · [工程接入与验收说明](YarnScapes.Unity/README.md)。
+- **主体图册（2026-12-12）。** 13 个主题各有一件新针织作品，另保留「Ginger Kitten」，共 14 件。图库、收藏与完成页共用暖白纯色底。姜猫原关卡与存档继续沿用。[作品总览](YarnScapes.Unity/Acceptance/2026-12-12/subject-album/album-contact-sheet.png) · [五种屏幕改版对比](YarnScapes.Unity/Acceptance/2026-12-12/subject-album/gallery-five-sizes.jpg) · [工程说明](YarnScapes.Unity/README.md)。
 - 当前唯一视觉基准为用户指定的 `aigc/market-study-2026-11-17/round-7-selected-ui`。此前 v3 混用第九轮首页，不能作为本目标的对齐结论。
 - 已按第七轮修正固定文案轮廓、控件排布、青色选中态、白色选中文字、珊瑚按钮及线轴选中环。
   [指定原图与实际游戏对照](YarnScapes.Unity/Acceptance/2026-11-19/native-gallery-and-ui/compare.html) · [量化色差](YarnScapes.Unity/Acceptance/2026-11-19/native-gallery-and-ui/appearance.json)。
   实际作品保留原有关卡内容；动态字体、重建面板底色与线轴细节仍有局部差异，不将局部测量通过称为整页 1:1。
-- 当前 103 关采用图片进度遮罩；立体毛线外观来自已确认图片。WeaveKit 网格毛线渲染保留作其他项目和无新图关卡的回退路径。
+- 针织关卡采用图片进度遮罩；立体毛线外观来自已确认图片。WeaveKit 网格毛线渲染保留作其他项目和无新图关卡的回退路径。
 - 用户要求颜色鲜亮、柔和，避免灰褐和过低饱和。
   [鲜彩奶油配色预览](aigc/yarn-color-bright-preview-2026-11-11.png) 是概念设计，**尚未应用到工程**。
 - 原版 Lottie、动画时序一致性、Android 真机手势与性能仍需单独验证。

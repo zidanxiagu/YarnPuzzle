@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>拼豆与填色游戏的按钮 · 02 自然绿 · YarnScapes</title>
+  <style>
+    :root {
+      --page: #f1efea;
+      --paper: #fffcf7;
+      --ink: #242727;
+      --muted: #505754;
+      --line: #d8d8cf;
+      --edge: #c3c5b9;
+      --link: #234d64;
+      color-scheme: light;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--page);
+      font: 16px/1.55 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--link); text-underline-offset: .22em; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #14669a; outline-offset: 4px; }
+    h1, h2, h3, p, figure { margin: 0; }
+    main, nav { width: min(1230px, 100%); margin: 0 auto; }
+    nav { display: flex; align-items: center; gap: 18px; padding: 22px clamp(16px,4vw,58px); font-size: 14px; }
+    nav a:first-child { margin-right:auto; }
+    section { padding: 30px clamp(16px,4vw,58px) 40px; }
+    #button-board { background:#fffcf6; color:#232925; padding:30px clamp(16px,4vw,58px) 25px; }
+    .mast { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:5px 12px; padding-bottom:10px; border-bottom:1px solid #a9b8a7; }
+    .wordmark { font:600 23px/1.2 Baskerville,"Iowan Old Style",Georgia,serif; color:#273f33; }
+    .choice { display:inline-flex; align-items:center; gap:8px; font-size:14px; color:#34443c; }
+    .choice::before { content:""; width:13px; height:13px; border-radius:50%; background:#26704d; }
+    h1,h2 { font-family:"Songti SC",STSong,"Noto Serif CJK SC","PingFang SC",serif; font-weight:650; }
+    h1 { font-size:clamp(32px,4vw,47px); line-height:1.2; margin:17px 0 7px; }
+    h2 { font-size:clamp(27px,3.6vw,43px); line-height:1.25; }
+    .lead,.section-intro { color:var(--muted); }
+    .ref-head,.ref-row { display:grid; grid-template-columns:minmax(150px,1.06fr) minmax(150px,.98fr) minmax(155px,.98fr) minmax(212px,1.7fr); gap:clamp(14px,1.8vw,26px); align-items:center; }
+    .ref-head { margin-top:19px; padding:6px 0; border-top:1px solid var(--edge); border-bottom:1px solid var(--edge); color:#536258; font-size:13px; font-weight:600; }
+    .ref-head :nth-child(2),.ref-head :nth-child(3) { text-align:center; }
+    .ref-row { min-height:105px; border-bottom:1px solid var(--line); padding:11px 0; }
+    .ref-name h3 { font-size:19px; line-height:1.18; font-weight:650; }
+    .ref-name p { color:#536258; font-size:13px; line-height:1.5; margin-top:5px; }
+    .sample { display:flex; justify-content:center; align-items:center; min-width:0; }
+    .sample img { display:block; max-width:100%; width:auto; height:auto; max-height:68px; border-radius:3px; }
+    .sample a { display:flex; justify-content:center; align-items:center; max-width:100%; }
+    .mobile-label { display:none; }
+    .notes h4 { font-size:16px; margin:0 0 3px; color:#2d3932; line-height:1.25; }
+    .notes p { font-size:14px; line-height:1.48; }
+    .notes .sources { margin-top:3px; font-size:12px; line-height:1.5; color:#536258; }
+    .sources a { color:#315f4a; }
+    .ref-row { min-height:114px; padding-block:15px; }
+    .ref-name h3 { font:650 19px/1.18 -apple-system,BlinkMacSystemFont,sans-serif; letter-spacing:-.015em; }
+    .ref-name small { display:block; font-size:12px; color:#536258; margin-top:4px; }
+    .ref-row .original img { display:block; max-height:68px; width:auto; max-width:100%; border-radius:4px; }
+    .ref-row[data-game="happy"] .original img { width:206px; }
+    .ref-row[data-game="hama"] .original img { width:205px; }
+    .ref-row[data-game="pixel"] .original img { width:158px; }
+    .ref-row .demo { display:flex; align-items:center; justify-content:center; gap:1px; max-width:100%; min-width:0; }
+    .surface { display:inline-flex; align-items:center; justify-content:center; border:0; appearance:none; cursor:pointer; touch-action:manipulation; user-select:none; -webkit-tap-highlight-color:transparent; }
+    .surface:focus-visible { outline:3px solid #234d64; outline-offset:4px; }
+    .action { border-radius:999px; min-height:44px; padding:9px clamp(14px,2vw,24px); font:600 16px/1.2 -apple-system,"PingFang SC",sans-serif; white-space:nowrap; }
+    .action:active { transform:translateY(1px); }
+    .action.solid { color:white; background:#26704d; }
+    .action.solid:active { background:#205c40; }
+    .action.tinted { border:1px solid #397054; color:#275f42; background:#fbf7e9; font-weight:500; }
+    .action.tinted:active { background:#e3eadd; }
+    .action.outline { border:1.7px solid #285e43; color:#285e43; background:#fffcf6; }
+    .action.outline:active { background:#e1eee4; }
+    .spool-key { min-width:44px; width:44px; min-height:48px; position:relative; color:#34443c; font-weight:600; background:transparent; }
+    .spool-key img { object-fit:contain; width:27px; height:37px; display:block; max-height:37px; border-radius:0; }
+    .spool-key:active { transform:translateY(1px); }
+    .beads .spool-key { border:2px solid transparent; border-radius:50%; height:46px; min-height:46px; }
+    .beads .spool-key[aria-pressed="true"] { background:#f3f5e9; border-color:#26704d; }
+    .beads .spool-key[aria-pressed="true"] img { transform:scale(1.09); }
+    .numbered { gap:2px!important; }
+    .numbered .spool-key { padding:0; min-height:44px; width:44px; border-radius:50%; background:transparent; }
+    .numbered .spool-key span { width:33px; height:33px; border-radius:50%; font:650 16px/33px -apple-system,sans-serif; text-align:center; background:var(--yarn); color:var(--numeral); }
+    .numbered .spool-key[aria-pressed="true"] span { outline:2px solid #26704d; outline-offset:2px; }
+    .action.forward { color:#fff; background:#26704d; font-weight:650; border:2px solid #234e36; box-shadow:inset 0 0 0 2px #e3f0e3; }
+    .action.forward:active { background:#205c40; }
+    .board-foot { margin-top:10px; font-size:12px; color:#536258; }
+    .scheme#green .scheme-title { color:#205c40; }
+    @media(max-width:820px) { .ref-row .demo { justify-content:flex-start; } .ref-row .original img { max-height:55px; } }
+    .ref-row[data-game="jewel"] .action.solid { border:1px solid #255a3e; border-radius:13px; background:linear-gradient(180deg,#387851 0%,#26704d 59%,#246344 100%); box-shadow:inset 0 1px 0 #90b296,0 2px 0 #224e36; }
+    .ref-row[data-game="jewel"] .action.solid:active { background:#205c40; box-shadow:inset 0 1px 1px #174a32; }
+    #palettes { padding-top:39px; background:var(--page); }
+    .section-top { display:flex; justify-content:space-between; gap:10px; align-items:baseline; }
+    .section-top a { font-size:14px; }
+    .section-intro { margin-top:10px; }
+    .schemes { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(12px,3vw,34px); margin-top:24px; }
+    .scheme { min-width:0; }
+    .scheme-title { display:flex; align-items:center; gap:10px; }
+    .scheme-title i { width:17px; height:17px; border-radius:5px; background:var(--accent); }
+    .scheme-title h3 { font-size:23px; }
+    .scheme-note { min-height:4.7em; font-size:14px; color:var(--muted); margin:7px 0 12px; }
+    .shot { display:block; }
+    .shot img { display:block; width:100%; height:auto; border:1px solid var(--edge); border-radius:15px; }
+    .tokens { margin:16px 0 0; font-size:14px; }
+    .tokens div { display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); padding:4px 1px; }
+    .tokens dt { display:flex; align-items:center; gap:8px; }
+    .tokens dd { margin:0; font:13px/1.4 ui-monospace, Menlo, Consolas, monospace; }
+    .tokens i { display:inline-block; width:14px; height:14px; border-radius:4px; }
+    .contrast { padding:0 clamp(16px,4vw,58px) 44px; }
+    .contrast h2 { font-size:25px; }
+    .contrast p { color:var(--muted); font-size:14px; margin:.65em 0; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; min-width:600px; margin-top:10px; border-collapse:collapse; font-size:14px; font-variant-numeric:tabular-nums; }
+    th,td { text-align:left; padding:10px 8px; border-block-end:1px solid var(--edge); }
+    thead { background:#e3e5de; }
+    @media(max-width:820px) {
+      nav { flex-wrap:wrap; gap:8px 14px; }
+      .ref-head { display:none; }
+      .ref-row { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 14px; padding:19px 0; }
+      .ref-row:first-of-type { margin-top:17px; border-top:1px solid var(--edge); }
+      .ref-name,.notes { grid-column:1/-1; }
+      .ref-name { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; }
+      .ref-name p { margin:0; }
+      .sample { flex-direction:column; align-items:flex-start; gap:6px; }
+      .sample img { max-height:54px; }
+      .mobile-label { display:block; font-size:12px; color:#536258; }
+      .schemes { grid-template-columns:1fr; margin-top:0; }
+      .scheme { padding-top:22px; }
+      .scheme-note { min-height:0; }
+      .shot,.tokens { max-width:340px; }
+    }
+    @media(max-width:410px) {
+      nav a:first-child { flex-basis:100%; }
+      .section-top { flex-wrap:wrap; }
+      .surface { width:min(100%,138px); }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      html { scroll-behavior:auto; }
+      .surface { transition:none; }
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="评审导航">
+    <a href="../index.html">返回设计评审</a>
+    <a href="#button-board">按钮参考</a>
+    <a href="#palettes">02 自然绿</a>
+    <a href="#contrast">文字对比度</a>
+  </nav>
+  <main>
+    <section id="button-board" aria-labelledby="refs-title">
+      <div class="mast"><span class="wordmark">YarnScapes</span><span class="choice">02 自然绿</span></div>
+      <h1 id="refs-title">拼豆与填色游戏的按钮</h1>
+      <p class="lead">比较五款千万级下载游戏里的真实控件。点截图可放大，右侧可试按按钮、切换线轴。</p>
+      <div class="ref-head" aria-hidden="true"><span>游戏与操作</span><span>游戏截图局部</span><span>编织界面试样</span><span>值得借鉴的细节</span></div>
+      <article class="ref-row" data-game="jewel">
+        <div class="ref-name"><h3 lang="en">Jewel Coloring</h3><p>拼珠填色 · 关卡入口</p></div>
+        <div class="sample original"><span class="mobile-label">游戏截图局部</span><a href="game-samples/jewel.png" aria-label="放大Jewel Coloring局部"><img src="game-samples/jewel.png" alt="Jewel Coloring的关卡入口"></a></div>
+        <div class="sample"><span class="mobile-label">编织界面试样</span><button type="button" class="surface action solid" aria-label="Jewel Coloring质感试样，继续编织">继续编织</button></div>
+        <div class="notes"><h4>薄亮边的实心主按钮</h4><p>原按钮用亮顶边和窄暗底托出「Level 1」。续织键借这两条边，收低绿面的明暗差，让白字清楚。</p><p class="sources"><a href="https://cdn-img.yfchuhai.com/www.yfchuhai.com/uploads/spider/20260327/dddd9fe0b89835eff02e6813fe96a38c.jpg">实测原图</a> · <a href="https://play.google.com/store/apps/details?id=color.number.paint.pixle.art.sort.jigsaw&amp;hl=en">Google Play 1000 万+</a></p></div>
+      </article>
+      <article class="ref-row" data-game="hama">
+        <div class="ref-name"><h3 lang="en">Hama Universe</h3><p>熨豆拼图 · 选豆色</p></div>
+        <div class="sample original"><span class="mobile-label">游戏截图局部</span><a href="game-samples/hama.png" aria-label="放大Hama Universe局部"><img src="game-samples/hama.png" alt="Hama Universe的选豆色"></a></div>
+        <div class="sample"><span class="mobile-label">编织界面试样</span><div class="demo beads" role="group" aria-label="Hama Universe 线轴试样"><button class="surface spool-key" type="button" aria-label="线轴 2" aria-pressed="false"><img src="../selected/assets/spool-2.webp" alt=""></button><button class="surface spool-key" type="button" aria-label="线轴 3" aria-pressed="true"><img src="../selected/assets/spool-3.webp" alt=""></button><button class="surface spool-key" type="button" aria-label="线轴 4" aria-pressed="false"><img src="../selected/assets/spool-4.webp" alt=""></button></div></div>
+        <div class="notes"><h4>直接点材料换色</h4><p>圆珠本身就是色键，当前珠子放大并带白圈。编织页可直接点原色线轴，用一圈深绿标出当前线轴。</p><p class="sources"><a href="https://play-lh.googleusercontent.com/8-vHyKagwme1R0Bbr7r8colRhCc4hGurpMnJUjtno5RNHXdnaHe1NgWT6oCyiijWCNAcTQd4Rrbl8t7_UqN-KXk=w1500">Hama 商店原图</a> · <a href="https://play.google.com/store/apps/details?id=com.hama.universe&amp;hl=en">Google Play 1000 万+</a></p></div>
+      </article>
+      <article class="ref-row" data-game="pixel">
+        <div class="ref-name"><h3 lang="en">Pixel Art</h3><p>像素填色 · 每日开画</p></div>
+        <div class="sample original"><span class="mobile-label">游戏截图局部</span><a href="game-samples/pixel.png" aria-label="放大Pixel Art局部"><img src="game-samples/pixel.png" alt="Pixel Art的每日开画"></a></div>
+        <div class="sample"><span class="mobile-label">编织界面试样</span><button type="button" class="surface action outline" aria-label="Pixel Art质感试样，开始编织">开始编织</button></div>
+        <div class="notes"><h4>作品卡上的细线圆钮</h4><p>「Color now」只用深色细边和文字。每日作品卡沿用这层轻描边，画作和日期仍然先被看见。</p><p class="sources"><a href="https://play-lh.googleusercontent.com/bo2euXsBPUJBF4kQ0Rky401xNal0O6B9ytwH1q5Pt0gqPsUKmxD1f0hvxo9WDDL-GFyxTkbk3F0-8T0pMI-kpPc=w900">Easybrain 商店原图</a> · <a href="https://play.google.com/store/apps/details?id=com.europosit.pixelcoloring&amp;hl=en">Google Play 1 亿+</a></p></div>
+      </article>
+      <article class="ref-row" data-game="happy">
+        <div class="ref-name"><h3 lang="en">Happy Color</h3><p>数字填色 · 选编号色</p></div>
+        <div class="sample original"><span class="mobile-label">游戏截图局部</span><a href="game-samples/happy.png" aria-label="放大Happy Color局部"><img src="game-samples/happy.png" alt="Happy Color的选编号色"></a></div>
+        <div class="sample"><span class="mobile-label">编织界面试样</span><div class="demo numbered" role="group" aria-label="Happy Color 线轴试样"><button class="surface spool-key" type="button" aria-label="线轴 2" aria-pressed="false" style="--yarn:#63290E;--numeral:white"><span aria-hidden="true">2</span></button><button class="surface spool-key" type="button" aria-label="线轴 3" aria-pressed="true" style="--yarn:#757D36;--numeral:black"><span aria-hidden="true">3</span></button><button class="surface spool-key" type="button" aria-label="线轴 4" aria-pressed="false" style="--yarn:#EBA61A;--numeral:black"><span aria-hidden="true">4</span></button></div></div>
+        <div class="notes"><h4>颜色与编号同时可读</h4><p>圆色票正中显示编号。线轴试样直接取向日葵关卡原色，深色轴用白字、浅色轴用黑字，选中时加外环。</p><p class="sources"><a href="https://play-lh.googleusercontent.com/pcsb/AEecphZdowi8qpqhyjnQUOJz3-hPyNJ-lWWmHg0yZdDB0k9U7SQ3YFeoaz3yrAw6XZI4jVb3QxUCyGPNTp5TFziw3X19ZfX0hA=w900">发行商商店原图</a> · <a href="https://play.google.com/store/apps/details?id=com.pixel.art.coloring.color.number&amp;hl=en">Google Play 1 亿+</a></p></div>
+      </article>
+      <article class="ref-row" data-game="colorpage">
+        <div class="ref-name"><h3 lang="en">Color Page ASMR</h3><p>涂色 · 完成后前进</p></div>
+        <div class="sample original"><span class="mobile-label">游戏截图局部</span><a href="game-samples/colorpage.png" aria-label="放大Color Page ASMR局部"><img src="game-samples/colorpage.png" alt="Color Page ASMR的完成后前进"></a></div>
+        <div class="sample"><span class="mobile-label">编织界面试样</span><button type="button" class="surface action forward" aria-label="Color Page ASMR质感试样，下一幅 →">下一幅 →</button></div>
+        <div class="notes"><h4>带方向的完成按钮</h4><p>原图只用一支白箭头表示下一步，双层轮廓把按钮与成品分开。试样补上「下一幅」，让去向更清楚。</p><p class="sources"><a href="https://play-lh.googleusercontent.com/Lvo8UENel9d0klbfrev8aBV0w8T2CxilEZsBjSHYm1kh_s9H6iK8jiTQaYdCng_GhSNkkkpR_eoBD91MXFst=w900">发行商商店原图</a> · <a href="https://play.google.com/store/apps/details?id=com.playstrom.color.pages&amp;hl=en">Google Play 5000 万+</a></p></div>
+      </article>
+      <p class="board-foot">下载量取自 Google Play 全球累计档位。游戏局部保留原色，右侧试样采用 02 自然绿与本项目的原色线轴。</p>
+    </section>
+    <section id="palettes" aria-labelledby="palette-title">
+      <div class="section-top"><h2 id="palette-title">已选 02 自然绿</h2><a href="palettes.jpg">三版同屏大图 ↗</a></div>
+      <p class="section-intro">自然绿已用于图库、编织与收藏。三张配色稿保留同一份向日葵存档，方便回看选择。<a href="../selected/controls.html">体验主按钮与线轴样稿</a> · <a href="../selected/controls-review/index.html">查看五种比例的实屏对照</a></p>
+      <div class="schemes"><article class="scheme" id="blue" style="--accent:#2563EB">
+          <div class="scheme-title"><i></i><h3>01 经典蓝</h3></div>
+          <p class="scheme-note">蓝色续织按钮在暖纸底上容易找到，适合优先看清下一步操作。</p>
+          <a class="shot" href="previews/blue.png" aria-label="查看经典蓝图库原尺寸截图"><img src="previews/blue.png" width="780" height="1688" loading="lazy" alt="经典蓝方案，向日葵续织卡和双列图库"></a>
+          <dl class="tokens"><div><dt><i style="background:#202124"></i>标题</dt><dd>#202124</dd></div><div><dt><i style="background:#374151"></i>正文</dt><dd>#374151</dd></div><div><dt><i style="background:#59636F"></i>辅助字</dt><dd>#59636F</dd></div><div><dt><i style="background:#2563EB"></i>按钮</dt><dd>#2563EB</dd></div><div><dt><i style="background:#1D4ED8"></i>按下</dt><dd>#1D4ED8</dd></div></dl>
+        </article>
+<article class="scheme" id="green" style="--accent:#26704D">
+          <div class="scheme-title"><i></i><h3>02 自然绿 · 已选</h3></div>
+          <p class="scheme-note">低饱和的绿色与纱线和暖纸接近。完成状态仍要配合勾号，避免和主按钮混淆。</p>
+          <a class="shot" href="previews/green.png" aria-label="查看自然绿图库原尺寸截图"><img src="previews/green.png" width="780" height="1688" loading="lazy" alt="自然绿方案，向日葵续织卡和双列图库"></a>
+          <dl class="tokens"><div><dt><i style="background:#232925"></i>标题</dt><dd>#232925</dd></div><div><dt><i style="background:#34443C"></i>正文</dt><dd>#34443C</dd></div><div><dt><i style="background:#536258"></i>辅助字</dt><dd>#536258</dd></div><div><dt><i style="background:#26704D"></i>按钮</dt><dd>#26704D</dd></div><div><dt><i style="background:#205C40"></i>按下</dt><dd>#205C40</dd></div></dl>
+        </article>
+<article class="scheme" id="graphite" style="--accent:#30343B">
+          <div class="scheme-title"><i></i><h3>03 石墨黑</h3></div>
+          <p class="scheme-note">把彩色留给作品，图册整体最克制。黑色按钮要有足够面积，与深色标题拉开层次。</p>
+          <a class="shot" href="previews/graphite.png" aria-label="查看石墨黑图库原尺寸截图"><img src="previews/graphite.png" width="780" height="1688" loading="lazy" alt="石墨黑方案，向日葵续织卡和双列图库"></a>
+          <dl class="tokens"><div><dt><i style="background:#202124"></i>标题</dt><dd>#202124</dd></div><div><dt><i style="background:#383C42"></i>正文</dt><dd>#383C42</dd></div><div><dt><i style="background:#5C6067"></i>辅助字</dt><dd>#5C6067</dd></div><div><dt><i style="background:#30343B"></i>按钮</dt><dd>#30343B</dd></div><div><dt><i style="background:#1E2126"></i>按下</dt><dd>#1E2126</dd></div></dl>
+        </article></div>
+    </section>
+    <section class="contrast" id="contrast">
+      <h2>文字对比度</h2>
+      <p>标题、正文、辅助字分别与暖纸底 #FAF7F0 比较；按钮两列均用白字 #FFFFFF 与对应填充比较。数值按 sRGB 相对亮度计算，取两位小数；常规字号参考线为 4.5:1。<a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">W3C 计算依据</a></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">方案</th><th scope="col">标题 / 暖纸</th><th scope="col">正文 / 暖纸</th><th scope="col">辅助字 / 暖纸</th><th scope="col">白字 / 按钮</th><th scope="col">白字 / 按下</th></tr></thead>
+          <tbody><tr><th scope="row">经典蓝</th><td>15.05:1</td><td>9.63:1</td><td>5.71:1</td><td>5.17:1</td><td>6.70:1</td></tr>
+<tr><th scope="row">自然绿</th><td>13.87:1</td><td>9.63:1</td><td>6.03:1</td><td>5.99:1</td><td>7.88:1</td></tr>
+<tr><th scope="row">石墨黑</th><td>15.05:1</td><td>10.37:1</td><td>5.90:1</td><td>12.50:1</td><td>16.14:1</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+<script>
+    for (const group of document.querySelectorAll('.demo[role="group"]')) {
+      group.addEventListener('click', event => {
+        const choice = event.target.closest('button');
+        if (!choice) return;
+        for (const button of group.querySelectorAll('button')) {
+          button.setAttribute('aria-pressed', String(button === choice));
+        }
+      });
+    }
+  </script>
+</body>
+</html>

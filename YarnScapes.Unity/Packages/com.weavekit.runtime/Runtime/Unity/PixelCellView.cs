@@ -25,13 +25,16 @@ namespace WeaveKit.Unity
         }
 
         public void SetUnfilled(Sprite sprite, Color tint, string text)
+            => SetUnfilled(sprite, tint, text, FontStyle.Bold);
+
+        public void SetUnfilled(Sprite sprite, Color tint, string text, FontStyle numberStyle)
         {
             image.enabled = true;
             image.sprite = sprite;
             image.color = tint;
             label.text = text;
             label.color = new Color(0.12f, 0.13f, 0.15f, 1f);
-            label.fontStyle = FontStyle.Bold;
+            label.fontStyle = numberStyle;
             baseColor = tint;
             if (button != null) button.interactable = true;
         }

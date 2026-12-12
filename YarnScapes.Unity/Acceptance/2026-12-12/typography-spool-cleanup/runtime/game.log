@@ -1,0 +1,153 @@
+Mono path[0] = '/private/tmp/yarn-typography-cleanup.final-B/Review.app/Contents/Resources/Data/Managed'
+Mono config path = '/private/tmp/yarn-typography-cleanup.final-B/Review.app/Contents/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+Initialize engine version: 2022.3.62f2 (7670c08855a9)
+[Subsystems] Discovering subsystems at path /private/tmp/yarn-typography-cleanup.final-B/Review.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=0
+ preferred device: Apple M1 Max (high power)
+Metal devices available: 1
+0: Apple M1 Max (high power)
+Using device Apple M1 Max (high power)
+Initializing Metal device caps: Apple M1 Max
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.069 seconds
+- Finished resetting the current domain, in  0.001 seconds
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+UnloadTime: 0.714833 ms
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+UnloadTime: 4.003083 ms
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 327.
+Total: 0.465750 ms (FindLiveObjects: 0.014083 ms CreateObjectMapping: 0.003541 ms MarkObjects: 0.400625 ms  DeleteObjects: 0.047375 ms)
+
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/startup-360
+Metal RecreateSurface[0x106165940]: surface size 752x1336
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+UnloadTime: 2.082375 ms
+Unloading 13 unused Assets to reduce memory usage. Loaded Objects now: 271.
+Total: 4.420042 ms (FindLiveObjects: 0.009458 ms CreateObjectMapping: 0.003667 ms MarkObjects: 4.349791 ms  DeleteObjects: 0.056709 ms)
+
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/startup-376
+Metal RecreateSurface[0x106165940]: surface size 780x1688
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+UnloadTime: 1.875167 ms
+Unloading 15 unused Assets to reduce memory usage. Loaded Objects now: 271.
+Total: 0.351417 ms (FindLiveObjects: 0.010042 ms CreateObjectMapping: 0.003833 ms MarkObjects: 0.304333 ms  DeleteObjects: 0.033125 ms)
+
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/startup-390
+Metal RecreateSurface[0x106165940]: surface size 1152x1536
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+UnloadTime: 2.140459 ms
+Unloading 15 unused Assets to reduce memory usage. Loaded Objects now: 271.
+Total: 2.106875 ms (FindLiveObjects: 0.008959 ms CreateObjectMapping: 0.003250 ms MarkObjects: 2.041292 ms  DeleteObjects: 0.053125 ms)
+
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/startup-576
+Metal RecreateSurface[0x106165940]: surface size 1400x1480
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+UnloadTime: 2.019375 ms
+Unloading 15 unused Assets to reduce memory usage. Loaded Objects now: 271.
+Total: 0.334500 ms (FindLiveObjects: 0.008833 ms CreateObjectMapping: 0.003375 ms MarkObjects: 0.282417 ms  DeleteObjects: 0.039875 ms)
+
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/startup-700
+Metal RecreateSurface[0x106165940]: surface size 720x1600
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-empty-360
+Metal RecreateSurface[0x106165940]: surface size 752x1336
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-empty-376
+Metal RecreateSurface[0x106165940]: surface size 780x1688
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-empty-390
+Metal RecreateSurface[0x106165940]: surface size 1152x1536
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-empty-576
+Metal RecreateSurface[0x106165940]: surface size 1400x1480
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-empty-700
+Metal RecreateSurface[0x106165940]: surface size 720x1600
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/library-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/settings-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/exit-confirm-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/unavailable-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/daily-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/calendar-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-ongoing-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/complete-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/replay-confirm-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/weave-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/game-settings-360
+Progress save failed: The file '/private/tmp/yarn-typography-cleanup.final-B/game/.fixture-3cf052d5ecd24cdea9962e21c5690d42/progress.json' already exists.
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/save-error-360
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/finished-now-360
+Metal RecreateSurface[0x106165940]: surface size 752x1336
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/library-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/settings-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/exit-confirm-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/unavailable-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/daily-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/calendar-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-ongoing-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/complete-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/replay-confirm-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/weave-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/game-settings-376
+Progress save failed: The file '/private/tmp/yarn-typography-cleanup.final-B/game/.fixture-3cf052d5ecd24cdea9962e21c5690d42/progress.json' already exists.
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/save-error-376
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/finished-now-376
+Metal RecreateSurface[0x106165940]: surface size 780x1688
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/library-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/settings-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/exit-confirm-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/unavailable-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/daily-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/calendar-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-ongoing-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/complete-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/replay-confirm-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/weave-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/game-settings-390
+Progress save failed: The file '/private/tmp/yarn-typography-cleanup.final-B/game/.fixture-3cf052d5ecd24cdea9962e21c5690d42/progress.json' already exists.
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/save-error-390
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/finished-now-390
+Metal RecreateSurface[0x106165940]: surface size 1152x1536
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/library-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/settings-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/exit-confirm-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/unavailable-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/daily-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/calendar-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-ongoing-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/complete-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/replay-confirm-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/weave-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/game-settings-576
+Progress save failed: The file '/private/tmp/yarn-typography-cleanup.final-B/game/.fixture-3cf052d5ecd24cdea9962e21c5690d42/progress.json' already exists.
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/save-error-576
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/finished-now-576
+Metal RecreateSurface[0x106165940]: surface size 1400x1480
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/library-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/settings-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/exit-confirm-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/unavailable-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/daily-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/calendar-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-ongoing-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/collection-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/complete-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/replay-confirm-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/weave-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/game-settings-700
+Progress save failed: The file '/private/tmp/yarn-typography-cleanup.final-B/game/.fixture-3cf052d5ecd24cdea9962e21c5690d42/progress.json' already exists.
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/save-error-700
+Captured /private/tmp/yarn-typography-cleanup.final-B/game/finished-now-700
+Approved warm capture completed.
+Thread 0x16d76b000 may have been prematurely finalized
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+Thread 0x16c487000 may have been prematurely finalized
+Memory Statistics:

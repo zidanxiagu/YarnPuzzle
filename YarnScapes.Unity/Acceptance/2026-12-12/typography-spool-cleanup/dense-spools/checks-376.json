@@ -1,0 +1,105 @@
+{
+    "scene": "Bootstrap",
+    "buildGUID": "55917e7d787a4172858149ce9121d4a3",
+    "unityVersion": "2022.3.62f2",
+    "development": false,
+    "localFontPreview": false,
+    "rootVisible": false,
+    "logicalWidth": 376,
+    "logicalHeight": 668,
+    "checks": [
+        {
+            "id": "fixture-palette",
+            "detail": "12 spools, 0 stitches",
+            "passed": true
+        },
+        {
+            "id": "ordinary-number-text",
+            "detail": "text 1,2,3,4,5,6,7,8,9,10,11,12 / #232925FF",
+            "passed": true
+        },
+        {
+            "id": "tray-title",
+            "detail": "Yarn colors, no SelectedSpool row",
+            "passed": true
+        },
+        {
+            "id": "wrapped-long-title",
+            "detail": "Sunflower with Butterflies in the Garden; native title=(x:40.00, y:128.00, width:672.00, height:272.00); progress=(x:40.00, y:426.00, width:672.00, height:34.00)",
+            "passed": true
+        },
+        {
+            "id": "select-1",
+            "detail": "Color_1 ring, below spool, viewport=(x:114.00, y:1184.00, width:524.00, height:136.00); native text bounds=(x:114.00, y:1280.00, width:98.38, height:40.00); text width=7.5, stitches=0",
+            "passed": true
+        },
+        {
+            "id": "select-2",
+            "detail": "Color_2 ring, below spool, viewport=(x:114.00, y:1184.00, width:524.00, height:136.00); native text bounds=(x:220.38, y:1280.00, width:98.41, height:40.00); text width=10, stitches=0",
+            "passed": true
+        },
+        {
+            "id": "select-3",
+            "detail": "Color_3 ring, below spool, viewport=(x:114.00, y:1184.00, width:524.00, height:136.00); native text bounds=(x:326.78, y:1280.00, width:98.41, height:40.00); text width=10, stitches=0",
+            "passed": true
+        },
+        {
+            "id": "select-4",
+            "detail": "Color_4 ring, below spool, viewport=(x:114.00, y:1184.00, width:524.00, height:136.00); native text bounds=(x:433.19, y:1280.00, width:98.41, height:40.00); text width=10.5, stitches=0",
+            "passed": true
+        },
+        {
+            "id": "select-5",
+            "detail": "Color_5 ring, below spool, viewport=(x:114.00, y:1184.00, width:524.00, height:136.00); native text bounds=(x:523.59, y:1280.00, width:98.41, height:40.00); text width=10, stitches=0",
+            "passed": true
+        },
+        {
+            "id": "select-6",
+            "detail": "Color_6 ring, below spool, viewport=(x:114.00, y:1184.00, width:524.00, height:136.00); native text bounds=(x:130.00, y:1280.00, width:98.38, height:40.00); text width=10, stitches=0",
+            "passed": true
+        },
+        {
+            "id": "select-7",
+            "detail": "Color_7 ring, below spool, viewport=(x:114.00, y:1184.00, width:524.00, height:136.00); native text bounds=(x:236.38, y:1280.00, width:98.41, height:40.00); text width=8.5, stitches=0",
+            "passed": true
+        },
+        {
+            "id": "select-8",
+            "detail": "Color_8 ring, below spool, viewport=(x:114.00, y:1184.00, width:524.00, height:136.00); native text bounds=(x:342.78, y:1280.00, width:98.41, height:40.00); text width=10.5, stitches=0",
+            "passed": true
+        },
+        {
+            "id": "select-9",
+            "detail": "Color_9 ring, below spool, viewport=(x:114.00, y:1184.00, width:524.00, height:136.00); native text bounds=(x:449.19, y:1280.00, width:98.41, height:40.00); text width=10, stitches=0",
+            "passed": true
+        },
+        {
+            "id": "select-10",
+            "detail": "Color_10 ring, below spool, viewport=(x:114.00, y:1184.00, width:524.00, height:136.00); native text bounds=(x:523.59, y:1280.00, width:98.41, height:40.00); text width=18, stitches=0",
+            "passed": true
+        },
+        {
+            "id": "select-11",
+            "detail": "Color_11 ring, below spool, viewport=(x:114.00, y:1184.00, width:524.00, height:136.00); native text bounds=(x:433.20, y:1280.00, width:98.38, height:40.00); text width=15, stitches=0",
+            "passed": true
+        },
+        {
+            "id": "select-12",
+            "detail": "Color_12 ring, below spool, viewport=(x:114.00, y:1184.00, width:524.00, height:136.00); native text bounds=(x:539.58, y:1280.00, width:98.41, height:40.00); text width=17.5, stitches=0",
+            "passed": true
+        },
+        {
+            "id": "palette-paged",
+            "detail": "Next page button clicks=2",
+            "passed": true
+        },
+        {
+            "id": "return-tabs",
+            "detail": "Library after Collection; 0 stitches before exit",
+            "passed": true
+        }
+    ],
+    "cardsAtStartup": [],
+    "regularFont": "",
+    "boldFont": ""
+}

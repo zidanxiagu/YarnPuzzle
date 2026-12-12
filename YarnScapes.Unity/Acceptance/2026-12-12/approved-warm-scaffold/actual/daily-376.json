@@ -1,0 +1,41 @@
+{
+    "source": "unity-bootstrap",
+    "fixtureId": "warm-sunflower-240-v1",
+    "captureMethod": "ScreenCapture.CaptureScreenshotAsTexture",
+    "page": "daily",
+    "sha256": "af800a5b2aed2cbc46e7e4f256cac14ec0fa863cf1687f20110f52aef0bddeea",
+    "unityVersion": "2022.3.62f2",
+    "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+    "scene": "Bootstrap",
+    "graphicsDevice": "Apple M1 Max",
+    "dpr": 2,
+    "logicalWidth": 376,
+    "logicalHeight": 668,
+    "pixelWidth": 752,
+    "pixelHeight": 1336,
+    "referenceOverlayVisible": false,
+    "safeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 752.0,
+        "height": 1336.0
+    },
+    "state": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "No playable artwork this month",
+        "month": "December 2026",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": true
+    }
+}

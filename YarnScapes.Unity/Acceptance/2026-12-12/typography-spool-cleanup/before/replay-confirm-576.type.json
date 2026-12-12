@@ -1,0 +1,246 @@
+{
+    "screenshotSHA256": "e03c149b94855730c7480a95ca1ba6167a1d22936510b4e47fea16d347864ad0",
+    "buildGUID": "15e463a8031e44a2a7e1a913fc1c9863",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "BackLabel",
+            "owner": "CompleteBack",
+            "text": "Collection",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 91.21875,
+                "y": 43.125,
+                "width": 200.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "CompleteHome",
+            "text": "Back to library",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 81.21875,
+                "y": 1098.2762451171875,
+                "width": 943.5625,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "FinishedStatus",
+            "owner": "CompletedPieceBody",
+            "text": "Completed",
+            "asset": "PageRubik-Regular",
+            "ink": "26704DFF",
+            "fontSize": 26.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 954.78125,
+                "y": 1005.2762451171875,
+                "width": 144.0,
+                "height": 46.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceCategory",
+            "owner": "CompletedPieceBody",
+            "text": "Objects",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 53.21875,
+                "y": 1005.2762451171875,
+                "width": 829.5625,
+                "height": 46.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "heading",
+            "owner": "CompletedPieceBody",
+            "text": "Pocket Camera",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 108.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 53.21875,
+                "y": 150.0,
+                "width": 1045.5625,
+                "height": 110.15625
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DialogMessage",
+            "owner": "DialogBody",
+            "text": "This artwork's progress will be cleared.",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 30.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 236.0,
+                "y": 701.0,
+                "width": 680.0,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DialogTitle",
+            "owner": "DialogBody",
+            "text": "Start again?",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 54.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 236.0,
+                "y": 615.0,
+                "width": 680.0,
+                "height": 74.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "DialogCancel",
+            "text": "Cancel",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 262.0,
+                "y": 829.0,
+                "width": 276.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "DialogConfirm",
+            "text": "Start again",
+            "asset": "PageRubik-Medium",
+            "ink": "97372BFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 610.0,
+                "y": 829.0,
+                "width": 276.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "NextArtwork",
+            "text": "Next artwork",
+            "asset": "PageRubik-Medium",
+            "ink": "FFFFFFFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 81.21875,
+                "y": 1209.2762451171875,
+                "width": 458.78125,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "ReplayArtwork",
+            "text": "Weave again",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 610.0,
+                "y": 1209.2762451171875,
+                "width": 458.78125,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-daily-label",
+            "owner": "TabDaily",
+            "text": "Daily",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 392.0,
+                "y": 1482.0,
+                "width": 368.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-home-label",
+            "owner": "TabLibrary",
+            "text": "Library",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1482.0,
+                "width": 368.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-collection-label",
+            "owner": "TabMy",
+            "text": "Collection",
+            "asset": "Rubik-Bold",
+            "ink": "26704D00",
+            "fontSize": 15.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 760.0,
+                "y": 1482.0,
+                "width": 368.0,
+                "height": 36.0
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

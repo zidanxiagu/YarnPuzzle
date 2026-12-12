@@ -4,6 +4,7 @@ using UnityEngine;
 namespace WeaveKit.Unity
 {
     public interface ICellPositionSource { Vector3 CellWorldPosition(int index); }
+    public interface IBoardZoomFeedback { void SetViewZoom(float zoom); }
     public interface IBoardViewportTarget : ICellPositionSource
     {
         RectTransform Rect { get; }
@@ -18,15 +19,21 @@ namespace WeaveKit.Unity
         public float Width = 960f;
         public Color[] Palette;
         public Font Font;
-        public Color SelectedCellTint = new Color(.67f,.67f,.67f);
-        public Color SelectedNumberColor = new Color(.08f,.09f,.1f);
-        public Color NumberColor = new Color(.58f,.59f,.6f);
+        public FontStyle NumberFontStyle = FontStyle.Bold;
+        public Color SelectedCellTint = new Color32(79, 79, 79, 255);
+        public Color SelectedNumberColor = Color.white;
+        public Color NumberColor = new Color32(64, 64, 64, 207);
         public Sprite FallbackSprite;
         public Texture2D FilledTexture, UnfilledTexture, ShadowTexture;
         public bool SmoothFilledTexture, SmoothUnfilledTexture;
         public bool UnfilledTextureIsCellTile;
         // Preserve an authored textile image and reveal it using the unchanged logical grid.
         public bool RevealFilledArtwork;
+        public bool KnitStitches;
+        // Longest side of the idle overview; zoom and needle motion use full-resolution fabric.
+        public int OverviewResolution;
+        // Optional undyed cloth photographed in the same coordinates as FilledTexture.
+        public Texture2D UnworkedArtwork;
         public float CellPulseSeconds = .12f;
         public float RouteStepSeconds = .045f;
         public WoolRenderAssets Wool;
@@ -61,9 +68,10 @@ namespace WeaveKit.Unity
     public sealed class ViewportSettings
     {
         public float Padding = 28f;
+        public bool SnapFitToLogicalPixels;
         public float MaxZoom = 8f;
         public float FocusZoom = 3.2f;
-        public float NumberZoom = 1.7f;
+        public float NumberZoom = 1.15f;
         public float ScrollFactor = 1.2f;
     }
 }

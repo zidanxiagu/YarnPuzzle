@@ -1,0 +1,336 @@
+{
+  "scope": "Normal Bootstrap scaling; independent camera-free screen captures and native UGUI input.",
+  "flag": "--library-tab-proof",
+  "layoutDensityOverridden": false,
+  "passed": true,
+  "viewportCount": 9,
+  "primaryRouteObservations": 45,
+  "pageReturnCount": 36,
+  "underlyingTabClicks": 72,
+  "cases": [
+    {
+      "source": "editor",
+      "size": [
+        2160,
+        4680
+      ],
+      "before": {
+        "file": "editor/before/2160x4680.json",
+        "screenshot": "editor/before/2160x4680-entry.png",
+        "widthFraction": 0.6203703880310059,
+        "realScale": 2.0,
+        "visible": 14,
+        "fullyVisible": 14,
+        "firstCardFraction": 0.2796296179294586,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": null,
+        "lastCardHitAfterDrag": null,
+        "dragCount": null,
+        "scrollEnd": 0.0
+      },
+      "after": {
+        "file": "editor/after/2160x4680.json",
+        "screenshot": "editor/after/2160x4680-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 6.0,
+        "visible": 4,
+        "fullyVisible": 2,
+        "firstCardFraction": 0.4399305582046509,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": true,
+        "lastCardHitAfterDrag": true,
+        "dragCount": 3,
+        "scrollEnd": 0.0
+      },
+      "comparison": "2160x4680-comparison.webp"
+    },
+    {
+      "source": "editor",
+      "size": [
+        1080,
+        2340
+      ],
+      "before": {
+        "file": "editor/before/1080x2340.json",
+        "screenshot": "editor/before/1080x2340-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 2.0,
+        "visible": 6,
+        "fullyVisible": 4,
+        "firstCardFraction": 0.4445601999759674,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": null,
+        "lastCardHitAfterDrag": null,
+        "dragCount": null,
+        "scrollEnd": 0.4580768048763275
+      },
+      "after": {
+        "file": "editor/after/1080x2340.json",
+        "screenshot": "editor/after/1080x2340-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 3.0,
+        "visible": 4,
+        "fullyVisible": 2,
+        "firstCardFraction": 0.4399305582046509,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": true,
+        "lastCardHitAfterDrag": true,
+        "dragCount": 3,
+        "scrollEnd": 0.0
+      },
+      "comparison": "1080x2340-comparison.webp"
+    },
+    {
+      "source": "editor",
+      "size": [
+        1290,
+        2796
+      ],
+      "before": {
+        "file": "editor/before/1290x2796.json",
+        "screenshot": "editor/before/1290x2796-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 2.0,
+        "visible": 8,
+        "fullyVisible": 6,
+        "firstCardFraction": 0.4488372206687927,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": null,
+        "lastCardHitAfterDrag": null,
+        "dragCount": null,
+        "scrollEnd": 0.15724490582942963
+      },
+      "after": {
+        "file": "editor/after/1290x2796.json",
+        "screenshot": "editor/after/1290x2796-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 3.0,
+        "visible": 6,
+        "fullyVisible": 4,
+        "firstCardFraction": 0.44218748807907104,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": true,
+        "lastCardHitAfterDrag": true,
+        "dragCount": 2,
+        "scrollEnd": 0.011816577054560184
+      },
+      "comparison": "1290x2796-comparison.webp"
+    },
+    {
+      "source": "editor",
+      "size": [
+        1272,
+        2812
+      ],
+      "before": {
+        "file": "editor/before/1272x2812.json",
+        "screenshot": "editor/before/1272x2812-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 2.0,
+        "visible": 8,
+        "fullyVisible": 6,
+        "firstCardFraction": 0.44811320304870605,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": null,
+        "lastCardHitAfterDrag": null,
+        "dragCount": null,
+        "scrollEnd": 0.14350250363349915
+      },
+      "after": {
+        "file": "editor/after/1272x2812.json",
+        "screenshot": "editor/after/1272x2812-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 3.0,
+        "visible": 6,
+        "fullyVisible": 4,
+        "firstCardFraction": 0.44203272461891174,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": true,
+        "lastCardHitAfterDrag": true,
+        "dragCount": 2,
+        "scrollEnd": 0.003797427983954549
+      },
+      "comparison": "1272x2812-comparison.webp"
+    },
+    {
+      "source": "player",
+      "size": [
+        720,
+        1600
+      ],
+      "before": {
+        "file": "player/before/720x1600.json",
+        "screenshot": "player/before/720x1600-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 2.0,
+        "visible": 4,
+        "fullyVisible": 2,
+        "firstCardFraction": 0.4399305582046509,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": null,
+        "lastCardHitAfterDrag": null,
+        "dragCount": null,
+        "scrollEnd": 0.5789851546287537
+      },
+      "after": {
+        "file": "player/after/720x1600.json",
+        "screenshot": "player/after/720x1600-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 2.0,
+        "visible": 4,
+        "fullyVisible": 2,
+        "firstCardFraction": 0.4399305582046509,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": true,
+        "lastCardHitAfterDrag": true,
+        "dragCount": 3,
+        "scrollEnd": 0.0
+      },
+      "comparison": "720x1600-comparison.webp"
+    },
+    {
+      "source": "player",
+      "size": [
+        752,
+        1336
+      ],
+      "before": {
+        "file": "player/before/752x1336.json",
+        "screenshot": "player/before/752x1336-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 2.0,
+        "visible": 4,
+        "fullyVisible": 2,
+        "firstCardFraction": 0.4405335783958435,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": null,
+        "lastCardHitAfterDrag": null,
+        "dragCount": null,
+        "scrollEnd": 0.660400390625
+      },
+      "after": {
+        "file": "player/after/752x1336.json",
+        "screenshot": "player/after/752x1336-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 2.0,
+        "visible": 4,
+        "fullyVisible": 2,
+        "firstCardFraction": 0.4405335783958435,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": true,
+        "lastCardHitAfterDrag": true,
+        "dragCount": 3,
+        "scrollEnd": 0.0
+      },
+      "comparison": "752x1336-comparison.webp"
+    },
+    {
+      "source": "player",
+      "size": [
+        780,
+        1688
+      ],
+      "before": {
+        "file": "player/before/780x1688.json",
+        "screenshot": "player/before/780x1688-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 2.0,
+        "visible": 4,
+        "fullyVisible": 4,
+        "firstCardFraction": 0.4409855902194977,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": null,
+        "lastCardHitAfterDrag": null,
+        "dragCount": null,
+        "scrollEnd": 0.5576115846633911
+      },
+      "after": {
+        "file": "player/after/780x1688.json",
+        "screenshot": "player/after/780x1688-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 2.0,
+        "visible": 4,
+        "fullyVisible": 4,
+        "firstCardFraction": 0.4409855902194977,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": true,
+        "lastCardHitAfterDrag": true,
+        "dragCount": 3,
+        "scrollEnd": 0.0
+      },
+      "comparison": "780x1688-comparison.webp"
+    },
+    {
+      "source": "player",
+      "size": [
+        1152,
+        1536
+      ],
+      "before": {
+        "file": "player/before/1152x1536.json",
+        "screenshot": "player/before/1152x1536-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 2.0,
+        "visible": 4,
+        "fullyVisible": 2,
+        "firstCardFraction": 0.4451225996017456,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": null,
+        "lastCardHitAfterDrag": null,
+        "dragCount": null,
+        "scrollEnd": 0.6977919340133667
+      },
+      "after": {
+        "file": "player/after/1152x1536.json",
+        "screenshot": "player/after/1152x1536-entry.png",
+        "widthFraction": 1.0,
+        "realScale": 2.0,
+        "visible": 4,
+        "fullyVisible": 2,
+        "firstCardFraction": 0.4451225996017456,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": true,
+        "lastCardHitAfterDrag": true,
+        "dragCount": 3,
+        "scrollEnd": 0.09337551891803741
+      },
+      "comparison": "1152x1536-comparison.webp"
+    },
+    {
+      "source": "player",
+      "size": [
+        1400,
+        1480
+      ],
+      "before": {
+        "file": "player/before/1400x1480.json",
+        "screenshot": "player/before/1400x1480-entry.png",
+        "widthFraction": 0.9571428298950195,
+        "realScale": 2.0,
+        "visible": 4,
+        "fullyVisible": 2,
+        "firstCardFraction": 0.43142858147621155,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": null,
+        "lastCardHitAfterDrag": null,
+        "dragCount": null,
+        "scrollEnd": 0.7090122699737549
+      },
+      "after": {
+        "file": "player/after/1400x1480.json",
+        "screenshot": "player/after/1400x1480-entry.png",
+        "widthFraction": 0.9571428298950195,
+        "realScale": 2.0,
+        "visible": 4,
+        "fullyVisible": 2,
+        "firstCardFraction": 0.43142858147621155,
+        "identicalAfterFourReturns": true,
+        "stableCanvasDuringSettledFrames": true,
+        "lastCardHitAfterDrag": true,
+        "dragCount": 4,
+        "scrollEnd": 0.0
+      },
+      "comparison": "1400x1480-comparison.webp"
+    }
+  ]
+}

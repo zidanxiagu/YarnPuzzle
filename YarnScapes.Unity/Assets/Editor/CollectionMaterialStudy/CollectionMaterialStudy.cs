@@ -8,7 +8,6 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using YarnScapes.Core;
-using YarnScapes.Infrastructure;
 using YarnScapes.Presentation;
 
 namespace YarnScapes.Editor
@@ -16,13 +15,13 @@ namespace YarnScapes.Editor
     // Editor-only material experiment: reads the original grids; writes only review PNGs.
     public static class CollectionMaterialStudy
     {
-        private const string Output="../aigc/collection-soft-yarn-2026-11-19/round2-locked-art";
+        private const string Output="Library/YarnScapes/LegacyCollectionMaterialStudy";
         private static readonly string[] Ids={"level_332201","level_374985","level_325102","level_338372","level_305683","level_374992"};
         private static readonly string[] Titles={"Autumn Harvest","Toy Basket","Wild Spirit","Little Garden","Candy Circle","Pop Party"};
         private static readonly List<UnityEngine.Object> Owned=new List<UnityEngine.Object>();
         private static LevelDefinition[] levels;
         private static Texture2D[] textures;
-        [MenuItem("YarnScapes/Material Study/Render Original Levels")]
+        [MenuItem("YarnScapes/Legacy Material Studies/Render Archived Original Levels")]
         public static void Render()
         {
             if(EditorApplication.isPlaying)throw new InvalidOperationException("Exit Play Mode before rendering the material study.");
@@ -36,7 +35,7 @@ namespace YarnScapes.Editor
                 SceneManager.SetActiveScene(scene);levels=new LevelDefinition[Ids.Length];textures=new Texture2D[Ids.Length];
                 for(var k=0;k<Ids.Length;k++)
                 {
-                    hashes[k]=Hash(Ids[k]);var level=new ResourcesLevelRepository().Load(Ids[k]);levels[k]=level;
+                    hashes[k]=Hash(Ids[k]);var level=NativeGalleryBake.ArchivedLevel(Ids[k]);levels[k]=level;
                     var texture=new Texture2D(level.width,level.height,TextureFormat.RGBA32,false){filterMode=FilterMode.Point,wrapMode=TextureWrapMode.Clamp};
                     var colors=new Color[level.cells.Length];
                     for(var y=0;y<level.height;y++)for(var x=0;x<level.width;x++)
@@ -117,7 +116,7 @@ namespace YarnScapes.Editor
             var go=new GameObject("Caption",typeof(RectTransform),typeof(Text));go.layer=31;go.transform.SetParent(parent,false);
             var text=go.GetComponent<Text>();text.font=YarnTheme.Body;text.text=caption;text.fontSize=size;text.color=YarnTheme.Ink;text.alignment=TextAnchor.MiddleCenter;UIArtV2.Place(text.rectTransform,x,y,width,height);
         }
-        private static string Hash(string id){using(var sha=SHA256.Create())return BitConverter.ToString(sha.ComputeHash(File.ReadAllBytes("Assets/Resources/Levels/"+id+".json"))).Replace("-","").ToLowerInvariant();}
+        private static string Hash(string id){using(var sha=SHA256.Create())return BitConverter.ToString(sha.ComputeHash(File.ReadAllBytes(NativeGalleryBake.ChartPath(id)))).Replace("-","").ToLowerInvariant();}
         [Serializable] private sealed class Evidence
         {
             public string method="Unity Editor-only native material render. Same point-sampled level texture, cell grid, alpha mask, fit and placement in every column. No AI redraw or source image editing. No production material changes.";

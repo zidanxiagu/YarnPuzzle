@@ -17,7 +17,7 @@ namespace YarnScapes.Presentation
             var next=!button.IsInteractable();
             if(next==disabled)return;
             disabled=next;Surface.Disabled=next;Surface.SetVerticesDirty();
-            foreach(var text in GetComponentsInChildren<Text>()) { var c=text.color;c.a=next ? .45f : 1; text.color=c; }
+            foreach(var text in GetComponentsInChildren<Text>()) { var c=text.color;c.a=next ? .68f : 1; text.color=c; }
         }
         public void OnPointerDown(PointerEventData e) { if(button.IsInteractable())SetPressed(true); }
         public void OnPointerUp(PointerEventData e) { SetPressed(false); }

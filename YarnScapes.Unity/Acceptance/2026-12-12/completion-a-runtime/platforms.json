@@ -1,0 +1,78 @@
+{
+  "macOS": {
+    "unity": "2022.3.62f2",
+    "entry": "Assets/Scenes/Bootstrap.unity",
+    "unit": "macOS standalone Metal Player",
+    "formFactors": [
+      [
+        360,
+        800
+      ],
+      [
+        376,
+        668
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        576,
+        768
+      ],
+      [
+        700,
+        740
+      ]
+    ],
+    "dpr": 2,
+    "buildGUID": "d56c571208954a1898287e879513db69"
+  },
+  "iOS": {
+    "unity": "2022.3.62f3c1",
+    "unityExport": "Succeeded",
+    "xcodeDeviceCompile": "Succeeded",
+    "xcodeVersion": [
+      "Xcode 27.2",
+      "Build version 27B52"
+    ],
+    "sdk": "iphoneos27.2",
+    "platform": "iphoneos",
+    "deploymentTargetInIsolatedBuild": "15.0",
+    "architecture": "arm64",
+    "appSha256": "ebc1b886ba331cf0740bb25590ce8f5cdb90e80b4ac94748cac00d68222d2556",
+    "unityFrameworkSha256": "3f3001aa8c6e926cfbecf68c8384443290776bbf89126e12c199369db047357a",
+    "signed": false,
+    "installed": false,
+    "phoneRecord": "A paired iPhone16,2 on iOS 27.2.1 responded through CoreDevice localNetwork; developer mode enabled.",
+    "signing": "No existing eligible development profile for the isolated bundle includes the public certificate of the available signing identity. Local automatic signing without provisioning updates reported the missing profile. User deferred requesting a profile.",
+    "deviceResults": "No iPhone FPS, sound or haptic observations."
+  },
+  "androidDevice": "adb devices -l returned no Android devices. Ordinary Android build is tracked separately.",
+  "productionSourceSha256": {
+    "Assets/Plugins/iOS/WovenCompletionFeedback.mm": "18f67c4acf63a12fc006994a1bcac2626e3bb65e87b23c01256e6f10cfc335d1",
+    "Assets/Plugins/iOS/WovenCompletionFeedback.mm.meta": "7d4b13a02453d9afe537e45d6ea030057d5d47e7115dbca97e306fd26bfb78b3",
+    "Assets/Resources/Audio/woven_finish.wav": "d555ed05302b561f9f965ed292ed1c9a43d59a6e27b378e100986e3c70e954ff",
+    "Assets/Resources/Audio/woven_finish.wav.meta": "8a7206c5f4a1471c3eed6ffc6aea85cdb2baad3d6bb04a5bc2d3cd6b843479ae",
+    "Assets/Resources/CompletionArt/Cloth.shader": "5701da21811509c695cf5af7f409b8ccb2e0ea5163f8d1521d8a126e8ee2d198",
+    "Assets/Resources/CompletionArt/Cloth.shader.meta": "dca51761e41ed77fe034b7fbcd76dc3bef40612bf721a7ec7b61788109761d75",
+    "Assets/Resources/CompletionArt/Contours.json": "1c3f38b0fdd8f7c5e4260b5e4311538b7a0e660e11b8ea43c9fd8f6f7c5cd1b3",
+    "Assets/Resources/CompletionArt/Contours.json.meta": "44e1a578671766e772b7213c9631cad2a638883a0112b1142f8ced78aa860697",
+    "Assets/Resources/CompletionArt/NeedleAndYarn.shader": "0df65dcf9b03cef967b9c75f13d9c0ae50e2ded83ef0d430ae051e15edd55f3b",
+    "Assets/Resources/CompletionArt/NeedleAndYarn.shader.meta": "0b5e2faa308d26477f45940d79c2e8d300a2ba478a85d5617f61b00038c01050",
+    "Assets/Scripts/Presentation/CompletionArtworkGraphic.cs": "6b4b88443369058f800149458b73fe348d98ef7a6a123c55a27e13cce03e4316",
+    "Assets/Scripts/Presentation/CompletionArtworkGraphic.cs.meta": "ad6ae3bc4e854740e4a66dd719f363bed3356fe6689ae5238d84ea49d4222237",
+    "Assets/Scripts/Presentation/CompletionFeedback.cs": "5b0132476fe5d5823e99bce424d312d11ac298725ed3d8ec3d31e05842a862e2",
+    "Assets/Scripts/Presentation/CompletionFeedback.cs.meta": "adb0e48d70b387238e5daa9a8bd4a1e8be5f9c1de7c33959967905d33069ed67",
+    "Assets/Scripts/Presentation/CompletionRibbons.cs": "4658faa43195e0a5cf86e1349845e0ccfae4e8487c4f9b2f5dfff0c202a9d89b",
+    "Assets/Scripts/Presentation/CompletionRibbons.cs.meta": "d9f122e7046428388116b4ec4e5ce6661a3d1c87643feb0a9d19f34865718526",
+    "Assets/Scripts/Presentation/CompletionSequence.cs": "73c921d5ebe72a7ac4aeb5f89f44629c422b2182de87f69245809d3b08362453",
+    "Assets/Scripts/Presentation/CompletionSequence.cs.meta": "25385119f683a7c1f4d9b358bfd022f87a4dee27d4bfe518c389af8da609b0a9",
+    "Assets/Scripts/Presentation/CompletionStitchGraphic.cs": "b7d38e009c1cf16ff2242a7a3fc85984fc75a5297502a11fc552c3c7860ea07a",
+    "Assets/Scripts/Presentation/CompletionStitchGraphic.cs.meta": "ee482c285247507d9129c4fdbb76b85be4d964dff83521a1ab3c28faea4c9474",
+    "Assets/Scripts/Presentation/YarnScapesApp.cs": "f2b5374077f877a083d9354504c8c1d94a77a1032e905b4afc665d00cadbf6a6",
+    "Assets/Scripts/YarnScapesRuntime.cs": "4c3bd171573a2c37f8bbe091ab1545921e0e3fb8a98ba93d2bff0794c5273c94",
+    "Assets/Scripts/YarnScapesWarmWeave.cs": "39102d805ed878a853673d411ac849e616119c3faa3cd6cf3829640f32e74a06"
+  },
+  "androidPackage": "android/package.json"
+}

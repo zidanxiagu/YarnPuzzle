@@ -1,0 +1,130 @@
+{
+  "environment": {
+    "engine": "2022.3.62f3",
+    "renderer": "Metal",
+    "gpu": "Apple M1 Max",
+    "run": "Isolated Unity Editor Play Mode, full production CompletionSequence.Begin / Update / Paint and Metal material",
+    "viewportLogical": [
+      390,
+      844
+    ],
+    "renderPixels": [
+      780,
+      1688
+    ]
+  },
+  "sourceSHA256": {
+    "Scripts/Presentation/CompletionSequence.cs": "73c921d5ebe72a7ac4aeb5f89f44629c422b2182de87f69245809d3b08362453",
+    "Scripts/Presentation/CompletionArtworkGraphic.cs": "6b4b88443369058f800149458b73fe348d98ef7a6a123c55a27e13cce03e4316",
+    "Resources/CompletionArt/Cloth.shader": "5701da21811509c695cf5af7f409b8ccb2e0ea5163f8d1521d8a126e8ee2d198"
+  },
+  "methodology": "After warm-up, sleep 35 ms in the test driver LateUpdate five times. Production Update reads Time.unscaledDeltaTime. No direct call to SetLowCostRefraction. Release throttling after transition. Callback uses the production ViewCollection button. Save-data persistence is covered by the separate game flow.",
+  "observedFrames": 934,
+  "initialTier": "full",
+  "transitionElapsedSeconds": 1.1247,
+  "priorFastFrameMs": 4.198,
+  "thresholdFrames": [
+    {
+      "elapsedSeconds": 0.9781,
+      "actualMs": 36.381,
+      "low": false,
+      "shaderRefractMode": 2.0
+    },
+    {
+      "elapsedSeconds": 1.015,
+      "actualMs": 36.985,
+      "low": false,
+      "shaderRefractMode": 2.0
+    },
+    {
+      "elapsedSeconds": 1.0518,
+      "actualMs": 36.719,
+      "low": false,
+      "shaderRefractMode": 2.0
+    },
+    {
+      "elapsedSeconds": 1.0881,
+      "actualMs": 36.373,
+      "low": false,
+      "shaderRefractMode": 2.0
+    },
+    {
+      "elapsedSeconds": 1.1247,
+      "actualMs": 36.524,
+      "low": true,
+      "shaderRefractMode": 1.0
+    }
+  ],
+  "observedFramesAfterSwitch": 792,
+  "under20msAfterSwitch": 785,
+  "tierReversalsAfterSwitch": 0,
+  "finalElapsedSeconds": 4.6,
+  "firstSavedVisible": 3.5514,
+  "firstActionsEnabled": 3.7668,
+  "collectionCallbacks": 1,
+  "interiorComparison": {
+    "reference": "Unmoving cloth before the wave",
+    "physicalPixelRectangle_XYXY": [
+      250,
+      685,
+      532,
+      886
+    ],
+    "samples": [
+      {
+        "event": "远景静止",
+        "elapsedSeconds": 2.3537,
+        "shaderWaveProgress": 0.0,
+        "maxChannelDifference": 0,
+        "rgbMAE": 0.0,
+        "savedAlpha": 0.0,
+        "actionsEnabled": false
+      },
+      {
+        "event": "波至左耳",
+        "elapsedSeconds": 2.7703,
+        "shaderWaveProgress": 0.2847,
+        "maxChannelDifference": 137,
+        "rgbMAE": 4.3,
+        "savedAlpha": 0.0,
+        "actionsEnabled": false
+      },
+      {
+        "event": "波过织片中央",
+        "elapsedSeconds": 3.0115,
+        "shaderWaveProgress": 0.5059,
+        "maxChannelDifference": 208,
+        "rgbMAE": 32.9975,
+        "savedAlpha": 0.0,
+        "actionsEnabled": false
+      },
+      {
+        "event": "波至右下缘",
+        "elapsedSeconds": 3.2522,
+        "shaderWaveProgress": 0.7268,
+        "maxChannelDifference": 202,
+        "rgbMAE": 8.623,
+        "savedAlpha": 0.0,
+        "actionsEnabled": false
+      },
+      {
+        "event": "作品归位",
+        "elapsedSeconds": 3.5639,
+        "shaderWaveProgress": 1.0,
+        "maxChannelDifference": 0,
+        "rgbMAE": 0.0,
+        "savedAlpha": 0.0114,
+        "actionsEnabled": false
+      },
+      {
+        "event": "收录操作可用",
+        "elapsedSeconds": 4.6,
+        "shaderWaveProgress": 1.0,
+        "maxChannelDifference": 0,
+        "rgbMAE": 0.0,
+        "savedAlpha": 1.0,
+        "actionsEnabled": true
+      }
+    ]
+  }
+}

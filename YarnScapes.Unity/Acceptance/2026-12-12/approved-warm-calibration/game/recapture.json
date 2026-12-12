@@ -1,0 +1,35 @@
+{
+  "scope": "Fresh isolated saves from two separate Bootstrap builds; both PNG files observed byte-identical.",
+  "captures": [
+    {
+      "case": "library-360",
+      "sha256": "96df6ab0fbfea68f79f2509767d192bd2baa909e139426ccdf4cb607fbd92c5a",
+      "firstBuild": "386de0d5f7914870bbf9eb7fff9e7cb8",
+      "secondBuild": "decb778ab11e4b0eafe0179fc84ed961"
+    },
+    {
+      "case": "library-376",
+      "sha256": "50cc0f2bb2bee0a518dfd9d3a68fdbf9cb8708e9350085b17a9d367602aec982",
+      "firstBuild": "386de0d5f7914870bbf9eb7fff9e7cb8",
+      "secondBuild": "decb778ab11e4b0eafe0179fc84ed961"
+    },
+    {
+      "case": "library-390",
+      "sha256": "ebd8691a878e2b5c82144f1ee880e1fb660cd1e7246a743c92dd34a7ab830db5",
+      "firstBuild": "386de0d5f7914870bbf9eb7fff9e7cb8",
+      "secondBuild": "decb778ab11e4b0eafe0179fc84ed961"
+    },
+    {
+      "case": "library-576",
+      "sha256": "788a13528b17a14044dca6b17d0f0f9c009e20d26ebcd55d2ad81ee9332987bb",
+      "firstBuild": "386de0d5f7914870bbf9eb7fff9e7cb8",
+      "secondBuild": "decb778ab11e4b0eafe0179fc84ed961"
+    },
+    {
+      "case": "library-700",
+      "sha256": "3334205d04a6f2e9aa275d2057055caa3acaf4df57a86149a190d6c29bb2e5d2",
+      "firstBuild": "386de0d5f7914870bbf9eb7fff9e7cb8",
+      "secondBuild": "decb778ab11e4b0eafe0179fc84ed961"
+    }
+  ]
+}

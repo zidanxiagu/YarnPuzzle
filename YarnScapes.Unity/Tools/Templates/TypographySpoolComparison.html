@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>界面字体与编织线轴</title><style>
+:root{font:16px/1.55 system-ui,sans-serif;color:#28352a;background:#f5f5ef}body{max-width:1180px;margin:auto;padding:25px}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.12;margin:5px 0 12px}a{color:#246449}p{max-width:970px}label{display:grid;gap:2px;font-weight:600}
+.controls{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}select{font:inherit;color:#263a2d;background:white;border:1px solid #99a693;border-radius:5px;padding:6px 9px}.panes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}figure{margin:0;min-width:0}figcaption{font-weight:650;margin-bottom:5px}.window{background:#e6e8df;overflow:auto;min-height:100px;max-height:66vh;text-align:center;border-radius:6px}.window canvas{vertical-align:top}.fit canvas{width:auto;height:auto;max-width:100%;max-height:63vh}.pixel canvas{max-width:none;max-height:none;image-rendering:pixelated}small{font-size:13px}#metric{background:#e6efdf;border-radius:6px;padding:10px;min-height:1.5em}details{margin-top:15px}summary{cursor:pointer;font-weight:650}.links a{margin-right:14px}h2{font-size:20px;margin-bottom:5px}.thumbs a{display:inline-block;margin-right:14px}
+@media(max-width:600px){body{padding:12px}.controls,.panes{gap:6px}label{font-size:14px}select{max-width:160px}.window{max-height:56vh}.fit canvas{max-height:55vh}}
+</style><h1>界面字体与编织线轴</h1><p id="lead"></p><div class="controls">
+<label>界面<select id="page"></select></label><label>逻辑视口<select id="width"></select></label>
+<label>画面区域<select id="region"></select></label><label>显示比例<select id="zoom"><option value="fit">适应窗口</option><option value="1">原始像素 1×</option><option value="3">像素放大 3×</option></select></label></div>
+<p id="metric"></p><div class="panes" id="panes"><figure><figcaption>改动前 · 游戏实屏</figcaption><div class="window fit"><a id="ref-a"><canvas id="before"></canvas></a></div></figure>
+<figure><figcaption>本轮 · 游戏实屏</figcaption><div class="window fit"><a id="ref-b"><canvas id="after"></canvas></a></div></figure></div>
+<small>两边取同一物理坐标。点击画面可打开完整原生 PNG。放大模式保留每个像素的边界。</small>
+<p id="metadata" class="links"></p><h2>五种比例</h2><div id="sheets" class="thumbs"></div>
+<h2>文字与线轴实测</h2><p class="links"><a href="typography-390.png">文字改前与改后</a><a href="spool-tray-390.png">编织托盘原倍</a><a href="dense-spools/dense-spools-390.png">12 色双位数样例</a><a href="dense-spools/long-title-card-376.png">短屏长作品名</a><a href="dense-spools/long-title-weave-376.png">长标题编织页</a><a href="README.md">复测说明</a><a href="verification.json">实测数据</a></p>
+<script>const R=__DATA__,P=__PAGES__,N={tray:"线轴托盘",SettingsIcon:"设置齿轮",DialogBody:"弹窗",Setting_Music:"音乐开关",ContinueLast:"续玩按钮",MyCompleted:"已完成分组",CompleteHome:"回图库",OpenSettings:"设置入口",DialogConfirm:"确认",DialogCancel:"取消",TabLibrary:"图库导航",TabMy:"收藏导航",TabDaily:"每日导航"},$=id=>document.getElementById(id);
+const caption=id=>N[id]||(id==='full'?'整页':id.startsWith('Category_')?'分类 · '+id.slice(9):id.startsWith('Color_')?'线轴 '+id.slice(6):id.startsWith('LevelCard_')?'作品卡 · '+id.slice(10):id);
+const current=()=>R.cases.find(x=>x.page===$('page').value && x.width===+$('width').value);
+for(const [id,label] of Object.entries(P))$('page').add(new Option(label,id));
+for(const f of R.afterFlows){const c=R.cases.find(r=>r.width===f.width);$('width').add(new Option(c.width+' × '+c.height,c.width));$('sheets').innerHTML+='<a href="pages-'+c.width+'.png">'+c.width+' × '+c.height+'</a>';}
+const q=new URLSearchParams(location.search);$('page').value=P[q.get('page')]?q.get('page'):'library';$('width').value=R.afterFlows.some(f=>f.width===+q.get('width'))?q.get('width'):'390';
+function options(){const chosen=$('region').value;$('region').replaceChildren();for(const id of Object.keys(current().regions))$('region').add(new Option(caption(id),id));
+if([...$('region').options].some(o=>o.value===chosen))$('region').value=chosen;}
+let epoch=0;async function show(){const seq=++epoch,c=current(),part=$('region').value,region=c.regions[part],z=$('zoom').value;
+const [x,y,r,b]=region.box;for(const key of ['before','after']){const image=new Image();image.src=c[key].image;await image.decode();if(seq!==epoch)return;
+const el=$(key);el.width=r-x;el.height=b-y;el.getContext('2d').drawImage(image,x,y,r-x,b-y,0,0,r-x,b-y);el.parentElement.href=c[key].image;
+el.closest('.window').className='window '+(z==='fit'?'fit':'pixel');el.style.width=z==='fit'?'':el.width*Number(z)+'px';el.style.height=z==='fit'?'':el.height*Number(z)+'px';}
+const old=c.before.controls[part],next=c.after.controls[part];
+const box=o=>o?((o.rect[2]/2).toFixed(1)+' × '+(o.rect[3]/2).toFixed(1)):'—';
+$('metric').textContent=part==='full'?c.width+' × '+c.height+' 逻辑尺寸，'+(c.width*2)+' × '+(c.height*2)+' 原生像素。':
+ part==='tray'?'向日葵 · 240 / 720 针，4 号线轴已选中。':caption(part)+' · 原生控件的逻辑尺寸 '+box(old)+' → '+box(next)+'。';
+$('metadata').innerHTML='<a href="'+c.before.bounds+'">旧版运行时边界</a><a href="'+c.after.bounds+'">本轮运行时边界</a><a href="'+c.after.meta+'">截图状态及 SHA-256</a><a href="after/flow-'+c.width+'.json">该尺寸交互结果</a>';}
+$('lead').textContent=R.cases.length+' 对游戏实屏。同一尺寸、同一存档下比较字体、按钮文案和线轴编号。';
+$('page').onchange=$('width').onchange=()=>{options();show()};$('region').onchange=$('zoom').onchange=show;
+options();if([...$('region').options].some(o=>o.value===q.get('region')))$('region').value=q.get('region');show();</script></html>

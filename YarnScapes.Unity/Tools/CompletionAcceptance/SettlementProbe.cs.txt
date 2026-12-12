@@ -1,0 +1,213 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using UnityEngine;
+using UnityEngine.UI;
+using WeaveKit.Unity;
+using YarnScapes.Core;
+using YarnScapes.Infrastructure;
+
+namespace YarnScapes.Presentation
+{
+    // Copied only into a dedicated QA checkout by the staging tool.
+    public sealed partial class ApprovedWarmCapture
+    {
+        private const string Kitten="level_90000001";
+        [Serializable] private sealed class RunEvidence {
+            public string model,os,platform,renderer,unity,build,kind,level;
+            public int width,height,nominalWidth,nominalHeight,targetFPS,vSync,filledBefore,total,selected,lastIndex;
+            public Rect safeArea;
+            public float firstSaved=-1,firstAction=-1,firstTouch=-1,peakVoiceTime,lastTime;
+            public int audioStarts,audioSources,maxTouches,frames;
+            public bool lowCostRefraction;
+            public bool noPrematureClicks=true,noPrematureBadge=true,savedRestored,actionsReachable,stable;
+            public List<float> frameMilliseconds=new List<float>(),gpuMilliseconds=new List<float>(),cpuMilliseconds=new List<float>(),videoTimes=new List<float>();
+        }
+        private RunEvidence evidence;
+        private string evidenceDir;
+        private readonly List<Texture2D> movieImages=new List<Texture2D>();
+        private readonly List<string> results=new List<string>();
+
+        private void Verify(string name,bool pass) {
+            results.Add((pass?"PASS ":"FAIL ")+name);
+            File.WriteAllLines(Path.Combine(Output,"checks.txt"),results);
+            if(!pass)throw new InvalidOperationException("Settlement: "+name);
+        }
+        private void WriteEvidence() {
+            File.WriteAllText(Path.Combine(evidenceDir,"run.json"),JsonUtility.ToJson(evidence,true));
+        }
+        private IEnumerator PrepFinish(string levelId,string kind,Vector2Int size) {
+            var level=new ResourcesLevelRepository().Load(levelId);
+            var valid=Enumerable.Range(0,level.cells.Length).Where(i=>level.cells[i]>=0 && level.cells[i]!=level.emptyCellValue).ToArray();
+            // Prefer a visible non-background stitch nearest the same facial region used in the design.
+            int last=valid.Where(i=>level.cells[i]!=level.backgroundColorIndex).OrderBy(i=>
+                Mathf.Pow((i%level.width+.5f)/level.width-.64f,2)+Mathf.Pow((i/level.width+.5f)/level.height-.414f,2)).First();
+            var before=valid.Where(i=>i!=last).ToArray();
+            app.Progress.SaveLevel(level,before.Length,false,before);
+            if(app.Tab!=HomeTab.Library)yield return UseVisible("TabLibrary");
+            yield return UseVisible(CardPrefix+levelId);
+            yield return Await(()=>FindObjectOfType<PixelBoardRenderer>() && Reachable("BackHome"),"board ready");
+            var board=FindObjectOfType<PixelBoardRenderer>();
+            yield return UseVisible("Color_"+(level.cells[last]+1));
+            evidenceDir=Path.Combine(Output,kind+"-"+size.x);
+            Directory.CreateDirectory(evidenceDir);
+            evidence=new RunEvidence {kind=kind,level=levelId,platform=Application.platform.ToString(),model=SystemInfo.deviceModel,
+                os=SystemInfo.operatingSystem,renderer=SystemInfo.graphicsDeviceName,unity=Application.unityVersion,build=Application.buildGUID,
+                width=Screen.width,height=Screen.height,nominalWidth=size.x,nominalHeight=size.y,safeArea=Screen.safeArea,
+                targetFPS=Application.targetFrameRate,vSync=QualitySettings.vSyncCount,filledBefore=board.FilledCount,total=board.TotalCount,
+                selected=board.SelectedColor,lastIndex=last};
+            Verify(kind+" restored all but one stitch",board.FilledCount+1==board.TotalCount && board.SelectedColor==level.cells[last]);
+            TapBoard(board,last);
+            yield return Await(()=>FindObjectOfType<CompletionSequence>() && app.ScreenState==AppScreen.Complete,"last stitch sequence");
+            var record=ReadFromDisk().Get(levelId);
+            evidence.savedRestored=record!=null && record.completed && record.filledIndices.OrderBy(i=>i).SequenceEqual(valid);
+            Verify(kind+" saved all exact cells before result actions",evidence.savedRestored);
+        }
+        private static Texture2D CaptureWhole() => ScreenCapture.CaptureScreenshotAsTexture();
+        private static void WriteStill(string path) {
+            var tex=CaptureWhole();
+            try {File.WriteAllBytes(path,tex.EncodeToPNG());}
+            finally {Destroy(tex);}
+        }
+        private static Texture2D VideoFrame(RenderTexture display,RenderTexture reduced) {
+            ScreenCapture.CaptureScreenshotIntoRenderTexture(display);
+            Graphics.Blit(display,reduced);
+            var old=RenderTexture.active; RenderTexture.active=reduced;
+            try {var img=new Texture2D(reduced.width,reduced.height,TextureFormat.RGB24,false);
+                img.ReadPixels(new Rect(0,0,img.width,img.height),0,0,false);img.Apply(false,false);return img;}
+            finally {RenderTexture.active=old;}
+        }
+        private IEnumerator NaturalFinish(string level,string kind,Vector2Int size,bool stills,bool movie,bool next) {
+            yield return PrepFinish(level,kind,size);
+            var seq=FindObjectOfType<CompletionSequence>();
+            var feed=seq.GetComponent<CompletionFeedback>();
+            var badge=GameObject.Find("SavedToCollection").GetComponent<CanvasGroup>();
+            var actions=GameObject.Find("CompletionActions").GetComponent<CanvasGroup>();
+            bool lastVoice=false; int milestone=0; float nextVideo=0;
+            var clipTimes=new[]{.34f,1.03f,2.42f,2.84f,3.12f,3.55f,4.6f};
+            var labels=new[]{"needle-entry","draw-through","whole","fold-left","fold-right","settled","saved"};
+            var seqSources=new HashSet<int>();var timing=new FrameTiming[1];
+            var rt=movie?RenderTexture.GetTemporary(Screen.width,Screen.height,0,RenderTextureFormat.ARGB32):null;
+            var small=movie?RenderTexture.GetTemporary(390,Mathf.RoundToInt(390f*Screen.height/Screen.width),0,RenderTextureFormat.ARGB32):null;
+            var stillFrames=new List<KeyValuePair<string,Texture2D>>();
+            try {
+                float wallStart=Time.realtimeSinceStartup;
+                for(;;) {
+                    yield return new WaitForEndOfFrame();
+                    float t=seq.Elapsed;
+                    evidence.lastTime=t;evidence.frames++;
+                    var activeArt=seq.GetComponentInChildren<CompletionArtworkGraphic>();
+                    if(activeArt && activeArt.LowCostRefraction)evidence.lowCostRefraction=true;
+                    evidence.frameMilliseconds.Add(1000*Time.unscaledDeltaTime);
+                    if(!stills) {
+                        FrameTimingManager.CaptureFrameTimings();
+                        if(FrameTimingManager.GetLatestTimings(1,timing)>0){
+                            if(timing[0].cpuFrameTime>0)evidence.cpuMilliseconds.Add((float)timing[0].cpuFrameTime);
+                            if(timing[0].gpuFrameTime>0)evidence.gpuMilliseconds.Add((float)timing[0].gpuFrameTime);
+                        }
+                    }
+                    var voice=feed.GetComponent<AudioSource>();
+                    bool audible=voice && voice.clip && voice.clip.name=="woven_finish" && voice.isPlaying;
+                    if(audible){seqSources.Add(voice.GetInstanceID());evidence.peakVoiceTime=Mathf.Max(evidence.peakVoiceTime,voice.time);}
+                    if(audible&&!lastVoice)evidence.audioStarts++;
+                    lastVoice=audible;evidence.maxTouches=Mathf.Max(evidence.maxTouches,feed.TouchRequests);
+                    if(feed.TouchRequests>0 && evidence.firstTouch<0)evidence.firstTouch=t;
+                    if(badge.alpha>.001f && evidence.firstSaved<0)evidence.firstSaved=t;
+                    if(actions.interactable && evidence.firstAction<0)evidence.firstAction=t;
+                    if(t<3.55f && badge.alpha>.001f)evidence.noPrematureBadge=false;
+                    if(t<3.73f && (actions.interactable||actions.blocksRaycasts||actions.alpha>.001f))evidence.noPrematureClicks=false;
+                    if(stills && milestone<clipTimes.Length && t+.0001f>=clipTimes[milestone]){
+                        stillFrames.Add(new KeyValuePair<string,Texture2D>(labels[milestone],CaptureWhole()));milestone++;
+                    }
+                    if(movie && (t>=nextVideo || !seq.IsPlaying)){
+                        evidence.videoTimes.Add(t);movieImages.Add(VideoFrame(rt,small));nextVideo=t+1f/30f-.001f;
+                    }
+                    if(!seq.IsPlaying)break;
+                    if(Time.realtimeSinceStartup-wallStart>13)throw new TimeoutException("result clock");
+                }
+                evidence.audioSources=seqSources.Count;
+                evidence.actionsReachable=Reachable("ViewCollection") && (Reachable("NextArtwork") || !next);
+                evidence.stable=seq.Elapsed==CompletionSequence.Duration && !feed.IsPlaying;
+                WriteEvidence();
+                Verify(kind+" captions and buttons appear in order",evidence.noPrematureBadge && evidence.noPrematureClicks &&
+                    evidence.firstSaved>=3.55f && evidence.firstAction>=3.73f && evidence.actionsReachable);
+                Verify(kind+" one reward touch and one audio playback",evidence.audioStarts==1 && evidence.audioSources==1 &&
+                    evidence.maxTouches==1 && evidence.firstTouch>=2.77f && evidence.stable);
+                if(stills) Verify(kind+" captured each milestone",milestone==clipTimes.Length);
+                foreach(var e in stillFrames)File.WriteAllBytes(Path.Combine(evidenceDir,e.Key+".png"),e.Value.EncodeToPNG());
+                for(int i=0;i<movieImages.Count;i++)File.WriteAllBytes(Path.Combine(evidenceDir,"frame-"+i.ToString("D3")+".jpg"),movieImages[i].EncodeToJPG(92));
+            } finally {
+                foreach(var e in stillFrames)Destroy(e.Value);foreach(var img in movieImages)Destroy(img);movieImages.Clear();
+                if(rt)RenderTexture.ReleaseTemporary(rt);if(small)RenderTexture.ReleaseTemporary(small);
+            }
+            if(next){
+                yield return UseVisible("NextArtwork");
+                yield return Await(()=>app.ScreenState==AppScreen.Playing && app.CurrentLevelId!=level && Reachable("BackHome"),"next piece");
+                Verify(kind+" next opens different unfinished work",!FindObjectOfType<CompletionSequence>());
+                yield return UseVisible("BackHome");
+            } else {
+                yield return UseVisible("ViewCollection");
+                yield return Await(()=>app.Tab==HomeTab.My && app.ShowingCompleted && Reachable(CardPrefix+level),"saved collection card");
+                yield return UseVisible(CardPrefix+level);
+                Verify(kind+" existing piece opens static detail",app.ScreenState==AppScreen.Complete && !FindObjectOfType<CompletionSequence>() && Reachable("ReplayArtwork"));
+                yield return UseVisible("ReplayArtwork");yield return UseVisible("DialogCancel");
+                Verify(kind+" cancel replay keeps finished record",ReadFromDisk().Get(level).completed && Reachable("ReplayArtwork"));
+                yield return UseVisible("ReplayArtwork");yield return UseVisible("DialogConfirm");
+                yield return Await(()=>FindObjectOfType<PixelBoardRenderer>() && Reachable("BackHome"),"empty replay board");
+                Verify(kind+" confirmed replay clears only the selected work",FindObjectOfType<PixelBoardRenderer>().FilledCount==0 && ReadFromDisk().Get(level)?.completed!=true);
+                yield return UseVisible("BackHome");
+            }
+        }
+        private static string SkipRaycast(Button b) {
+            var rect=ScreenRect((RectTransform)b.transform);
+            var data=new UnityEngine.EventSystems.PointerEventData(UnityEngine.EventSystems.EventSystem.current){position=rect.center};
+            var hits=new List<UnityEngine.EventSystems.RaycastResult>();UnityEngine.EventSystems.EventSystem.current.RaycastAll(data,hits);
+            return rect+" hit="+string.Join(",",hits.Select(h=>h.gameObject.name))+" screen="+Screen.safeArea;
+        }
+        private IEnumerator ShortFinish(string action,Vector2Int size){
+            bool quiet=action=="reduced" || action=="muted";
+            app.Progress.Settings.soundEnabled=action!="muted";
+            app.Progress.Settings.reduceMotion=action=="reduced";
+            app.Progress.Settings.hapticsDisabled=action=="muted";app.Progress.SaveSettings();
+            yield return PrepFinish(Kitten,action,size);
+            var seq=FindObjectOfType<CompletionSequence>();var feed=seq.GetComponent<CompletionFeedback>();
+            var start=Time.realtimeSinceStartup;
+            if(action=="skip"){
+                yield return null; Canvas.ForceUpdateCanvases();
+                float deadline=Time.realtimeSinceStartup+1.0f;
+                while(!Reachable("SkipCompletion") && Time.realtimeSinceStartup<deadline) yield return null;
+                var sk=GameObject.Find("SkipCompletion")?.GetComponent<Button>();
+                if (!Reachable("SkipCompletion")) throw new InvalidOperationException("Skip hit blocked at "+seq.Elapsed+" "+(sk?SkipRaycast(sk):"missing"));
+                yield return UseVisible("SkipCompletion");
+            }
+            else if(action=="pause")seq.SendMessage("OnApplicationPause",true);
+            else {
+                bool heard=false,hadTouch=false;
+                while(seq.IsPlaying){heard|=feed.IsPlaying;hadTouch|=feed.TouchRequests>0;yield return null;}
+                Verify(action+" no reward sound or touch throughout",!heard && !hadTouch);
+            }
+            if(action=="skip"||action=="pause")yield return new WaitForSecondsRealtime(.28f);
+            Verify(action+" ends in accessible saved state",!seq.IsPlaying && !feed.IsPlaying && feed.TouchRequests==0 && Reachable("ViewCollection"));
+            if(quiet)Verify(action+" audio was not started",!feed.GetComponent<AudioSource>() || !feed.GetComponent<AudioSource>().isPlaying);
+            if(action=="reduced")Verify("reduce motion settles within 1s",Time.realtimeSinceStartup-start<1f);
+            evidence.lastTime=seq.Elapsed;evidence.maxTouches=feed.TouchRequests;WriteEvidence();
+            yield return UseVisible("ViewCollection");yield return UseVisible("TabLibrary");
+            app.Progress.Settings.soundEnabled=true;app.Progress.Settings.reduceMotion=false;app.Progress.Settings.hapticsDisabled=false;app.Progress.SaveSettings();
+        }
+        private IEnumerator RunSettlementReview(){
+            yield return Await(()=>UnityEngine.Rendering.SplashScreen.isFinished,"splash");
+            var sizes=Application.isMobilePlatform?new[]{new Vector2Int(Screen.width,Screen.height)}:Sizes;
+            foreach(var sz in sizes){
+                if(!Application.isMobilePlatform)yield return SizeForReview(sz);
+                yield return NaturalFinish(Kitten,"visual",sz,true,sz.x==390,false);
+            }
+            var sample=Application.isMobilePlatform?sizes[0]:new Vector2Int(390,844);
+            if(!Application.isMobilePlatform)yield return SizeForReview(sample);
+            yield return NaturalFinish(Kitten,"timing",sample,false,false,true);
+            foreach(var mode in new[]{"skip","pause","reduced","muted"})yield return ShortFinish(mode,sample);
+            File.WriteAllText(Path.Combine(Output,"complete.txt"),"PASS "+results.Count+" checks on "+Application.platform+"; device "+SystemInfo.deviceModel+"\n");
+        }
+    }
+}

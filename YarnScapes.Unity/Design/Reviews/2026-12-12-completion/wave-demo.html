@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>织片波浪对照 · YarnScapes</title>
+  <link rel="stylesheet" href="media/rubik.css">
+  <style>
+    :root{color-scheme:light;font:16px/1.55 Rubik,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:#29352e;background:#f6f3eb}*{box-sizing:border-box}body{margin:0}main{max-width:1320px;margin:auto;padding:clamp(16px,3.4vw,44px)}h1,p,figure{margin:0}.back,a,.replace,.restore{color:#296247;text-underline-offset:3px}.back{display:inline-block;font-size:14px;text-decoration:none;padding:5px 0;margin-bottom:12px}.back:hover,.replace:hover,.restore:hover{text-decoration:underline}h1{font:600 clamp(27px,3.6vw,45px)/1.2 Georgia,"Songti SC",serif;letter-spacing:-.035em}.intro{margin:8px 0 20px;color:#526458;font-size:15px}.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:11px 0;border-block:1px solid #d7d9d0;margin-bottom:16px}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #609073;outline-offset:3px}.motion-buttons{display:flex;gap:6px}.motion-buttons button{border:1px solid #9aada0;border-radius:7px;color:#315c42;background:#fffcf6;padding:6px 12px;white-space:nowrap}.motion-buttons #replay{background:#2c6348;color:white;border-color:#27573e;font-weight:500}.motion-buttons button:disabled{color:#66766a;border-color:#c6cfc6;cursor:default}.scrubber{display:flex;align-items:center;gap:8px;flex:1;min-width:160px}.scrubber label,.check{font-size:14px}.scrubber input{accent-color:#2c6348;flex:1;min-width:60px;height:28px;margin:0}output{min-width:41px;color:#3a5846;text-align:right;font-variant-numeric:tabular-nums;font-size:14px}.check{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.check input{accent-color:#2c6348}.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(9px,1.4vw,18px)}figure{background:#fffdf6;border:1px solid #d6d8ce;border-radius:12px;overflow:hidden;min-width:0}.stage{display:block;width:100%;aspect-ratio:1/1;min-width:0;background:#f1ece1}.caption{padding:9px 11px;display:flex;align-items:center;gap:7px;min-height:46px;border-top:1px solid #e0dbce}.name{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:15px;font-weight:600}.replace,.restore{border:0;background:transparent;padding:6px 0;font-size:13px}.help{font-size:14px;color:#526458;margin:13px 0 6px}.status{font-size:14px;color:#4d594a;min-height:1.5em}.status:empty{display:none}.links{margin-top:15px;font-size:14px}[hidden]{display:none!important}
+    @media(max-width:850px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.stage{aspect-ratio:1.28/1}.controls{gap:8px}.intro{margin-bottom:12px}}
+    @media(max-width:550px){main{padding:12px}.back{margin-bottom:5px}.intro{font-size:14px}.controls{display:grid;grid-template-columns:1fr auto;gap:5px 10px;margin-bottom:10px;padding:8px 0}.scrubber{grid-row:2;grid-column:1/-1}.check{grid-column:2;grid-row:1}.gallery{gap:8px}.stage{aspect-ratio:1.15/1}.caption{gap:5px;padding:3px 7px;min-height:33px}.name{font-size:14px}.replace,.restore{font-size:12px}.help{margin-top:10px;font-size:13px}.links{margin-top:7px}}
+  </style>
+</head>
+<body><main>
+  <a class="back" href="index.html">← 返回作品完成动画</a>
+  <header><h1>织片波浪对照</h1><p class="intro">四件作品同步播放。拖动进度，可以逐帧查看波浪经过的位置。</p></header>
+  <section class="controls" aria-label="同步播放控制">
+    <div class="motion-buttons"><button type="button" id="replay">重播</button><button type="button" id="pause" disabled>暂停</button></div>
+    <div class="scrubber"><label for="progress">进度</label><input type="range" id="progress" min="0" max="1000" value="0"><output id="percent" for="progress">0%</output></div>
+    <label class="check"><input type="checkbox" id="reduce">减少动态</label>
+  </section>
+  <div class="gallery" aria-label="四件作品的同步预览"></div>
+  <p class="help">可替换为本地 PNG、JPG 或 WebP。图片只在此浏览器中预览。</p>
+  <p class="status" role="status" aria-live="polite"></p>
+  <p class="links"><a href="media/a-wave-examples.mp4">打开四图对照短片</a></p>
+  <noscript>请启用 JavaScript，或打开上方短片查看效果。</noscript>
+</main><script src="media/kitten-pixels.js"></script><script src="media/wave-artwork.js"></script><script src="cloth.js"></script><script src="wave-demo.js"></script></body>
+</html>

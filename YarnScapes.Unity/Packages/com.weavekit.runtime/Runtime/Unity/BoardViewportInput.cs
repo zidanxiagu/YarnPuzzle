@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -10,70 +11,127 @@ namespace WeaveKit.Unity
         private IBoardViewportTarget board;
         private ViewportSettings settings;
         private Camera eventCamera;
+        private Canvas rootCanvas;
         private RectTransform viewport;
         private float fitScale = 1, zoom = 1;
-        private bool dragged, pinching;
+        private bool dragged, pinching, returningToFit, waitingForRelease;
         private Vector2 lastSize;
         private int focusedCell = -1;
         private bool HasTarget => board != null && !(board is Object native && native == null) && board.Rect != null;
         public float Zoom => zoom;
+        public bool NumbersVisible => settings != null && zoom >= settings.NumberZoom;
         public Vector2 Pan => HasTarget ? board.Rect.anchoredPosition : Vector2.zero;
 
         public void Initialize(IBoardViewportTarget target, ViewportSettings options = null, Camera uiCamera = null)
         {
             board = target ?? throw new System.ArgumentNullException(nameof(target));
             settings = options ?? new ViewportSettings(); eventCamera = uiCamera;
-            viewport = (RectTransform)transform; Fit();
+            viewport = (RectTransform)transform;
+            rootCanvas = GetComponentInParent<Canvas>()?.rootCanvas;
+            CancelReturnToFit();
+            Fit();
         }
+
+        private void OnEnable() => waitingForRelease = Input.touchCount > 0;
+
+        private void OnDisable() { dragged = pinching = false; }
 
         private void LateUpdate()
         {
             if (!HasTarget) return;
             if (viewport.rect.size != lastSize) RecalculateFit();
+            if (waitingForRelease && Input.touchCount == 0) waitingForRelease = false;
+            if (returningToFit || waitingForRelease) return;
             if (Input.touchCount == 2)
             {
                 var a = Input.GetTouch(0);
                 var b = Input.GetTouch(1);
-                if (!RectTransformUtility.RectangleContainsScreenPoint(viewport, a.position, eventCamera) ||
-                    !RectTransformUtility.RectangleContainsScreenPoint(viewport, b.position, eventCamera)) return;
-                var previous = (a.position - a.deltaPosition - b.position + b.deltaPosition).magnitude;
-                var current = (a.position - b.position).magnitude;
-                if (previous > 1) ZoomAt(zoom * current / previous, (a.position + b.position) * .5f);
-                pinching = dragged = true;
+                Pinch(a.position,b.position,a.position-a.deltaPosition,b.position-b.deltaPosition);
             }
             else if (Input.touchCount == 0) pinching = false;
         }
 
+        // Shared by touch input and interactive input adapters; both contacts are screen pixels.
+        public void Pinch(Vector2 first, Vector2 second, Vector2 previousFirst, Vector2 previousSecond)
+        {
+            if (!isActiveAndEnabled || !HasTarget || returningToFit || waitingForRelease ||
+                !RectTransformUtility.RectangleContainsScreenPoint(viewport, first, eventCamera) ||
+                !RectTransformUtility.RectangleContainsScreenPoint(viewport, second, eventCamera)) return;
+            float previous=Vector2.Distance(previousFirst,previousSecond);
+            if (previous>1) ZoomAt(zoom*Vector2.Distance(first,second)/previous,(first+second)*.5f);
+            pinching=dragged=true;
+        }
+
         private void RecalculateFit()
         {
-            lastSize = viewport.rect.size;
-            fitScale = Mathf.Max(.01f, Mathf.Min((lastSize.x - settings.Padding) / board.Rect.rect.width, (lastSize.y - settings.Padding) / board.Rect.rect.height));
+            var size = viewport.rect.size;
+            var newScale = Mathf.Max(.01f, Mathf.Min((size.x - settings.Padding) / board.Rect.rect.width,
+                (size.y - settings.Padding) / board.Rect.rect.height));
+            // Preserve the cell at the viewport center when the safe area or window changes.
+            if (lastSize != Vector2.zero && focusedCell < 0)
+                board.Rect.anchoredPosition *= newScale / fitScale;
+            lastSize = size;
+            fitScale = newScale;
             ApplyScale();
             if (focusedCell >= 0) CenterFocusedCell();
         }
 
         public void Fit()
         {
-            if (!HasTarget) return;
+            if (!HasTarget || returningToFit) return;
             focusedCell = -1;
             zoom = 1; board.Rect.anchoredPosition = Vector2.zero;
             RecalculateFit();
         }
+
+        public IEnumerator ReturnToFit(float holdSeconds)
+        {
+            if (!HasTarget) yield break;
+            returningToFit = true;
+            focusedCell = -1;
+            float startZoom = zoom;
+            Vector2 startPan = Pan;
+
+            if (startZoom != 1f || startPan != Vector2.zero)
+            {
+                float logZoom = Mathf.Log(startZoom);
+                float duration = Mathf.Clamp(.55f + .2f * Mathf.Log(startZoom, 2f), .55f, 1.2f);
+                float elapsed = 0f;
+                while (elapsed < duration)
+                {
+                    yield return null;
+                    if (!returningToFit || !HasTarget) yield break;
+                    elapsed = Mathf.Min(duration, elapsed + Mathf.Min(Time.unscaledDeltaTime, 1f / 15f));
+                    float remaining = 1f - Mathf.SmoothStep(0f, 1f, elapsed / duration);
+                    zoom = Mathf.Exp(logZoom * remaining);
+                    // Recenter in board coordinates so the last stitch stays in view as the fabric recedes.
+                    board.Rect.anchoredPosition = startPan * (remaining * zoom / startZoom);
+                    ApplyScale();
+                }
+            }
+
+            if (holdSeconds > 0f) yield return new WaitForSecondsRealtime(holdSeconds);
+            returningToFit = false;
+        }
+
+        public void CancelReturnToFit() => returningToFit = false;
+
         public void ZoomBy(float multiplier)
-        { if (HasTarget) ZoomAt(zoom * multiplier, RectTransformUtility.WorldToScreenPoint(eventCamera, viewport.position)); }
+        { if (HasTarget) ZoomAt(zoom * multiplier, RectTransformUtility.WorldToScreenPoint(eventCamera, viewport.TransformPoint(viewport.rect.center))); }
         public void ZoomAt(float value, Vector2 screenPoint)
         {
-            if (!HasTarget) return;
+            if (!HasTarget || returningToFit) return;
             focusedCell = -1;
             Vector2 local;
             RectTransformUtility.ScreenPointToLocalPointInRectangle(viewport, screenPoint, eventCamera, out local);
+            local -= viewport.rect.center;
             var old = zoom; zoom = Mathf.Clamp(value, 1, Mathf.Max(1, settings.MaxZoom));
             board.Rect.anchoredPosition = local - (local - board.Rect.anchoredPosition) * (zoom / old);
             ApplyScale();
         }
         public void FocusColor(int color)
         {
-            if (!HasTarget) return;
+            if (!HasTarget || returningToFit) return;
             var index = board.FindUnfilled(color);
             if (index < 0) return;
             focusedCell = index;
@@ -99,13 +157,38 @@ namespace WeaveKit.Unity
             p.x = Mathf.Clamp(p.x, -Mathf.Max(0, half.x), Mathf.Max(0, half.x));
             p.y = Mathf.Clamp(p.y, -Mathf.Max(0, half.y), Mathf.Max(0, half.y));
             board.Rect.anchoredPosition = p;
-            board.SetNumberVisibility(zoom >= settings.NumberZoom);
+            if (zoom == 1 && settings.SnapFitToLogicalPixels && rootCanvas) SnapFitBounds();
+            board.SetNumberVisibility(NumbersVisible);
+            if (board is IBoardZoomFeedback feedback) feedback.SetViewZoom(zoom);
         }
+        // Align the fitted artwork edges to logical canvas pixels before device scaling.
+        // The board, number meshes and hit grid all inherit this transform.
+        private void SnapFitBounds()
+        {
+            var target = board.Rect;
+            var parent = (RectTransform)target.parent;
+            var rect = target.rect;
+            Vector2 a = RectTransformUtility.WorldToScreenPoint(eventCamera, target.TransformPoint(rect.min));
+            Vector2 b = RectTransformUtility.WorldToScreenPoint(eventCamera, target.TransformPoint(rect.max));
+            Vector2 size = b - a;
+            if (size.x < 1 || size.y < 1) return;
+            float density = rootCanvas.scaleFactor;
+            Vector2 Snap(Vector2 point) => new Vector2(
+                Mathf.Floor(point.x / density + .5f) * density,
+                Screen.height - Mathf.Floor((Screen.height - point.y) / density + .5f) * density);
+            Vector2 min = Snap(a), max = Snap(b), output = max - min;
+            if (output.x <= 0 || output.y <= 0) return;
+            target.localScale = new Vector3(fitScale * output.x / size.x, fitScale * output.y / size.y, fitScale);
+            RectTransformUtility.ScreenPointToLocalPointInRectangle(parent, (a + b) * .5f, eventCamera, out var before);
+            RectTransformUtility.ScreenPointToLocalPointInRectangle(parent, (min + max) * .5f, eventCamera, out var after);
+            target.anchoredPosition += after - before;
+        }
+
         public void OnPointerDown(PointerEventData e) { dragged = pinching; }
         public void OnBeginDrag(PointerEventData e) { dragged = true; }
         public void OnDrag(PointerEventData e)
         {
-            if (!HasTarget || Input.touchCount > 1 || pinching) return;
+            if (!HasTarget || returningToFit || waitingForRelease || Input.touchCount > 1 || pinching) return;
             focusedCell = -1;
             Vector2 now, before;
             RectTransformUtility.ScreenPointToLocalPointInRectangle(viewport, e.position, e.pressEventCamera, out now);
@@ -115,7 +198,7 @@ namespace WeaveKit.Unity
         public void OnEndDrag(PointerEventData e) { }
         public void OnPointerClick(PointerEventData e)
         {
-            if (!HasTarget || dragged || pinching || e.button != PointerEventData.InputButton.Left) return;
+            if (!HasTarget || returningToFit || waitingForRelease || dragged || pinching || e.button != PointerEventData.InputButton.Left) return;
             if (e.clickCount == 2) ZoomAt(zoom < 2 ? settings.FocusZoom : 1, e.position);
             else board.ClickScreenPoint(e.position, e.pressEventCamera);
         }

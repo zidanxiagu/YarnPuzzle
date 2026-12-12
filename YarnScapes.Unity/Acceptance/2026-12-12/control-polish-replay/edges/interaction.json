@@ -1,0 +1,12 @@
+{
+    "buttonRaycast": true,
+    "pressedTint": true,
+    "releasedTint": true,
+    "clippedRectangle": true,
+    "clippedStencil": true,
+    "scrollClipsButton": true,
+    "pressColorDifference": 0.49000000953674319,
+    "releaseColorDifference": 0.0,
+    "button": "DialogCancel",
+    "density": 2.0
+}

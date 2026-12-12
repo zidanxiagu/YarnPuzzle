@@ -1,0 +1,85 @@
+{
+  "artifact": "Builds/YarnScapes-Completion.apk",
+  "size": 106747559,
+  "sha256": "1d552c31a28bd19c95d771a31597e0fac7d68e5884e0ab65dc8d5b03c1a1f0e0",
+  "applicationId": "com.reconstruction.yarnscapes.offline",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "buildType": "Release, signed with standard Android development certificate",
+  "debuggable": false,
+  "certificateSha256": "dcf8d2120ad706adf64ac5fb65d99e6ee97f3f51a627f15d669c7f815c59c77c",
+  "apkSignature": [
+    "v1",
+    "v2"
+  ],
+  "zipalign": "verified with Android Build Tools 36.1.0: zipalign -c -P 16 4",
+  "zipCrc": "all entries passed",
+  "cpu": [
+    "arm64-v8a"
+  ],
+  "minSdk": 22,
+  "targetSdk": 36,
+  "unity": "2022.3.62f3c1",
+  "scriptingBackend": "IL2CPP",
+  "buildTools": "36.1.0",
+  "java": "17.0.18",
+  "gradle": "9.1.0",
+  "androidGradlePlugin": "9.0.0",
+  "launcher": "com.unity3d.player.UnityPlayerActivity",
+  "entryScene": "Assets/Scenes/Bootstrap.unity",
+  "scenesInBuild": 1,
+  "blankUserProgress": true,
+  "contentChecks": {
+    "settlement": [
+      "CompletionSequence",
+      "CompletionArtworkGraphic",
+      "CompletionFeedback",
+      "CompletionRibbons",
+      "FallbackWave",
+      "FadeMusicForCompletion"
+    ],
+    "audio": "approved stereo 44.1 kHz mix, woven_finish, matching source SHA-256 d555ed05302b561f9f965ed292ed1c9a43d59a6e27b378e100986e3c70e954ff",
+    "absentFromManagedMetadata": [
+      "ApprovedWarmCapture",
+      "ApprovedWarmSettlementProbe",
+      "ApprovedWarmControlPlayer",
+      "FrameworkAcceptanceCapture",
+      "RuntimeAcceptanceCapture",
+      "LibraryTabReturnProbe",
+      "ThemeAcceptanceCapture",
+      "UIBlueprintCapture",
+      "ReferenceLayoutEvidence",
+      "--acceptance-output",
+      "--warm-settlement",
+      "--approved-warm-output",
+      "--font-probe"
+    ],
+    "absentFromAssets": [
+      "progress.json",
+      "warm-sunflower-240-v1",
+      "ocean-dream-68-v1",
+      "six-artworks-completed-v1",
+      "UIBlueprint.unity (scene)"
+    ]
+  },
+  "productionSources": {
+    "Assets/Scripts/Presentation/CompletionSequence.cs": "73c921d5ebe72a7ac4aeb5f89f44629c422b2182de87f69245809d3b08362453",
+    "Assets/Scripts/Presentation/CompletionArtworkGraphic.cs": "6b4b88443369058f800149458b73fe348d98ef7a6a123c55a27e13cce03e4316",
+    "Assets/Scripts/Presentation/CompletionFeedback.cs": "5b0132476fe5d5823e99bce424d312d11ac298725ed3d8ec3d31e05842a862e2",
+    "Assets/Scripts/Presentation/CompletionRibbons.cs": "4658faa43195e0a5cf86e1349845e0ccfae4e8487c4f9b2f5dfff0c202a9d89b",
+    "Assets/Scripts/Presentation/CompletionStitchGraphic.cs": "b7d38e009c1cf16ff2242a7a3fc85984fc75a5297502a11fc552c3c7860ea07a",
+    "Assets/Resources/CompletionArt/Cloth.shader": "5701da21811509c695cf5af7f409b8ccb2e0ea5163f8d1521d8a126e8ee2d198",
+    "Assets/Resources/CompletionArt/NeedleAndYarn.shader": "0df65dcf9b03cef967b9c75f13d9c0ae50e2ded83ef0d430ae051e15edd55f3b",
+    "Assets/Resources/CompletionArt/Contours.json": "1c3f38b0fdd8f7c5e4260b5e4311538b7a0e660e11b8ea43c9fd8f6f7c5cd1b3",
+    "Assets/Resources/Audio/woven_finish.wav": "d555ed05302b561f9f965ed292ed1c9a43d59a6e27b378e100986e3c70e954ff"
+  },
+  "sourceScope": "Only in the isolated build, omitted acceptance scripts, generated sample fixtures and font probe. Startup uses the normal progress path and calendar. No player progress was included.",
+  "physicalDeviceTested": false,
+  "nativeSharedLibraryAlignment": {
+    "lib/arm64-v8a/libil2cpp.so": 16384,
+    "lib/arm64-v8a/libunity.so": 16384,
+    "lib/arm64-v8a/libmain.so": 16384
+  },
+  "normalGameRuntimeSourceSha256": "4c3bd171573a2c37f8bbe091ab1545921e0e3fb8a98ba93d2bff0794c5273c94",
+  "steps": "Unity ARM64 IL2CPP generated the native player and game assets. A separate JDK 17 Gradle process assembled and development-signed the standalone APK using official Android dependencies."
+}

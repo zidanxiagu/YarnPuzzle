@@ -1,0 +1,1292 @@
+{
+  "status": "BLOCKED",
+  "baselineId": "approved-warm-2026-12-12",
+  "requiredCases": 20,
+  "checkedCases": 20,
+  "passedCases": 0,
+  "maxPermittedChannelDelta": 0,
+  "errors": [],
+  "cases": [
+    {
+      "id": "library-360",
+      "expectedPixels": [
+        720,
+        1600
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-library-360.webp",
+      "actual": "../actual/library-360.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 1600
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 720.0,
+        "height": 1600.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "progressPercent": 33
+      },
+      "capturedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 33,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false
+      },
+      "actualPixels": [
+        720,
+        1600
+      ],
+      "pixels": 1152000,
+      "differentPixels": 1152000,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        720,
+        1600
+      ],
+      "difference": "library-360.diff.png",
+      "passed": false
+    },
+    {
+      "id": "daily-360",
+      "expectedPixels": [
+        720,
+        1600
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-daily-360.webp",
+      "actual": "../actual/daily-360.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 1600
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 720.0,
+        "height": 1600.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "empty": true
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "No playable artwork this month",
+        "month": "December 2026",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": true
+      },
+      "actualPixels": [
+        720,
+        1600
+      ],
+      "pixels": 1152000,
+      "differentPixels": 1152000,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        720,
+        1600
+      ],
+      "difference": "daily-360.diff.png",
+      "passed": false
+    },
+    {
+      "id": "collection-360",
+      "expectedPixels": [
+        720,
+        1600
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-collection-360.webp",
+      "actual": "../actual/collection-360.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 1600
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 720.0,
+        "height": 1600.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "group": "completed",
+        "completedCount": 1
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "completed",
+        "summary": "1 completed • 2 in progress",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 1,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false
+      },
+      "actualPixels": [
+        720,
+        1600
+      ],
+      "pixels": 1152000,
+      "differentPixels": 1152000,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        720,
+        1600
+      ],
+      "difference": "collection-360.diff.png",
+      "passed": false
+    },
+    {
+      "id": "weave-360",
+      "expectedPixels": [
+        720,
+        1600
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-weave-360.webp",
+      "actual": "../actual/weave-360.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 1600
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 720.0,
+        "height": 1600.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "title": "Sunflower",
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341"
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "Sunflower",
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "empty": false
+      },
+      "actualPixels": [
+        720,
+        1600
+      ],
+      "pixels": 1152000,
+      "differentPixels": 1151697,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        720,
+        1600
+      ],
+      "difference": "weave-360.diff.png",
+      "passed": false
+    },
+    {
+      "id": "library-376",
+      "expectedPixels": [
+        752,
+        1336
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-library-376.webp",
+      "actual": "../actual/library-376.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 752,
+        "height": 1336
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 752.0,
+        "height": 1336.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "progressPercent": 33
+      },
+      "capturedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 33,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false
+      },
+      "actualPixels": [
+        752,
+        1336
+      ],
+      "pixels": 1004672,
+      "differentPixels": 1004672,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        752,
+        1336
+      ],
+      "difference": "library-376.diff.png",
+      "passed": false
+    },
+    {
+      "id": "daily-376",
+      "expectedPixels": [
+        752,
+        1336
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-daily-376.webp",
+      "actual": "../actual/daily-376.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 752,
+        "height": 1336
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 752.0,
+        "height": 1336.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "empty": true
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "No playable artwork this month",
+        "month": "December 2026",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": true
+      },
+      "actualPixels": [
+        752,
+        1336
+      ],
+      "pixels": 1004672,
+      "differentPixels": 1004672,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        752,
+        1336
+      ],
+      "difference": "daily-376.diff.png",
+      "passed": false
+    },
+    {
+      "id": "collection-376",
+      "expectedPixels": [
+        752,
+        1336
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-collection-376.webp",
+      "actual": "../actual/collection-376.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 752,
+        "height": 1336
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 752.0,
+        "height": 1336.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "group": "completed",
+        "completedCount": 1
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "completed",
+        "summary": "1 completed • 2 in progress",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 1,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false
+      },
+      "actualPixels": [
+        752,
+        1336
+      ],
+      "pixels": 1004672,
+      "differentPixels": 1004672,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        752,
+        1336
+      ],
+      "difference": "collection-376.diff.png",
+      "passed": false
+    },
+    {
+      "id": "weave-376",
+      "expectedPixels": [
+        752,
+        1336
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-weave-376.webp",
+      "actual": "../actual/weave-376.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 752,
+        "height": 1336
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 752.0,
+        "height": 1336.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "title": "Sunflower",
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341"
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "Sunflower",
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "empty": false
+      },
+      "actualPixels": [
+        752,
+        1336
+      ],
+      "pixels": 1004672,
+      "differentPixels": 1004331,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        752,
+        1336
+      ],
+      "difference": "weave-376.diff.png",
+      "passed": false
+    },
+    {
+      "id": "library-390",
+      "expectedPixels": [
+        780,
+        1688
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-library-390.webp",
+      "actual": "../actual/library-390.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 780,
+        "height": 1688
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 780.0,
+        "height": 1688.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "progressPercent": 33
+      },
+      "capturedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 33,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false
+      },
+      "actualPixels": [
+        780,
+        1688
+      ],
+      "pixels": 1316640,
+      "differentPixels": 1316640,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        780,
+        1688
+      ],
+      "difference": "library-390.diff.png",
+      "passed": false
+    },
+    {
+      "id": "daily-390",
+      "expectedPixels": [
+        780,
+        1688
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-daily-390.webp",
+      "actual": "../actual/daily-390.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 780,
+        "height": 1688
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 780.0,
+        "height": 1688.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "empty": true
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "No playable artwork this month",
+        "month": "December 2026",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": true
+      },
+      "actualPixels": [
+        780,
+        1688
+      ],
+      "pixels": 1316640,
+      "differentPixels": 1316640,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        780,
+        1688
+      ],
+      "difference": "daily-390.diff.png",
+      "passed": false
+    },
+    {
+      "id": "collection-390",
+      "expectedPixels": [
+        780,
+        1688
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-collection-390.webp",
+      "actual": "../actual/collection-390.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 780,
+        "height": 1688
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 780.0,
+        "height": 1688.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "group": "completed",
+        "completedCount": 1
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "completed",
+        "summary": "1 completed • 2 in progress",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 1,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false
+      },
+      "actualPixels": [
+        780,
+        1688
+      ],
+      "pixels": 1316640,
+      "differentPixels": 1316640,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        780,
+        1688
+      ],
+      "difference": "collection-390.diff.png",
+      "passed": false
+    },
+    {
+      "id": "weave-390",
+      "expectedPixels": [
+        780,
+        1688
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-weave-390.webp",
+      "actual": "../actual/weave-390.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 780,
+        "height": 1688
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 780.0,
+        "height": 1688.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "title": "Sunflower",
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341"
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "Sunflower",
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "empty": false
+      },
+      "actualPixels": [
+        780,
+        1688
+      ],
+      "pixels": 1316640,
+      "differentPixels": 1316289,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        780,
+        1688
+      ],
+      "difference": "weave-390.diff.png",
+      "passed": false
+    },
+    {
+      "id": "library-576",
+      "expectedPixels": [
+        1152,
+        1536
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-library-576.webp",
+      "actual": "../actual/library-576.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1152,
+        "height": 1536
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1152.0,
+        "height": 1536.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "progressPercent": 33
+      },
+      "capturedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 33,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false
+      },
+      "actualPixels": [
+        1152,
+        1536
+      ],
+      "pixels": 1769472,
+      "differentPixels": 1769462,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        1152,
+        1536
+      ],
+      "difference": "library-576.diff.png",
+      "passed": false
+    },
+    {
+      "id": "daily-576",
+      "expectedPixels": [
+        1152,
+        1536
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-daily-576.webp",
+      "actual": "../actual/daily-576.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1152,
+        "height": 1536
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1152.0,
+        "height": 1536.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "empty": true
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "No playable artwork this month",
+        "month": "December 2026",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": true
+      },
+      "actualPixels": [
+        1152,
+        1536
+      ],
+      "pixels": 1769472,
+      "differentPixels": 1769472,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        1152,
+        1536
+      ],
+      "difference": "daily-576.diff.png",
+      "passed": false
+    },
+    {
+      "id": "collection-576",
+      "expectedPixels": [
+        1152,
+        1536
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-collection-576.webp",
+      "actual": "../actual/collection-576.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1152,
+        "height": 1536
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1152.0,
+        "height": 1536.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "group": "completed",
+        "completedCount": 1
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "completed",
+        "summary": "1 completed • 2 in progress",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 1,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false
+      },
+      "actualPixels": [
+        1152,
+        1536
+      ],
+      "pixels": 1769472,
+      "differentPixels": 1769472,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        1152,
+        1536
+      ],
+      "difference": "collection-576.diff.png",
+      "passed": false
+    },
+    {
+      "id": "weave-576",
+      "expectedPixels": [
+        1152,
+        1536
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-weave-576.webp",
+      "actual": "../actual/weave-576.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1152,
+        "height": 1536
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1152.0,
+        "height": 1536.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "title": "Sunflower",
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341"
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "Sunflower",
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "empty": false
+      },
+      "actualPixels": [
+        1152,
+        1536
+      ],
+      "pixels": 1769472,
+      "differentPixels": 1769170,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        1152,
+        1536
+      ],
+      "difference": "weave-576.diff.png",
+      "passed": false
+    },
+    {
+      "id": "library-700",
+      "expectedPixels": [
+        1400,
+        1480
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-library-700.webp",
+      "actual": "../actual/library-700.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1400,
+        "height": 1480
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1400.0,
+        "height": 1480.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "progressPercent": 33
+      },
+      "capturedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 33,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false
+      },
+      "actualPixels": [
+        1400,
+        1480
+      ],
+      "pixels": 2072000,
+      "differentPixels": 2071999,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        1400,
+        1480
+      ],
+      "difference": "library-700.diff.png",
+      "passed": false
+    },
+    {
+      "id": "daily-700",
+      "expectedPixels": [
+        1400,
+        1480
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-daily-700.webp",
+      "actual": "../actual/daily-700.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1400,
+        "height": 1480
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1400.0,
+        "height": 1480.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "empty": true
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "No playable artwork this month",
+        "month": "December 2026",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": true
+      },
+      "actualPixels": [
+        1400,
+        1480
+      ],
+      "pixels": 2072000,
+      "differentPixels": 2072000,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        1400,
+        1480
+      ],
+      "difference": "daily-700.diff.png",
+      "passed": false
+    },
+    {
+      "id": "collection-700",
+      "expectedPixels": [
+        1400,
+        1480
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-collection-700.webp",
+      "actual": "../actual/collection-700.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1400,
+        "height": 1480
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1400.0,
+        "height": 1480.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "group": "completed",
+        "completedCount": 1
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "completed",
+        "summary": "1 completed • 2 in progress",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 1,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false
+      },
+      "actualPixels": [
+        1400,
+        1480
+      ],
+      "pixels": 2072000,
+      "differentPixels": 2072000,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        1400,
+        1480
+      ],
+      "difference": "collection-700.diff.png",
+      "passed": false
+    },
+    {
+      "id": "weave-700",
+      "expectedPixels": [
+        1400,
+        1480
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "../../../../Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-review/screens/warm-weave-700.webp",
+      "actual": "../actual/weave-700.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1400,
+        "height": 1480
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1400.0,
+        "height": 1480.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "a89391858d5243bfbd582a40c3d95608",
+      "expectedState": {
+        "title": "Sunflower",
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341"
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "Sunflower",
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "empty": false
+      },
+      "actualPixels": [
+        1400,
+        1480
+      ],
+      "pixels": 2072000,
+      "differentPixels": 2071729,
+      "maxChannelDelta": 255,
+      "differenceBounds": [
+        0,
+        0,
+        1400,
+        1480
+      ],
+      "difference": "weave-700.diff.png",
+      "passed": false
+    }
+  ],
+  "baselineSha256": "bc689067bdbfc2ef254c06e99751971fe9816f5e109e80edeaa3098863ea2c96"
+}

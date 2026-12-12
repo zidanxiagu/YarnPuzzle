@@ -1,0 +1,379 @@
+{
+    "screenshotSHA256": "cb7582e7a45747d0109667fbfd6c4e69ce15ad1ba241f367ff6492dda93e92bb",
+    "buildGUID": "55917e7d787a4172858149ce9121d4a3",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000002",
+            "text": "Not started",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 92.71875,
+                "y": 14.0,
+                "width": 251.28125,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000002",
+            "text": "River Otter",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 56.71875,
+                "y": -34.0,
+                "width": 287.28125,
+                "height": 40.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000004",
+            "text": "Not started",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 92.71875,
+                "y": 344.0,
+                "width": 251.28125,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000004",
+            "text": "Winter Mitten",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 56.71875,
+                "y": 296.0,
+                "width": 287.28125,
+                "height": 40.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000005",
+            "text": "Not started",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 444.0,
+                "y": 344.0,
+                "width": 251.28125,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000005",
+            "text": "Little Astronaut",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 408.0,
+                "y": 296.0,
+                "width": 287.28125,
+                "height": 40.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000006",
+            "text": "Not started",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 92.71875,
+                "y": 736.0,
+                "width": 251.28125,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000006",
+            "text": "Sunflower with Butterflies in the Garden",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 3,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 56.71875,
+                "y": 614.0,
+                "width": 287.28125,
+                "height": 114.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000007",
+            "text": "Not started",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 444.0,
+                "y": 662.0,
+                "width": 251.28125,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000007",
+            "text": "Cloud Friend",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 408.0,
+                "y": 614.0,
+                "width": 287.28125,
+                "height": 40.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000008",
+            "text": "Not started",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 444.0,
+                "y": 14.0,
+                "width": 251.28125,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000008",
+            "text": "Lotus Mandala",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 408.0,
+                "y": -34.0,
+                "width": 287.28125,
+                "height": 40.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000009",
+            "text": "Not started",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 92.71875,
+                "y": 1054.0,
+                "width": 251.28125,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000009",
+            "text": "Heart Eyes",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 56.71875,
+                "y": 1006.0,
+                "width": 287.28125,
+                "height": 40.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceStatus",
+            "owner": "LevelCard_level_90000010",
+            "text": "Not started",
+            "asset": "Rubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 444.0,
+                "y": 1054.0,
+                "width": 251.28125,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000010",
+            "text": "Berry Tart",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 408.0,
+                "y": 1006.0,
+                "width": 287.28125,
+                "height": 40.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000011",
+            "text": "Moon Dragon",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 56.71875,
+                "y": 1324.0,
+                "width": 287.28125,
+                "height": 40.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "PieceTitle",
+            "owner": "LevelCard_level_90000012",
+            "text": "Rose Cottage",
+            "asset": "Rubik-Medium",
+            "ink": "232925FF",
+            "fontSize": 32.0,
+            "generatedLines": 0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 408.0,
+                "y": 1324.0,
+                "width": 287.28125,
+                "height": 40.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-daily-label",
+            "owner": "TabDaily",
+            "text": "Daily",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 258.65625,
+                "y": 1289.0,
+                "width": 234.65625,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-home-label",
+            "owner": "TabLibrary",
+            "text": "Library",
+            "asset": "Rubik-Bold",
+            "ink": "26704D00",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1289.0,
+                "width": 234.65625,
+                "height": 36.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "nav-collection-label",
+            "owner": "TabMy",
+            "text": "Collection",
+            "asset": "Rubik-Bold",
+            "ink": "42595000",
+            "fontSize": 15.0,
+            "generatedLines": 1,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 493.3125,
+                "y": 1289.0,
+                "width": 234.6875,
+                "height": 36.0
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

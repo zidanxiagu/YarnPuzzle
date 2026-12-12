@@ -1,0 +1,14 @@
+{
+  "differentPixels": 0,
+  "maxChannelDelta": 0,
+  "scope": "Single opaque SVG-derived glyph physically rendered by Unity on a fixed white background.",
+  "pixels": 6076,
+  "referenceBox": [
+    97,
+    1568,
+    195,
+    1630
+  ],
+  "passed": true,
+  "actualSha256": "ebd22f50365a8564d2feffedcf5a64acd881d35cb76ea82609354f3f9eeac339"
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "file": "collection-360.png",
+    "actual": "f9b22e0fd27cdfa12406023436dee53b119a51b08ff9d74bff15f788035c5340",
+    "repeat": "f9b22e0fd27cdfa12406023436dee53b119a51b08ff9d74bff15f788035c5340",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "collection-376.png",
+    "actual": "6ffbed015506d2b2f41bb7ec6b4031fd7e6cb784f5649792aa64d270882a9d36",
+    "repeat": "6ffbed015506d2b2f41bb7ec6b4031fd7e6cb784f5649792aa64d270882a9d36",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "collection-390.png",
+    "actual": "6e011e1408440639fa1fa4a92b8ec40ba13915bffe50c28adf0307b8f6c68294",
+    "repeat": "6e011e1408440639fa1fa4a92b8ec40ba13915bffe50c28adf0307b8f6c68294",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "collection-576.png",
+    "actual": "023b0f29dcc4dd2677f905f36b2e875d580a3a26326b887665cb09165cf10a79",
+    "repeat": "023b0f29dcc4dd2677f905f36b2e875d580a3a26326b887665cb09165cf10a79",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "collection-700.png",
+    "actual": "907313d1f083d028be212b6e91903f51d5f898ba808ab572c6d4040ea0effe76",
+    "repeat": "907313d1f083d028be212b6e91903f51d5f898ba808ab572c6d4040ea0effe76",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "daily-360.png",
+    "actual": "927b19d84b6f976091b974c8ab048bae898149a729eafffbab62916577ce5255",
+    "repeat": "927b19d84b6f976091b974c8ab048bae898149a729eafffbab62916577ce5255",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "daily-376.png",
+    "actual": "af800a5b2aed2cbc46e7e4f256cac14ec0fa863cf1687f20110f52aef0bddeea",
+    "repeat": "af800a5b2aed2cbc46e7e4f256cac14ec0fa863cf1687f20110f52aef0bddeea",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "daily-390.png",
+    "actual": "33fd0c84eb37f1776af05b8b1c3522dd33756388e060345e08afc96c813bd54d",
+    "repeat": "33fd0c84eb37f1776af05b8b1c3522dd33756388e060345e08afc96c813bd54d",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "daily-576.png",
+    "actual": "d3043184df37ba878011eda6700f9f8158a18a9795021a1fb124b62a87c7abf0",
+    "repeat": "d3043184df37ba878011eda6700f9f8158a18a9795021a1fb124b62a87c7abf0",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "daily-700.png",
+    "actual": "ebc79cb212e24f46018090d3b1b3d37595ac8c6b9ca7479f077ca2a74d60567e",
+    "repeat": "ebc79cb212e24f46018090d3b1b3d37595ac8c6b9ca7479f077ca2a74d60567e",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "library-360.png",
+    "actual": "96df6ab0fbfea68f79f2509767d192bd2baa909e139426ccdf4cb607fbd92c5a",
+    "repeat": "96df6ab0fbfea68f79f2509767d192bd2baa909e139426ccdf4cb607fbd92c5a",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "library-376.png",
+    "actual": "50cc0f2bb2bee0a518dfd9d3a68fdbf9cb8708e9350085b17a9d367602aec982",
+    "repeat": "50cc0f2bb2bee0a518dfd9d3a68fdbf9cb8708e9350085b17a9d367602aec982",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "library-390.png",
+    "actual": "ebd8691a878e2b5c82144f1ee880e1fb660cd1e7246a743c92dd34a7ab830db5",
+    "repeat": "ebd8691a878e2b5c82144f1ee880e1fb660cd1e7246a743c92dd34a7ab830db5",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "library-576.png",
+    "actual": "788a13528b17a14044dca6b17d0f0f9c009e20d26ebcd55d2ad81ee9332987bb",
+    "repeat": "788a13528b17a14044dca6b17d0f0f9c009e20d26ebcd55d2ad81ee9332987bb",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "library-700.png",
+    "actual": "3334205d04a6f2e9aa275d2057055caa3acaf4df57a86149a190d6c29bb2e5d2",
+    "repeat": "3334205d04a6f2e9aa275d2057055caa3acaf4df57a86149a190d6c29bb2e5d2",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "weave-360.png",
+    "actual": "90f80f9b7f4ce5778972a3083cb83d10412655cf5b99631c5beec33121c815c4",
+    "repeat": "90f80f9b7f4ce5778972a3083cb83d10412655cf5b99631c5beec33121c815c4",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "weave-376.png",
+    "actual": "49c96b7f0d3a0291ce9937f6a58041c085057f23b9a8ec0b2a82a3aebda4ecda",
+    "repeat": "49c96b7f0d3a0291ce9937f6a58041c085057f23b9a8ec0b2a82a3aebda4ecda",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "weave-390.png",
+    "actual": "78db1d44f5a6c675bf2a278df3769400aa3a30329ec48efbcbe21c0fcc791673",
+    "repeat": "78db1d44f5a6c675bf2a278df3769400aa3a30329ec48efbcbe21c0fcc791673",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "weave-576.png",
+    "actual": "bb22420f663a36e20d734f0cd661e0fbf6f51eb7dbe9654826b966bcaa1db72a",
+    "repeat": "bb22420f663a36e20d734f0cd661e0fbf6f51eb7dbe9654826b966bcaa1db72a",
+    "identicalFile": true,
+    "rgbBounds": null
+  },
+  {
+    "file": "weave-700.png",
+    "actual": "3eefa4a6720242e86204d54c40a82b3a88fe1bab6aa32938200fd40aea9dc78e",
+    "repeat": "3eefa4a6720242e86204d54c40a82b3a88fe1bab6aa32938200fd40aea9dc78e",
+    "identicalFile": true,
+    "rgbBounds": null
+  }
+]

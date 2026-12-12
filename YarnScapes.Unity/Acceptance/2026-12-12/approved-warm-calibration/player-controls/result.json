@@ -1,0 +1,300 @@
+{
+  "scope": "Actual standalone sample Player screens, containing category strip and three native navigation glyphs.",
+  "baselineSha256": "bc689067bdbfc2ef254c06e99751971fe9816f5e109e80edeaa3098863ea2c96",
+  "buildGUID": [
+    "327844494cbf48f38fd2b3179d4d2f9b"
+  ],
+  "unityVersions": [
+    "2022.3.62f2"
+  ],
+  "frames": 5,
+  "exactRegions": 20,
+  "regions": 20,
+  "comparedPixels": 493272,
+  "differentPixels": 0,
+  "maxChannelDelta": 0,
+  "errors": [],
+  "passed": true,
+  "cases": [
+    {
+      "case": "library-360",
+      "control": "categories",
+      "referenceBox": [
+        33,
+        271,
+        687,
+        364
+      ],
+      "pixels": 60822,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-360",
+      "control": "library",
+      "referenceBox": [
+        87,
+        1480,
+        185,
+        1542
+      ],
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-360",
+      "control": "daily",
+      "referenceBox": [
+        311,
+        1480,
+        409,
+        1542
+      ],
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-360",
+      "control": "collection",
+      "referenceBox": [
+        535,
+        1480,
+        633,
+        1542
+      ],
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-376",
+      "control": "categories",
+      "referenceBox": [
+        34,
+        225,
+        718,
+        318
+      ],
+      "pixels": 63612,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-376",
+      "control": "library",
+      "referenceBox": [
+        92,
+        1223,
+        191,
+        1285
+      ],
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-376",
+      "control": "daily",
+      "referenceBox": [
+        326,
+        1223,
+        425,
+        1285
+      ],
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-376",
+      "control": "collection",
+      "referenceBox": [
+        561,
+        1223,
+        660,
+        1285
+      ],
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-390",
+      "control": "categories",
+      "referenceBox": [
+        36,
+        279,
+        744,
+        372
+      ],
+      "pixels": 65844,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-390",
+      "control": "library",
+      "referenceBox": [
+        97,
+        1568,
+        195,
+        1630
+      ],
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-390",
+      "control": "daily",
+      "referenceBox": [
+        341,
+        1568,
+        439,
+        1630
+      ],
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-390",
+      "control": "collection",
+      "referenceBox": [
+        585,
+        1568,
+        683,
+        1630
+      ],
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-576",
+      "control": "categories",
+      "referenceBox": [
+        53,
+        284,
+        1099,
+        377
+      ],
+      "pixels": 97278,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-576",
+      "control": "library",
+      "referenceBox": [
+        159,
+        1416,
+        257,
+        1478
+      ],
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-576",
+      "control": "daily",
+      "referenceBox": [
+        527,
+        1416,
+        625,
+        1478
+      ],
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-576",
+      "control": "collection",
+      "referenceBox": [
+        895,
+        1416,
+        993,
+        1478
+      ],
+      "pixels": 6076,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-700",
+      "control": "categories",
+      "referenceBox": [
+        86,
+        284,
+        1314,
+        377
+      ],
+      "pixels": 114204,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-700",
+      "control": "library",
+      "referenceBox": [
+        220,
+        1360,
+        319,
+        1422
+      ],
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-700",
+      "control": "daily",
+      "referenceBox": [
+        650,
+        1360,
+        749,
+        1422
+      ],
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    },
+    {
+      "case": "library-700",
+      "control": "collection",
+      "referenceBox": [
+        1081,
+        1360,
+        1180,
+        1422
+      ],
+      "pixels": 6138,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null
+    }
+  ]
+}

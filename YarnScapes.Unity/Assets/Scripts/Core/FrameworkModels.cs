@@ -34,9 +34,13 @@ namespace YarnScapes.Core
         public CatalogLevel[] levels = Array.Empty<CatalogLevel>();
         public DailyEntry[] daily = Array.Empty<DailyEntry>();
     }
+    public enum ArtworkAvailability { CatalogDefault, Playable, All }
     [Serializable] public sealed class AppSettings
     {
         public bool musicEnabled = true, soundEnabled = true, autoSwitchColor = true, showCompleted = true;
+        // Opt-outs default to false, including in saves made before these settings existed.
+        public bool hapticsDisabled, reduceMotion;
+        public ArtworkAvailability availability;
     }
     [Serializable] public sealed class AppConfig
     {

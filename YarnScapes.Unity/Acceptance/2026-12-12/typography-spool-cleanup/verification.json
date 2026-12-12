@@ -1,0 +1,2549 @@
+{
+  "oldBuild": "afc9509dbdd14b11b17519e87d95855f",
+  "newBuild": "d678010448b14b30802b622a50745a65",
+  "denseBuild": "55917e7d787a4172858149ce9121d4a3",
+  "frames": 80,
+  "mainChecks": 190,
+  "ordinarySpools": [
+    {
+      "id": "spools-360",
+      "width": 360,
+      "height": 800,
+      "buildGUID": "d678010448b14b30802b622a50745a65",
+      "checks": 10,
+      "spools": 6,
+      "capturedInk": [
+        {
+          "id": "Color_1",
+          "text": "1",
+          "box": [
+            26,
+            1542,
+            131,
+            1582
+          ],
+          "inkPixels": 85,
+          "total": 4200,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_2",
+          "text": "2",
+          "box": [
+            139,
+            1542,
+            243,
+            1582
+          ],
+          "inkPixels": 123,
+          "total": 4160,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.6
+        },
+        {
+          "id": "Color_3",
+          "text": "3",
+          "box": [
+            251,
+            1542,
+            356,
+            1582
+          ],
+          "inkPixels": 112,
+          "total": 4200,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.65
+        },
+        {
+          "id": "Color_4",
+          "text": "4",
+          "box": [
+            364,
+            1542,
+            469,
+            1582
+          ],
+          "inkPixels": 146,
+          "total": 4200,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_5",
+          "text": "5",
+          "box": [
+            477,
+            1542,
+            581,
+            1582
+          ],
+          "inkPixels": 115,
+          "total": 4160,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.59
+        },
+        {
+          "id": "Color_6",
+          "text": "6",
+          "box": [
+            589,
+            1542,
+            694,
+            1582
+          ],
+          "inkPixels": 116,
+          "total": 4200,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.6
+        }
+      ]
+    },
+    {
+      "id": "spools-376",
+      "width": 376,
+      "height": 668,
+      "buildGUID": "d678010448b14b30802b622a50745a65",
+      "checks": 10,
+      "spools": 6,
+      "capturedInk": [
+        {
+          "id": "Color_1",
+          "text": "1",
+          "box": [
+            26,
+            1280,
+            136,
+            1320
+          ],
+          "inkPixels": 94,
+          "total": 4400,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.51
+        },
+        {
+          "id": "Color_2",
+          "text": "2",
+          "box": [
+            144,
+            1280,
+            254,
+            1320
+          ],
+          "inkPixels": 159,
+          "total": 4400,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        },
+        {
+          "id": "Color_3",
+          "text": "3",
+          "box": [
+            262,
+            1280,
+            372,
+            1320
+          ],
+          "inkPixels": 156,
+          "total": 4400,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        },
+        {
+          "id": "Color_4",
+          "text": "4",
+          "box": [
+            380,
+            1280,
+            490,
+            1320
+          ],
+          "inkPixels": 167,
+          "total": 4400,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        },
+        {
+          "id": "Color_5",
+          "text": "5",
+          "box": [
+            498,
+            1280,
+            608,
+            1320
+          ],
+          "inkPixels": 165,
+          "total": 4400,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        },
+        {
+          "id": "Color_6",
+          "text": "6",
+          "box": [
+            616,
+            1280,
+            726,
+            1320
+          ],
+          "inkPixels": 156,
+          "total": 4400,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        }
+      ]
+    },
+    {
+      "id": "spools-390",
+      "width": 390,
+      "height": 844,
+      "buildGUID": "d678010448b14b30802b622a50745a65",
+      "checks": 10,
+      "spools": 6,
+      "capturedInk": [
+        {
+          "id": "Color_1",
+          "text": "1",
+          "box": [
+            26,
+            1632,
+            141,
+            1672
+          ],
+          "inkPixels": 94,
+          "total": 4600,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.51
+        },
+        {
+          "id": "Color_2",
+          "text": "2",
+          "box": [
+            149,
+            1632,
+            263,
+            1672
+          ],
+          "inkPixels": 147,
+          "total": 4560,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_3",
+          "text": "3",
+          "box": [
+            271,
+            1632,
+            386,
+            1672
+          ],
+          "inkPixels": 142,
+          "total": 4600,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_4",
+          "text": "4",
+          "box": [
+            394,
+            1632,
+            509,
+            1672
+          ],
+          "inkPixels": 167,
+          "total": 4600,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        },
+        {
+          "id": "Color_5",
+          "text": "5",
+          "box": [
+            517,
+            1632,
+            631,
+            1672
+          ],
+          "inkPixels": 145,
+          "total": 4560,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_6",
+          "text": "6",
+          "box": [
+            639,
+            1632,
+            754,
+            1672
+          ],
+          "inkPixels": 135,
+          "total": 4600,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.62
+        }
+      ]
+    },
+    {
+      "id": "spools-576",
+      "width": 576,
+      "height": 768,
+      "buildGUID": "d678010448b14b30802b622a50745a65",
+      "checks": 10,
+      "spools": 6,
+      "capturedInk": [
+        {
+          "id": "Color_1",
+          "text": "1",
+          "box": [
+            56,
+            1480,
+            223,
+            1520
+          ],
+          "inkPixels": 94,
+          "total": 6680,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.51
+        },
+        {
+          "id": "Color_2",
+          "text": "2",
+          "box": [
+            231,
+            1480,
+            397,
+            1520
+          ],
+          "inkPixels": 147,
+          "total": 6640,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_3",
+          "text": "3",
+          "box": [
+            405,
+            1480,
+            572,
+            1520
+          ],
+          "inkPixels": 142,
+          "total": 6680,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_4",
+          "text": "4",
+          "box": [
+            580,
+            1480,
+            747,
+            1520
+          ],
+          "inkPixels": 167,
+          "total": 6680,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        },
+        {
+          "id": "Color_5",
+          "text": "5",
+          "box": [
+            755,
+            1480,
+            921,
+            1520
+          ],
+          "inkPixels": 145,
+          "total": 6640,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_6",
+          "text": "6",
+          "box": [
+            929,
+            1480,
+            1096,
+            1520
+          ],
+          "inkPixels": 135,
+          "total": 6680,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.62
+        }
+      ]
+    },
+    {
+      "id": "spools-700",
+      "width": 700,
+      "height": 740,
+      "buildGUID": "d678010448b14b30802b622a50745a65",
+      "checks": 10,
+      "spools": 6,
+      "capturedInk": [
+        {
+          "id": "Color_1",
+          "text": "1",
+          "box": [
+            86,
+            1424,
+            284,
+            1464
+          ],
+          "inkPixels": 94,
+          "total": 7920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.51
+        },
+        {
+          "id": "Color_2",
+          "text": "2",
+          "box": [
+            292,
+            1424,
+            490,
+            1464
+          ],
+          "inkPixels": 159,
+          "total": 7920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        },
+        {
+          "id": "Color_3",
+          "text": "3",
+          "box": [
+            498,
+            1424,
+            696,
+            1464
+          ],
+          "inkPixels": 156,
+          "total": 7920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        },
+        {
+          "id": "Color_4",
+          "text": "4",
+          "box": [
+            704,
+            1424,
+            902,
+            1464
+          ],
+          "inkPixels": 167,
+          "total": 7920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        },
+        {
+          "id": "Color_5",
+          "text": "5",
+          "box": [
+            910,
+            1424,
+            1108,
+            1464
+          ],
+          "inkPixels": 165,
+          "total": 7920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        },
+        {
+          "id": "Color_6",
+          "text": "6",
+          "box": [
+            1116,
+            1424,
+            1314,
+            1464
+          ],
+          "inkPixels": 156,
+          "total": 7920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        }
+      ]
+    }
+  ],
+  "denseSpools": [
+    {
+      "id": "dense-spools-360",
+      "width": 360,
+      "height": 800,
+      "buildGUID": "55917e7d787a4172858149ce9121d4a3",
+      "checks": 17,
+      "spools": 12,
+      "capturedInk": [
+        {
+          "id": "Color_10",
+          "text": "10",
+          "box": [
+            314,
+            1536,
+            406,
+            1576
+          ],
+          "inkPixels": 278,
+          "total": 3680,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        },
+        {
+          "id": "Color_11",
+          "text": "11",
+          "box": [
+            414,
+            1536,
+            506,
+            1576
+          ],
+          "inkPixels": 188,
+          "total": 3680,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.51
+        },
+        {
+          "id": "Color_12",
+          "text": "12",
+          "box": [
+            514,
+            1536,
+            606,
+            1576
+          ],
+          "inkPixels": 253,
+          "total": 3680,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        }
+      ]
+    },
+    {
+      "id": "dense-spools-376",
+      "width": 376,
+      "height": 668,
+      "buildGUID": "55917e7d787a4172858149ce9121d4a3",
+      "checks": 18,
+      "spools": 12,
+      "capturedInk": [
+        {
+          "id": "Color_10",
+          "text": "10",
+          "box": [
+            327,
+            1280,
+            425,
+            1320
+          ],
+          "inkPixels": 225,
+          "total": 3920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        },
+        {
+          "id": "Color_11",
+          "text": "11",
+          "box": [
+            433,
+            1280,
+            532,
+            1320
+          ],
+          "inkPixels": 178,
+          "total": 3960,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.49
+        },
+        {
+          "id": "Color_12",
+          "text": "12",
+          "box": [
+            540,
+            1280,
+            638,
+            1320
+          ],
+          "inkPixels": 234,
+          "total": 3920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.65
+        }
+      ]
+    },
+    {
+      "id": "dense-spools-390",
+      "width": 390,
+      "height": 844,
+      "buildGUID": "55917e7d787a4172858149ce9121d4a3",
+      "checks": 17,
+      "spools": 12,
+      "capturedInk": [
+        {
+          "id": "Color_10",
+          "text": "10",
+          "box": [
+            338,
+            1630,
+            442,
+            1670
+          ],
+          "inkPixels": 278,
+          "total": 4160,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        },
+        {
+          "id": "Color_11",
+          "text": "11",
+          "box": [
+            450,
+            1630,
+            554,
+            1670
+          ],
+          "inkPixels": 188,
+          "total": 4160,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.51
+        },
+        {
+          "id": "Color_12",
+          "text": "12",
+          "box": [
+            562,
+            1630,
+            666,
+            1670
+          ],
+          "inkPixels": 253,
+          "total": 4160,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        }
+      ]
+    },
+    {
+      "id": "dense-spools-576",
+      "width": 576,
+      "height": 768,
+      "buildGUID": "55917e7d787a4172858149ce9121d4a3",
+      "checks": 17,
+      "spools": 12,
+      "capturedInk": [
+        {
+          "id": "Color_10",
+          "text": "10",
+          "box": [
+            580,
+            1480,
+            717,
+            1520
+          ],
+          "inkPixels": 278,
+          "total": 5480,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        },
+        {
+          "id": "Color_11",
+          "text": "11",
+          "box": [
+            725,
+            1480,
+            863,
+            1520
+          ],
+          "inkPixels": 174,
+          "total": 5520,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_12",
+          "text": "12",
+          "box": [
+            871,
+            1480,
+            1008,
+            1520
+          ],
+          "inkPixels": 217,
+          "total": 5480,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        }
+      ]
+    },
+    {
+      "id": "dense-spools-700",
+      "width": 700,
+      "height": 740,
+      "buildGUID": "55917e7d787a4172858149ce9121d4a3",
+      "checks": 17,
+      "spools": 12,
+      "capturedInk": [
+        {
+          "id": "Color_10",
+          "text": "10",
+          "box": [
+            704,
+            1424,
+            873,
+            1464
+          ],
+          "inkPixels": 278,
+          "total": 6760,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        },
+        {
+          "id": "Color_11",
+          "text": "11",
+          "box": [
+            881,
+            1424,
+            1049,
+            1464
+          ],
+          "inkPixels": 140,
+          "total": 6720,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_12",
+          "text": "12",
+          "box": [
+            1057,
+            1424,
+            1226,
+            1464
+          ],
+          "inkPixels": 234,
+          "total": 6760,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.62
+        }
+      ]
+    }
+  ],
+  "reopened": [
+    "actual-spool-numbers-own-renderers",
+    "cancel-preserves-all-stitches",
+    "confirmed-replay-starts-empty",
+    "no-runtime-errors",
+    "reopen-restores-exact-stitch",
+    "saved-exact-replay-stitch"
+  ],
+  "repeat": [
+    "library-360",
+    "daily-360",
+    "collection-360",
+    "weave-360",
+    "library-376",
+    "daily-376",
+    "collection-376",
+    "weave-376",
+    "library-390",
+    "daily-390",
+    "collection-390",
+    "weave-390",
+    "library-576",
+    "daily-576",
+    "collection-576",
+    "weave-576",
+    "library-700",
+    "daily-700",
+    "collection-700",
+    "weave-700"
+  ],
+  "dialogs": [
+    {
+      "id": "replay-confirm-360",
+      "bodyLines": 1,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "exit-confirm-360",
+      "bodyLines": 1,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "save-error-360",
+      "bodyLines": 2,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "unavailable-360",
+      "bodyLines": 2,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 1
+    },
+    {
+      "id": "replay-confirm-376",
+      "bodyLines": 1,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "exit-confirm-376",
+      "bodyLines": 1,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "save-error-376",
+      "bodyLines": 2,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "unavailable-376",
+      "bodyLines": 2,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 1
+    },
+    {
+      "id": "replay-confirm-390",
+      "bodyLines": 1,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "exit-confirm-390",
+      "bodyLines": 1,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "save-error-390",
+      "bodyLines": 2,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "unavailable-390",
+      "bodyLines": 2,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 1
+    },
+    {
+      "id": "replay-confirm-576",
+      "bodyLines": 1,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "exit-confirm-576",
+      "bodyLines": 1,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "save-error-576",
+      "bodyLines": 1,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "unavailable-576",
+      "bodyLines": 2,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 1
+    },
+    {
+      "id": "replay-confirm-700",
+      "bodyLines": 1,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "exit-confirm-700",
+      "bodyLines": 1,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "save-error-700",
+      "bodyLines": 1,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 2
+    },
+    {
+      "id": "unavailable-700",
+      "bodyLines": 2,
+      "titleMessageGap": 16,
+      "messageButtonsGap": 36,
+      "reachableButtons": 1
+    }
+  ],
+  "opticalReadback": [
+    {
+      "page": "long-title-card",
+      "file": "long-title-card-376-text.png",
+      "sourceSHA256": "cb7582e7a45747d0109667fbfd6c4e69ce15ad1ba241f367ff6492dda93e92bb",
+      "buildGUID": "55917e7d787a4172858149ce9121d4a3",
+      "cropSHA256": "ffde190e991966e6504e6e78a67631090d8c04b332cfdf22835bb5fa04f94b38",
+      "bounds": [
+        57,
+        614,
+        344,
+        728
+      ],
+      "expected": "Sunflower with Butterflies in the Garden",
+      "layoutLines": 3,
+      "observed": [
+        "Sunflower with",
+        "Butterflies in the",
+        "Garden"
+      ]
+    },
+    {
+      "page": "long-title-weave",
+      "file": "long-title-weave-376-text.png",
+      "sourceSHA256": "979d0caefd46c116b91b11fa0364f27f8c7a4b13e7517aff773b5a3c03ef7e89",
+      "buildGUID": "55917e7d787a4172858149ce9121d4a3",
+      "cropSHA256": "2d25dff7675dd973b7711e01a5a0048e47c522bba88fde7a229b8c39f0984a41",
+      "bounds": [
+        40,
+        128,
+        712,
+        400
+      ],
+      "expected": "Sunflower with Butterflies in the Garden",
+      "layoutLines": 3,
+      "observed": [
+        "Sunflower with",
+        "Butterflies in the",
+        "Garden"
+      ]
+    },
+    {
+      "page": "replay-confirm",
+      "file": "replay-confirm-376-text.png",
+      "sourceSHA256": "59393b2bab09dde3670c92825f32ba38f419b0ea5074e25f47a7bb5aa46db3d6",
+      "buildGUID": "d678010448b14b30802b622a50745a65",
+      "cropSHA256": "a1782339aaa30e0d2479909ed3226e92672e805191df54ec906accbc0c50784f",
+      "bounds": [
+        72,
+        620,
+        680,
+        660
+      ],
+      "expected": "This artwork's progress will be cleared.",
+      "layoutLines": 1,
+      "observed": [
+        "This artwork's progress will be cleared."
+      ]
+    },
+    {
+      "page": "save-error",
+      "file": "save-error-376-text.png",
+      "sourceSHA256": "e834166f40a821c7372a3b1d4ef4ca5ea57b6c31616400306c1efac073b968e8",
+      "buildGUID": "d678010448b14b30802b622a50745a65",
+      "cropSHA256": "b6383cea652bf6d8eee75946134616faca4dbdc1dc0b048af35c1d9ad5f125c9",
+      "bounds": [
+        72,
+        602,
+        680,
+        678
+      ],
+      "expected": "Your stitches are still here. Try saving again.",
+      "layoutLines": 2,
+      "observed": [
+        "Your stitches are still here. Try saving",
+        "again."
+      ]
+    },
+    {
+      "page": "unavailable",
+      "file": "unavailable-376-text.png",
+      "sourceSHA256": "635498ed64fb49287f24df11f0a9e71ca17c3a23ee6900237f4bd5a76ea65daf",
+      "buildGUID": "d678010448b14b30802b622a50745a65",
+      "cropSHA256": "7a49270532186be47e660faafa26c1f32be4d0304d8e62558b5352aef24c63bc",
+      "bounds": [
+        72,
+        602,
+        680,
+        678
+      ],
+      "expected": "This artwork is not available on this device yet.",
+      "layoutLines": 2,
+      "observed": [
+        "This artwork is not available on this",
+        "device yet."
+      ]
+    },
+    {
+      "page": "exit-confirm",
+      "file": "exit-confirm-376-text.png",
+      "sourceSHA256": "0d49fc8c29efe0f8baf5cb7e29e0d7128b93307038c71531b805ab80283337d7",
+      "buildGUID": "d678010448b14b30802b622a50745a65",
+      "cropSHA256": "2c26e00ddeccd1c4eb77325d890c570778d0c15c79c8d541e078661c6a43f63c",
+      "bounds": [
+        72,
+        620,
+        680,
+        660
+      ],
+      "expected": "Your progress has been saved.",
+      "layoutLines": 1,
+      "observed": [
+        "Your progress has been saved."
+      ]
+    }
+  ],
+  "fontAssets": {
+    "Rubik-Medium": 114,
+    "Rubik-Regular": 168,
+    "Baskerville-SemiBold": 45,
+    "Baskerville": 80,
+    "Rubik-Bold": 165,
+    "PageRubik-Medium": 299,
+    "PageRubik-Regular": 382,
+    "WarmProgressFiguresRegular": 15
+  },
+  "fontsByFrame": {
+    "library-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 8,
+        "Rubik-Regular": 12,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "daily-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 2,
+        "PageRubik-Regular": 2,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 4,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "Rubik-Bold": 3
+      }
+    },
+    "weave-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 7,
+        "WarmProgressFiguresRegular": 1,
+        "Baskerville": 1
+      }
+    },
+    "settings-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 6,
+        "Baskerville": 1
+      }
+    },
+    "complete-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 3,
+        "PageRubik-Medium": 3,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-ongoing-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "PageRubik-Medium": 4,
+        "Rubik-Bold": 3
+      }
+    },
+    "game-settings-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 5,
+        "PageRubik-Medium": 7,
+        "Baskerville": 2,
+        "WarmProgressFiguresRegular": 1
+      }
+    },
+    "calendar-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 6,
+        "PageRubik-Regular": 39,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-empty-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 2,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "Rubik-Bold": 3
+      }
+    },
+    "replay-confirm-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 4,
+        "PageRubik-Medium": 6,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "exit-confirm-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 8,
+        "Rubik-Regular": 12,
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 3,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "save-error-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 2,
+        "PageRubik-Medium": 10,
+        "WarmProgressFiguresRegular": 1,
+        "Baskerville": 1
+      }
+    },
+    "unavailable-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 8,
+        "Rubik-Regular": 12,
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 2,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "finished-now-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 4,
+        "PageRubik-Medium": 4,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "startup-360": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Baskerville-SemiBold": 1
+      }
+    },
+    "library-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 8,
+        "Rubik-Regular": 12,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "daily-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 2,
+        "PageRubik-Regular": 1,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 4,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "Rubik-Bold": 3
+      }
+    },
+    "weave-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 7,
+        "WarmProgressFiguresRegular": 1,
+        "Baskerville": 1
+      }
+    },
+    "settings-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 6,
+        "Baskerville": 1
+      }
+    },
+    "complete-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 3,
+        "PageRubik-Medium": 3,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-ongoing-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "PageRubik-Medium": 3,
+        "Rubik-Bold": 3
+      }
+    },
+    "game-settings-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 5,
+        "PageRubik-Medium": 7,
+        "Baskerville": 2,
+        "WarmProgressFiguresRegular": 1
+      }
+    },
+    "calendar-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 6,
+        "PageRubik-Regular": 39,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-empty-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 2,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "Rubik-Bold": 3
+      }
+    },
+    "replay-confirm-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 4,
+        "PageRubik-Medium": 6,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "exit-confirm-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 8,
+        "Rubik-Regular": 12,
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 3,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "save-error-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 2,
+        "PageRubik-Medium": 10,
+        "WarmProgressFiguresRegular": 1,
+        "Baskerville": 1
+      }
+    },
+    "unavailable-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 8,
+        "Rubik-Regular": 12,
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 2,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "finished-now-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 4,
+        "PageRubik-Medium": 4,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "startup-376": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Baskerville-SemiBold": 1
+      }
+    },
+    "library-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 8,
+        "Rubik-Regular": 12,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "daily-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 2,
+        "PageRubik-Regular": 1,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 4,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "Rubik-Bold": 3
+      }
+    },
+    "weave-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 7,
+        "WarmProgressFiguresRegular": 1,
+        "Baskerville": 1
+      }
+    },
+    "settings-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 6,
+        "Baskerville": 1
+      }
+    },
+    "complete-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 3,
+        "PageRubik-Medium": 3,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-ongoing-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 4,
+        "PageRubik-Medium": 5,
+        "Rubik-Bold": 3
+      }
+    },
+    "game-settings-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 5,
+        "PageRubik-Medium": 7,
+        "Baskerville": 2,
+        "WarmProgressFiguresRegular": 1
+      }
+    },
+    "calendar-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 6,
+        "PageRubik-Regular": 39,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-empty-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 2,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "Rubik-Bold": 3
+      }
+    },
+    "replay-confirm-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 4,
+        "PageRubik-Medium": 6,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "exit-confirm-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 8,
+        "Rubik-Regular": 12,
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 3,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "save-error-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 2,
+        "PageRubik-Medium": 10,
+        "WarmProgressFiguresRegular": 1,
+        "Baskerville": 1
+      }
+    },
+    "unavailable-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 8,
+        "Rubik-Regular": 12,
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 2,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "finished-now-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 4,
+        "PageRubik-Medium": 4,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "startup-390": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Baskerville-SemiBold": 1
+      }
+    },
+    "library-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 8,
+        "Rubik-Regular": 10,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "daily-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 2,
+        "PageRubik-Regular": 1,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 4,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "Rubik-Bold": 3
+      }
+    },
+    "weave-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 7,
+        "WarmProgressFiguresRegular": 1,
+        "Baskerville": 1
+      }
+    },
+    "settings-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 6,
+        "Baskerville": 1
+      }
+    },
+    "complete-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 3,
+        "PageRubik-Medium": 3,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-ongoing-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "PageRubik-Medium": 4,
+        "Rubik-Bold": 3
+      }
+    },
+    "game-settings-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 5,
+        "PageRubik-Medium": 7,
+        "Baskerville": 2,
+        "WarmProgressFiguresRegular": 1
+      }
+    },
+    "calendar-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 6,
+        "PageRubik-Regular": 39,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-empty-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 2,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "Rubik-Bold": 3
+      }
+    },
+    "replay-confirm-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 4,
+        "PageRubik-Medium": 6,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "exit-confirm-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 8,
+        "Rubik-Regular": 10,
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 3,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "save-error-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 2,
+        "PageRubik-Medium": 10,
+        "WarmProgressFiguresRegular": 1,
+        "Baskerville": 1
+      }
+    },
+    "unavailable-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 8,
+        "Rubik-Regular": 10,
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 2,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "finished-now-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 4,
+        "PageRubik-Medium": 4,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "startup-576": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Baskerville-SemiBold": 1
+      }
+    },
+    "library-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 6,
+        "Rubik-Regular": 10,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "daily-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 2,
+        "PageRubik-Regular": 1,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 4,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "Rubik-Bold": 3
+      }
+    },
+    "weave-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 7,
+        "WarmProgressFiguresRegular": 1,
+        "Baskerville": 1
+      }
+    },
+    "settings-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 6,
+        "Baskerville": 1
+      }
+    },
+    "complete-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 3,
+        "PageRubik-Medium": 3,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-ongoing-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "PageRubik-Medium": 3,
+        "Rubik-Bold": 3
+      }
+    },
+    "game-settings-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 5,
+        "PageRubik-Medium": 7,
+        "Baskerville": 2,
+        "WarmProgressFiguresRegular": 1
+      }
+    },
+    "calendar-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 6,
+        "PageRubik-Regular": 39,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "collection-empty-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Medium": 2,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "PageRubik-Regular": 3,
+        "Rubik-Bold": 3
+      }
+    },
+    "replay-confirm-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 4,
+        "PageRubik-Medium": 6,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "exit-confirm-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 6,
+        "Rubik-Regular": 10,
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 3,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "save-error-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 2,
+        "PageRubik-Medium": 10,
+        "WarmProgressFiguresRegular": 1,
+        "Baskerville": 1
+      }
+    },
+    "unavailable-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Rubik-Medium": 6,
+        "Rubik-Regular": 10,
+        "PageRubik-Regular": 1,
+        "PageRubik-Medium": 2,
+        "Baskerville-SemiBold": 1,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "finished-now-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "PageRubik-Regular": 4,
+        "PageRubik-Medium": 4,
+        "Baskerville": 1,
+        "Rubik-Bold": 3
+      }
+    },
+    "startup-700": {
+      "headingRegular": "macOS CoreText / Baskerville",
+      "headingBold": "macOS CoreText / Baskerville-SemiBold",
+      "textAssets": {
+        "Baskerville-SemiBold": 1
+      }
+    }
+  },
+  "trays": [
+    {
+      "width": 360,
+      "before": [
+        0,
+        1297,
+        720,
+        1600
+      ],
+      "after": [
+        0,
+        1352,
+        720,
+        1600
+      ],
+      "labels": [
+        {
+          "id": "Color_1",
+          "text": "1",
+          "box": [
+            26,
+            1542,
+            131,
+            1582
+          ],
+          "inkPixels": 85,
+          "total": 4200,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_2",
+          "text": "2",
+          "box": [
+            139,
+            1542,
+            243,
+            1582
+          ],
+          "inkPixels": 123,
+          "total": 4160,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.6
+        },
+        {
+          "id": "Color_3",
+          "text": "3",
+          "box": [
+            251,
+            1542,
+            356,
+            1582
+          ],
+          "inkPixels": 112,
+          "total": 4200,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.65
+        },
+        {
+          "id": "Color_4",
+          "text": "4",
+          "box": [
+            364,
+            1542,
+            469,
+            1582
+          ],
+          "inkPixels": 146,
+          "total": 4200,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_5",
+          "text": "5",
+          "box": [
+            477,
+            1542,
+            581,
+            1582
+          ],
+          "inkPixels": 115,
+          "total": 4160,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.59
+        },
+        {
+          "id": "Color_6",
+          "text": "6",
+          "box": [
+            589,
+            1542,
+            694,
+            1582
+          ],
+          "inkPixels": 116,
+          "total": 4200,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.6
+        }
+      ]
+    },
+    {
+      "width": 376,
+      "before": [
+        0,
+        1073,
+        752,
+        1336
+      ],
+      "after": [
+        0,
+        1112,
+        752,
+        1336
+      ],
+      "labels": [
+        {
+          "id": "Color_1",
+          "text": "1",
+          "box": [
+            26,
+            1280,
+            136,
+            1320
+          ],
+          "inkPixels": 94,
+          "total": 4400,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.51
+        },
+        {
+          "id": "Color_2",
+          "text": "2",
+          "box": [
+            144,
+            1280,
+            254,
+            1320
+          ],
+          "inkPixels": 159,
+          "total": 4400,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        },
+        {
+          "id": "Color_3",
+          "text": "3",
+          "box": [
+            262,
+            1280,
+            372,
+            1320
+          ],
+          "inkPixels": 156,
+          "total": 4400,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        },
+        {
+          "id": "Color_4",
+          "text": "4",
+          "box": [
+            380,
+            1280,
+            490,
+            1320
+          ],
+          "inkPixels": 167,
+          "total": 4400,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        },
+        {
+          "id": "Color_5",
+          "text": "5",
+          "box": [
+            498,
+            1280,
+            608,
+            1320
+          ],
+          "inkPixels": 165,
+          "total": 4400,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        },
+        {
+          "id": "Color_6",
+          "text": "6",
+          "box": [
+            616,
+            1280,
+            726,
+            1320
+          ],
+          "inkPixels": 156,
+          "total": 4400,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "before": [
+        0,
+        1385,
+        780,
+        1688
+      ],
+      "after": [
+        0,
+        1440,
+        780,
+        1688
+      ],
+      "labels": [
+        {
+          "id": "Color_1",
+          "text": "1",
+          "box": [
+            26,
+            1632,
+            141,
+            1672
+          ],
+          "inkPixels": 94,
+          "total": 4600,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.51
+        },
+        {
+          "id": "Color_2",
+          "text": "2",
+          "box": [
+            149,
+            1632,
+            263,
+            1672
+          ],
+          "inkPixels": 147,
+          "total": 4560,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_3",
+          "text": "3",
+          "box": [
+            271,
+            1632,
+            386,
+            1672
+          ],
+          "inkPixels": 142,
+          "total": 4600,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_4",
+          "text": "4",
+          "box": [
+            394,
+            1632,
+            509,
+            1672
+          ],
+          "inkPixels": 167,
+          "total": 4600,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        },
+        {
+          "id": "Color_5",
+          "text": "5",
+          "box": [
+            517,
+            1632,
+            631,
+            1672
+          ],
+          "inkPixels": 145,
+          "total": 4560,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_6",
+          "text": "6",
+          "box": [
+            639,
+            1632,
+            754,
+            1672
+          ],
+          "inkPixels": 135,
+          "total": 4600,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.62
+        }
+      ]
+    },
+    {
+      "width": 576,
+      "before": [
+        0,
+        1233,
+        1152,
+        1536
+      ],
+      "after": [
+        0,
+        1288,
+        1152,
+        1536
+      ],
+      "labels": [
+        {
+          "id": "Color_1",
+          "text": "1",
+          "box": [
+            56,
+            1480,
+            223,
+            1520
+          ],
+          "inkPixels": 94,
+          "total": 6680,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.51
+        },
+        {
+          "id": "Color_2",
+          "text": "2",
+          "box": [
+            231,
+            1480,
+            397,
+            1520
+          ],
+          "inkPixels": 147,
+          "total": 6640,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_3",
+          "text": "3",
+          "box": [
+            405,
+            1480,
+            572,
+            1520
+          ],
+          "inkPixels": 142,
+          "total": 6680,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_4",
+          "text": "4",
+          "box": [
+            580,
+            1480,
+            747,
+            1520
+          ],
+          "inkPixels": 167,
+          "total": 6680,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        },
+        {
+          "id": "Color_5",
+          "text": "5",
+          "box": [
+            755,
+            1480,
+            921,
+            1520
+          ],
+          "inkPixels": 145,
+          "total": 6640,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.61
+        },
+        {
+          "id": "Color_6",
+          "text": "6",
+          "box": [
+            929,
+            1480,
+            1096,
+            1520
+          ],
+          "inkPixels": 135,
+          "total": 6680,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.62
+        }
+      ]
+    },
+    {
+      "width": 700,
+      "before": [
+        30,
+        1177,
+        1370,
+        1480
+      ],
+      "after": [
+        30,
+        1232,
+        1370,
+        1480
+      ],
+      "labels": [
+        {
+          "id": "Color_1",
+          "text": "1",
+          "box": [
+            86,
+            1424,
+            284,
+            1464
+          ],
+          "inkPixels": 94,
+          "total": 7920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.51
+        },
+        {
+          "id": "Color_2",
+          "text": "2",
+          "box": [
+            292,
+            1424,
+            490,
+            1464
+          ],
+          "inkPixels": 159,
+          "total": 7920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        },
+        {
+          "id": "Color_3",
+          "text": "3",
+          "box": [
+            498,
+            1424,
+            696,
+            1464
+          ],
+          "inkPixels": 156,
+          "total": 7920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        },
+        {
+          "id": "Color_4",
+          "text": "4",
+          "box": [
+            704,
+            1424,
+            902,
+            1464
+          ],
+          "inkPixels": 167,
+          "total": 7920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        },
+        {
+          "id": "Color_5",
+          "text": "5",
+          "box": [
+            910,
+            1424,
+            1108,
+            1464
+          ],
+          "inkPixels": 165,
+          "total": 7920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.58
+        },
+        {
+          "id": "Color_6",
+          "text": "6",
+          "box": [
+            1116,
+            1424,
+            1314,
+            1464
+          ],
+          "inkPixels": 156,
+          "total": 7920,
+          "unexpectedColorPixels": 0,
+          "maxDeviation": 0.54
+        }
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "width": 360,
+      "previousTrayHeight": 151.5,
+      "trayHeight": 124.0,
+      "boardHeight": 470.25,
+      "filled": 240,
+      "total": 720,
+      "selectedSpool": 4
+    },
+    {
+      "width": 376,
+      "previousTrayHeight": 131.5,
+      "trayHeight": 112.0,
+      "boardHeight": 366.734375,
+      "filled": 240,
+      "total": 720,
+      "selectedSpool": 4
+    },
+    {
+      "width": 390,
+      "previousTrayHeight": 151.5,
+      "trayHeight": 124.0,
+      "boardHeight": 511.234375,
+      "filled": 240,
+      "total": 720,
+      "selectedSpool": 4
+    },
+    {
+      "width": 576,
+      "previousTrayHeight": 151.5,
+      "trayHeight": 124.0,
+      "boardHeight": 435.09375,
+      "filled": 240,
+      "total": 720,
+      "selectedSpool": 4
+    },
+    {
+      "width": 700,
+      "previousTrayHeight": 151.5,
+      "trayHeight": 124.0,
+      "boardHeight": 407.09375,
+      "filled": 240,
+      "total": 720,
+      "selectedSpool": 4
+    }
+  ],
+  "logs": [
+    {
+      "file": "game.log",
+      "sha256": "7001fac3afc38ee439b12181b39a8f41ded6d8da2529d072714ba8c0475b9567",
+      "exceptions": []
+    },
+    {
+      "file": "spools.log",
+      "sha256": "25bbdac80c6eae124f28124a270eb4d53af556ce182e6215ee812b38ab88b932",
+      "exceptions": []
+    },
+    {
+      "file": "spools.log",
+      "sha256": "d5bdb842633b92fc494b98ac99c3bf0a0d6b8d98db975dfb1e7db1a5b2574836",
+      "exceptions": []
+    },
+    {
+      "file": "replay.log",
+      "sha256": "3e5947844d0d8aef0345177787248649418d01635946f604338baedbdf9b8711",
+      "exceptions": []
+    },
+    {
+      "file": "repeat.log",
+      "sha256": "684a13ff58dddf43fea67445ceba5d172a137de623e934409447e22a49a490d1",
+      "exceptions": []
+    }
+  ],
+  "detailRoles390": [
+    {
+      "page": "library",
+      "role": "resume-title",
+      "text": "Sunflower",
+      "oldFace": "Baskerville",
+      "newFace": "Rubik-Medium",
+      "oldSize": 29.5,
+      "newSize": 22.0
+    },
+    {
+      "page": "library",
+      "role": "PieceTitle",
+      "text": "Ginger Kitten",
+      "oldFace": "Baskerville-SemiBold",
+      "newFace": "Rubik-Medium",
+      "oldSize": 19.0,
+      "newSize": 16.0
+    },
+    {
+      "page": "library",
+      "role": "PieceStatus",
+      "text": "Not started",
+      "oldFace": "Rubik-Regular",
+      "newFace": "Rubik-Regular",
+      "oldSize": 12.5,
+      "newSize": 14.0
+    },
+    {
+      "page": "daily",
+      "role": "DailyStatus",
+      "text": "No artwork scheduled",
+      "oldFace": "Baskerville",
+      "newFace": "PageRubik-Medium",
+      "oldSize": 26.0,
+      "newSize": 20.0
+    },
+    {
+      "page": "collection",
+      "role": "PieceTitle",
+      "text": "Pocket Camera",
+      "oldFace": "Baskerville-SemiBold",
+      "newFace": "PageRubik-Medium",
+      "oldSize": 28.0,
+      "newSize": 22.0
+    },
+    {
+      "page": "calendar",
+      "role": "CurrentMonth",
+      "text": "December 2026",
+      "oldFace": "Baskerville",
+      "newFace": "PageRubik-Medium",
+      "oldSize": 22.0,
+      "newSize": 20.0
+    },
+    {
+      "page": "replay-confirm",
+      "role": "DialogTitle",
+      "text": "Start again?",
+      "oldFace": "Baskerville",
+      "newFace": "PageRubik-Medium",
+      "oldSize": 27.0,
+      "newSize": 22.0
+    },
+    {
+      "page": "weave",
+      "role": "Number",
+      "text": "1",
+      "oldFace": "WarmSpoolFiguresMedium",
+      "newFace": "PageRubik-Medium",
+      "oldSize": 14.0,
+      "newSize": 16.0
+    },
+    {
+      "page": "weave",
+      "role": "YarnColors",
+      "text": "Yarn colors",
+      "oldFace": "Baskerville",
+      "newFace": "PageRubik-Medium",
+      "oldSize": 26.0,
+      "newSize": 20.0
+    },
+    {
+      "page": "weave",
+      "role": "StitchProgress",
+      "text": "240 / 720 stitches",
+      "oldFace": "WarmProgressFiguresRegular",
+      "newFace": "WarmProgressFiguresRegular",
+      "oldSize": 14.0,
+      "newSize": 14.0
+    }
+  ]
+}

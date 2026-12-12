@@ -1,0 +1,1239 @@
+{
+  "actualSource": "Independent Unity 2022.3.62f2 standalone Bootstrap Player. SHA-256 checked before reading native PNG pixels. Disposable fixture, 2 ongoing and 1 completed work. Screenshot sample dimensions match previous 5×2 native sizes.",
+  "buildGUID": "71df2f2b451c4970939ecfabb2211bd9",
+  "totalNativeFrames": 20,
+  "oldCaption": {
+    "design": "15 logical px Rubik Bold (700) in both states; a pretypeset Chrome foreground for three English strings at five 2× viewports, a live Bold fallback elsewhere. Used for pixel-level matching of the historical static design.",
+    "bake": "Tools/BakeWarmFooterType.cjs",
+    "archivedForeground": "Design/UIFidelity/ApprovedWarm/nav-icons/historical-captions/LabelInk.png.bytes"
+  },
+  "newCaption": {
+    "design": "All sizes draw live Rubik text at 15 logical px; active Rubik Medium 500, idle Rubik Regular 400. Same font files as page controls.",
+    "activeContrastOnWhite": 5.988,
+    "idleContrastOnWhite": 6.45,
+    "matchedVisibleLabelRects": 60,
+    "changedPixelsInCorrespondingIconRegions": 0
+  },
+  "collection": {
+    "renderedSelectedHeight": 41,
+    "hitHeightBefore": 41,
+    "hitHeightAfter": 45,
+    "stateWidthsAndCentersPreserved": true,
+    "edgeRaycastChecksPassed": 40,
+    "localGradientCSS": "Tools/CollectionSegmentSurface.cjs",
+    "lowestWhiteOnGreenContrastInCaptionRows": 5.449,
+    "inactiveTextContrast": 5.62
+  },
+  "frames": [
+    {
+      "frame": "MyCompleted-360",
+      "priorScreenshotSHA256": "0e9493174121d16d58cd4ac8f7ae230f3e7191d67524121e3c8885da1d1c10f7",
+      "screenshotSHA256": "dfdac5de602e23250829cbc0048b232f58f75cbd6b8d2594702beab9a35efac1",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 360,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 296,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 795,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [
+        {
+          "active": false,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyInProgress",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 41.25,
+            "y": 271.5,
+            "width": 315.75,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          }
+        },
+        {
+          "active": true,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyCompleted",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 363.0,
+            "y": 271.5,
+            "width": 315.75,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 363.0,
+            "y": 275.5,
+            "width": 315.75,
+            "height": 82.0
+          },
+          "minimumWhiteOnFillAcrossCaptionRow": 5.523,
+          "numberOfVerticalStripeColors": 31
+        }
+      ],
+      "listedWorks": 1
+    },
+    {
+      "frame": "MyCompleted-376",
+      "priorScreenshotSHA256": "9582de8993a5dc31e749350e8987bbdea60958917c73334193ffcab372ac92ff",
+      "screenshotSHA256": "d3d43f2215c0ecd3183e5fee4c900577a7d5ba1682bbb339d44301d26ab01bb9",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 376,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 299,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 838,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [
+        {
+          "active": false,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyInProgress",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 42.71875,
+            "y": 238.53125,
+            "width": 330.28125,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          }
+        },
+        {
+          "active": true,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyCompleted",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 379.0,
+            "y": 238.53125,
+            "width": 330.28125,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 379.0,
+            "y": 242.53125,
+            "width": 330.28125,
+            "height": 82.0
+          },
+          "minimumWhiteOnFillAcrossCaptionRow": 5.523,
+          "numberOfVerticalStripeColors": 32
+        }
+      ],
+      "listedWorks": 1
+    },
+    {
+      "frame": "MyCompleted-390",
+      "priorScreenshotSHA256": "31cb50a738713b35a735771694eab99fbd476883616fda046d1a30a33104eee3",
+      "screenshotSHA256": "123e3860f84258f0668258403c112df82d521456fd93971a0b76c11b2b1affb3",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 360,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 296,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 795,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [
+        {
+          "active": false,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyInProgress",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 44.03125,
+            "y": 277.53125,
+            "width": 342.96875,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          }
+        },
+        {
+          "active": true,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyCompleted",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 393.0,
+            "y": 277.53125,
+            "width": 342.96875,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 393.0,
+            "y": 281.53125,
+            "width": 342.96875,
+            "height": 82.0
+          },
+          "minimumWhiteOnFillAcrossCaptionRow": 5.523,
+          "numberOfVerticalStripeColors": 31
+        }
+      ],
+      "listedWorks": 1
+    },
+    {
+      "frame": "MyCompleted-576",
+      "priorScreenshotSHA256": "dcb04dd72d0d09aa10f91e53389b58e9b4ae060a77e23bf46f4c4931bc038fe1",
+      "screenshotSHA256": "a22bd0ab3b6af02962a944f44188338b987f79de6aa760319a461fe3dac775c0",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 360,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 296,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 795,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [
+        {
+          "active": false,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyInProgress",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 61.21875,
+            "y": 277.8125,
+            "width": 511.78125,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          }
+        },
+        {
+          "active": true,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyCompleted",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 579.0,
+            "y": 277.8125,
+            "width": 511.78125,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 579.0,
+            "y": 281.8125,
+            "width": 511.78125,
+            "height": 82.0
+          },
+          "minimumWhiteOnFillAcrossCaptionRow": 5.449,
+          "numberOfVerticalStripeColors": 33
+        }
+      ],
+      "listedWorks": 1
+    },
+    {
+      "frame": "MyCompleted-700",
+      "priorScreenshotSHA256": "992cd9402910d0f2a0134d1b72fb1a1e729b1a88339868abcda9c77dd58d8051",
+      "screenshotSHA256": "257035f2027c741ee9e6a5c7c50dc45bd8e176513501a9ffa36e5c5f68811743",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 376,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 299,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 838,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [
+        {
+          "active": false,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyInProgress",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 94.0,
+            "y": 277.8125,
+            "width": 603.0,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          }
+        },
+        {
+          "active": true,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyCompleted",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 703.0,
+            "y": 277.8125,
+            "width": 603.0,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 703.0,
+            "y": 281.8125,
+            "width": 603.0,
+            "height": 82.0
+          },
+          "minimumWhiteOnFillAcrossCaptionRow": 5.449,
+          "numberOfVerticalStripeColors": 33
+        }
+      ],
+      "listedWorks": 1
+    },
+    {
+      "frame": "MyInProgress-360",
+      "priorScreenshotSHA256": "5ac7786927b0e161a6bf4cd6719c4f31d4975ea2b550df33dd5515251a0a2c46",
+      "screenshotSHA256": "6ca19e00d0cfadfb2dc4a94c39f1ab07b9a8f9b457005cbe482c94912d75ac53",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 360,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 296,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 795,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [
+        {
+          "active": true,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyInProgress",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 41.25,
+            "y": 271.5,
+            "width": 315.75,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 41.25,
+            "y": 275.5,
+            "width": 315.75,
+            "height": 82.0
+          },
+          "minimumWhiteOnFillAcrossCaptionRow": 5.523,
+          "numberOfVerticalStripeColors": 31
+        },
+        {
+          "active": false,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyCompleted",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 363.0,
+            "y": 271.5,
+            "width": 315.75,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          }
+        }
+      ],
+      "listedWorks": 2
+    },
+    {
+      "frame": "MyInProgress-376",
+      "priorScreenshotSHA256": "2b6d04b49916fcffcbbb789e40adf420a742ab827038ed34023f3a9c8f824a6b",
+      "screenshotSHA256": "f54a764633fde17eeada0f63c54faa36d31473b9aa1966b9440d6305e88b8edc",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 376,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 299,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 838,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [
+        {
+          "active": true,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyInProgress",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 42.71875,
+            "y": 238.53125,
+            "width": 330.28125,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 42.71875,
+            "y": 242.53125,
+            "width": 330.28125,
+            "height": 82.0
+          },
+          "minimumWhiteOnFillAcrossCaptionRow": 5.523,
+          "numberOfVerticalStripeColors": 32
+        },
+        {
+          "active": false,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyCompleted",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 379.0,
+            "y": 238.53125,
+            "width": 330.28125,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          }
+        }
+      ],
+      "listedWorks": 2
+    },
+    {
+      "frame": "MyInProgress-390",
+      "priorScreenshotSHA256": "0088eb0709bd99520b6bc02bbac879230c8ede56d846104eb239c1755163cee9",
+      "screenshotSHA256": "54d7349ee1493e09666097dc00e4c0a988666b5cebe0252f782ed41a90b38049",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 360,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 296,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 795,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [
+        {
+          "active": true,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyInProgress",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 44.03125,
+            "y": 277.53125,
+            "width": 342.96875,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 44.03125,
+            "y": 281.53125,
+            "width": 342.96875,
+            "height": 82.0
+          },
+          "minimumWhiteOnFillAcrossCaptionRow": 5.523,
+          "numberOfVerticalStripeColors": 31
+        },
+        {
+          "active": false,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyCompleted",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 393.0,
+            "y": 277.53125,
+            "width": 342.96875,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          }
+        }
+      ],
+      "listedWorks": 2
+    },
+    {
+      "frame": "MyInProgress-576",
+      "priorScreenshotSHA256": "aba8d6e19b376c94365020ae35df0358dfb9c3a45a80ea6f0cf957e6a33b5027",
+      "screenshotSHA256": "967c37af4b9955028b4cbc428c82d9fc73416cb189b1f67a2be30558475cf9e9",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 360,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 296,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 795,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [
+        {
+          "active": true,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyInProgress",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 61.21875,
+            "y": 277.8125,
+            "width": 511.78125,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 61.21875,
+            "y": 281.8125,
+            "width": 511.78125,
+            "height": 82.0
+          },
+          "minimumWhiteOnFillAcrossCaptionRow": 5.449,
+          "numberOfVerticalStripeColors": 33
+        },
+        {
+          "active": false,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyCompleted",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 579.0,
+            "y": 277.8125,
+            "width": 511.78125,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          }
+        }
+      ],
+      "listedWorks": 2
+    },
+    {
+      "frame": "MyInProgress-700",
+      "priorScreenshotSHA256": "4dfc0eccf3eca365226733fde2ca26bcdfc90fb1b1903ff17f957254b3a1a823",
+      "screenshotSHA256": "1a19e8317bcc3c95204fa6925778aab6aa05f09489c124c09f971c6893c29037",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 376,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 299,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 838,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [
+        {
+          "active": true,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyInProgress",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 94.0,
+            "y": 277.8125,
+            "width": 603.0,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 94.0,
+            "y": 281.8125,
+            "width": 603.0,
+            "height": 82.0
+          },
+          "minimumWhiteOnFillAcrossCaptionRow": 5.523,
+          "numberOfVerticalStripeColors": 31
+        },
+        {
+          "active": false,
+          "upperEdgeHit": true,
+          "lowerEdgeHit": true,
+          "button": "MyCompleted",
+          "rect": {
+            "serializedVersion": "2",
+            "x": 703.0,
+            "y": 277.8125,
+            "width": 603.0,
+            "height": 90.0
+          },
+          "face": {
+            "serializedVersion": "2",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.0,
+            "height": 0.0
+          }
+        }
+      ],
+      "listedWorks": 2
+    },
+    {
+      "frame": "TabDaily-360",
+      "priorScreenshotSHA256": "9552becdadea75a6c1dce04582a16b6eced5fe95b223c92ccbbffd94304f8219",
+      "screenshotSHA256": "060913203afb901504428f8bf419ef8c2707397f6e29c1e92a6d7c2e94efb779",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 360,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 465,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 537,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [],
+      "listedWorks": null
+    },
+    {
+      "frame": "TabDaily-376",
+      "priorScreenshotSHA256": "66d66bf69f525a88ae03cc50b73f159d8db9d4abae5e0d8370f7cfa87cf9b7c4",
+      "screenshotSHA256": "3aecc19587bdcbc8f5260f1f2e52dd9eaf4c7c9194f5cf321acbb53d93dc8d97",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 376,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 467,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 546,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [],
+      "listedWorks": null
+    },
+    {
+      "frame": "TabDaily-390",
+      "priorScreenshotSHA256": "0be39e6161ffdcd6cb1502a1d4a3f4100594cc196ae0c86d98199ce8fce0d19a",
+      "screenshotSHA256": "d40eaa07a3c109a7e91afa0798e66c3afcf10356d952cda57667e266c4bcffb7",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 360,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 465,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 537,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [],
+      "listedWorks": null
+    },
+    {
+      "frame": "TabDaily-576",
+      "priorScreenshotSHA256": "9a7e8cf3b2391d73310c36cc3b1834419a462429c6202a0c226d2c57c64b405f",
+      "screenshotSHA256": "73d55c96911aadca67fc1f8525c33734645c485edf91ea9a5e3cd19f698e9b5f",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 360,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 465,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 537,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [],
+      "listedWorks": null
+    },
+    {
+      "frame": "TabDaily-700",
+      "priorScreenshotSHA256": "bc27fe1296ab11e4218c74c3e719e15cea14e9ed2872544745bb491835296699",
+      "screenshotSHA256": "0854a87075007ba5ca01b1776ba752310e8a5a80f9db50f8842149ba766dddd9",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 376,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 467,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 546,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [],
+      "listedWorks": null
+    },
+    {
+      "frame": "TabLibrary-360",
+      "priorScreenshotSHA256": "e754d01f38a19984a21293c59714de9d89ad150fab716cb6ef637fbefd963c7c",
+      "screenshotSHA256": "d5d715c293b038ec1c544cf63563e2c15f496e4fc8b5a1cbbd9459436148c62f",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 590,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 296,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 537,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [],
+      "listedWorks": null
+    },
+    {
+      "frame": "TabLibrary-376",
+      "priorScreenshotSHA256": "4d7975a22cce6a27461b58a0ba00d30d492ef02a011e220e0a7b880c53df2bf7",
+      "screenshotSHA256": "8f129d35ec569080434fe6cae4d96b98e3dab3c6d161189021bae118cedd135b",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 582,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 299,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 546,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [],
+      "listedWorks": null
+    },
+    {
+      "frame": "TabLibrary-390",
+      "priorScreenshotSHA256": "89154d76d7f2b696cd4eb07933bf5426f63f49b4111f7dc1e4fe47a7d3fc980f",
+      "screenshotSHA256": "4bef8309b4dc46e50ae42e7215270b867e22e77e7e0112ecfad3ad4cfdddbd5a",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 590,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 296,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 537,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [],
+      "listedWorks": null
+    },
+    {
+      "frame": "TabLibrary-576",
+      "priorScreenshotSHA256": "4acf8982ebb41cb38f50afaa6b7d1dffdd70b75ba4b198959357ccfa91237a93",
+      "screenshotSHA256": "3fd84590f4ec0c43f952f5288f49d0d0153004f924d155eff3d251dc303b7388",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 590,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 296,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 537,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [],
+      "listedWorks": null
+    },
+    {
+      "frame": "TabLibrary-700",
+      "priorScreenshotSHA256": "d3c59c141ca5067106545c77b4428efe5616433633cf2b752738967091952060",
+      "screenshotSHA256": "30a4f1c443ce28ce80a8bd20dd0316895d0f7d631f7f27c262a2156d1dcba0d8",
+      "navigation": [
+        {
+          "control": "TabLibrary",
+          "font": "PageRubik-Medium",
+          "logicalSize": 15.0,
+          "foreground": "#26704DFF",
+          "solidForegroundPixels": 582,
+          "glyphVertices": 28,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabDaily",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 299,
+          "glyphVertices": 20,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        },
+        {
+          "control": "TabMy",
+          "font": "PageRubik-Regular",
+          "logicalSize": 15.0,
+          "foreground": "#536258FF",
+          "solidForegroundPixels": 546,
+          "glyphVertices": 40,
+          "labelRectBeforeToAfterMaxDelta": 0.0,
+          "iconPixelMismatches": 0
+        }
+      ],
+      "collection": [],
+      "listedWorks": null
+    }
+  ]
+}

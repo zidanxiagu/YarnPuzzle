@@ -1,0 +1,19 @@
+{
+  "origin": "Separate SVG-only draw on a blank white 390 x 844 DPR 2 viewport by the nav source calibration. Input to Unity is a single opaque 98 x 62 glyph only.",
+  "svg": "Design/UIFidelity/ApprovedWarm/nav-icons/library-active.svg",
+  "svgSha256": "3bb948cf95457e47729c101d445168b48e6fb14287dafb4ea0f430c90568f8b0",
+  "sourceViewportSha256": "f4e2926add10a2b64c2976c496a0ceef396da5d27611eae3119eb15b79ca9362",
+  "assetSha256": "9c8265d2bf14d93c3abed040b41b72943e55e25728515335abd1571c96d91c9e",
+  "glyphTexelBox": [
+    98,
+    1568,
+    196,
+    1630
+  ],
+  "referenceRegion": [
+    97,
+    1568,
+    195,
+    1630
+  ]
+}

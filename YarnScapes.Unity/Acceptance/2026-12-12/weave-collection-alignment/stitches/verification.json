@@ -1,0 +1,421 @@
+{
+  "unity": "2022.3.62f2",
+  "scene": "Bootstrap",
+  "buildGUID": "f123899e94e54c8c995714a6d9af4c42",
+  "device": "Apple M1 Max",
+  "source": {
+    "art": "Assets/Resources/LevelArtwork/Approved/level_90000006.png",
+    "artSHA256": "7b5856269947886b7138a124673607b784d95a1129bf050404316a0a10c3b585",
+    "confirmationAsset": "Design/Reviews/2026-12-12-ui-and-levels/selected/assets/board.webp",
+    "confirmationAssetSHA256": "2d74d219a623fbcee745ff73a63000a3c96e39c65b952312aa48aa93ff0a28c7",
+    "rawSourceSHA256": "68555f29c4b4d4496c2dca439a372c5c28325d5fa890946c16209a226c2145d3",
+    "rawDimensions": [
+      780,
+      780
+    ],
+    "originalShaderSHA256": "983fbfa914b0aab70262abefc0f6d0f32e75caf6fa67e6030be8fd0da4d359d9",
+    "originalBlackBackgroundPassSHA256": "77eef9371c64c5456440ab78266e9585151d1cd935930c40b4b80482ac3fbb38",
+    "originalWhiteBackgroundPassSHA256": "f228a8bd1b2353d1d2d53f0ab8db622f49de0d1ce2f2e291e75e7474322a975e",
+    "originalRenderer": "DraftAssetProbe draws the live game artwork material for each selected spool to a square 780 physical pixels wide, captures it against black and white, and combines those captures to straight-alpha RGBA.",
+    "lossyWebPConversion": {
+      "alphaByteIdentical": true,
+      "subjectRGBMAE": 2.7339
+    }
+  },
+  "method": "Decode the locked full screenshot and application screenshots at original physical sizes. Start with the layout.json board rectangle, exclude the outer 8 physical pixels, and use the reference pixels whose minimum RGB channel is below 209 as the subject mask. High delta means at least one RGB channel differs by 16 or more.",
+  "implementation": "Current live artwork and GPU cell mask render to a 780-pixel-long RGBA32 surface at fit. Exact once-per-state rebuild, no stored overview images. Snapping uses logical edge coordinates. Draws full resolution while needles move, while zoomed, or when the native fit exceeds 780 pixels. Lossy WebP color filtering is not applied to the artwork.",
+  "checks": [
+    "At each size, forced release of the active GPU RenderTexture, waited for its recreation, and asserted the new texture is active. Forced allocation failure was not injected; failed allocation falls back to native rendering.",
+    "Each size also exercised two-contact 2\u00d7 zoom, preview bypass, single-finger pan, wrong-color feedback, source font meshes, Music settings and singleton stitch save/reopen. Individual before/after edits are in single-stitch-five.png, top row before, bottom row after."
+  ],
+  "screens": [
+    {
+      "viewport": [
+        360,
+        800
+      ],
+      "physical": [
+        720,
+        1600
+      ],
+      "initialFilledIndicesSHA256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+      "previous": {
+        "subjectRGBMAE": 8.0043,
+        "subjectRGBHighDeltaPercent": 20.7752,
+        "subjectAlphaExactPercent": 0.0,
+        "boardRGBMAE": 2.4725,
+        "minSubjectAlpha": 191,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "pixelAlignmentOnly": {
+        "subjectRGBMAE": 2.8375,
+        "subjectRGBHighDeltaPercent": 4.3707,
+        "subjectAlphaExactPercent": 0.0,
+        "boardRGBMAE": 0.8658,
+        "minSubjectAlpha": 191,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "final": {
+        "subjectRGBMAE": 2.1736,
+        "subjectRGBHighDeltaPercent": 2.0971,
+        "subjectAlphaExactPercent": 100.0,
+        "boardRGBMAE": 0.6609,
+        "minSubjectAlpha": 255,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "liveStitch": {
+        "spool": 6,
+        "cellIndex": 171,
+        "centroidPhysicalTopLeft": [
+          233,
+          581
+        ],
+        "maxRGBChannelChange": 180,
+        "pixelsChangingMoreThan5In36x36": 257,
+        "before": 240,
+        "after": 241,
+        "reopenedExact": true
+      },
+      "pngSHA256": "eff2713e002801f0b7edcc89178ec50843557987bf21628075e65b1dc7cedb31"
+    },
+    {
+      "viewport": [
+        376,
+        668
+      ],
+      "physical": [
+        752,
+        1336
+      ],
+      "initialFilledIndicesSHA256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+      "previous": {
+        "subjectRGBMAE": 3.9755,
+        "subjectRGBHighDeltaPercent": 7.2461,
+        "subjectAlphaExactPercent": 0.0,
+        "boardRGBMAE": 1.6388,
+        "minSubjectAlpha": 191,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "pixelAlignmentOnly": {
+        "subjectRGBMAE": 2.8908,
+        "subjectRGBHighDeltaPercent": 4.5195,
+        "subjectAlphaExactPercent": 0.0,
+        "boardRGBMAE": 1.1798,
+        "minSubjectAlpha": 191,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "final": {
+        "subjectRGBMAE": 2.11,
+        "subjectRGBHighDeltaPercent": 2.0169,
+        "subjectAlphaExactPercent": 100.0,
+        "boardRGBMAE": 0.8591,
+        "minSubjectAlpha": 255,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "liveStitch": {
+        "spool": 6,
+        "cellIndex": 171,
+        "centroidPhysicalTopLeft": [
+          243,
+          440
+        ],
+        "maxRGBChannelChange": 180,
+        "pixelsChangingMoreThan5In36x36": 270,
+        "before": 240,
+        "after": 241,
+        "reopenedExact": true
+      },
+      "pngSHA256": "a048ef38e6e18836d1bc37ab7fba300accb8a1913209ad59965d80f3843e779e"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "physical": [
+        780,
+        1688
+      ],
+      "initialFilledIndicesSHA256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+      "previous": {
+        "subjectRGBMAE": 4.0445,
+        "subjectRGBHighDeltaPercent": 7.0041,
+        "subjectAlphaExactPercent": 0.0,
+        "boardRGBMAE": 1.2367,
+        "minSubjectAlpha": 191,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "pixelAlignmentOnly": {
+        "subjectRGBMAE": 2.9515,
+        "subjectRGBHighDeltaPercent": 4.7033,
+        "subjectAlphaExactPercent": 0.0,
+        "boardRGBMAE": 0.8982,
+        "minSubjectAlpha": 191,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "final": {
+        "subjectRGBMAE": 2.1591,
+        "subjectRGBHighDeltaPercent": 2.0334,
+        "subjectAlphaExactPercent": 100.0,
+        "boardRGBMAE": 0.6544,
+        "minSubjectAlpha": 255,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "liveStitch": {
+        "spool": 6,
+        "cellIndex": 171,
+        "centroidPhysicalTopLeft": [
+          251,
+          605
+        ],
+        "maxRGBChannelChange": 181,
+        "pixelsChangingMoreThan5In36x36": 291,
+        "before": 240,
+        "after": 241,
+        "reopenedExact": true
+      },
+      "pngSHA256": "56d3380fc54f91d13051fd4ddddd81d2dabf6f86b910beac5e236562b185501b"
+    },
+    {
+      "viewport": [
+        576,
+        768
+      ],
+      "physical": [
+        1152,
+        1536
+      ],
+      "initialFilledIndicesSHA256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+      "previous": {
+        "subjectRGBMAE": 4.5308,
+        "subjectRGBHighDeltaPercent": 8.5093,
+        "subjectAlphaExactPercent": 0.0004,
+        "boardRGBMAE": 1.5269,
+        "minSubjectAlpha": 191,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "pixelAlignmentOnly": {
+        "subjectRGBMAE": 3.2511,
+        "subjectRGBHighDeltaPercent": 5.4678,
+        "subjectAlphaExactPercent": 0.0,
+        "boardRGBMAE": 1.0932,
+        "minSubjectAlpha": 191,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "final": {
+        "subjectRGBMAE": 2.1769,
+        "subjectRGBHighDeltaPercent": 2.1417,
+        "subjectAlphaExactPercent": 100.0,
+        "boardRGBMAE": 0.7279,
+        "minSubjectAlpha": 255,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "liveStitch": {
+        "spool": 6,
+        "cellIndex": 171,
+        "centroidPhysicalTopLeft": [
+          413,
+          484
+        ],
+        "maxRGBChannelChange": 180,
+        "pixelsChangingMoreThan5In36x36": 385,
+        "before": 240,
+        "after": 241,
+        "reopenedExact": true
+      },
+      "pngSHA256": "6b2c34289d8cdc072c9fb521ff12f5310e7fa5492653e8cb7d622e052b2b7ebc"
+    },
+    {
+      "viewport": [
+        700,
+        740
+      ],
+      "physical": [
+        1400,
+        1480
+      ],
+      "initialFilledIndicesSHA256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+      "previous": {
+        "subjectRGBMAE": 4.3472,
+        "subjectRGBHighDeltaPercent": 8.3655,
+        "subjectAlphaExactPercent": 0.0,
+        "boardRGBMAE": 1.1523,
+        "minSubjectAlpha": 191,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "pixelAlignmentOnly": {
+        "subjectRGBMAE": 3.0865,
+        "subjectRGBHighDeltaPercent": 5.0497,
+        "subjectAlphaExactPercent": 0.0,
+        "boardRGBMAE": 0.8126,
+        "minSubjectAlpha": 191,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "final": {
+        "subjectRGBMAE": 2.1664,
+        "subjectRGBHighDeltaPercent": 2.0741,
+        "subjectAlphaExactPercent": 100.0,
+        "boardRGBMAE": 0.5679,
+        "minSubjectAlpha": 255,
+        "referenceMatRGB": [
+          246,
+          246,
+          242
+        ],
+        "playerMatRGB": [
+          246,
+          246,
+          242
+        ]
+      },
+      "liveStitch": {
+        "spool": 6,
+        "cellIndex": 171,
+        "centroidPhysicalTopLeft": [
+          549,
+          476
+        ],
+        "maxRGBChannelChange": 180,
+        "pixelsChangingMoreThan5In36x36": 349,
+        "before": 240,
+        "after": 241,
+        "reopenedExact": true
+      },
+      "pngSHA256": "07189e0032850349740239c1d1708599360959198aa9201b3a7b291dc58daf99"
+    }
+  ],
+  "highDensityCheck": {
+    "buildGUID": "3df6535610ce4c2a9756ec9b40b7ea15",
+    "pixelViewport": [
+      1170,
+      1884
+    ],
+    "result": "Native full-resolution textile selected at 1x when the fitted image exceeds the 780-pixel working surface."
+  }
+}

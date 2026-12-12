@@ -1,0 +1,266 @@
+{
+  "scope": "UGUI frame surfaces only; does not accept page content or player UI",
+  "passed": true,
+  "cases": [
+    {
+      "reference": "daily-360",
+      "frame": "frame-360.png",
+      "nativeSha256": "9e389e3b27873779acaa6c80c032b401d5b7f4e1e39e703405e2e86cf446f5d7",
+      "regions": [
+        {
+          "name": "topMargin",
+          "pixelRect": [
+            0,
+            0,
+            720,
+            8
+          ],
+          "pixels": 5760,
+          "differentPixels": 0
+        },
+        {
+          "name": "emptySpaceBelowContent",
+          "pixelRect": [
+            0,
+            813,
+            720,
+            1466
+          ],
+          "pixels": 470160,
+          "differentPixels": 0
+        },
+        {
+          "name": "navigationDivider",
+          "pixelRect": [
+            0,
+            1466,
+            720,
+            1468
+          ],
+          "pixels": 1440,
+          "differentPixels": 0
+        },
+        {
+          "name": "navigationBottomPadding",
+          "pixelRect": [
+            0,
+            1594,
+            720,
+            1600
+          ],
+          "pixels": 4320,
+          "differentPixels": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "reference": "daily-376",
+      "frame": "frame-376.png",
+      "nativeSha256": "cbc03f9d193ea18996c53a5e7f0375b6082db26865892fab860109b1bcd8758a",
+      "regions": [
+        {
+          "name": "topMargin",
+          "pixelRect": [
+            0,
+            0,
+            752,
+            8
+          ],
+          "pixels": 6016,
+          "differentPixels": 0
+        },
+        {
+          "name": "emptySpaceBelowContent",
+          "pixelRect": [
+            0,
+            732,
+            752,
+            1216
+          ],
+          "pixels": 363968,
+          "differentPixels": 0
+        },
+        {
+          "name": "navigationDivider",
+          "pixelRect": [
+            0,
+            1216,
+            752,
+            1218
+          ],
+          "pixels": 1504,
+          "differentPixels": 0
+        },
+        {
+          "name": "navigationBottomPadding",
+          "pixelRect": [
+            0,
+            1330,
+            752,
+            1336
+          ],
+          "pixels": 4512,
+          "differentPixels": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "reference": "daily-390",
+      "frame": "frame-390.png",
+      "nativeSha256": "59b7ec623cfc8500414c0c18c6275f494823e908a20ee79893c350b42ac3a565",
+      "regions": [
+        {
+          "name": "topMargin",
+          "pixelRect": [
+            0,
+            0,
+            780,
+            8
+          ],
+          "pixels": 6240,
+          "differentPixels": 0
+        },
+        {
+          "name": "emptySpaceBelowContent",
+          "pixelRect": [
+            0,
+            771,
+            780,
+            1554
+          ],
+          "pixels": 610740,
+          "differentPixels": 0
+        },
+        {
+          "name": "navigationDivider",
+          "pixelRect": [
+            0,
+            1554,
+            780,
+            1556
+          ],
+          "pixels": 1560,
+          "differentPixels": 0
+        },
+        {
+          "name": "navigationBottomPadding",
+          "pixelRect": [
+            0,
+            1682,
+            780,
+            1688
+          ],
+          "pixels": 4680,
+          "differentPixels": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "reference": "daily-576",
+      "frame": "frame-576.png",
+      "nativeSha256": "9a52868a305ffbb99fb514ae2b550aaabf55f2684ab99a1d523bafd72691681b",
+      "regions": [
+        {
+          "name": "topMargin",
+          "pixelRect": [
+            0,
+            0,
+            1152,
+            8
+          ],
+          "pixels": 9216,
+          "differentPixels": 0
+        },
+        {
+          "name": "emptySpaceBelowContent",
+          "pixelRect": [
+            0,
+            776,
+            1152,
+            1402
+          ],
+          "pixels": 721152,
+          "differentPixels": 0
+        },
+        {
+          "name": "navigationDivider",
+          "pixelRect": [
+            0,
+            1402,
+            1152,
+            1404
+          ],
+          "pixels": 2304,
+          "differentPixels": 0
+        },
+        {
+          "name": "navigationBottomPadding",
+          "pixelRect": [
+            0,
+            1530,
+            1152,
+            1536
+          ],
+          "pixels": 6912,
+          "differentPixels": 0
+        }
+      ],
+      "passed": true
+    },
+    {
+      "reference": "daily-700",
+      "frame": "frame-700.png",
+      "nativeSha256": "6a38d0fa359e9cdeb11d0bab5ff75ccd2c94a36a3d7095ab852e199a66118dc6",
+      "regions": [
+        {
+          "name": "topMargin",
+          "pixelRect": [
+            0,
+            0,
+            1400,
+            8
+          ],
+          "pixels": 11200,
+          "differentPixels": 0
+        },
+        {
+          "name": "emptySpaceBelowContent",
+          "pixelRect": [
+            0,
+            776,
+            1400,
+            1346
+          ],
+          "pixels": 798000,
+          "differentPixels": 0
+        },
+        {
+          "name": "navigationDivider",
+          "pixelRect": [
+            0,
+            1346,
+            1400,
+            1348
+          ],
+          "pixels": 2800,
+          "differentPixels": 0
+        },
+        {
+          "name": "navigationBottomPadding",
+          "pixelRect": [
+            0,
+            1474,
+            1400,
+            1480
+          ],
+          "pixels": 8400,
+          "differentPixels": 0
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

@@ -35,6 +35,12 @@ namespace YarnScapes.Editor
                 var bareIcon=new GameObject("StandaloneIcon",typeof(RectTransform));bareIcon.transform.SetParent(root.transform,false);
                 var icon=bareIcon.AddComponent<YarnIcon>();
                 Check(report,"YarnIcon adds CanvasRenderer without factory",bareIcon.GetComponent<CanvasRenderer>()!=null);
+                var caption = new GameObject("Number",typeof(RectTransform));
+                caption.transform.SetParent(root.transform,false);
+                var number = caption.AddComponent<Text>();
+                Check(report,"Spool number Text owns a CanvasRenderer before clipping",caption.GetComponent<CanvasRenderer>()!=null);
+                number.SetClipRect(new Rect(0,0,100,100),true);
+                number.SetClipSoftness(Vector2.one);
                 surface.SetClipRect(new Rect(0,0,100,100),true);icon.SetClipRect(new Rect(0,0,100,100),true);
                 surface.SetClipSoftness(Vector2.one);icon.SetClipSoftness(Vector2.one);
                 Check(report,"direct mask clipping supports both custom graphics",report.failures.Count==0);

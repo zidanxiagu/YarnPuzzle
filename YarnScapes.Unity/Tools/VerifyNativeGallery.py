@@ -7,11 +7,12 @@ from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def verify():
-    folder=ROOT/'Assets/Resources/NativeGallery'
+    archive=ROOT/'Design/Archive/RetiredGallery'
+    folder=archive/'NativeGallery'
     manifest=json.loads((folder/'manifest.json').read_text())
     result={'scope':'Cache/source integrity, alpha coverage at original paintable cell centers, native dimensions. Texture beauty remains a visual review.','entries':[],'failures':[]}
     for entry in manifest['entries']:
-        identity=entry['level'];source=ROOT/'Assets/Resources/Levels'/f'{identity}.json';png=folder/f'{identity}.png'
+        identity=entry['level'];source=archive/'Levels'/f'{identity}.json';png=folder/f'{identity}.png'
         level=json.loads(source.read_text());im=np.array(Image.open(png).convert('RGBA'));h,w=im.shape[:2]
         cells=np.array(level['cells']).reshape(level['height'],level['width'])
         xx=((np.arange(level['width'])+.5)*w/level['width']).astype(int)

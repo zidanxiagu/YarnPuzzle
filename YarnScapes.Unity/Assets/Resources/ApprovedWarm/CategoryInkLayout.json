@@ -1,0 +1,851 @@
+{
+  "schema": 1,
+  "density": 2,
+  "browser": "Chrome/159.0.8154.59",
+  "paper": "#f5f5f0",
+  "fonts": [
+    {
+      "name": "rubik.woff2",
+      "sha256": "6a93792b56d66123b25b59b12dd32669ee7176000b555ae1c8130ad1b4c43c1c"
+    },
+    {
+      "name": "rubik-medium.woff2",
+      "sha256": "36c5e6d076ed626cfdedaf2209714f352325cea3e5c7307496075c8009712677"
+    }
+  ],
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 33,
+      "h": 22
+    },
+    {
+      "x": 34,
+      "y": 0,
+      "w": 36,
+      "h": 22
+    },
+    {
+      "x": 71,
+      "y": 0,
+      "w": 111,
+      "h": 23
+    },
+    {
+      "x": 183,
+      "y": 0,
+      "w": 115,
+      "h": 24
+    },
+    {
+      "x": 299,
+      "y": 0,
+      "w": 92,
+      "h": 23
+    },
+    {
+      "x": 392,
+      "y": 0,
+      "w": 97,
+      "h": 23
+    },
+    {
+      "x": 0,
+      "y": 25,
+      "w": 104,
+      "h": 28
+    },
+    {
+      "x": 105,
+      "y": 25,
+      "w": 110,
+      "h": 29
+    },
+    {
+      "x": 216,
+      "y": 25,
+      "w": 113,
+      "h": 23
+    },
+    {
+      "x": 330,
+      "y": 25,
+      "w": 118,
+      "h": 23
+    },
+    {
+      "x": 449,
+      "y": 25,
+      "w": 33,
+      "h": 22
+    },
+    {
+      "x": 0,
+      "y": 55,
+      "w": 35,
+      "h": 22
+    },
+    {
+      "x": 36,
+      "y": 55,
+      "w": 110,
+      "h": 23
+    },
+    {
+      "x": 147,
+      "y": 55,
+      "w": 115,
+      "h": 24
+    },
+    {
+      "x": 263,
+      "y": 55,
+      "w": 92,
+      "h": 23
+    },
+    {
+      "x": 356,
+      "y": 55,
+      "w": 97,
+      "h": 23
+    },
+    {
+      "x": 0,
+      "y": 80,
+      "w": 105,
+      "h": 28
+    },
+    {
+      "x": 106,
+      "y": 80,
+      "w": 110,
+      "h": 29
+    },
+    {
+      "x": 217,
+      "y": 80,
+      "w": 114,
+      "h": 23
+    },
+    {
+      "x": 332,
+      "y": 80,
+      "w": 118,
+      "h": 23
+    },
+    {
+      "x": 451,
+      "y": 80,
+      "w": 33,
+      "h": 22
+    },
+    {
+      "x": 0,
+      "y": 110,
+      "w": 35,
+      "h": 22
+    },
+    {
+      "x": 36,
+      "y": 110,
+      "w": 111,
+      "h": 23
+    },
+    {
+      "x": 148,
+      "y": 110,
+      "w": 115,
+      "h": 24
+    },
+    {
+      "x": 264,
+      "y": 110,
+      "w": 93,
+      "h": 23
+    },
+    {
+      "x": 358,
+      "y": 110,
+      "w": 97,
+      "h": 23
+    },
+    {
+      "x": 0,
+      "y": 135,
+      "w": 104,
+      "h": 28
+    },
+    {
+      "x": 105,
+      "y": 135,
+      "w": 110,
+      "h": 29
+    },
+    {
+      "x": 216,
+      "y": 135,
+      "w": 114,
+      "h": 23
+    },
+    {
+      "x": 331,
+      "y": 135,
+      "w": 118,
+      "h": 23
+    },
+    {
+      "x": 450,
+      "y": 135,
+      "w": 33,
+      "h": 22
+    },
+    {
+      "x": 0,
+      "y": 165,
+      "w": 93,
+      "h": 23
+    },
+    {
+      "x": 94,
+      "y": 165,
+      "w": 97,
+      "h": 23
+    },
+    {
+      "x": 192,
+      "y": 165,
+      "w": 104,
+      "h": 28
+    },
+    {
+      "x": 297,
+      "y": 165,
+      "w": 110,
+      "h": 29
+    },
+    {
+      "x": 408,
+      "y": 165,
+      "w": 33,
+      "h": 22
+    },
+    {
+      "x": 0,
+      "y": 195,
+      "w": 111,
+      "h": 23
+    },
+    {
+      "x": 112,
+      "y": 195,
+      "w": 115,
+      "h": 24
+    },
+    {
+      "x": 228,
+      "y": 195,
+      "w": 93,
+      "h": 23
+    },
+    {
+      "x": 322,
+      "y": 195,
+      "w": 97,
+      "h": 23
+    },
+    {
+      "x": 0,
+      "y": 220,
+      "w": 105,
+      "h": 28
+    },
+    {
+      "x": 106,
+      "y": 220,
+      "w": 110,
+      "h": 29
+    },
+    {
+      "x": 217,
+      "y": 220,
+      "w": 114,
+      "h": 23
+    },
+    {
+      "x": 332,
+      "y": 220,
+      "w": 118,
+      "h": 23
+    },
+    {
+      "x": 451,
+      "y": 220,
+      "w": 36,
+      "h": 6
+    }
+  ],
+  "entries": [
+    {
+      "width": 360,
+      "caption": "All",
+      "active": false,
+      "buttonX": 16.625,
+      "buttonY": 135.875,
+      "buttonWidth": 44,
+      "tile": 0,
+      "offsetX": 11,
+      "offsetY": 34
+    },
+    {
+      "width": 360,
+      "caption": "All",
+      "active": true,
+      "buttonX": 16.625,
+      "buttonY": 135.875,
+      "buttonWidth": 44,
+      "tile": 1,
+      "offsetX": 11,
+      "offsetY": 34
+    },
+    {
+      "width": 360,
+      "caption": "Animals",
+      "active": false,
+      "buttonX": 63.625,
+      "buttonY": 135.875,
+      "buttonWidth": 67.6875,
+      "tile": 2,
+      "offsetX": 13,
+      "offsetY": 34
+    },
+    {
+      "width": 360,
+      "caption": "Animals",
+      "active": true,
+      "buttonX": 63.625,
+      "buttonY": 135.875,
+      "buttonWidth": 67.6875,
+      "tile": 3,
+      "offsetX": 13,
+      "offsetY": 33
+    },
+    {
+      "width": 360,
+      "caption": "Nature",
+      "active": false,
+      "buttonX": 134.3125,
+      "buttonY": 135.875,
+      "buttonWidth": 59.484375,
+      "tile": 4,
+      "offsetX": 15,
+      "offsetY": 34
+    },
+    {
+      "width": 360,
+      "caption": "Nature",
+      "active": true,
+      "buttonX": 134.3125,
+      "buttonY": 135.875,
+      "buttonWidth": 59.484375,
+      "tile": 5,
+      "offsetX": 14,
+      "offsetY": 34
+    },
+    {
+      "width": 360,
+      "caption": "Objects",
+      "active": false,
+      "buttonX": 196.796875,
+      "buttonY": 135.875,
+      "buttonWidth": 65.09375,
+      "tile": 6,
+      "offsetX": 15,
+      "offsetY": 34
+    },
+    {
+      "width": 360,
+      "caption": "Objects",
+      "active": true,
+      "buttonX": 196.796875,
+      "buttonY": 135.875,
+      "buttonWidth": 65.09375,
+      "tile": 7,
+      "offsetX": 14,
+      "offsetY": 33
+    },
+    {
+      "width": 360,
+      "caption": "Mandala",
+      "active": false,
+      "buttonX": 264.890625,
+      "buttonY": 135.875,
+      "buttonWidth": 70.421875,
+      "tile": 8,
+      "offsetX": 16,
+      "offsetY": 34
+    },
+    {
+      "width": 360,
+      "caption": "Mandala",
+      "active": true,
+      "buttonX": 264.890625,
+      "buttonY": 135.875,
+      "buttonWidth": 70.421875,
+      "tile": 9,
+      "offsetX": 15,
+      "offsetY": 34
+    },
+    {
+      "width": 376,
+      "caption": "All",
+      "active": false,
+      "buttonX": 17.359375,
+      "buttonY": 112.828125,
+      "buttonWidth": 44,
+      "tile": 10,
+      "offsetX": 11,
+      "offsetY": 34
+    },
+    {
+      "width": 376,
+      "caption": "All",
+      "active": true,
+      "buttonX": 17.359375,
+      "buttonY": 112.828125,
+      "buttonWidth": 44,
+      "tile": 11,
+      "offsetX": 11,
+      "offsetY": 34
+    },
+    {
+      "width": 376,
+      "caption": "Animals",
+      "active": false,
+      "buttonX": 64.359375,
+      "buttonY": 112.828125,
+      "buttonWidth": 67.6875,
+      "tile": 12,
+      "offsetX": 13,
+      "offsetY": 34
+    },
+    {
+      "width": 376,
+      "caption": "Animals",
+      "active": true,
+      "buttonX": 64.359375,
+      "buttonY": 112.828125,
+      "buttonWidth": 67.6875,
+      "tile": 13,
+      "offsetX": 13,
+      "offsetY": 33
+    },
+    {
+      "width": 376,
+      "caption": "Nature",
+      "active": false,
+      "buttonX": 135.046875,
+      "buttonY": 112.828125,
+      "buttonWidth": 59.484375,
+      "tile": 14,
+      "offsetX": 14,
+      "offsetY": 34
+    },
+    {
+      "width": 376,
+      "caption": "Nature",
+      "active": true,
+      "buttonX": 135.046875,
+      "buttonY": 112.828125,
+      "buttonWidth": 59.484375,
+      "tile": 15,
+      "offsetX": 14,
+      "offsetY": 34
+    },
+    {
+      "width": 376,
+      "caption": "Objects",
+      "active": false,
+      "buttonX": 197.53125,
+      "buttonY": 112.828125,
+      "buttonWidth": 65.09375,
+      "tile": 16,
+      "offsetX": 14,
+      "offsetY": 34
+    },
+    {
+      "width": 376,
+      "caption": "Objects",
+      "active": true,
+      "buttonX": 197.53125,
+      "buttonY": 112.828125,
+      "buttonWidth": 65.09375,
+      "tile": 17,
+      "offsetX": 14,
+      "offsetY": 33
+    },
+    {
+      "width": 376,
+      "caption": "Mandala",
+      "active": false,
+      "buttonX": 265.625,
+      "buttonY": 112.828125,
+      "buttonWidth": 70.421875,
+      "tile": 18,
+      "offsetX": 15,
+      "offsetY": 34
+    },
+    {
+      "width": 376,
+      "caption": "Mandala",
+      "active": true,
+      "buttonX": 265.625,
+      "buttonY": 112.828125,
+      "buttonWidth": 70.421875,
+      "tile": 19,
+      "offsetX": 15,
+      "offsetY": 34
+    },
+    {
+      "width": 390,
+      "caption": "All",
+      "active": false,
+      "buttonX": 18.015625,
+      "buttonY": 139.53125,
+      "buttonWidth": 44,
+      "tile": 20,
+      "offsetX": 10,
+      "offsetY": 34
+    },
+    {
+      "width": 390,
+      "caption": "All",
+      "active": true,
+      "buttonX": 18.015625,
+      "buttonY": 139.53125,
+      "buttonWidth": 44,
+      "tile": 21,
+      "offsetX": 10,
+      "offsetY": 34
+    },
+    {
+      "width": 390,
+      "caption": "Animals",
+      "active": false,
+      "buttonX": 65.015625,
+      "buttonY": 139.53125,
+      "buttonWidth": 74.6875,
+      "tile": 22,
+      "offsetX": 19,
+      "offsetY": 34
+    },
+    {
+      "width": 390,
+      "caption": "Animals",
+      "active": true,
+      "buttonX": 65.015625,
+      "buttonY": 139.53125,
+      "buttonWidth": 74.6875,
+      "tile": 23,
+      "offsetX": 19,
+      "offsetY": 33
+    },
+    {
+      "width": 390,
+      "caption": "Nature",
+      "active": false,
+      "buttonX": 142.703125,
+      "buttonY": 139.53125,
+      "buttonWidth": 66.484375,
+      "tile": 24,
+      "offsetX": 22,
+      "offsetY": 34
+    },
+    {
+      "width": 390,
+      "caption": "Nature",
+      "active": true,
+      "buttonX": 142.703125,
+      "buttonY": 139.53125,
+      "buttonWidth": 66.484375,
+      "tile": 25,
+      "offsetX": 22,
+      "offsetY": 34
+    },
+    {
+      "width": 390,
+      "caption": "Objects",
+      "active": false,
+      "buttonX": 212.1875,
+      "buttonY": 139.53125,
+      "buttonWidth": 72.09375,
+      "tile": 26,
+      "offsetX": 21,
+      "offsetY": 34
+    },
+    {
+      "width": 390,
+      "caption": "Objects",
+      "active": true,
+      "buttonX": 212.1875,
+      "buttonY": 139.53125,
+      "buttonWidth": 72.09375,
+      "tile": 27,
+      "offsetX": 20,
+      "offsetY": 33
+    },
+    {
+      "width": 390,
+      "caption": "Mandala",
+      "active": false,
+      "buttonX": 287.28125,
+      "buttonY": 139.53125,
+      "buttonWidth": 77.421875,
+      "tile": 28,
+      "offsetX": 21,
+      "offsetY": 34
+    },
+    {
+      "width": 390,
+      "caption": "Mandala",
+      "active": true,
+      "buttonX": 287.28125,
+      "buttonY": 139.53125,
+      "buttonWidth": 77.421875,
+      "tile": 29,
+      "offsetX": 21,
+      "offsetY": 34
+    },
+    {
+      "width": 576,
+      "caption": "All",
+      "active": false,
+      "buttonX": 26.609375,
+      "buttonY": 142.078125,
+      "buttonWidth": 44,
+      "tile": 30,
+      "offsetX": 11,
+      "offsetY": 34
+    },
+    {
+      "width": 576,
+      "caption": "All",
+      "active": true,
+      "buttonX": 26.609375,
+      "buttonY": 142.078125,
+      "buttonWidth": 44,
+      "tile": 1,
+      "offsetX": 11,
+      "offsetY": 34
+    },
+    {
+      "width": 576,
+      "caption": "Animals",
+      "active": false,
+      "buttonX": 73.609375,
+      "buttonY": 142.078125,
+      "buttonWidth": 79.6875,
+      "tile": 2,
+      "offsetX": 25,
+      "offsetY": 34
+    },
+    {
+      "width": 576,
+      "caption": "Animals",
+      "active": true,
+      "buttonX": 73.609375,
+      "buttonY": 142.078125,
+      "buttonWidth": 79.6875,
+      "tile": 3,
+      "offsetX": 25,
+      "offsetY": 33
+    },
+    {
+      "width": 576,
+      "caption": "Nature",
+      "active": false,
+      "buttonX": 156.296875,
+      "buttonY": 142.078125,
+      "buttonWidth": 71.484375,
+      "tile": 31,
+      "offsetX": 26,
+      "offsetY": 34
+    },
+    {
+      "width": 576,
+      "caption": "Nature",
+      "active": true,
+      "buttonX": 156.296875,
+      "buttonY": 142.078125,
+      "buttonWidth": 71.484375,
+      "tile": 32,
+      "offsetX": 26,
+      "offsetY": 34
+    },
+    {
+      "width": 576,
+      "caption": "Objects",
+      "active": false,
+      "buttonX": 230.78125,
+      "buttonY": 142.078125,
+      "buttonWidth": 77.09375,
+      "tile": 33,
+      "offsetX": 27,
+      "offsetY": 34
+    },
+    {
+      "width": 576,
+      "caption": "Objects",
+      "active": true,
+      "buttonX": 230.78125,
+      "buttonY": 142.078125,
+      "buttonWidth": 77.09375,
+      "tile": 34,
+      "offsetX": 26,
+      "offsetY": 33
+    },
+    {
+      "width": 576,
+      "caption": "Mandala",
+      "active": false,
+      "buttonX": 310.875,
+      "buttonY": 142.078125,
+      "buttonWidth": 82.421875,
+      "tile": 8,
+      "offsetX": 28,
+      "offsetY": 34
+    },
+    {
+      "width": 576,
+      "caption": "Mandala",
+      "active": true,
+      "buttonX": 310.875,
+      "buttonY": 142.078125,
+      "buttonWidth": 82.421875,
+      "tile": 9,
+      "offsetX": 27,
+      "offsetY": 34
+    },
+    {
+      "width": 700,
+      "caption": "All",
+      "active": false,
+      "buttonX": 43,
+      "buttonY": 142.078125,
+      "buttonWidth": 44,
+      "tile": 35,
+      "offsetX": 10,
+      "offsetY": 34
+    },
+    {
+      "width": 700,
+      "caption": "All",
+      "active": true,
+      "buttonX": 43,
+      "buttonY": 142.078125,
+      "buttonWidth": 44,
+      "tile": 21,
+      "offsetX": 10,
+      "offsetY": 34
+    },
+    {
+      "width": 700,
+      "caption": "Animals",
+      "active": false,
+      "buttonX": 90,
+      "buttonY": 142.078125,
+      "buttonWidth": 79.6875,
+      "tile": 36,
+      "offsetX": 24,
+      "offsetY": 34
+    },
+    {
+      "width": 700,
+      "caption": "Animals",
+      "active": true,
+      "buttonX": 90,
+      "buttonY": 142.078125,
+      "buttonWidth": 79.6875,
+      "tile": 37,
+      "offsetX": 24,
+      "offsetY": 33
+    },
+    {
+      "width": 700,
+      "caption": "Nature",
+      "active": false,
+      "buttonX": 172.6875,
+      "buttonY": 142.078125,
+      "buttonWidth": 71.484375,
+      "tile": 38,
+      "offsetX": 27,
+      "offsetY": 34
+    },
+    {
+      "width": 700,
+      "caption": "Nature",
+      "active": true,
+      "buttonX": 172.6875,
+      "buttonY": 142.078125,
+      "buttonWidth": 71.484375,
+      "tile": 39,
+      "offsetX": 27,
+      "offsetY": 34
+    },
+    {
+      "width": 700,
+      "caption": "Objects",
+      "active": false,
+      "buttonX": 247.171875,
+      "buttonY": 142.078125,
+      "buttonWidth": 77.09375,
+      "tile": 40,
+      "offsetX": 25,
+      "offsetY": 34
+    },
+    {
+      "width": 700,
+      "caption": "Objects",
+      "active": true,
+      "buttonX": 247.171875,
+      "buttonY": 142.078125,
+      "buttonWidth": 77.09375,
+      "tile": 41,
+      "offsetX": 25,
+      "offsetY": 33
+    },
+    {
+      "width": 700,
+      "caption": "Mandala",
+      "active": false,
+      "buttonX": 327.265625,
+      "buttonY": 142.078125,
+      "buttonWidth": 82.421875,
+      "tile": 42,
+      "offsetX": 26,
+      "offsetY": 34
+    },
+    {
+      "width": 700,
+      "caption": "Mandala",
+      "active": true,
+      "buttonX": 327.265625,
+      "buttonY": 142.078125,
+      "buttonWidth": 82.421875,
+      "tile": 43,
+      "offsetX": 26,
+      "offsetY": 34
+    },
+    {
+      "caption": "",
+      "active": true,
+      "width": 0,
+      "buttonX": 0,
+      "buttonY": 0,
+      "buttonWidth": 18,
+      "tile": 44,
+      "offsetX": 0,
+      "offsetY": 0
+    }
+  ]
+}

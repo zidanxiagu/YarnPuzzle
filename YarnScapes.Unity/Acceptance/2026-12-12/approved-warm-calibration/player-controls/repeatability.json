@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "independentPlayerStarts": 2,
+  "cases": [
+    {
+      "file": "library-360.png",
+      "firstSha256": "c882c041202315468bfc03313b1b877d04b3222237c3346d07e60ecd7135af52",
+      "secondSha256": "c882c041202315468bfc03313b1b877d04b3222237c3346d07e60ecd7135af52",
+      "metadataIdentical": true,
+      "passed": true
+    },
+    {
+      "file": "library-376.png",
+      "firstSha256": "902b4e13d09396ab451245c177748fb7d498ddfdac81e530245c776ff1d8013d",
+      "secondSha256": "902b4e13d09396ab451245c177748fb7d498ddfdac81e530245c776ff1d8013d",
+      "metadataIdentical": true,
+      "passed": true
+    },
+    {
+      "file": "library-390.png",
+      "firstSha256": "c30552d944d48546ac30e13c00f92edcf34a0ecfce8cc2078a09163c0afc6a1e",
+      "secondSha256": "c30552d944d48546ac30e13c00f92edcf34a0ecfce8cc2078a09163c0afc6a1e",
+      "metadataIdentical": true,
+      "passed": true
+    },
+    {
+      "file": "library-576.png",
+      "firstSha256": "1c62c14c20849e16898cd63149e3ff1ecaddd618cf3f84d6aa40117736a65f19",
+      "secondSha256": "1c62c14c20849e16898cd63149e3ff1ecaddd618cf3f84d6aa40117736a65f19",
+      "metadataIdentical": true,
+      "passed": true
+    },
+    {
+      "file": "library-700.png",
+      "firstSha256": "e267c89aac60e7f007d4fa3c1c3be21511583e535b43e95b62bc757c920ab626",
+      "secondSha256": "e267c89aac60e7f007d4fa3c1c3be21511583e535b43e95b62bc757c920ab626",
+      "metadataIdentical": true,
+      "passed": true
+    }
+  ]
+}

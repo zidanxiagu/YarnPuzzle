@@ -1,0 +1,38 @@
+{
+    "screenshotSHA256": "42749cdce546938c2cabd6097ed1d908e5d4ffc0ed27de0c71039dda5d5c3b60",
+    "buildGUID": "15e463a8031e44a2a7e1a913fc1c9863",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "BrandName",
+            "owner": "Content",
+            "text": "YarnScapes",
+            "asset": "Baskerville-SemiBold",
+            "ink": "23292500",
+            "fontSize": 70.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 780.0,
+                "width": 1152.0,
+                "height": 90.0
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.0,
+        "height": 0.0
+    }
+}

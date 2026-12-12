@@ -1,0 +1,252 @@
+{
+    "source": "unity-standalone-bootstrap",
+    "unityVersion": "2022.3.62f2",
+    "buildGUID": "20d9147548ad46beb2746a9da2222df6",
+    "scene": "Bootstrap",
+    "device": "Apple M1 Max",
+    "platform": "OSXPlayer",
+    "captureMethod": "ScreenCapture.CaptureScreenshotAsTexture",
+    "approvedDprOverride": false,
+    "windowAvailable": true,
+    "firstCardMovedOnDrag": true,
+    "lastCardVisibleAtStart": false,
+    "lastCardHitAfterDrag": true,
+    "dragCount": 3,
+    "lastCardId": "LevelCard_level_90000014",
+    "width": 780,
+    "height": 1688,
+    "actualWidth": 780,
+    "actualHeight": 1688,
+    "displayDpi": 255.0,
+    "scrollBefore": 1.0,
+    "scrollAfter": 0.0,
+    "safeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 780.0,
+        "height": 1688.0
+    },
+    "visits": [
+        {
+            "route": "entry",
+            "capture": "780x1688-entry.png",
+            "sha256": "ac2ca5bbcdc1c3dd6f661231fa9de754741d9f48c31f754a525cb755e3963966",
+            "featured": "River Otter",
+            "tab": "Library",
+            "paperPixels": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 134.0,
+                "width": 780.0,
+                "height": 1554.0
+            },
+            "firstCardPixels": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 514.875,
+                "width": 343.96875,
+                "height": 328.875
+            },
+            "footerPixels": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 780.0,
+                "height": 134.0
+            },
+            "canvasScale": 2.0,
+            "contentWidthFraction": 1.0,
+            "firstCardWidthFraction": 0.4409855902194977,
+            "scrollContentHeight": 1655.1875,
+            "scrollViewportHeight": 777.0,
+            "visibleCards": 4,
+            "fullyVisibleCards": 4,
+            "totalCards": 14,
+            "rootInstanceId": -41408,
+            "sameRootAcrossSettledFrames": true,
+            "logicalViewport": {
+                "x": 390.0,
+                "y": 844.0
+            }
+        },
+        {
+            "route": "daily-1",
+            "capture": "780x1688-entry.png",
+            "sha256": "ac2ca5bbcdc1c3dd6f661231fa9de754741d9f48c31f754a525cb755e3963966",
+            "featured": "River Otter",
+            "tab": "Library",
+            "paperPixels": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 134.0,
+                "width": 780.0,
+                "height": 1554.0
+            },
+            "firstCardPixels": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 514.875,
+                "width": 343.96875,
+                "height": 328.875
+            },
+            "footerPixels": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 780.0,
+                "height": 134.0
+            },
+            "canvasScale": 2.0,
+            "contentWidthFraction": 1.0,
+            "firstCardWidthFraction": 0.4409855902194977,
+            "scrollContentHeight": 1655.1875,
+            "scrollViewportHeight": 777.0,
+            "visibleCards": 4,
+            "fullyVisibleCards": 4,
+            "totalCards": 14,
+            "rootInstanceId": -45440,
+            "sameRootAcrossSettledFrames": true,
+            "logicalViewport": {
+                "x": 390.0,
+                "y": 844.0
+            }
+        },
+        {
+            "route": "collection-1",
+            "capture": "780x1688-entry.png",
+            "sha256": "ac2ca5bbcdc1c3dd6f661231fa9de754741d9f48c31f754a525cb755e3963966",
+            "featured": "River Otter",
+            "tab": "Library",
+            "paperPixels": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 134.0,
+                "width": 780.0,
+                "height": 1554.0
+            },
+            "firstCardPixels": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 514.875,
+                "width": 343.96875,
+                "height": 328.875
+            },
+            "footerPixels": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 780.0,
+                "height": 134.0
+            },
+            "canvasScale": 2.0,
+            "contentWidthFraction": 1.0,
+            "firstCardWidthFraction": 0.4409855902194977,
+            "scrollContentHeight": 1655.1875,
+            "scrollViewportHeight": 777.0,
+            "visibleCards": 4,
+            "fullyVisibleCards": 4,
+            "totalCards": 14,
+            "rootInstanceId": -48394,
+            "sameRootAcrossSettledFrames": true,
+            "logicalViewport": {
+                "x": 390.0,
+                "y": 844.0
+            }
+        },
+        {
+            "route": "daily-2",
+            "capture": "780x1688-entry.png",
+            "sha256": "ac2ca5bbcdc1c3dd6f661231fa9de754741d9f48c31f754a525cb755e3963966",
+            "featured": "River Otter",
+            "tab": "Library",
+            "paperPixels": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 134.0,
+                "width": 780.0,
+                "height": 1554.0
+            },
+            "firstCardPixels": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 514.875,
+                "width": 343.96875,
+                "height": 328.875
+            },
+            "footerPixels": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 780.0,
+                "height": 134.0
+            },
+            "canvasScale": 2.0,
+            "contentWidthFraction": 1.0,
+            "firstCardWidthFraction": 0.4409855902194977,
+            "scrollContentHeight": 1655.1875,
+            "scrollViewportHeight": 777.0,
+            "visibleCards": 4,
+            "fullyVisibleCards": 4,
+            "totalCards": 14,
+            "rootInstanceId": -52428,
+            "sameRootAcrossSettledFrames": true,
+            "logicalViewport": {
+                "x": 390.0,
+                "y": 844.0
+            }
+        },
+        {
+            "route": "collection-2",
+            "capture": "780x1688-entry.png",
+            "sha256": "ac2ca5bbcdc1c3dd6f661231fa9de754741d9f48c31f754a525cb755e3963966",
+            "featured": "River Otter",
+            "tab": "Library",
+            "paperPixels": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 134.0,
+                "width": 780.0,
+                "height": 1554.0
+            },
+            "firstCardPixels": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 514.875,
+                "width": 343.96875,
+                "height": 328.875
+            },
+            "footerPixels": {
+                "serializedVersion": "2",
+                "x": 0.0,
+                "y": 0.0,
+                "width": 780.0,
+                "height": 134.0
+            },
+            "canvasScale": 2.0,
+            "contentWidthFraction": 1.0,
+            "firstCardWidthFraction": 0.4409855902194977,
+            "scrollContentHeight": 1655.1875,
+            "scrollViewportHeight": 777.0,
+            "visibleCards": 4,
+            "fullyVisibleCards": 4,
+            "totalCards": 14,
+            "rootInstanceId": -55382,
+            "sameRootAcrossSettledFrames": true,
+            "logicalViewport": {
+                "x": 390.0,
+                "y": 844.0
+            }
+        }
+    ],
+    "pointerTargets": [
+        "TabDaily",
+        "TabLibrary",
+        "TabMy",
+        "TabLibrary",
+        "TabDaily",
+        "TabLibrary",
+        "TabMy",
+        "TabLibrary"
+    ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>YarnScapes yarn ball</title>
+  <defs>
+    <clipPath id="ball">
+      <path d="M4 29C4 15 15 5.5 29.5 5.5c13.7 0 24 10 24 23.8C53.5 43.8 42 53 28.2 53 14.8 53 4 43.4 4 29Z"/>
+    </clipPath>
+  </defs>
+  <path d="m5.2 52.8 3.1-6.6L48.9 5.8l2.8 2.8-41.1 40.1z" fill="#285a4b"/>
+  <circle cx="51.5" cy="6.1" r="4.1" fill="#416d59"/>
+  <path d="M24 46c2.4 7.1 7.7 12 15.2 12 7.9 0 10.1-7.8 16.6-7.8 2.5 0 4.1 1.2 5.4 2.5"
+        fill="none" stroke="#28674f" stroke-width="4.4" stroke-linecap="round"/>
+  <g clip-path="url(#ball)">
+    <path fill="#36816a" d="M0 0h57v57H0z"/>
+    <g fill="none" stroke="#abcd99" stroke-width="2.7" stroke-linecap="round">
+      <path d="M-4 33C10 35 24 28 35 17M-5 40c17 2 34-6 46-20M-5 47c21 2 39-8 52-24M-3 54c23 1 44-10 56-26"/>
+    </g>
+    <path d="M-3-3h64v47C34 40 10 24-3 8Z" fill="#df9c41"/>
+    <g fill="none" stroke="#ffe0a1" stroke-width="2.8" stroke-linecap="round">
+      <path d="M28-4c-5 11-6 19-5 26M36-3c-6 12-7 22-6 30M44-2c-7 13-8 25-7 34M53 0c-8 14-9 26-10 36M59 5c-7 13-8 24-9 33"/>
+    </g>
+    <path d="M-5 0C8 12 30 27 59 33l-2 16C31 45 7 31-6 14Z" fill="#b85843"/>
+    <path d="M-5-.8C8 11 30 25.8 59 32.7l-2 13.5C31 42 7 28-6 13Z" fill="#d77957"/>
+    <g fill="none" stroke="#ffd2ad" stroke-width="2.7" stroke-linecap="round">
+      <path d="M-3 5c16 16 37 27 61 32.5M-4 11c16 16 38 28 62 32"/>
+    </g>
+  </g>
+</svg>

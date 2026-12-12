@@ -1,0 +1,65 @@
+{
+  "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+  "frames": [
+    {
+      "id": "collection-360",
+      "priorSHA256": "43811dd5d8285a60db1ae9602ead4cb28188cb2f13f02c10da44e4ee7eacbd65",
+      "replayedSHA256": "43811dd5d8285a60db1ae9602ead4cb28188cb2f13f02c10da44e4ee7eacbd65",
+      "changedRGBBounds": null
+    },
+    {
+      "id": "collection-376",
+      "priorSHA256": "d1eecd6e4c9cf2c1d5ada638140c6e7c0156616de6dc47b452fe644570c27b7b",
+      "replayedSHA256": "d1eecd6e4c9cf2c1d5ada638140c6e7c0156616de6dc47b452fe644570c27b7b",
+      "changedRGBBounds": null
+    },
+    {
+      "id": "collection-390",
+      "priorSHA256": "073c0923b188864298f99479731425453a7d5b8af60e7198fa059c38632c74e6",
+      "replayedSHA256": "073c0923b188864298f99479731425453a7d5b8af60e7198fa059c38632c74e6",
+      "changedRGBBounds": null
+    },
+    {
+      "id": "collection-576",
+      "priorSHA256": "4552fd5fc80e4f81482a276a143fcbf6f6a5efecc3ae521c7cb1fed21e576ec6",
+      "replayedSHA256": "4552fd5fc80e4f81482a276a143fcbf6f6a5efecc3ae521c7cb1fed21e576ec6",
+      "changedRGBBounds": null
+    },
+    {
+      "id": "collection-700",
+      "priorSHA256": "e69a228deaaad85ffebbbee97e0cc5e9bc12c492ac8862b48e93ced3bdfbfd62",
+      "replayedSHA256": "e69a228deaaad85ffebbbee97e0cc5e9bc12c492ac8862b48e93ced3bdfbfd62",
+      "changedRGBBounds": null
+    },
+    {
+      "id": "weave-360",
+      "priorSHA256": "9d2004e7dd218e165ad8c63256e76aa20e777b3795832b7b52ac03e970ba5fba",
+      "replayedSHA256": "9d2004e7dd218e165ad8c63256e76aa20e777b3795832b7b52ac03e970ba5fba",
+      "changedRGBBounds": null
+    },
+    {
+      "id": "weave-376",
+      "priorSHA256": "2d297d9083a7a529d775220995b7862b89d2d6b3417c6da678964d6572b1e060",
+      "replayedSHA256": "2d297d9083a7a529d775220995b7862b89d2d6b3417c6da678964d6572b1e060",
+      "changedRGBBounds": null
+    },
+    {
+      "id": "weave-390",
+      "priorSHA256": "09cc3d87f6ee28fe416e3b4267423d52f7a4edd9a21fd2d852a5eefec582540b",
+      "replayedSHA256": "09cc3d87f6ee28fe416e3b4267423d52f7a4edd9a21fd2d852a5eefec582540b",
+      "changedRGBBounds": null
+    },
+    {
+      "id": "weave-576",
+      "priorSHA256": "5af33f7a27e3da6c72899d90994e7ee9fdc7a4620c96d6de7a077ad72188b232",
+      "replayedSHA256": "5af33f7a27e3da6c72899d90994e7ee9fdc7a4620c96d6de7a077ad72188b232",
+      "changedRGBBounds": null
+    },
+    {
+      "id": "weave-700",
+      "priorSHA256": "402664e03cb0492df6eb081b227ebbc3bf1fe64210b8228be0573a8850c7ea4d",
+      "replayedSHA256": "402664e03cb0492df6eb081b227ebbc3bf1fe64210b8228be0573a8850c7ea4d",
+      "changedRGBBounds": null
+    }
+  ]
+}

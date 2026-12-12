@@ -1,0 +1,67 @@
+{
+  "coverage": "Two disposable Editor Play Mode launches. Each starts a real Sunflower session with the same seeded 240 of 720 stitches and six already-created legacy number layers missing CanvasRenderer. No user session was changed.",
+  "results": [
+    {
+      "test": "script-domain-reload",
+      "editor": "Unity 2022.3.62f2, Bootstrap Play Mode",
+      "initialLiveStitches": 240,
+      "initialTotal": 720,
+      "initialBoardInstance": -4618,
+      "originalNumeralInstanceIds": [
+        -5600,
+        -5592,
+        -5584,
+        -5576,
+        -5568,
+        -5560
+      ],
+      "originalDiskSHA256": "27eded2790749b665c9ce9f9215c0e4855acbc4e9bcd52a64b49ad2f542d40c2",
+      "result": {
+        "sameBoardId": -4618,
+        "reportedFilled": 0,
+        "total": 0,
+        "coveredLayers": 6,
+        "playing": true,
+        "sameOrdinalIds": true,
+        "sameSaveBytes": true,
+        "sameSaveWriteTime": true,
+        "additionalLiveErrors": ""
+      },
+      "resultsAfterCompilation": {
+        "tabularExceptionsObservedBeforeReload": 73,
+        "tabularExceptionsObservedAfterReload": 0,
+        "expectedStoredCount": 240
+      }
+    },
+    {
+      "test": "same-domain-repair",
+      "editor": "Unity 2022.3.62f2, Bootstrap Play Mode",
+      "initialLiveStitches": 240,
+      "initialTotal": 720,
+      "initialBoardInstance": -4590,
+      "originalNumeralInstanceIds": [
+        -5572,
+        -5564,
+        -5556,
+        -5548,
+        -5540,
+        -5532
+      ],
+      "originalDiskSHA256": "27eded2790749b665c9ce9f9215c0e4855acbc4e9bcd52a64b49ad2f542d40c2",
+      "result": {
+        "sameBoardId": -4590,
+        "reportedFilled": 240,
+        "total": 720,
+        "coveredLayers": 6,
+        "playing": true,
+        "sameOrdinalIds": true,
+        "sameSaveBytes": true,
+        "sameSaveWriteTime": true,
+        "additionalLiveErrors": ""
+      },
+      "binding": "Read native after adding=5, cached missing component needed rebinding=1",
+      "input": "exactSavedArray=True, selectedSpool=2, filledArrayLength=240, homeAction=True"
+    }
+  ],
+  "conclusion": "OnEnable repairs all legacy renderer dependencies after assembly reload. A complete Unity script-domain reload does not preserve the non-serialized game BoardState, despite its original native object staying alive and the save remaining unchanged. Avoid forcing a reload on a live user board. In a diagnostic already running in the old domain, installing and rebinding missing renderer references on the existing graphics preserved the original session and every saved cell."
+}

@@ -1,0 +1,513 @@
+{
+    "captureSHA256": "07035c0769f955629f2b1c8956eae1c4ac5517289ff60321888072cdc1df1768",
+    "buildGUID": "f88ab437d8c24263994899526a2954c6",
+    "page": "calendar",
+    "width": 752,
+    "height": 1336,
+    "controls": [
+        {
+            "id": "BrandName",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 100.71875,
+                "y": 44.0,
+                "width": 272.0,
+                "height": 38.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "BrandYarn",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 34.71875,
+                "y": 38.0,
+                "width": 50.0,
+                "height": 50.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "BrowseLibrary",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 34.71875,
+                "y": 1133.65625,
+                "width": 682.5625,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "CloseDailyCalendar",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 34.71875,
+                "y": 1025.65625,
+                "width": 682.5625,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "DailyDay_1",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 234.8794708251953,
+                "y": 439.65625,
+                "width": 94.08036804199219,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_10",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 423.0401916503906,
+                "y": 531.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_11",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 517.1205444335938,
+                "y": 531.65625,
+                "width": 94.08038330078125,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_12",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 611.200927734375,
+                "y": 531.65625,
+                "width": 94.08038330078125,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_13",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 46.71875,
+                "y": 623.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_14",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 140.79910278320313,
+                "y": 623.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_15",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 234.8794708251953,
+                "y": 623.65625,
+                "width": 94.08036804199219,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_16",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 328.9598388671875,
+                "y": 623.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_17",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 423.0401916503906,
+                "y": 623.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_18",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 517.1205444335938,
+                "y": 623.65625,
+                "width": 94.08038330078125,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_19",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 611.200927734375,
+                "y": 623.65625,
+                "width": 94.08038330078125,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_2",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 328.9598388671875,
+                "y": 439.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_20",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 46.71875,
+                "y": 715.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_21",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 140.79910278320313,
+                "y": 715.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_22",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 234.8794708251953,
+                "y": 715.65625,
+                "width": 94.08036804199219,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_23",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 328.9598388671875,
+                "y": 715.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_24",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 423.0401916503906,
+                "y": 715.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_25",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 517.1205444335938,
+                "y": 715.65625,
+                "width": 94.08038330078125,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_26",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 611.200927734375,
+                "y": 715.65625,
+                "width": 94.08038330078125,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_27",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 46.71875,
+                "y": 807.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_28",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 140.79910278320313,
+                "y": 807.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_29",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 234.8794708251953,
+                "y": 807.65625,
+                "width": 94.08036804199219,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_3",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 423.0401916503906,
+                "y": 439.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_30",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 328.9598388671875,
+                "y": 807.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_31",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 423.0401916503906,
+                "y": 807.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_4",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 517.1205444335938,
+                "y": 439.65625,
+                "width": 94.08038330078125,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_5",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 611.200927734375,
+                "y": 439.65625,
+                "width": 94.08038330078125,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_6",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 46.71875,
+                "y": 531.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_7",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 140.79910278320313,
+                "y": 531.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_8",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 234.8794708251953,
+                "y": 531.65625,
+                "width": 94.08036804199219,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DailyDay_9",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 328.9598388671875,
+                "y": 531.65625,
+                "width": 94.08035278320313,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "NextMonth",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 629.28125,
+                "y": 251.65625,
+                "width": 88.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "OpenSettings",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 649.28125,
+                "y": 19.0,
+                "width": 88.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "PreviousMonth",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 34.71875,
+                "y": 251.65625,
+                "width": 88.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "SettingsIcon",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 672.28125,
+                "y": 42.0,
+                "width": 42.0,
+                "height": 42.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "TabDaily",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 258.65625,
+                "y": 1218.0,
+                "width": 234.65625,
+                "height": 112.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "TabLibrary",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1218.0,
+                "width": 234.65625,
+                "height": 112.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "TabMy",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 493.3125,
+                "y": 1218.0,
+                "width": 234.6875,
+                "height": 112.0
+            },
+            "button": true,
+            "reachable": true
+        }
+    ]
+}

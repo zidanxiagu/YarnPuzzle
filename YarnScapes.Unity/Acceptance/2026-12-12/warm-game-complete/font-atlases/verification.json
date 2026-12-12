@@ -1,0 +1,257 @@
+{
+  "source": "Unity Editor Game View, fresh launch and fresh save directory per run; production font assets and page sources",
+  "platform": "OSXEditor",
+  "approvedDprOverride": false,
+  "hashAlgorithm": "SHA-256 of complete native PNG",
+  "measurement": "After five returns, Profiler.GetRuntimeMemorySizeLong on each Font.material.mainTexture. It reports texture memory in this editor process; it is not a standalone device GPU budget.",
+  "fonts": {
+    "Regular": {
+      "sharedSourceAndPageSha256": "cc6a4222027f8e57ff86a50c5ba88f12326d7223bde9bf6531538633ebad3343",
+      "fileBytes": 174992
+    },
+    "Medium": {
+      "sharedSourceAndPageSha256": "d73c60557ccc500ea9828bcc34437e7ea7a0d05f1c60c87be85790ebe8e62dbc",
+      "fileBytes": 175596
+    }
+  },
+  "coldLaunches": {
+    "final-a": {
+      "1080x2340": {
+        "routes": [
+          "entry",
+          "daily-1",
+          "collection-1",
+          "daily-2",
+          "collection-2"
+        ],
+        "allFrameSha256": "26e0a29333a4aa5cb8d688e28da61295245bcd4095a81eaf2b93d471cb29c7b5",
+        "rawReport": "final-a-1080x2340.json",
+        "uniqueNativeScreenshots": 1,
+        "maxChangedPixels": 0,
+        "frame": "1080x2340-entry.png"
+      },
+      "2160x4680": {
+        "routes": [
+          "entry",
+          "daily-1",
+          "collection-1",
+          "daily-2",
+          "collection-2"
+        ],
+        "allFrameSha256": "376204edf88148aad0826f8ce78fef696386bf191a0b9ba78ded192310aa07f0",
+        "rawReport": "final-a-2160x4680.json",
+        "uniqueNativeScreenshots": 1,
+        "maxChangedPixels": 0,
+        "frame": "2160x4680-entry.png"
+      }
+    },
+    "final-b": {
+      "1080x2340": {
+        "routes": [
+          "entry",
+          "daily-1",
+          "collection-1",
+          "daily-2",
+          "collection-2"
+        ],
+        "allFrameSha256": "26e0a29333a4aa5cb8d688e28da61295245bcd4095a81eaf2b93d471cb29c7b5",
+        "rawReport": "final-b-1080x2340.json",
+        "uniqueNativeScreenshots": 1,
+        "maxChangedPixels": 0,
+        "frame": "1080x2340-entry.png"
+      },
+      "2160x4680": {
+        "routes": [
+          "entry",
+          "daily-1",
+          "collection-1",
+          "daily-2",
+          "collection-2"
+        ],
+        "allFrameSha256": "376204edf88148aad0826f8ce78fef696386bf191a0b9ba78ded192310aa07f0",
+        "rawReport": "final-b-2160x4680.json",
+        "uniqueNativeScreenshots": 1,
+        "maxChangedPixels": 0,
+        "frame": "2160x4680-entry.png"
+      }
+    }
+  },
+  "textureMemoryBytes": {
+    "1080": {
+      "Rubik-Bold": {
+        "format": "Alpha8",
+        "width": 256,
+        "height": 256,
+        "profilerBytes": 131592
+      },
+      "Rubik-Medium": {
+        "format": "Alpha8",
+        "width": 256,
+        "height": 512,
+        "profilerBytes": 262664
+      },
+      "PageRubik-Medium": {
+        "format": "Alpha8",
+        "width": 512,
+        "height": 512,
+        "profilerBytes": 524808
+      },
+      "PageRubik-Regular": {
+        "format": "Alpha8",
+        "width": 512,
+        "height": 512,
+        "profilerBytes": 524808
+      },
+      "Rubik-Regular": {
+        "format": "Alpha8",
+        "width": 512,
+        "height": 1024,
+        "profilerBytes": 1049096
+      }
+    },
+    "2160": {
+      "Rubik-Bold": {
+        "format": "Alpha8",
+        "width": 256,
+        "height": 512,
+        "profilerBytes": 262664
+      },
+      "Rubik-Medium": {
+        "format": "Alpha8",
+        "width": 1024,
+        "height": 1024,
+        "profilerBytes": 2097672
+      },
+      "PageRubik-Medium": {
+        "format": "Alpha8",
+        "width": 1024,
+        "height": 2048,
+        "profilerBytes": 4194824
+      },
+      "PageRubik-Regular": {
+        "format": "Alpha8",
+        "width": 1024,
+        "height": 2048,
+        "profilerBytes": 4194824
+      },
+      "Rubik-Regular": {
+        "format": "Alpha8",
+        "width": 2048,
+        "height": 4096,
+        "profilerBytes": 16777888
+      }
+    }
+  },
+  "textureBytesVersusSharedFonts": {
+    "1080": {
+      "sharedFonts": {
+        "Rubik-Bold": 131592,
+        "Rubik-Medium": 524808,
+        "Rubik-Regular": 1049096
+      },
+      "sharedFontsTotal": 1705496,
+      "isolatedFontsTotal": 2492968,
+      "netChange": 787472,
+      "sharedFontPathReturnDifference": {
+        "entry": {
+          "differentPixels": 0,
+          "max8BitChannel": 0
+        },
+        "daily-1": {
+          "differentPixels": 63,
+          "max8BitChannel": 1
+        },
+        "collection-1": {
+          "differentPixels": 58,
+          "max8BitChannel": 1
+        },
+        "daily-2": {
+          "differentPixels": 63,
+          "max8BitChannel": 1
+        },
+        "collection-2": {
+          "differentPixels": 58,
+          "max8BitChannel": 1
+        }
+      }
+    },
+    "2160": {
+      "sharedFonts": {
+        "Rubik-Bold": 262664,
+        "Rubik-Medium": 8389128,
+        "Rubik-Regular": 16777888
+      },
+      "sharedFontsTotal": 25429680,
+      "isolatedFontsTotal": 27527872,
+      "netChange": 2098192,
+      "sharedFontPathReturnDifference": {
+        "entry": {
+          "differentPixels": 0,
+          "max8BitChannel": 0
+        },
+        "daily-1": {
+          "differentPixels": 11,
+          "max8BitChannel": 1
+        },
+        "collection-1": {
+          "differentPixels": 4,
+          "max8BitChannel": 1
+        },
+        "daily-2": {
+          "differentPixels": 4,
+          "max8BitChannel": 1
+        },
+        "collection-2": {
+          "differentPixels": 11,
+          "max8BitChannel": 1
+        }
+      }
+    }
+  },
+  "secondaryPageTypefaceComparison": {
+    "1080x2340-Daily": {
+      "liveRubikBindingsChecked": 6,
+      "matchedAllOriginalWeights": true,
+      "fontsInVisiblePage": [
+        "PageRubik-Medium",
+        "PageRubik-Regular",
+        "Rubik-Bold"
+      ],
+      "differentPixels": 0,
+      "max8BitChannel": 0
+    },
+    "1080x2340-My": {
+      "liveRubikBindingsChecked": 11,
+      "matchedAllOriginalWeights": true,
+      "fontsInVisiblePage": [
+        "PageRubik-Medium",
+        "PageRubik-Regular",
+        "Rubik-Bold"
+      ],
+      "differentPixels": 4,
+      "max8BitChannel": 1
+    },
+    "2160x4680-Daily": {
+      "liveRubikBindingsChecked": 6,
+      "matchedAllOriginalWeights": true,
+      "fontsInVisiblePage": [
+        "PageRubik-Medium",
+        "PageRubik-Regular",
+        "Rubik-Bold"
+      ],
+      "differentPixels": 26,
+      "max8BitChannel": 1
+    },
+    "2160x4680-My": {
+      "liveRubikBindingsChecked": 11,
+      "matchedAllOriginalWeights": true,
+      "fontsInVisiblePage": [
+        "PageRubik-Medium",
+        "PageRubik-Regular",
+        "Rubik-Bold"
+      ],
+      "differentPixels": 12,
+      "max8BitChannel": 1
+    }
+  }
+}

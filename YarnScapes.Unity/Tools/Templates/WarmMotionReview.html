@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>游戏动效与导航实屏</title><style>
+:root{font:16px/1.55 system-ui,sans-serif;color:#232925;background:#f5f5f0}*{box-sizing:border-box}body{max-width:1020px;margin:auto;padding:20px}h1{font-size:clamp(25px,4vw,36px);margin:0 0 14px}h2{margin:22px 0 8px;font-size:20px}p{max-width:60em}select{font:inherit;padding:5px 8px;border:1px solid #b5bcb4;border-radius:5px;background:white;color:inherit}label{display:inline-flex;gap:8px;align-items:center;margin:3px 12px 8px 0}a{color:#266e4c}video{display:block;margin:8px auto 0;background:white;max-width:100%;height:clamp(340px,54vh,600px);border:1px solid #d6dbd4}.frames{display:grid;grid-template-columns:1fr 1fr;gap:14px}.frames img{display:block;max-width:100%;max-height:65vh;margin:0 auto}.frames figure{margin:0;padding:6px;background:#e8e9e2;border-radius:6px}.frames figcaption{font-size:15px;margin-bottom:5px}.links{display:flex;gap:16px;flex-wrap:wrap}small{color:#536258}@media(max-width:520px){body{padding:12px}.frames{gap:5px}.frames figure{padding:3px}label{font-size:14px}}
+</style></head><body>
+<h1>游戏动效与导航实屏</h1>
+<label>动效<select id="clip"><option value="interactions">连续播放全部操作</option><option value="tab">切换底部导航</option><option value="filter">切换收藏筛选</option><option value="open">打开确认弹窗</option><option value="dismiss">关闭确认弹窗</option><option value="play">按主按钮进入编织</option><option value="spool">按下并切换线轴</option></select></label>
+<label>播放速度<select id="speed"><option value="1">正常速度</option><option value="0.5">半速</option></select></label>
+<video id="film" src="films/interactions.mp4" controls loop muted playsinline></video>
+<p><small>录自 390 × 844 的 Unity Player。视频保留了实际按住、松开和转场的时间。</small></p>
+<h2>五种屏幕比例对比</h2>
+<label>画面<select id="page"><option value="collection-ongoing">收藏 · 进行中</option><option value="collection">收藏 · 已完成</option><option value="library">图库</option><option value="daily">每日</option></select></label>
+<label>屏幕<select id="size"><option value="360">360 × 800</option><option value="376">376 × 668</option><option value="390" selected>390 × 844</option><option value="576">576 × 768</option><option value="700">700 × 740</option></select></label>
+<div class="frames"><figure><figcaption>改动前</figcaption><a id="oldLink"><img id="old" alt="上一版游戏整页实屏"></a></figure><figure><figcaption>本轮</figcaption><a id="newLink"><img id="fresh" alt="本轮游戏整页实屏"></a></figure></div>
+<p class="links"><a href="controls-390.png">收藏筛选与底栏局部</a><a href="button-motion/button-phases.png">按钮按压四态</a><a href="verification.json">运行记录</a></p>
+<script>
+const el=id=>document.getElementById(id);const film=el('film');
+function show(){const name=el('page').value+'-'+el('size').value+'.png';el('old').src=el('oldLink').href='../typography-spool-cleanup/after/'+name;el('fresh').src=el('newLink').href='screens/'+name;}
+el('size').onchange=el('page').onchange=show;show();
+el('clip').onchange=()=>{film.src='films/'+el('clip').value+'.mp4';film.play().catch(()=>{});};el('speed').onchange=()=>film.playbackRate=Number(el('speed').value);film.addEventListener('loadedmetadata',()=>film.playbackRate=Number(el('speed').value));
+</script></body></html>

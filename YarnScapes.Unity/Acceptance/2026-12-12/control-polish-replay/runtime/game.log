@@ -1,0 +1,153 @@
+Mono path[0] = '/private/tmp/yarn-controls-polish.final/Review.app/Contents/Resources/Data/Managed'
+Mono config path = '/private/tmp/yarn-controls-polish.final/Review.app/Contents/MonoBleedingEdge/etc'
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+Initialize engine version: 2022.3.62f2 (7670c08855a9)
+[Subsystems] Discovering subsystems at path /private/tmp/yarn-controls-polish.final/Review.app/Contents/Resources/Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=0
+ preferred device: Apple M1 Max (high power)
+Metal devices available: 1
+0: Apple M1 Max (high power)
+Using device Apple M1 Max (high power)
+Initializing Metal device caps: Apple M1 Max
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.067 seconds
+- Finished resetting the current domain, in  0.001 seconds
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+UnloadTime: 0.649167 ms
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+UnloadTime: 4.161833 ms
+Unloading 17 unused Assets to reduce memory usage. Loaded Objects now: 326.
+Total: 0.406708 ms (FindLiveObjects: 0.011542 ms CreateObjectMapping: 0.003541 ms MarkObjects: 0.354209 ms  DeleteObjects: 0.037167 ms)
+
+Captured /private/tmp/yarn-controls-polish.final/game/startup-360
+Metal RecreateSurface[0x1040bae70]: surface size 752x1336
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+UnloadTime: 1.976125 ms
+Unloading 13 unused Assets to reduce memory usage. Loaded Objects now: 286.
+Total: 0.420166 ms (FindLiveObjects: 0.009625 ms CreateObjectMapping: 0.003375 ms MarkObjects: 0.366083 ms  DeleteObjects: 0.040833 ms)
+
+Captured /private/tmp/yarn-controls-polish.final/game/startup-376
+Metal RecreateSurface[0x1040bae70]: surface size 780x1688
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+UnloadTime: 2.016625 ms
+Unloading 15 unused Assets to reduce memory usage. Loaded Objects now: 286.
+Total: 0.301500 ms (FindLiveObjects: 0.009583 ms CreateObjectMapping: 0.003709 ms MarkObjects: 0.247209 ms  DeleteObjects: 0.040917 ms)
+
+Captured /private/tmp/yarn-controls-polish.final/game/startup-390
+Metal RecreateSurface[0x1040bae70]: surface size 1152x1536
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+UnloadTime: 2.079667 ms
+Unloading 15 unused Assets to reduce memory usage. Loaded Objects now: 286.
+Total: 0.423459 ms (FindLiveObjects: 0.009584 ms CreateObjectMapping: 0.003542 ms MarkObjects: 0.367167 ms  DeleteObjects: 0.042917 ms)
+
+Captured /private/tmp/yarn-controls-polish.final/game/startup-576
+Metal RecreateSurface[0x1040bae70]: surface size 1400x1480
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+[PhysX] Initialized MultithreadedTaskDispatcher with 10 workers.
+UnloadTime: 2.127625 ms
+Unloading 15 unused Assets to reduce memory usage. Loaded Objects now: 286.
+Total: 0.314625 ms (FindLiveObjects: 0.009583 ms CreateObjectMapping: 0.003500 ms MarkObjects: 0.268000 ms  DeleteObjects: 0.033250 ms)
+
+Captured /private/tmp/yarn-controls-polish.final/game/startup-700
+Metal RecreateSurface[0x1040bae70]: surface size 720x1600
+Captured /private/tmp/yarn-controls-polish.final/game/collection-empty-360
+Metal RecreateSurface[0x1040bae70]: surface size 752x1336
+Captured /private/tmp/yarn-controls-polish.final/game/collection-empty-376
+Metal RecreateSurface[0x1040bae70]: surface size 780x1688
+Captured /private/tmp/yarn-controls-polish.final/game/collection-empty-390
+Metal RecreateSurface[0x1040bae70]: surface size 1152x1536
+Captured /private/tmp/yarn-controls-polish.final/game/collection-empty-576
+Metal RecreateSurface[0x1040bae70]: surface size 1400x1480
+Captured /private/tmp/yarn-controls-polish.final/game/collection-empty-700
+Metal RecreateSurface[0x1040bae70]: surface size 720x1600
+Captured /private/tmp/yarn-controls-polish.final/game/library-360
+Captured /private/tmp/yarn-controls-polish.final/game/settings-360
+Captured /private/tmp/yarn-controls-polish.final/game/exit-confirm-360
+Captured /private/tmp/yarn-controls-polish.final/game/unavailable-360
+Captured /private/tmp/yarn-controls-polish.final/game/daily-360
+Captured /private/tmp/yarn-controls-polish.final/game/calendar-360
+Captured /private/tmp/yarn-controls-polish.final/game/collection-ongoing-360
+Captured /private/tmp/yarn-controls-polish.final/game/collection-360
+Captured /private/tmp/yarn-controls-polish.final/game/complete-360
+Captured /private/tmp/yarn-controls-polish.final/game/replay-confirm-360
+Captured /private/tmp/yarn-controls-polish.final/game/weave-360
+Captured /private/tmp/yarn-controls-polish.final/game/game-settings-360
+Progress save failed: The file '/private/tmp/yarn-controls-polish.final/game/.fixture-713e6e653a6c4d5396ffe824ec9b1a90/progress.json' already exists.
+Captured /private/tmp/yarn-controls-polish.final/game/save-error-360
+Captured /private/tmp/yarn-controls-polish.final/game/finished-now-360
+Metal RecreateSurface[0x1040bae70]: surface size 752x1336
+Captured /private/tmp/yarn-controls-polish.final/game/library-376
+Captured /private/tmp/yarn-controls-polish.final/game/settings-376
+Captured /private/tmp/yarn-controls-polish.final/game/exit-confirm-376
+Captured /private/tmp/yarn-controls-polish.final/game/unavailable-376
+Captured /private/tmp/yarn-controls-polish.final/game/daily-376
+Captured /private/tmp/yarn-controls-polish.final/game/calendar-376
+Captured /private/tmp/yarn-controls-polish.final/game/collection-ongoing-376
+Captured /private/tmp/yarn-controls-polish.final/game/collection-376
+Captured /private/tmp/yarn-controls-polish.final/game/complete-376
+Captured /private/tmp/yarn-controls-polish.final/game/replay-confirm-376
+Captured /private/tmp/yarn-controls-polish.final/game/weave-376
+Captured /private/tmp/yarn-controls-polish.final/game/game-settings-376
+Progress save failed: The file '/private/tmp/yarn-controls-polish.final/game/.fixture-713e6e653a6c4d5396ffe824ec9b1a90/progress.json' already exists.
+Captured /private/tmp/yarn-controls-polish.final/game/save-error-376
+Captured /private/tmp/yarn-controls-polish.final/game/finished-now-376
+Metal RecreateSurface[0x1040bae70]: surface size 780x1688
+Captured /private/tmp/yarn-controls-polish.final/game/library-390
+Captured /private/tmp/yarn-controls-polish.final/game/settings-390
+Captured /private/tmp/yarn-controls-polish.final/game/exit-confirm-390
+Captured /private/tmp/yarn-controls-polish.final/game/unavailable-390
+Captured /private/tmp/yarn-controls-polish.final/game/daily-390
+Captured /private/tmp/yarn-controls-polish.final/game/calendar-390
+Captured /private/tmp/yarn-controls-polish.final/game/collection-ongoing-390
+Captured /private/tmp/yarn-controls-polish.final/game/collection-390
+Captured /private/tmp/yarn-controls-polish.final/game/complete-390
+Captured /private/tmp/yarn-controls-polish.final/game/replay-confirm-390
+Captured /private/tmp/yarn-controls-polish.final/game/weave-390
+Captured /private/tmp/yarn-controls-polish.final/game/game-settings-390
+Progress save failed: The file '/private/tmp/yarn-controls-polish.final/game/.fixture-713e6e653a6c4d5396ffe824ec9b1a90/progress.json' already exists.
+Captured /private/tmp/yarn-controls-polish.final/game/save-error-390
+Captured /private/tmp/yarn-controls-polish.final/game/finished-now-390
+Metal RecreateSurface[0x1040bae70]: surface size 1152x1536
+Captured /private/tmp/yarn-controls-polish.final/game/library-576
+Captured /private/tmp/yarn-controls-polish.final/game/settings-576
+Captured /private/tmp/yarn-controls-polish.final/game/exit-confirm-576
+Captured /private/tmp/yarn-controls-polish.final/game/unavailable-576
+Captured /private/tmp/yarn-controls-polish.final/game/daily-576
+Captured /private/tmp/yarn-controls-polish.final/game/calendar-576
+Captured /private/tmp/yarn-controls-polish.final/game/collection-ongoing-576
+Captured /private/tmp/yarn-controls-polish.final/game/collection-576
+Captured /private/tmp/yarn-controls-polish.final/game/complete-576
+Captured /private/tmp/yarn-controls-polish.final/game/replay-confirm-576
+Captured /private/tmp/yarn-controls-polish.final/game/weave-576
+Captured /private/tmp/yarn-controls-polish.final/game/game-settings-576
+Progress save failed: The file '/private/tmp/yarn-controls-polish.final/game/.fixture-713e6e653a6c4d5396ffe824ec9b1a90/progress.json' already exists.
+Captured /private/tmp/yarn-controls-polish.final/game/save-error-576
+Captured /private/tmp/yarn-controls-polish.final/game/finished-now-576
+Metal RecreateSurface[0x1040bae70]: surface size 1400x1480
+Captured /private/tmp/yarn-controls-polish.final/game/library-700
+Captured /private/tmp/yarn-controls-polish.final/game/settings-700
+Captured /private/tmp/yarn-controls-polish.final/game/exit-confirm-700
+Captured /private/tmp/yarn-controls-polish.final/game/unavailable-700
+Captured /private/tmp/yarn-controls-polish.final/game/daily-700
+Captured /private/tmp/yarn-controls-polish.final/game/calendar-700
+Captured /private/tmp/yarn-controls-polish.final/game/collection-ongoing-700
+Captured /private/tmp/yarn-controls-polish.final/game/collection-700
+Captured /private/tmp/yarn-controls-polish.final/game/complete-700
+Captured /private/tmp/yarn-controls-polish.final/game/replay-confirm-700
+Captured /private/tmp/yarn-controls-polish.final/game/weave-700
+Captured /private/tmp/yarn-controls-polish.final/game/game-settings-700
+Progress save failed: The file '/private/tmp/yarn-controls-polish.final/game/.fixture-713e6e653a6c4d5396ffe824ec9b1a90/progress.json' already exists.
+Captured /private/tmp/yarn-controls-polish.final/game/save-error-700
+Captured /private/tmp/yarn-controls-polish.final/game/finished-now-700
+Approved warm capture completed.
+Thread 0x16f82f000 may have been prematurely finalized
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+Thread 0x16e54b000 may have been prematurely finalized
+Memory Statistics:

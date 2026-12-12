@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "unity": "2022.3.62f2",
+  "scene": "Bootstrap",
+  "graphics": "Apple M1 Max",
+  "fontRender": "Locally installed desktop reference font preview",
+  "scope": "Independent standalone macOS Player with an isolated additional acceptance coroutine. Both contact pairs enter the same BoardViewportInput.Pinch method used by Input.GetTouch. Drag, stitch and all buttons use Unity EventSystem. No physical touchscreen or iOS home-indicator hardware was exercised.",
+  "level": "level_90000006",
+  "artworkSource": "Assets/Resources/LevelArtwork/Approved/level_90000006.png",
+  "artworkSha256": "7b5856269947886b7138a124673607b784d95a1129bf050404316a0a10c3b585",
+  "stateSource": "Assets/Resources/Levels/level_90000006.json",
+  "levelSha256": "6f93cd602e1f7bb18ff509257308dfd7a95522a5d881e3516b3ebf6559d3ca03",
+  "checks": [
+    "restore 240 of 720 stitches with approved indices",
+    "select spools 4 then 2; label and board selection agree",
+    "two contacts move from separation 60 px to 120 px, requiring zoom 2 and numbers visible",
+    "release both contacts, submit 12 x 20 physical px drag, require nonzero pan",
+    "toggle Music off then on; read settings from a new LocalProgressStore wrapping the save file",
+    "tap a connected region with spool 2; exit then reopen and compare all restored cell indices to disk",
+    "repeat independently with spool 6 and isolated cell 171 requiring exactly 241 completed cells and inclusion of 171"
+  ],
+  "runs": [
+    {
+      "case": "connected region",
+      "buildGUID": "1c7444f5abb54fbd8f695a90f3134717",
+      "lastDisk": {
+        "count": 327,
+        "indicesSha256": "9c5043d7a531823927867193e77df624fd91f90d80477ea9e5279a09790c2c94"
+      }
+    },
+    {
+      "case": "isolated cell",
+      "buildGUID": "fc01edc4b67d4107ade112b6266f4273",
+      "lastDisk": {
+        "count": 241,
+        "indicesSha256": "d1fd1a619ff655445683fa96387a2e9111aa4f933c868f7022d21566e1faeb6f"
+      }
+    }
+  ],
+  "measurement": "Decode screenshot and locked WEBP to sRGB bytes at identical physical dimensions. Inside the layout.json board rectangle, inset by 8 physical px, select pixels whose smallest RGB channel is below 209. Bounding boxes use inclusive physical pixel coordinates. Whole exact percentage requires all RGB bytes equal. Board mean absolute RGB is in 8-bit RGB levels.",
+  "screens": [
+    {
+      "logical": [
+        360,
+        800
+      ],
+      "pixels": [
+        720,
+        1600
+      ],
+      "referenceImageSha256": "92b4303317d25d0467da34a6d908eb3e9892d267ec3a8725ce23e6cb84014e53",
+      "applicationImageSha256": "9d2004e7dd218e165ad8c63256e76aa20e777b3795832b7b52ac03e970ba5fba",
+      "sourceStateSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+      "afterConnectedRoute": 327,
+      "afterSingleStitch": 241,
+      "reopenedIndicesMatchedDisk": true,
+      "boardArtBoundsRefThenPlayer": [
+        [
+          131,
+          538,
+          579,
+          1088
+        ],
+        [
+          131,
+          538,
+          579,
+          1088
+        ]
+      ],
+      "boardThresholdMaskIntersectionOverUnion": 0.987115,
+      "boardMeanAbsoluteRGB": 2.4725,
+      "wholeExactPixelPercent": 82.169
+    },
+    {
+      "logical": [
+        376,
+        668
+      ],
+      "pixels": [
+        752,
+        1336
+      ],
+      "referenceImageSha256": "5cd116f738eadf21672fd4de5d13a90e9711eb896d7473153e3d04460482d674",
+      "applicationImageSha256": "2d297d9083a7a529d775220995b7862b89d2d6b3417c6da678964d6572b1e060",
+      "sourceStateSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+      "afterConnectedRoute": 327,
+      "afterSingleStitch": 241,
+      "reopenedIndicesMatchedDisk": true,
+      "boardArtBoundsRefThenPlayer": [
+        [
+          136,
+          396,
+          606,
+          973
+        ],
+        [
+          136,
+          395,
+          606,
+          973
+        ]
+      ],
+      "boardThresholdMaskIntersectionOverUnion": 0.995165,
+      "boardMeanAbsoluteRGB": 1.6388,
+      "wholeExactPixelPercent": 79.054
+    },
+    {
+      "logical": [
+        390,
+        844
+      ],
+      "pixels": [
+        780,
+        1688
+      ],
+      "referenceImageSha256": "c58423bae8518bd2049407e04c4eeef544fa7814251ebd4629fc2353ea210d26",
+      "applicationImageSha256": "09cc3d87f6ee28fe416e3b4267423d52f7a4edd9a21fd2d852a5eefec582540b",
+      "sourceStateSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+      "afterConnectedRoute": 327,
+      "afterSingleStitch": 241,
+      "reopenedIndicesMatchedDisk": true,
+      "boardArtBoundsRefThenPlayer": [
+        [
+          139,
+          559,
+          630,
+          1161
+        ],
+        [
+          140,
+          559,
+          630,
+          1161
+        ]
+      ],
+      "boardThresholdMaskIntersectionOverUnion": 0.994522,
+      "boardMeanAbsoluteRGB": 1.2367,
+      "wholeExactPixelPercent": 82.322
+    },
+    {
+      "logical": [
+        576,
+        768
+      ],
+      "pixels": [
+        1152,
+        1536
+      ],
+      "referenceImageSha256": "f484d0697c9b6b7524327ffdea8d6d757ddc2b8a34c818713e910e8bb3f8fe9d",
+      "applicationImageSha256": "5af33f7a27e3da6c72899d90994e7ee9fdc7a4620c96d6de7a077ad72188b232",
+      "sourceStateSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+      "afterConnectedRoute": 327,
+      "afterSingleStitch": 241,
+      "reopenedIndicesMatchedDisk": true,
+      "boardArtBoundsRefThenPlayer": [
+        [
+          280,
+          429,
+          859,
+          1139
+        ],
+        [
+          281,
+          430,
+          858,
+          1139
+        ]
+      ],
+      "boardThresholdMaskIntersectionOverUnion": 0.993744,
+      "boardMeanAbsoluteRGB": 1.5269,
+      "wholeExactPixelPercent": 82.568
+    },
+    {
+      "logical": [
+        700,
+        740
+      ],
+      "pixels": [
+        1400,
+        1480
+      ],
+      "referenceImageSha256": "e34e959eb0625c8a8a4e2a4b8bb06682573f6dbaf1e9278f46ef379d4186c0a4",
+      "applicationImageSha256": "402664e03cb0492df6eb081b227ebbc3bf1fe64210b8228be0573a8850c7ea4d",
+      "sourceStateSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+      "afterConnectedRoute": 327,
+      "afterSingleStitch": 241,
+      "reopenedIndicesMatchedDisk": true,
+      "boardArtBoundsRefThenPlayer": [
+        [
+          426,
+          425,
+          962,
+          1087
+        ],
+        [
+          425,
+          426,
+          963,
+          1087
+        ]
+      ],
+      "boardThresholdMaskIntersectionOverUnion": 0.994666,
+      "boardMeanAbsoluteRGB": 1.1523,
+      "wholeExactPixelPercent": 86.851
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+    "captureSHA256": "00bbe1f0c1c20e9ddc45f098a0c86df0c57e9c13a0c7e14c42846e011f53010c",
+    "buildGUID": "f88ab437d8c24263994899526a2954c6",
+    "page": "settings",
+    "width": 780,
+    "height": 1688,
+    "controls": [
+        {
+            "id": "Setting_AutoColor",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 559.0625,
+                "width": 707.9375,
+                "height": 140.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "Setting_Available",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 839.0625,
+                "width": 707.9375,
+                "height": 140.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "Setting_Music",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 279.0625,
+                "width": 707.9375,
+                "height": 140.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "Setting_ShowCompleted",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 699.0625,
+                "width": 707.9375,
+                "height": 140.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "Setting_Sound",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 36.03125,
+                "y": 419.0625,
+                "width": 707.9375,
+                "height": 140.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "SettingsBack",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 22.03125,
+                "y": 49.71875,
+                "width": 252.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        }
+    ]
+}

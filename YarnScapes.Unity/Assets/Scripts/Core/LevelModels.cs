@@ -22,6 +22,8 @@ namespace YarnScapes.Core
         public RgbaColor[] palette;
         public int[] cells;
         public int emptyCellValue = -1;
+        // The appended background dye has no counterpart in older sparse-chart saves.
+        [NonSerialized] public int backgroundColorIndex = -1;
         public string artImageResource;
         public string finishedImageResource;
         public string unfilledImageResource;
@@ -47,6 +49,7 @@ namespace YarnScapes.Core
         public string sourceResource;
         public string finishedResource;
         public string unfilledResource;
+        public string backgroundYarn;
     }
 
     [Serializable]
@@ -70,7 +73,8 @@ namespace YarnScapes.Core
     [Serializable]
     public class ProgressSnapshot
     {
-        public int schemaVersion = 2;
+        public const int CurrentVersion = 3;
+        public int schemaVersion;
         public string lastLevelId;
         public AppSettings settings = new AppSettings();
         public LevelProgressRecord[] levels = Array.Empty<LevelProgressRecord>();

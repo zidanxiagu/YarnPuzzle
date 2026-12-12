@@ -1,0 +1,146 @@
+{
+  "scope": "Entire library category strip; live UGUI pointer hits and default All selection. Other selected layouts have no approved pixel references.",
+  "passed": true,
+  "cases": [
+    {
+      "width": 360,
+      "height": 800,
+      "region": [
+        33,
+        271,
+        687,
+        364
+      ],
+      "nativeCapture": "library-360.png",
+      "nativeSha256": "f81ac907d343b889227791ad093f4eccfdc36e716d4ae997a5b5f69cffa1a5d2",
+      "selectedAfterPointer": [
+        "Animals",
+        "Nature",
+        "Objects",
+        "Mandala",
+        "All"
+      ],
+      "pixels": 60822,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null,
+      "differencesByBand": {
+        "labelsAndBackground": 0,
+        "selectedUnderline": 0,
+        "dividerAndBottomEdge": 0
+      }
+    },
+    {
+      "width": 376,
+      "height": 668,
+      "region": [
+        34,
+        225,
+        718,
+        318
+      ],
+      "nativeCapture": "library-376.png",
+      "nativeSha256": "49bbbb7bc54dc5662d7a174bd8e8fe16ae432e2a79b0b3592eb91884af0cfe80",
+      "selectedAfterPointer": [
+        "Animals",
+        "Nature",
+        "Objects",
+        "Mandala",
+        "All"
+      ],
+      "pixels": 63612,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null,
+      "differencesByBand": {
+        "labelsAndBackground": 0,
+        "selectedUnderline": 0,
+        "dividerAndBottomEdge": 0
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "region": [
+        36,
+        279,
+        744,
+        372
+      ],
+      "nativeCapture": "library-390.png",
+      "nativeSha256": "403b33ad55fcbf084d6fe4d9cb3e3ab8ff7d9fc6194e5303a9366b6a35d4e9db",
+      "selectedAfterPointer": [
+        "Animals",
+        "Nature",
+        "Objects",
+        "Mandala",
+        "All"
+      ],
+      "pixels": 65844,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null,
+      "differencesByBand": {
+        "labelsAndBackground": 0,
+        "selectedUnderline": 0,
+        "dividerAndBottomEdge": 0
+      }
+    },
+    {
+      "width": 576,
+      "height": 768,
+      "region": [
+        53,
+        284,
+        1099,
+        377
+      ],
+      "nativeCapture": "library-576.png",
+      "nativeSha256": "277dbf58f46290bc5087d22639dd5d3079312b3dcf32a0d4a976c209068a18ac",
+      "selectedAfterPointer": [
+        "Animals",
+        "Nature",
+        "Objects",
+        "Mandala",
+        "All"
+      ],
+      "pixels": 97278,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null,
+      "differencesByBand": {
+        "labelsAndBackground": 0,
+        "selectedUnderline": 0,
+        "dividerAndBottomEdge": 0
+      }
+    },
+    {
+      "width": 700,
+      "height": 740,
+      "region": [
+        86,
+        284,
+        1314,
+        377
+      ],
+      "nativeCapture": "library-700.png",
+      "nativeSha256": "745bc6714b491477f15e80896cd2a195fa017ce09807c662692166cac37abd24",
+      "selectedAfterPointer": [
+        "Animals",
+        "Nature",
+        "Objects",
+        "Mandala",
+        "All"
+      ],
+      "pixels": 114204,
+      "differentPixels": 0,
+      "maxChannelDelta": 0,
+      "differenceBounds": null,
+      "differencesByBand": {
+        "labelsAndBackground": 0,
+        "selectedUnderline": 0,
+        "dividerAndBottomEdge": 0
+      }
+    }
+  ]
+}

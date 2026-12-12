@@ -10,6 +10,47 @@ namespace WeaveKit.Core
         IReadOnlyList<int> Build(BoardState state, int seed, int color);
     }
 
+    /// <summary>Prefer continuous courses of V stitches. Branch changes travel on the reverse side of the fabric.</summary>
+    public sealed class KnitRegionRoutePlanner : IRegionRoutePlanner
+    {
+        // Preferred horizontal direction reverses on alternate courses. Explore
+        // vertical neighbours before diagonal stitches at a colour boundary.
+        private static readonly int[] Across = { 1, -1, 0, 0, 1, -1, 1, -1 };
+        private static readonly int[] Down   = { 0,  0, 1,-1, 1,  1,-1, -1 };
+
+        public IReadOnlyList<int> Build(BoardState state, int seed, int color)
+        {
+            if (state == null) throw new ArgumentNullException(nameof(state));
+            var route = new List<int>();
+            if (!state.CanFill(seed, color)) return route;
+
+            var width = state.Definition.Width;
+            var height = state.Definition.Height;
+            var visited = new HashSet<int>();
+            var frontier = new Stack<int>();
+            frontier.Push(seed);
+            while (frontier.Count > 0)
+            {
+                var index = frontier.Pop();
+                if (!visited.Add(index)) continue;
+                route.Add(index);
+                var x = index % width;
+                var y = index / width;
+                var direction = (y & 1) == 0 ? 1 : -1;
+                // Push in reverse priority so the nearest stitch on this row is next.
+                for (var i = Across.Length - 1; i >= 0; i--)
+                {
+                    var nextX = x + direction * Across[i];
+                    var nextY = y + Down[i];
+                    if (nextX < 0 || nextY < 0 || nextX >= width || nextY >= height) continue;
+                    var next = nextY * width + nextX;
+                    if (!visited.Contains(next) && state.CanFill(next, color)) frontier.Push(next);
+                }
+            }
+            return route;
+        }
+    }
+
     /// <summary>Deterministic DFS with explicit backtracking so the thread never jumps across a gap.</summary>
     public sealed class DepthFirstRegionRoutePlanner : IRegionRoutePlanner
     {

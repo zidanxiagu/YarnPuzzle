@@ -1,0 +1,92 @@
+[
+  {
+    "page": "long-title-card",
+    "file": "long-title-card-376-text.png",
+    "sourceSHA256": "cb7582e7a45747d0109667fbfd6c4e69ce15ad1ba241f367ff6492dda93e92bb",
+    "buildGUID": "55917e7d787a4172858149ce9121d4a3",
+    "cropSHA256": "ffde190e991966e6504e6e78a67631090d8c04b332cfdf22835bb5fa04f94b38",
+    "bounds": [
+      57,
+      614,
+      344,
+      728
+    ],
+    "expected": "Sunflower with Butterflies in the Garden",
+    "layoutLines": 3
+  },
+  {
+    "page": "long-title-weave",
+    "file": "long-title-weave-376-text.png",
+    "sourceSHA256": "979d0caefd46c116b91b11fa0364f27f8c7a4b13e7517aff773b5a3c03ef7e89",
+    "buildGUID": "55917e7d787a4172858149ce9121d4a3",
+    "cropSHA256": "2d25dff7675dd973b7711e01a5a0048e47c522bba88fde7a229b8c39f0984a41",
+    "bounds": [
+      40,
+      128,
+      712,
+      400
+    ],
+    "expected": "Sunflower with Butterflies in the Garden",
+    "layoutLines": 3
+  },
+  {
+    "page": "replay-confirm",
+    "file": "replay-confirm-376-text.png",
+    "sourceSHA256": "59393b2bab09dde3670c92825f32ba38f419b0ea5074e25f47a7bb5aa46db3d6",
+    "buildGUID": "d678010448b14b30802b622a50745a65",
+    "cropSHA256": "a1782339aaa30e0d2479909ed3226e92672e805191df54ec906accbc0c50784f",
+    "bounds": [
+      72,
+      620,
+      680,
+      660
+    ],
+    "expected": "This artwork's progress will be cleared.",
+    "layoutLines": 1
+  },
+  {
+    "page": "save-error",
+    "file": "save-error-376-text.png",
+    "sourceSHA256": "e834166f40a821c7372a3b1d4ef4ca5ea57b6c31616400306c1efac073b968e8",
+    "buildGUID": "d678010448b14b30802b622a50745a65",
+    "cropSHA256": "b6383cea652bf6d8eee75946134616faca4dbdc1dc0b048af35c1d9ad5f125c9",
+    "bounds": [
+      72,
+      602,
+      680,
+      678
+    ],
+    "expected": "Your stitches are still here. Try saving again.",
+    "layoutLines": 2
+  },
+  {
+    "page": "unavailable",
+    "file": "unavailable-376-text.png",
+    "sourceSHA256": "635498ed64fb49287f24df11f0a9e71ca17c3a23ee6900237f4bd5a76ea65daf",
+    "buildGUID": "d678010448b14b30802b622a50745a65",
+    "cropSHA256": "7a49270532186be47e660faafa26c1f32be4d0304d8e62558b5352aef24c63bc",
+    "bounds": [
+      72,
+      602,
+      680,
+      678
+    ],
+    "expected": "This artwork is not available on this device yet.",
+    "layoutLines": 2
+  },
+  {
+    "page": "exit-confirm",
+    "file": "exit-confirm-376-text.png",
+    "sourceSHA256": "0d49fc8c29efe0f8baf5cb7e29e0d7128b93307038c71531b805ab80283337d7",
+    "buildGUID": "d678010448b14b30802b622a50745a65",
+    "cropSHA256": "2c26e00ddeccd1c4eb77325d890c570778d0c15c79c8d541e078661c6a43f63c",
+    "bounds": [
+      72,
+      620,
+      680,
+      660
+    ],
+    "expected": "Your progress has been saved.",
+    "layoutLines": 1
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "buildGUID": "39e36cef74f94ef1852e95abbfd10cbb",
+  "unity": "2022.3.62f2",
+  "graphics": "Apple M1 Max",
+  "scene": "Bootstrap",
+  "initialView": "All five normal 240/720 screenshot PNGs are byte-identical to the previous functional QA player before the font changes.",
+  "verified": [
+    "Real spool 2 selected, tap stitched grid coordinate 171 whose expected spool is 6. Visible feedback text exactly \"Choose the matching color\", font references the bundled Rubik-Medium asset, CanvasRenderer mesh has vertices, and the label preferred width fits its background. Board remains idle at 240/720.",
+    "Two-contact samples exercise runtime BoardViewportInput.Pinch to reach zoom 2. All enabled number batches have a mainTexture equal to the bundled Rubik-Bold font material atlas. Both the selected and unselected canvas meshes contain rendered glyph vertices. The real bold face is requested using FontStyle.Normal.",
+    "Tap unfilled singleton 171 with spool 6. Save and reopen restores the exact 241-cell array at every resolution."
+  ],
+  "sources": {
+    "feedbackFont": "Assets/Resources/Fonts/Rubik-Medium.ttf",
+    "feedbackFontSha256": "d73c60557ccc500ea9828bcc34437e7ea7a0d05f1c60c87be85790ebe8e62dbc",
+    "numberFont": "Assets/Resources/Fonts/Rubik-Bold.ttf",
+    "numberFontSha256": "2d6393d64232ea3e0eeff79165d80df61c0859213abdd638b0ec1e81d21098dc"
+  },
+  "screens": [
+    {
+      "logical": [
+        360,
+        800
+      ],
+      "unchangedNormalScreenshotSha256": "9d2004e7dd218e165ad8c63256e76aa20e777b3795832b7b52ac03e970ba5fba",
+      "weave-wrong-color": {
+        "png": "weave-wrong-color-360.png",
+        "sha256": "37edcba55f25471cbd1c589502f309ebb1decacd9f4f95071573602884aa8d10"
+      },
+      "weave-zoom": {
+        "png": "weave-zoom-360.png",
+        "sha256": "e20a287dbe692c38951c0f2f98c1c7b28fac94d2b9d74ce997f2ca0aa3935651"
+      },
+      "selectedGlyphVertices": 3128,
+      "unselectedGlyphVertices": 7860
+    },
+    {
+      "logical": [
+        376,
+        668
+      ],
+      "unchangedNormalScreenshotSha256": "2d297d9083a7a529d775220995b7862b89d2d6b3417c6da678964d6572b1e060",
+      "weave-wrong-color": {
+        "png": "weave-wrong-color-376.png",
+        "sha256": "8e6b178a98f8b491d9ec27d5fac88a973f137c47c8c1d26be6f28138e7cf406f"
+      },
+      "weave-zoom": {
+        "png": "weave-zoom-376.png",
+        "sha256": "716e4d958c6ddb54166d25b4adf3a129755c255b0e75b3312f8f9b85515aa1d2"
+      },
+      "selectedGlyphVertices": 348,
+      "unselectedGlyphVertices": 7860
+    },
+    {
+      "logical": [
+        390,
+        844
+      ],
+      "unchangedNormalScreenshotSha256": "09cc3d87f6ee28fe416e3b4267423d52f7a4edd9a21fd2d852a5eefec582540b",
+      "weave-wrong-color": {
+        "png": "weave-wrong-color-390.png",
+        "sha256": "06660adae9e26f4adc3a132916de0d9838ee1be61c6c990075df0bd492fdbf5f"
+      },
+      "weave-zoom": {
+        "png": "weave-zoom-390.png",
+        "sha256": "fcd3fffcc8d4ca98c101621f5f0919633079bd12ae78367d157489fc755c6cae"
+      },
+      "selectedGlyphVertices": 348,
+      "unselectedGlyphVertices": 7860
+    },
+    {
+      "logical": [
+        576,
+        768
+      ],
+      "unchangedNormalScreenshotSha256": "5af33f7a27e3da6c72899d90994e7ee9fdc7a4620c96d6de7a077ad72188b232",
+      "weave-wrong-color": {
+        "png": "weave-wrong-color-576.png",
+        "sha256": "fe2a4c44f83f45dd4eb68cbe3e35b939fe15793e72862990ca21b30c9753687f"
+      },
+      "weave-zoom": {
+        "png": "weave-zoom-576.png",
+        "sha256": "e7dcf15f097f00fc786bfe935918c49930f638dc8abd9fb89aa764dcbbd7e748"
+      },
+      "selectedGlyphVertices": 348,
+      "unselectedGlyphVertices": 7860
+    },
+    {
+      "logical": [
+        700,
+        740
+      ],
+      "unchangedNormalScreenshotSha256": "402664e03cb0492df6eb081b227ebbc3bf1fe64210b8228be0573a8850c7ea4d",
+      "weave-wrong-color": {
+        "png": "weave-wrong-color-700.png",
+        "sha256": "242f6046b02f6fd5dd079356b18ce724e8ddcd2af8d34acfd19d0b182ff526c8"
+      },
+      "weave-zoom": {
+        "png": "weave-zoom-700.png",
+        "sha256": "bed837cdf43c12e682bdbc326e5813a7dab3b0562d55d3b65a49fc0d5d7ccac1"
+      },
+      "selectedGlyphVertices": 348,
+      "unselectedGlyphVertices": 7860
+    }
+  ]
+}

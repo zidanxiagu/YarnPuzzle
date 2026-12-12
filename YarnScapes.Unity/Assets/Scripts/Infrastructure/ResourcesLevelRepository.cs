@@ -1,3 +1,5 @@
+using System;
+using System.Collections.Generic;
 using UnityEngine;
 using YarnScapes.Core;
 
@@ -5,7 +7,15 @@ namespace YarnScapes.Infrastructure
 {
     public sealed class ResourcesLevelRepository
     {
-        public LevelCatalogEntry[] LoadCatalog()
+        private static readonly Lazy<Dictionary<string, Color?>> CatalogYarns =
+            new Lazy<Dictionary<string, Color?>>(ReadCatalogYarns);
+
+        public static bool HasBackgroundYarn(string levelId)
+            => levelId != null && CatalogYarns.Value.TryGetValue(levelId, out var yarn) && yarn.HasValue;
+
+        public LevelCatalogEntry[] LoadCatalog() => ReadCatalog();
+
+        private static LevelCatalogEntry[] ReadCatalog()
         {
             var asset = Resources.Load<TextAsset>("Levels/level_catalog");
             if (asset == null)
@@ -24,9 +34,26 @@ namespace YarnScapes.Infrastructure
             return catalog.levels;
         }
 
+        private static Dictionary<string, Color?> ReadCatalogYarns()
+        {
+            var yarns = new Dictionary<string, Color?>(StringComparer.Ordinal);
+            foreach (var entry in ReadCatalog())
+            {
+                Color? background = null;
+                if (!string.IsNullOrEmpty(entry.backgroundYarn))
+                {
+                    if (!ColorUtility.TryParseHtmlString(entry.backgroundYarn, out var dye))
+                        throw new FormatException("Invalid background yarn color for " + entry.levelId);
+                    background = dye;
+                }
+                yarns.Add(entry.levelId, background);
+            }
+            return yarns;
+        }
+
         public LevelDefinition Load(string levelId)
         {
-            if (string.IsNullOrEmpty(levelId)) return null;
+            if (string.IsNullOrEmpty(levelId) || !CatalogYarns.Value.TryGetValue(levelId, out var background)) return null;
             var asset = Resources.Load<TextAsset>("Levels/" + levelId);
             if (asset == null)
             {
@@ -44,6 +71,18 @@ namespace YarnScapes.Infrastructure
                 return null;
             }
 
+            // Work on the freshly deserialized chart. Foreground IDs and positions are
+            // stable across the sparse and full-canvas versions, including for saved games.
+            level.backgroundColorIndex = -1;
+            if (background.HasValue)
+            {
+                var dye = background.Value;
+                level.backgroundColorIndex = level.palette.Length;
+                Array.Resize(ref level.palette, level.palette.Length + 1);
+                level.palette[level.backgroundColorIndex] = new RgbaColor { r = dye.r, g = dye.g, b = dye.b, a = 1 };
+                for (int i = 0; i < level.cells.Length; i++)
+                    if (level.cells[i] == level.emptyCellValue) level.cells[i] = level.backgroundColorIndex;
+            }
             return level;
         }
 

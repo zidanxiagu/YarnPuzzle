@@ -1,0 +1,145 @@
+{
+    "scene": "Bootstrap",
+    "buildGUID": "ee30d1d5a0b7421e850dad3b94c4c0c7",
+    "unityVersion": "2022.3.62f2",
+    "development": false,
+    "localFontPreview": false,
+    "rootVisible": false,
+    "logicalWidth": 390,
+    "logicalHeight": 844,
+    "checks": [
+        {
+            "id": "coverage-library",
+            "detail": "Category_All,Category_Animal,Category_Cute,Category_Emoji,Category_Faith,Category_Fantasy,Category_Fashion,Category_Festival,Category_Food,Category_For You,Category_House,Category_Mandala,Category_Nature,Category_New,Category_Objects,Category_People,ContinueLast,LevelCard_level_90000001,LevelCard_level_90000002,LevelCard_level_90000003,LevelCard_level_90000004,LevelCard_level_90000005,LevelCard_level_90000006,LevelCard_level_90000007,LevelCard_level_90000008,LevelCard_level_90000009,LevelCard_level_90000010,LevelCard_level_90000011,LevelCard_level_90000012,LevelCard_level_90000013,LevelCard_level_90000014,OpenSettings,TabDaily,TabLibrary,TabMy",
+            "passed": true
+        },
+        {
+            "id": "mesh-Category_All",
+            "detail": "graphic=Selection, mesh=18 -> 17.19 -> 18, stable hit=(x:36.03, y:1330.47, width:88.00, height:90.00)",
+            "passed": true
+        },
+        {
+            "id": "mesh-TabLibrary",
+            "detail": "graphic=nav-home-label, mesh=102 -> 98.23771 -> 102, stable hit=(x:24.00, y:6.00, width:244.00, height:126.00)",
+            "passed": true
+        },
+        {
+            "id": "mesh-OpenSettings",
+            "detail": "graphic=SettingsIcon, mesh=30 -> 28.65 -> 30, stable hit=(x:671.97, y:1546.28, width:96.00, height:96.00)",
+            "passed": true
+        },
+        {
+            "id": "mesh-LevelCard_level_90000003",
+            "detail": "graphic=Paint, mesh=172 -> 167.4996 -> 172, stable hit=(x:400.00, y:531.63, width:343.97, height:330.84)",
+            "passed": true
+        },
+        {
+            "id": "scroll-cancels",
+            "detail": "card clicks=0; dy=195.4096",
+            "passed": true
+        },
+        {
+            "id": "primary-visual-only",
+            "detail": "rest/held physical mesh units 161 / 156.5126; hit (x:67.28, y:1004.47, width:322.91, height:88.00)",
+            "passed": true
+        },
+        {
+            "id": "exit-cancels",
+            "detail": "clicks=0; restored mesh=161",
+            "passed": true
+        },
+        {
+            "id": "coverage-settings",
+            "detail": "Setting_AutoColor,Setting_Available,Setting_Music,Setting_ShowCompleted,Setting_Sound,SettingsBack",
+            "passed": true
+        },
+        {
+            "id": "mesh-Setting_Music",
+            "detail": "graphic=Divider, mesh=353.9688 -> 349.4688 -> 353.9688, stable hit=(x:36.03, y:1280.47, width:707.94, height:140.00)",
+            "passed": true
+        },
+        {
+            "id": "coverage-dialog",
+            "detail": "Category_All,Category_Animal,Category_Cute,Category_Emoji,Category_Faith,Category_Fantasy,Category_Fashion,Category_Festival,Category_Food,Category_For You,Category_House,Category_Mandala,Category_Nature,Category_New,Category_Objects,Category_People,ContinueLast,DialogCancel,DialogConfirm,LevelCard_level_90000001,LevelCard_level_90000002,LevelCard_level_90000003,LevelCard_level_90000004,LevelCard_level_90000005,LevelCard_level_90000006,LevelCard_level_90000007,LevelCard_level_90000008,LevelCard_level_90000009,LevelCard_level_90000010,LevelCard_level_90000011,LevelCard_level_90000012,LevelCard_level_90000013,LevelCard_level_90000014,OpenSettings,TabDaily,TabLibrary,TabMy",
+            "passed": true
+        },
+        {
+            "id": "mesh-DialogConfirm",
+            "detail": "graphic=DialogConfirm, mesh=155 -> 150.5 -> 155, stable hit=(x:398.00, y:724.00, width:310.00, height:92.00)",
+            "passed": true
+        },
+        {
+            "id": "coverage-daily",
+            "detail": "BrowseLibrary,OpenDailyCalendar,OpenSettings,TabDaily,TabLibrary,TabMy",
+            "passed": true
+        },
+        {
+            "id": "mesh-BrowseLibrary",
+            "detail": "graphic=Paint, mesh=354 -> 349.4996 -> 354, stable hit=(x:36.03, y:992.47, width:707.94, height:88.00)",
+            "passed": true
+        },
+        {
+            "id": "coverage-collection",
+            "detail": "BrowseLibrary,LevelCard_level_90000003,MyCompleted,MyInProgress,OpenSettings,TabDaily,TabLibrary,TabMy",
+            "passed": true
+        },
+        {
+            "id": "mesh-MyCompleted",
+            "detail": "graphic=Caption, mesh=156 -> 151.9063 -> 156, stable hit=(x:393.00, y:1320.47, width:342.97, height:90.00)",
+            "passed": true
+        },
+        {
+            "id": "coverage-completed",
+            "detail": "CompleteBack,CompleteHome,NextArtwork,OpenSettings,ReplayArtwork,TabDaily,TabLibrary,TabMy",
+            "passed": true
+        },
+        {
+            "id": "coverage-weave",
+            "detail": "BackHome,Color_1,Color_2,Color_3,Color_4,Color_5,Color_6,GameSettings",
+            "passed": true
+        },
+        {
+            "id": "coverage-game-settings",
+            "detail": "BackHome,Color_1,Color_2,Color_3,Color_4,Color_5,Color_6,GameAutoSwitch,GameMusic,GameSettings,GameSettingsBack,GameSound",
+            "passed": true
+        },
+        {
+            "id": "unscaled-hold",
+            "detail": "width 11 -> 10.505",
+            "passed": true
+        },
+        {
+            "id": "release-rebound",
+            "detail": "clicks=1; neutral, down, peak, final=11, 10.505, 11.02204, 11",
+            "passed": true
+        },
+        {
+            "id": "rapid-taps",
+            "detail": "three additional clicks; total=4",
+            "passed": true
+        },
+        {
+            "id": "keyboard-submit",
+            "detail": "submit width=10.6634; clicks=5",
+            "passed": true
+        },
+        {
+            "id": "disabled-during-hold",
+            "detail": "restored while disabled, clicks=5",
+            "passed": true
+        },
+        {
+            "id": "deactivate-reset",
+            "detail": "reopened control mesh=11",
+            "passed": true
+        },
+        {
+            "id": "board-untouched",
+            "detail": "unchanged actual board: 240/720; selected 4",
+            "passed": true
+        }
+    ],
+    "cardsAtStartup": [],
+    "regularFont": "",
+    "boldFont": ""
+}

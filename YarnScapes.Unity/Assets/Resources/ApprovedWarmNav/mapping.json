@@ -1,0 +1,78 @@
+{
+  "columns": 5,
+  "tileWidth": 98,
+  "tileHeight": 62,
+  "uniqueTiles": 21,
+  "profiles": [
+    {
+      "width": 360,
+      "height": 800,
+      "active": [
+        0,
+        4,
+        5
+      ],
+      "idle": [
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "width": 376,
+      "height": 668,
+      "active": [
+        6,
+        10,
+        11
+      ],
+      "idle": [
+        9,
+        7,
+        8
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "active": [
+        12,
+        16,
+        17
+      ],
+      "idle": [
+        15,
+        13,
+        14
+      ]
+    },
+    {
+      "width": 576,
+      "height": 768,
+      "active": [
+        18,
+        16,
+        17
+      ],
+      "idle": [
+        15,
+        13,
+        14
+      ]
+    },
+    {
+      "width": 700,
+      "height": 740,
+      "active": [
+        19,
+        16,
+        17
+      ],
+      "idle": [
+        20,
+        13,
+        14
+      ]
+    }
+  ]
+}

@@ -118,7 +118,12 @@ namespace YarnScapes.Presentation
                 VisibleGlyphBounds=ink;return;
             }
             base.OnPopulateMesh(vh);
-            if(entry==null||vh.currentVertCount==0||canonical.width<=0)return;
+            if(entry==null)
+            {
+                VisibleGlyphBounds=vh.currentVertCount==0?Rect.zero:MeshBounds(vh);
+                return;
+            }
+            if(vh.currentVertCount==0||canonical.width<=0)return;
             var raw=MeshBounds(vh);
             if(raw.width*glyphScale.x>maxWidth+.01f)
             {

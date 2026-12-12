@@ -1,0 +1,880 @@
+{
+  "scope": "Isolated footer artwork in Chrome, on white at the locked coordinates",
+  "chrome": "Google Chrome 159.0.8154.59",
+  "source": "Design/Reviews/2026-12-12-ui-and-levels/selected/friendly-nav.js",
+  "sourceSha256": "0dc4a03cd4b6cad60b258a9b71c6ab1d19d7c85fcf87aeb653169c360faf52c8",
+  "layoutSha256": "0f76f4e113bb91f7fc8be757dd2a3863c8803237758b7f0e675bc334ff78823a",
+  "baselineSha256": "bc689067bdbfc2ef254c06e99751971fe9816f5e109e80edeaa3098863ea2c96",
+  "regions": 45,
+  "comparedPixels": 274536,
+  "paintPlacement": "CSS border-box left/top rounded to nearest whole CSS pixel; reference crop uses floor/ceil at DPR 2",
+  "summary": {
+    "inlineSvg": {
+      "exactRegions": 45,
+      "differentPixels": 0,
+      "maxChannelDelta": 0
+    },
+    "png2x": {
+      "exactRegions": 0,
+      "differentPixels": 1980,
+      "maxChannelDelta": 47
+    }
+  },
+  "results": [
+    {
+      "case": "library-360",
+      "asset": "library-active",
+      "referenceBox": [
+        87,
+        1480,
+        185,
+        1542
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 94,
+        "maxChannelDelta": 47
+      }
+    },
+    {
+      "case": "library-360",
+      "asset": "daily-idle",
+      "referenceBox": [
+        311,
+        1480,
+        409,
+        1542
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 66,
+        "maxChannelDelta": 13
+      }
+    },
+    {
+      "case": "library-360",
+      "asset": "collection-idle",
+      "referenceBox": [
+        535,
+        1480,
+        633,
+        1542
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 12,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "daily-360",
+      "asset": "library-idle",
+      "referenceBox": [
+        87,
+        1480,
+        185,
+        1542
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 44,
+        "maxChannelDelta": 46
+      }
+    },
+    {
+      "case": "daily-360",
+      "asset": "daily-active",
+      "referenceBox": [
+        311,
+        1480,
+        409,
+        1542
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 111,
+        "maxChannelDelta": 13
+      }
+    },
+    {
+      "case": "daily-360",
+      "asset": "collection-idle",
+      "referenceBox": [
+        535,
+        1480,
+        633,
+        1542
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 12,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "collection-360",
+      "asset": "library-idle",
+      "referenceBox": [
+        87,
+        1480,
+        185,
+        1542
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 44,
+        "maxChannelDelta": 46
+      }
+    },
+    {
+      "case": "collection-360",
+      "asset": "daily-idle",
+      "referenceBox": [
+        311,
+        1480,
+        409,
+        1542
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 66,
+        "maxChannelDelta": 13
+      }
+    },
+    {
+      "case": "collection-360",
+      "asset": "collection-active",
+      "referenceBox": [
+        535,
+        1480,
+        633,
+        1542
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 66,
+        "maxChannelDelta": 4
+      }
+    },
+    {
+      "case": "library-376",
+      "asset": "library-active",
+      "referenceBox": [
+        92,
+        1223,
+        191,
+        1285
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 81,
+        "maxChannelDelta": 21
+      }
+    },
+    {
+      "case": "library-376",
+      "asset": "daily-idle",
+      "referenceBox": [
+        326,
+        1223,
+        425,
+        1285
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 69,
+        "maxChannelDelta": 13
+      }
+    },
+    {
+      "case": "library-376",
+      "asset": "collection-idle",
+      "referenceBox": [
+        561,
+        1223,
+        660,
+        1285
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 15,
+        "maxChannelDelta": 13
+      }
+    },
+    {
+      "case": "daily-376",
+      "asset": "library-idle",
+      "referenceBox": [
+        92,
+        1223,
+        191,
+        1285
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 34,
+        "maxChannelDelta": 20
+      }
+    },
+    {
+      "case": "daily-376",
+      "asset": "daily-active",
+      "referenceBox": [
+        326,
+        1223,
+        425,
+        1285
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 116,
+        "maxChannelDelta": 13
+      }
+    },
+    {
+      "case": "daily-376",
+      "asset": "collection-idle",
+      "referenceBox": [
+        561,
+        1223,
+        660,
+        1285
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 15,
+        "maxChannelDelta": 13
+      }
+    },
+    {
+      "case": "collection-376",
+      "asset": "library-idle",
+      "referenceBox": [
+        92,
+        1223,
+        191,
+        1285
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 34,
+        "maxChannelDelta": 20
+      }
+    },
+    {
+      "case": "collection-376",
+      "asset": "daily-idle",
+      "referenceBox": [
+        326,
+        1223,
+        425,
+        1285
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 69,
+        "maxChannelDelta": 13
+      }
+    },
+    {
+      "case": "collection-376",
+      "asset": "collection-active",
+      "referenceBox": [
+        561,
+        1223,
+        660,
+        1285
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 71,
+        "maxChannelDelta": 15
+      }
+    },
+    {
+      "case": "library-390",
+      "asset": "library-active",
+      "referenceBox": [
+        97,
+        1568,
+        195,
+        1630
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 52,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "library-390",
+      "asset": "daily-idle",
+      "referenceBox": [
+        341,
+        1568,
+        439,
+        1630
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 26,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "library-390",
+      "asset": "collection-idle",
+      "referenceBox": [
+        585,
+        1568,
+        683,
+        1630
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 10,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "daily-390",
+      "asset": "library-idle",
+      "referenceBox": [
+        97,
+        1568,
+        195,
+        1630
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 16,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "daily-390",
+      "asset": "daily-active",
+      "referenceBox": [
+        341,
+        1568,
+        439,
+        1630
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 52,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "daily-390",
+      "asset": "collection-idle",
+      "referenceBox": [
+        585,
+        1568,
+        683,
+        1630
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 10,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "collection-390",
+      "asset": "library-idle",
+      "referenceBox": [
+        97,
+        1568,
+        195,
+        1630
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 16,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "collection-390",
+      "asset": "daily-idle",
+      "referenceBox": [
+        341,
+        1568,
+        439,
+        1630
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 26,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "collection-390",
+      "asset": "collection-active",
+      "referenceBox": [
+        585,
+        1568,
+        683,
+        1630
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 52,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "library-576",
+      "asset": "library-active",
+      "referenceBox": [
+        159,
+        1416,
+        257,
+        1478
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 13,
+        "maxChannelDelta": 2
+      }
+    },
+    {
+      "case": "library-576",
+      "asset": "daily-idle",
+      "referenceBox": [
+        527,
+        1416,
+        625,
+        1478
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 26,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "library-576",
+      "asset": "collection-idle",
+      "referenceBox": [
+        895,
+        1416,
+        993,
+        1478
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 10,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "daily-576",
+      "asset": "library-idle",
+      "referenceBox": [
+        159,
+        1416,
+        257,
+        1478
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 16,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "daily-576",
+      "asset": "daily-active",
+      "referenceBox": [
+        527,
+        1416,
+        625,
+        1478
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 52,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "daily-576",
+      "asset": "collection-idle",
+      "referenceBox": [
+        895,
+        1416,
+        993,
+        1478
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 10,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "collection-576",
+      "asset": "library-idle",
+      "referenceBox": [
+        159,
+        1416,
+        257,
+        1478
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 16,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "collection-576",
+      "asset": "daily-idle",
+      "referenceBox": [
+        527,
+        1416,
+        625,
+        1478
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 26,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "collection-576",
+      "asset": "collection-active",
+      "referenceBox": [
+        895,
+        1416,
+        993,
+        1478
+      ],
+      "pixels": 6076,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 52,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "library-700",
+      "asset": "library-active",
+      "referenceBox": [
+        220,
+        1360,
+        319,
+        1422
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 110,
+        "maxChannelDelta": 40
+      }
+    },
+    {
+      "case": "library-700",
+      "asset": "daily-idle",
+      "referenceBox": [
+        650,
+        1360,
+        749,
+        1422
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 26,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "library-700",
+      "asset": "collection-idle",
+      "referenceBox": [
+        1081,
+        1360,
+        1180,
+        1422
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 10,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "daily-700",
+      "asset": "library-idle",
+      "referenceBox": [
+        220,
+        1360,
+        319,
+        1422
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 97,
+        "maxChannelDelta": 39
+      }
+    },
+    {
+      "case": "daily-700",
+      "asset": "daily-active",
+      "referenceBox": [
+        650,
+        1360,
+        749,
+        1422
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 52,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "daily-700",
+      "asset": "collection-idle",
+      "referenceBox": [
+        1081,
+        1360,
+        1180,
+        1422
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 10,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "collection-700",
+      "asset": "library-idle",
+      "referenceBox": [
+        220,
+        1360,
+        319,
+        1422
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 97,
+        "maxChannelDelta": 39
+      }
+    },
+    {
+      "case": "collection-700",
+      "asset": "daily-idle",
+      "referenceBox": [
+        650,
+        1360,
+        749,
+        1422
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 26,
+        "maxChannelDelta": 1
+      }
+    },
+    {
+      "case": "collection-700",
+      "asset": "collection-active",
+      "referenceBox": [
+        1081,
+        1360,
+        1180,
+        1422
+      ],
+      "pixels": 6138,
+      "inlineSvg": {
+        "differentPixels": 0,
+        "maxChannelDelta": 0
+      },
+      "png2x": {
+        "differentPixels": 52,
+        "maxChannelDelta": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,655 @@
+{
+  "scope": "Isolated UGUI RawImage icon regions on white at 1:1 native texel scale, not complete navigation.",
+  "device": {
+    "unityVersion": "2022.3.62f2",
+    "graphicsDevice": "Apple M1 Max",
+    "colorSpace": "Gamma"
+  },
+  "baselineSha256": "bc689067bdbfc2ef254c06e99751971fe9816f5e109e80edeaa3098863ea2c96",
+  "assets": {
+    "collection-active@2x.png": "4b581013233da8d057ab0ee61d51d54449c2d6791411116c7d21165161df1995",
+    "collection-idle@2x.png": "5078ddac089f08dbfd257b90b1414f143aed80d439cce7b86172f2cb4c41221d",
+    "daily-active@2x.png": "f0518e0a0efea0896e4132094f5f6399adffcfcebf13e8dbf918816639baf6b0",
+    "daily-idle@2x.png": "bd9d7baff20e6de797f4ec13e9d0edd0dd15d2cdc0aaf5408c7187614bfd3ed8",
+    "library-active@2x.png": "5e757f9aaa3f345b62d2c4504374cd34c6ad2078e750b7a9c9045381d82b2886",
+    "library-idle@2x.png": "b3f31d6c4905dddc27449784993b1f5df50e4cd493f3ae10755a1f50788ae110"
+  },
+  "regions": 45,
+  "exactRegions": 0,
+  "comparedPixels": 274536,
+  "differentPixels": 1980,
+  "maxChannelDelta": 47,
+  "passed": false,
+  "cases": [
+    {
+      "case": "library-360",
+      "glyph": "library-active",
+      "referenceBox": [
+        87,
+        1480,
+        185,
+        1542
+      ],
+      "pixels": 6076,
+      "captureSha256": "7bdc531cff3b80022909a19cf1382020d65f491a3f155f5c0da9d40b0925e0ae",
+      "differentPixels": 94,
+      "maxChannelDelta": 47
+    },
+    {
+      "case": "library-360",
+      "glyph": "daily-idle",
+      "referenceBox": [
+        311,
+        1480,
+        409,
+        1542
+      ],
+      "pixels": 6076,
+      "captureSha256": "7bdc531cff3b80022909a19cf1382020d65f491a3f155f5c0da9d40b0925e0ae",
+      "differentPixels": 66,
+      "maxChannelDelta": 13
+    },
+    {
+      "case": "library-360",
+      "glyph": "collection-idle",
+      "referenceBox": [
+        535,
+        1480,
+        633,
+        1542
+      ],
+      "pixels": 6076,
+      "captureSha256": "7bdc531cff3b80022909a19cf1382020d65f491a3f155f5c0da9d40b0925e0ae",
+      "differentPixels": 12,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "library-376",
+      "glyph": "library-active",
+      "referenceBox": [
+        92,
+        1223,
+        191,
+        1285
+      ],
+      "pixels": 6138,
+      "captureSha256": "91c43a4fd7aa994ef47109303f7aeb3f06bf0dc4dfc0987686f67b41f13fdef5",
+      "differentPixels": 81,
+      "maxChannelDelta": 21
+    },
+    {
+      "case": "library-376",
+      "glyph": "daily-idle",
+      "referenceBox": [
+        326,
+        1223,
+        425,
+        1285
+      ],
+      "pixels": 6138,
+      "captureSha256": "91c43a4fd7aa994ef47109303f7aeb3f06bf0dc4dfc0987686f67b41f13fdef5",
+      "differentPixels": 69,
+      "maxChannelDelta": 13
+    },
+    {
+      "case": "library-376",
+      "glyph": "collection-idle",
+      "referenceBox": [
+        561,
+        1223,
+        660,
+        1285
+      ],
+      "pixels": 6138,
+      "captureSha256": "91c43a4fd7aa994ef47109303f7aeb3f06bf0dc4dfc0987686f67b41f13fdef5",
+      "differentPixels": 15,
+      "maxChannelDelta": 13
+    },
+    {
+      "case": "library-390",
+      "glyph": "library-active",
+      "referenceBox": [
+        97,
+        1568,
+        195,
+        1630
+      ],
+      "pixels": 6076,
+      "captureSha256": "dc6f6a44164c332d3c2d757e3e62ac3e57354a9fd763427b2bb7076a26bda22c",
+      "differentPixels": 52,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "library-390",
+      "glyph": "daily-idle",
+      "referenceBox": [
+        341,
+        1568,
+        439,
+        1630
+      ],
+      "pixels": 6076,
+      "captureSha256": "dc6f6a44164c332d3c2d757e3e62ac3e57354a9fd763427b2bb7076a26bda22c",
+      "differentPixels": 26,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "library-390",
+      "glyph": "collection-idle",
+      "referenceBox": [
+        585,
+        1568,
+        683,
+        1630
+      ],
+      "pixels": 6076,
+      "captureSha256": "dc6f6a44164c332d3c2d757e3e62ac3e57354a9fd763427b2bb7076a26bda22c",
+      "differentPixels": 10,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "library-576",
+      "glyph": "library-active",
+      "referenceBox": [
+        159,
+        1416,
+        257,
+        1478
+      ],
+      "pixels": 6076,
+      "captureSha256": "eff10d20a495e944975400effd3c7c2f02277ea4eb1232b8df7cddf925c230dc",
+      "differentPixels": 13,
+      "maxChannelDelta": 2
+    },
+    {
+      "case": "library-576",
+      "glyph": "daily-idle",
+      "referenceBox": [
+        527,
+        1416,
+        625,
+        1478
+      ],
+      "pixels": 6076,
+      "captureSha256": "eff10d20a495e944975400effd3c7c2f02277ea4eb1232b8df7cddf925c230dc",
+      "differentPixels": 26,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "library-576",
+      "glyph": "collection-idle",
+      "referenceBox": [
+        895,
+        1416,
+        993,
+        1478
+      ],
+      "pixels": 6076,
+      "captureSha256": "eff10d20a495e944975400effd3c7c2f02277ea4eb1232b8df7cddf925c230dc",
+      "differentPixels": 10,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "library-700",
+      "glyph": "library-active",
+      "referenceBox": [
+        220,
+        1360,
+        319,
+        1422
+      ],
+      "pixels": 6138,
+      "captureSha256": "60f8fa97433da1c9841e656b403f06d954e3bab5067ad309a8ce53d2d497f644",
+      "differentPixels": 110,
+      "maxChannelDelta": 40
+    },
+    {
+      "case": "library-700",
+      "glyph": "daily-idle",
+      "referenceBox": [
+        650,
+        1360,
+        749,
+        1422
+      ],
+      "pixels": 6138,
+      "captureSha256": "60f8fa97433da1c9841e656b403f06d954e3bab5067ad309a8ce53d2d497f644",
+      "differentPixels": 26,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "library-700",
+      "glyph": "collection-idle",
+      "referenceBox": [
+        1081,
+        1360,
+        1180,
+        1422
+      ],
+      "pixels": 6138,
+      "captureSha256": "60f8fa97433da1c9841e656b403f06d954e3bab5067ad309a8ce53d2d497f644",
+      "differentPixels": 10,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "daily-360",
+      "glyph": "library-idle",
+      "referenceBox": [
+        87,
+        1480,
+        185,
+        1542
+      ],
+      "pixels": 6076,
+      "captureSha256": "7835e5a91586afac589b7835c748e90fa3df233e430729377389c42be887343a",
+      "differentPixels": 44,
+      "maxChannelDelta": 46
+    },
+    {
+      "case": "daily-360",
+      "glyph": "daily-active",
+      "referenceBox": [
+        311,
+        1480,
+        409,
+        1542
+      ],
+      "pixels": 6076,
+      "captureSha256": "7835e5a91586afac589b7835c748e90fa3df233e430729377389c42be887343a",
+      "differentPixels": 111,
+      "maxChannelDelta": 13
+    },
+    {
+      "case": "daily-360",
+      "glyph": "collection-idle",
+      "referenceBox": [
+        535,
+        1480,
+        633,
+        1542
+      ],
+      "pixels": 6076,
+      "captureSha256": "7835e5a91586afac589b7835c748e90fa3df233e430729377389c42be887343a",
+      "differentPixels": 12,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "daily-376",
+      "glyph": "library-idle",
+      "referenceBox": [
+        92,
+        1223,
+        191,
+        1285
+      ],
+      "pixels": 6138,
+      "captureSha256": "7fcb046a3b14b87b1dce10739d6a4f4709f607a2e49b0a8d081922fcb251b30c",
+      "differentPixels": 34,
+      "maxChannelDelta": 20
+    },
+    {
+      "case": "daily-376",
+      "glyph": "daily-active",
+      "referenceBox": [
+        326,
+        1223,
+        425,
+        1285
+      ],
+      "pixels": 6138,
+      "captureSha256": "7fcb046a3b14b87b1dce10739d6a4f4709f607a2e49b0a8d081922fcb251b30c",
+      "differentPixels": 116,
+      "maxChannelDelta": 13
+    },
+    {
+      "case": "daily-376",
+      "glyph": "collection-idle",
+      "referenceBox": [
+        561,
+        1223,
+        660,
+        1285
+      ],
+      "pixels": 6138,
+      "captureSha256": "7fcb046a3b14b87b1dce10739d6a4f4709f607a2e49b0a8d081922fcb251b30c",
+      "differentPixels": 15,
+      "maxChannelDelta": 13
+    },
+    {
+      "case": "daily-390",
+      "glyph": "library-idle",
+      "referenceBox": [
+        97,
+        1568,
+        195,
+        1630
+      ],
+      "pixels": 6076,
+      "captureSha256": "f74bca8f16cd7f368b21c7d5a452d5972dabecd484853ea65663f915908015a4",
+      "differentPixels": 16,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "daily-390",
+      "glyph": "daily-active",
+      "referenceBox": [
+        341,
+        1568,
+        439,
+        1630
+      ],
+      "pixels": 6076,
+      "captureSha256": "f74bca8f16cd7f368b21c7d5a452d5972dabecd484853ea65663f915908015a4",
+      "differentPixels": 52,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "daily-390",
+      "glyph": "collection-idle",
+      "referenceBox": [
+        585,
+        1568,
+        683,
+        1630
+      ],
+      "pixels": 6076,
+      "captureSha256": "f74bca8f16cd7f368b21c7d5a452d5972dabecd484853ea65663f915908015a4",
+      "differentPixels": 10,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "daily-576",
+      "glyph": "library-idle",
+      "referenceBox": [
+        159,
+        1416,
+        257,
+        1478
+      ],
+      "pixels": 6076,
+      "captureSha256": "0e9670f2e22ebd37cf9bac444312950fa308d378f03997cb48b002f3e89891a0",
+      "differentPixels": 16,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "daily-576",
+      "glyph": "daily-active",
+      "referenceBox": [
+        527,
+        1416,
+        625,
+        1478
+      ],
+      "pixels": 6076,
+      "captureSha256": "0e9670f2e22ebd37cf9bac444312950fa308d378f03997cb48b002f3e89891a0",
+      "differentPixels": 52,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "daily-576",
+      "glyph": "collection-idle",
+      "referenceBox": [
+        895,
+        1416,
+        993,
+        1478
+      ],
+      "pixels": 6076,
+      "captureSha256": "0e9670f2e22ebd37cf9bac444312950fa308d378f03997cb48b002f3e89891a0",
+      "differentPixels": 10,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "daily-700",
+      "glyph": "library-idle",
+      "referenceBox": [
+        220,
+        1360,
+        319,
+        1422
+      ],
+      "pixels": 6138,
+      "captureSha256": "ecb994c89e5e8aa34e9e9c8c35f474feb8cc8ccd84a0bcc8bcafdf1c5a021c4d",
+      "differentPixels": 97,
+      "maxChannelDelta": 39
+    },
+    {
+      "case": "daily-700",
+      "glyph": "daily-active",
+      "referenceBox": [
+        650,
+        1360,
+        749,
+        1422
+      ],
+      "pixels": 6138,
+      "captureSha256": "ecb994c89e5e8aa34e9e9c8c35f474feb8cc8ccd84a0bcc8bcafdf1c5a021c4d",
+      "differentPixels": 52,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "daily-700",
+      "glyph": "collection-idle",
+      "referenceBox": [
+        1081,
+        1360,
+        1180,
+        1422
+      ],
+      "pixels": 6138,
+      "captureSha256": "ecb994c89e5e8aa34e9e9c8c35f474feb8cc8ccd84a0bcc8bcafdf1c5a021c4d",
+      "differentPixels": 10,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "collection-360",
+      "glyph": "library-idle",
+      "referenceBox": [
+        87,
+        1480,
+        185,
+        1542
+      ],
+      "pixels": 6076,
+      "captureSha256": "384bac4e297a8bf5bc0fd5f701531c69965c4240e72d5e9e168d7bc3f3140905",
+      "differentPixels": 44,
+      "maxChannelDelta": 46
+    },
+    {
+      "case": "collection-360",
+      "glyph": "daily-idle",
+      "referenceBox": [
+        311,
+        1480,
+        409,
+        1542
+      ],
+      "pixels": 6076,
+      "captureSha256": "384bac4e297a8bf5bc0fd5f701531c69965c4240e72d5e9e168d7bc3f3140905",
+      "differentPixels": 66,
+      "maxChannelDelta": 13
+    },
+    {
+      "case": "collection-360",
+      "glyph": "collection-active",
+      "referenceBox": [
+        535,
+        1480,
+        633,
+        1542
+      ],
+      "pixels": 6076,
+      "captureSha256": "384bac4e297a8bf5bc0fd5f701531c69965c4240e72d5e9e168d7bc3f3140905",
+      "differentPixels": 66,
+      "maxChannelDelta": 4
+    },
+    {
+      "case": "collection-376",
+      "glyph": "library-idle",
+      "referenceBox": [
+        92,
+        1223,
+        191,
+        1285
+      ],
+      "pixels": 6138,
+      "captureSha256": "ae4fcddb2f5af6f4411125b73c53d707ecf335ad73c3fbcd0f55fc1972de721f",
+      "differentPixels": 34,
+      "maxChannelDelta": 20
+    },
+    {
+      "case": "collection-376",
+      "glyph": "daily-idle",
+      "referenceBox": [
+        326,
+        1223,
+        425,
+        1285
+      ],
+      "pixels": 6138,
+      "captureSha256": "ae4fcddb2f5af6f4411125b73c53d707ecf335ad73c3fbcd0f55fc1972de721f",
+      "differentPixels": 69,
+      "maxChannelDelta": 13
+    },
+    {
+      "case": "collection-376",
+      "glyph": "collection-active",
+      "referenceBox": [
+        561,
+        1223,
+        660,
+        1285
+      ],
+      "pixels": 6138,
+      "captureSha256": "ae4fcddb2f5af6f4411125b73c53d707ecf335ad73c3fbcd0f55fc1972de721f",
+      "differentPixels": 71,
+      "maxChannelDelta": 15
+    },
+    {
+      "case": "collection-390",
+      "glyph": "library-idle",
+      "referenceBox": [
+        97,
+        1568,
+        195,
+        1630
+      ],
+      "pixels": 6076,
+      "captureSha256": "9ce7e87fac60d46fdbd905bd32012fb764b9f2bb26c206c75c4765c1e20f5cdd",
+      "differentPixels": 16,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "collection-390",
+      "glyph": "daily-idle",
+      "referenceBox": [
+        341,
+        1568,
+        439,
+        1630
+      ],
+      "pixels": 6076,
+      "captureSha256": "9ce7e87fac60d46fdbd905bd32012fb764b9f2bb26c206c75c4765c1e20f5cdd",
+      "differentPixels": 26,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "collection-390",
+      "glyph": "collection-active",
+      "referenceBox": [
+        585,
+        1568,
+        683,
+        1630
+      ],
+      "pixels": 6076,
+      "captureSha256": "9ce7e87fac60d46fdbd905bd32012fb764b9f2bb26c206c75c4765c1e20f5cdd",
+      "differentPixels": 52,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "collection-576",
+      "glyph": "library-idle",
+      "referenceBox": [
+        159,
+        1416,
+        257,
+        1478
+      ],
+      "pixels": 6076,
+      "captureSha256": "faf97ec35fa9e6619afd14f7ba04fba57c6ea6375a1c482302110c30eb1fa176",
+      "differentPixels": 16,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "collection-576",
+      "glyph": "daily-idle",
+      "referenceBox": [
+        527,
+        1416,
+        625,
+        1478
+      ],
+      "pixels": 6076,
+      "captureSha256": "faf97ec35fa9e6619afd14f7ba04fba57c6ea6375a1c482302110c30eb1fa176",
+      "differentPixels": 26,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "collection-576",
+      "glyph": "collection-active",
+      "referenceBox": [
+        895,
+        1416,
+        993,
+        1478
+      ],
+      "pixels": 6076,
+      "captureSha256": "faf97ec35fa9e6619afd14f7ba04fba57c6ea6375a1c482302110c30eb1fa176",
+      "differentPixels": 52,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "collection-700",
+      "glyph": "library-idle",
+      "referenceBox": [
+        220,
+        1360,
+        319,
+        1422
+      ],
+      "pixels": 6138,
+      "captureSha256": "9fa8e7201c2b52509961c804f32dd1104e75dffcde0d60055c6b0401fb98a807",
+      "differentPixels": 97,
+      "maxChannelDelta": 39
+    },
+    {
+      "case": "collection-700",
+      "glyph": "daily-idle",
+      "referenceBox": [
+        650,
+        1360,
+        749,
+        1422
+      ],
+      "pixels": 6138,
+      "captureSha256": "9fa8e7201c2b52509961c804f32dd1104e75dffcde0d60055c6b0401fb98a807",
+      "differentPixels": 26,
+      "maxChannelDelta": 1
+    },
+    {
+      "case": "collection-700",
+      "glyph": "collection-active",
+      "referenceBox": [
+        1081,
+        1360,
+        1180,
+        1422
+      ],
+      "pixels": 6138,
+      "captureSha256": "9fa8e7201c2b52509961c804f32dd1104e75dffcde0d60055c6b0401fb98a807",
+      "differentPixels": 52,
+      "maxChannelDelta": 1
+    }
+  ]
+}

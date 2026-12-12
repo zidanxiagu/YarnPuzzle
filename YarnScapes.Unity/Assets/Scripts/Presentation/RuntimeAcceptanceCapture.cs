@@ -3,6 +3,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -48,11 +49,18 @@ namespace YarnScapes.Presentation
             }
             board = FindObjectOfType<PixelBoardRenderer>();
             viewport = FindObjectOfType<BoardViewportInput>();
-            definition = new ResourcesLevelRepository().Load("level_326863");
             Check("runtime_started", board != null && viewport != null);
+            var repository = new ResourcesLevelRepository();
+            var id = board.UsesArtworkReveal ? board.ArtworkView.Artwork.name : repository.LoadCatalog()[0].levelId;
+            definition = repository.Load(id);
             Check("reference_yarn_material_loaded", board.UsesReferenceYarnMaterial);
-            Check("plush_3d_geometry_active", board.UsesPlushGeometry);
-            var plushDiagnostic=FindObjectOfType<PlushYarnBoard>();
+            var knitted = board.UsesArtworkReveal && board.ArtworkView.GetComponent<RawImage>()
+                .materialForRendering.shader.name == "WeaveKit/UI/KnittedArtwork";
+            var plushDiagnostic = board.GetComponent<PlushYarnBoard>();
+            if (board.UsesArtworkReveal)
+                Check("approved_board_knits_its_level_art", knitted && board.ArtworkView.Artwork.name == definition.levelId);
+            else
+                Check("plush_3d_geometry_active", board.UsesPlushGeometry && plushDiagnostic != null);
             var stageArg=AppearanceStage();
             if(plushDiagnostic!=null)
             {
@@ -68,11 +76,11 @@ namespace YarnScapes.Presentation
                 var dye=board.GetColor(k);
                 report.displayPalette.Add("#"+ColorUtility.ToHtmlStringRGB(dye));
                 distinctDyes.Add(ColorUtility.ToHtmlStringRGB(dye));
-                var wrap=GameObject.Find("Color_"+(k+1)).transform.Find("SoftYarnWrap");
-                paletteMatches &= wrap!=null && SameRgb(wrap.GetComponent<Image>().color,dye)
-                    && plushDiagnostic!=null && SameRgb(plushDiagnostic.BedDye(k),dye);
+                var spool = GameObject.Find("Color_" + (k + 1)).GetComponentInChildren<WoundSpoolGraphic>();
+                paletteMatches &= spool != null && SameRgb(spool.material.GetColor("_Dye"), dye);
+                if (!knitted) paletteMatches &= plushDiagnostic != null && SameRgb(plushDiagnostic.BedDye(k), dye);
             }
-            Check("spool_and_bed_use_display_palette",paletteMatches);
+            Check(knitted ? "spools_match_knitting_yarn_palette" : "spool_and_bed_use_display_palette", paletteMatches);
             Check("display_dyes_remain_distinct",distinctDyes.Count==definition.palette.Length);
             if(Array.IndexOf(Environment.GetCommandLineArgs(),"--material-preview")>=0)
             {
@@ -86,28 +94,31 @@ namespace YarnScapes.Presentation
                 yield return new WaitForEndOfFrame(); Capture("06_finished_art.png");
                 viewport.ZoomAt(3.2f,Center(board.Rect));
                 yield return new WaitForEndOfFrame(); Capture("07_yarn_material_closeup.png");
-                var previewPlush=FindObjectOfType<PlushYarnBoard>();
-                previewPlush.SaveGeometryProof(Path.Combine(outputDirectory,"08_geometry_oblique.png"));
-                previewPlush.SaveGeometryProof(Path.Combine(outputDirectory,"10_fiber_edge.png"),new Vector2(-18,7),2);
-                previewPlush.SaveGeometryProof(Path.Combine(outputDirectory,"11_outer_edge.png"),new Vector2(-20,5.5f),2);
-                report.plushVertices=previewPlush.VertexCount;
-                report.boundaryFibers=previewPlush.BoundaryFiberCount;
-                report.stitchVariation=previewPlush.MaxStitchVariation;
-                report.stitchesPerCell=previewPlush.StitchesPerCell;
-                RecordGeometryMetrics(previewPlush);
+                if (knitted)
+                {
+                    var stitched = 0;
+                    foreach (var pixel in board.ArtworkView.ProgressTexture.GetPixels32())
+                        if (pixel.r == 255 && pixel.b == 255) stitched++;
+                    Check("preview_restores_all_paintable_stitches", stitched == board.TotalCount);
+                }
+                else if (plushDiagnostic != null)
+                {
+                    plushDiagnostic.SaveGeometryProof(Path.Combine(outputDirectory,"08_geometry_oblique.png"));
+                    plushDiagnostic.SaveGeometryProof(Path.Combine(outputDirectory,"10_fiber_edge.png"),new Vector2(-18,7),2);
+                    plushDiagnostic.SaveGeometryProof(Path.Combine(outputDirectory,"11_outer_edge.png"),new Vector2(-20,5.5f),2);
+                    report.plushVertices=plushDiagnostic.VertexCount;
+                    report.boundaryFibers=plushDiagnostic.BoundaryFiberCount;
+                    report.stitchVariation=plushDiagnostic.MaxStitchVariation;
+                    report.stitchesPerCell=plushDiagnostic.StitchesPerCell;
+                    RecordGeometryMetrics(plushDiagnostic);
+                }
                 WriteReport();Application.Quit(report.failed==0?0:2);yield break;
             }
             yield return new WaitForEndOfFrame(); Capture("01_fit.png");
-            Check("plus_button_hit", Click(Center(GameObject.Find("ZoomIn").GetComponent<RectTransform>())));
-            Check("plus_zoom", viewport.Zoom > 1);
             var center = Center((RectTransform)viewport.transform);
-            var oldZoom = viewport.Zoom;
-            var scroll = Pointer(center); scroll.scrollDelta = new Vector2(0, 3);
-            Dispatch(scroll, ExecuteEvents.scrollHandler);
-            Check("wheel_zoom", viewport.Zoom > oldZoom);
-            var beforeMinus = viewport.Zoom;
-            Click(Center(GameObject.Find("ZoomOut").GetComponent<RectTransform>()));
-            Check("minus_button_zoom", viewport.Zoom < beforeMinus);
+            Check("wheel_zoom_in", ScrollBoard(viewport, 5) && viewport.Zoom > 1 && viewport.NumbersVisible);
+            var zoomed = viewport.Zoom;
+            Check("wheel_zoom_out", ScrollBoard(viewport, -1) && viewport.Zoom < zoomed);
             var oldPan = viewport.Pan;
             var drag = Pointer(center);
             Dispatch(drag, ExecuteEvents.pointerDownHandler);
@@ -118,8 +129,12 @@ namespace YarnScapes.Presentation
             Dispatch(drag, ExecuteEvents.pointerClickHandler);
             Check("drag_pan", Vector2.Distance(viewport.Pan, oldPan) > 1);
             Check("drag_does_not_fill", board.FilledCount == 0);
-            Click(Center(GameObject.Find("FitBoard").GetComponent<RectTransform>()));
-            Check("fit_button", Mathf.Approximately(viewport.Zoom, 1) && viewport.Pan.sqrMagnitude < .01f);
+            Check("wheel_returns_to_full_artwork", ScrollBoard(viewport, -20) &&
+                Mathf.Approximately(viewport.Zoom, 1) && viewport.Pan.sqrMagnitude < .01f);
+            Click(center, 2);
+            Check("double_tap_zooms_in", viewport.Zoom > 1 && viewport.NumbersVisible);
+            Click(center, 2);
+            Check("double_tap_restores_overview", Mathf.Approximately(viewport.Zoom, 1) && viewport.Pan.sqrMagnitude < .01f);
             // Reach every spool through its ScrollRect, then raycast its visible centre.
             var palette = GameObject.Find("Palette").GetComponent<ScrollRect>();
             var allSpools = true;
@@ -131,30 +146,36 @@ namespace YarnScapes.Presentation
                 allSpools &= hit && board.SelectedColor == i;
                 yield return null;
             }
-            Check("all_13_spools_select_via_raycast", allSpools);
+            Check("all_spools_select_via_raycast", allSpools);
             palette.horizontalNormalizedPosition = 0;
             Canvas.ForceUpdateCanvases();
-            Click(Center(GameObject.Find("Color_1").GetComponent<RectTransform>()));
-            Check("select_auto_focus", viewport.Zoom >= 3 && board.SelectedColor == 0);
-            yield return new WaitForEndOfFrame(); Capture("02_selected_zoom.png");
             var seed = board.FindUnfilled(0);
+            viewport.ZoomAt(2.25f, RectTransformUtility.WorldToScreenPoint(null, board.CellWorldPosition(seed)));
+            var selectionZoom = viewport.Zoom;
+            var selectionPan = viewport.Pan;
+            Click(Center(GameObject.Find("Color_1").GetComponent<RectTransform>()));
+            yield return new WaitForEndOfFrame();
+            Check("spool_selection_preserves_player_view", board.SelectedColor == 0 && Mathf.Approximately(viewport.Zoom, selectionZoom) &&
+                Vector2.Distance(viewport.Pan, selectionPan) < .01f);
+            Capture("02_selected_zoom.png");
             var expected = Connected(seed, 0);
             Check("wrong_color_rejected", !board.TryFill(seed, 1) && board.FilledCount == 0);
             var correctPoint = RectTransformUtility.WorldToScreenPoint(null, board.CellWorldPosition(seed));
             Check("cell_pointer_hit", Click(correctPoint));
             var selectedDuringFill = board.SelectedColor;
             Click(Center(GameObject.Find("Color_2").GetComponent<RectTransform>()));
-            Check("color_locked_during_fill", board.SelectedColor == selectedDuringFill);
+            Check("spool_switch_keeps_the_first_route_weaving", board.SelectedColor == 1 && board.IsFilling);
             yield return new WaitForSecondsRealtime(.18f);
-            Check("thread_visible_during_fill", FindObjectOfType<YarnThreadGraphic>().IsVisible);
-            Check("thread_matches_selected_spool_dye",SameRgb(FindObjectOfType<YarnThreadGraphic>().color,board.GetColor(selectedDuringFill)));
+            var threadGraphic = FindObjectsOfType<YarnThreadGraphic>().FirstOrDefault(t => t.IsVisible);
+            Check("thread_visible_during_fill", threadGraphic != null);
+            Check("thread_matches_its_originating_spool", threadGraphic != null && SameRgb(threadGraphic.color, board.GetColor(selectedDuringFill)));
             yield return new WaitForEndOfFrame(); Capture("03_thread_in_progress.png");
-            var threadGraphic = FindObjectOfType<YarnThreadGraphic>();
             var threadRenderer = threadGraphic.GetComponent<CanvasRenderer>();
             var threadMesh = threadRenderer == null ? null : threadRenderer.GetMesh();
             Check("thread_has_uploaded_visible_mesh", threadRenderer != null && !threadRenderer.cull && threadRenderer.GetAlpha() > .05f
                 && threadRenderer.materialCount > 0 && threadMesh != null && threadMesh.vertexCount > 0);
             var tipImage = threadGraphic.transform.Find("ThreadTip").GetComponent<Image>();
+            if (knitted) Check("knitting_thread_ends_at_a_tapestry_needle", tipImage is StitchNeedleTip);
             var tipRenderer = tipImage.GetComponent<CanvasRenderer>();
             var tipMesh = tipRenderer == null ? null : tipRenderer.GetMesh();
             Check("thread_tip_has_uploaded_visible_mesh", tipImage.isActiveAndEnabled && tipImage.color.a > .05f
@@ -165,7 +186,10 @@ namespace YarnScapes.Presentation
             yield return new WaitForEndOfFrame(); Capture("04_region_filled.png");
             // Complete all remaining regions by raycasting spools and cells, with
             // no direct RestoreProgress or TryFill for successful fill operations.
+            viewport.Fit();
             var regionCount = 1;
+            float finalZoom = 1f;
+            Vector2 finalPan = Vector2.zero;
             var smoke = Array.IndexOf(Environment.GetCommandLineArgs(), "--acceptance-smoke") >= 0;
             for (var color = 0; color < definition.palette.Length && !smoke; color++)
             {
@@ -178,6 +202,14 @@ namespace YarnScapes.Presentation
                     var index = board.FindUnfilled(color);
                     var previousCount = board.FilledCount;
                     var componentSize = Connected(index, color);
+                    if (previousCount + componentSize == board.TotalCount)
+                    {
+                        var anchor = RectTransformUtility.WorldToScreenPoint(null, board.CellWorldPosition(index));
+                        if (Vector2.Distance(anchor, center) < 8f) anchor += new Vector2(16f, -12f);
+                        viewport.ZoomAt(3.2f, anchor);
+                        finalZoom = viewport.Zoom;
+                        finalPan = viewport.Pan;
+                    }
                     var started = Click(RectTransformUtility.WorldToScreenPoint(null, board.CellWorldPosition(index)));
                     if (!started || !board.IsFilling) { Check("region_click_starts_" + regionCount, false); break; }
                     while (board.IsFilling) yield return null;
@@ -192,8 +224,8 @@ namespace YarnScapes.Presentation
             if (!smoke)
             {
             Check("full_level_completed_by_pointer_events", board.FilledCount == board.TotalCount);
-            yield return new WaitForSecondsRealtime(.7f);
-            Check("completion_overlay_shown", GameObject.Find("CompletionOverlay") != null);
+            yield return VerifyCompletionReturn(viewport, finalZoom, finalPan, () => GameObject.Find("CompletionOverlay") != null,
+                definition.completionDelaySeconds + 4f, Check);
             yield return new WaitForEndOfFrame(); Capture("05_completion.png");
             var overlay = GameObject.Find("CompletionOverlay");
             if (overlay != null) Click(Center(overlay.GetComponentInChildren<Button>().GetComponent<RectTransform>()));
@@ -221,11 +253,17 @@ namespace YarnScapes.Presentation
             }
             viewport.Fit();
             }
-            Click(Center(GameObject.Find("ResetLevel").GetComponent<RectTransform>()));
-            Check("reset_clears_board_and_thread", board.FilledCount == 0 && !board.IsFilling && !FindObjectOfType<YarnThreadGraphic>().IsVisible);
-            Check("reset_fits_board", Mathf.Approximately(viewport.Zoom, 1));
-            Click(Center(GameObject.Find("SaveProgress").GetComponent<RectTransform>()));
+            // Empty-board material fixture, retained for comparison with the initial render.
+            // The navigation suite verifies the player's automatic save and resume.
+            var threads = FindObjectsOfType<YarnThreadGraphic>();
+            var fadeDeadline = Time.realtimeSinceStartup + 2f;
+            while (threads.Any(t => t.IsVisible) && Time.realtimeSinceStartup < fadeDeadline) yield return null;
+            Check("finished_threads_fade", threads.All(t => !t.IsVisible));
+            board.ResetBoard();
+            board.SelectColor(0);
+            viewport.Fit();
             yield return new WaitForEndOfFrame(); Capture("09_reset.png");
+            Check("fixture_clears_board", board.FilledCount == 0 && !board.IsFilling);
             var resetPlush = FindObjectOfType<PlushYarnBoard>();
             Check("reset_clears_geometry", resetPlush == null || resetPlush.CellCount == 0);
             if(!smoke && resetPlush!=null)
@@ -242,8 +280,6 @@ namespace YarnScapes.Presentation
                 viewport.ZoomAt(3.2f,Center(board.Rect));
                 yield return new WaitForEndOfFrame();
                 resetPlush.SaveGeometryProof(Path.Combine(outputDirectory,"12_restored_geometry.png"));
-                Click(Center(GameObject.Find("ResetLevel").GetComponent<RectTransform>()));
-                yield return new WaitForEndOfFrame();
             }
             Check("progress_file_unchanged", progressBefore == (File.Exists(progressPath) ? File.ReadAllText(progressPath) : null));
             WriteReport();
@@ -284,6 +320,31 @@ namespace YarnScapes.Presentation
             report.plushVertices=swatch.VertexCount;report.stitchesPerCell=swatch.StitchesPerCell;
             Destroy(swatchObject);
         }
+        // Begin on the last committed stitch. The fixture's result may be a game callback or the actual overlay.
+        public static IEnumerator VerifyCompletionReturn(BoardViewportInput viewport, float startZoom, Vector2 startPan,
+            Func<bool> resultVisible, float timeout, Action<string, bool> check)
+        {
+            float previousZoom = startZoom, previousPan = startPan.magnitude;
+            float firstMidZoom = 0, firstMidPan = 0;
+            bool smoothReturn = false, neverReversed = true, fitBeforeResult = false;
+            float deadline = Time.realtimeSinceStartup + timeout;
+            while (!resultVisible() && viewport != null && Time.realtimeSinceStartup < deadline)
+            {
+                float zoom = viewport.Zoom, pan = viewport.Pan.magnitude;
+                neverReversed &= zoom <= previousZoom + .002f && pan <= previousPan + .1f;
+                previousZoom = zoom; previousPan = pan;
+                if (zoom > 1.01f && zoom < startZoom - .01f && pan > .1f && pan < startPan.magnitude - .1f)
+                {
+                    if (firstMidZoom == 0) { firstMidZoom = zoom; firstMidPan = pan; }
+                    else if (zoom < firstMidZoom - .01f && pan < firstMidPan - .1f) smoothReturn = true;
+                }
+                if (Mathf.Abs(zoom - 1f) <= .001f && pan <= .02f) fitBeforeResult = true;
+                yield return new WaitForEndOfFrame();
+            }
+            check("last_stitch_returns_through_intermediate_views", startZoom > 1.1f && startPan.magnitude > 1 && smoothReturn && neverReversed);
+            check("completion_presented_after_centered_fit", fitBeforeResult && resultVisible());
+        }
+
         private int Connected(int seed, int color)
         {
             var done = new HashSet<int>(board.GetFilledIndices());
@@ -316,16 +377,25 @@ namespace YarnScapes.Presentation
             report.graphicsDevice=SystemInfo.graphicsDeviceName;
             report.graphicsApi=SystemInfo.graphicsDeviceType.ToString();
         }
-        private PointerEventData Pointer(Vector2 point)
+        private static PointerEventData Pointer(Vector2 point)
         {
             var e = new PointerEventData(EventSystem.current) { position = point, pressPosition = point, button = PointerEventData.InputButton.Left, clickCount = 1 };
             var hits = new List<RaycastResult>(); EventSystem.current.RaycastAll(e, hits);
             if (hits.Count > 0) e.pointerCurrentRaycast = e.pointerPressRaycast = hits[0];
             return e;
         }
-        private bool Click(Vector2 point)
+        public static bool ScrollBoard(BoardViewportInput target, float steps)
+        {
+            var e = Pointer(Center((RectTransform)target.transform));
+            var hit = e.pointerCurrentRaycast.gameObject;
+            if (hit == null || ExecuteEvents.GetEventHandler<IScrollHandler>(hit) != target.gameObject) return false;
+            e.scrollDelta = Vector2.up * steps;
+            return Dispatch(e, ExecuteEvents.scrollHandler);
+        }
+        private bool Click(Vector2 point, int clickCount = 1)
         {
             var e = Pointer(point);
+            e.clickCount = clickCount;
             Dispatch(e, ExecuteEvents.pointerDownHandler);
             Dispatch(e, ExecuteEvents.pointerUpHandler);
             return Dispatch(e, ExecuteEvents.pointerClickHandler);
@@ -356,7 +426,7 @@ namespace YarnScapes.Presentation
         }
         [Serializable] private sealed class Report
         {
-            public string method = "UGUI raycast and pointer event playback in a rendered Windows player";
+            public string method = "UGUI raycast and pointer event playback in a rendered Unity player";
             public int screenWidth, screenHeight, paintableCells, filledCells, firstRegionExpected, firstRegionActual, regionsPlayed, failed;
             public int plushVertices;
             public int boundaryFibers;

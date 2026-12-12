@@ -90,12 +90,13 @@ namespace YarnScapes.Editor
         private static IEnumerator Measure()
         {
             var report = new Report();
-            foreach (var id in new[] { "level_326863", "level_375006", "level_326946" })
+            foreach (var id in new ResourcesLevelRepository().LoadCatalog().Take(3).Select(entry=>entry.levelId))
             {
                 var sample = new Sample { level = id };
                 var clock = System.Diagnostics.Stopwatch.StartNew();
                 var level = new ResourcesLevelRepository().Load(id);
-                var settings = YarnScapesComposition.BoardSettings(level, null, Resources.Load<Texture2D>(level.artImageResource));
+                // Exercise the procedural fallback independently of the current gallery renderer.
+                var settings = YarnScapesComposition.BoardSettings(level, null, null);
                 sample.resourcesMs = clock.Elapsed.TotalMilliseconds;
                 fixture = new GameObject("LoadingVerification", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler));
                 fixture.GetComponent<Canvas>().renderMode = RenderMode.ScreenSpaceOverlay;
@@ -122,7 +123,7 @@ namespace YarnScapes.Editor
                 var digitCount = level.cells.Where(x => x >= 0).Sum(x => (x + 1).ToString().Length);
                 Check(report, id + " draws every number", VertexCount(board, "Numbers_") == digitCount * 4);
                 board.SetNumberVisibility(false);
-                if (id == "level_326863")
+                if (id == FrameworkVerification.GingerKittenId)
                 {
                     var indices = Enumerable.Range(0, level.cells.Length).Where(i => level.cells[i] >= 0).ToArray();
                     clock.Restart(); board.RestoreProgress(indices, true);
@@ -211,7 +212,7 @@ namespace YarnScapes.Editor
         private static IEnumerator VerifyRuntime(Report report)
         {
             var path = Path.Combine(Path.GetTempPath(), "yarn-loading-progress-" + Guid.NewGuid().ToString("N") + ".json");
-            var level = new ResourcesLevelRepository().Load("level_326863");
+            var level = new ResourcesLevelRepository().Load(FrameworkVerification.GingerKittenId);
             var indices = Enumerable.Range(0, level.cells.Length).Where(i => level.cells[i] >= 0 && i % 3 == 0).ToArray();
             var progress = new LocalProgressStore(path);
             progress.SaveLevel(level, indices.Length, false, indices);
@@ -233,7 +234,7 @@ namespace YarnScapes.Editor
             var viewport = fixture.GetComponentInChildren<BoardViewportInput>();
             viewport.FocusColor(0);
             Canvas.ForceUpdateCanvases();
-            Check(report, "zoom displays batched numbers", viewport.Zoom > 1 && VertexCount(board, "Numbers_") > 0);
+            Check(report, "zoom displays batched numbers", viewport.Zoom > 1 && viewport.NumbersVisible);
             captured = false;
             board.StartCoroutine(CaptureFrame(Path.Combine(captureFolder, "zoom-numbers.png"), () => captured = true));
             while (!captured) yield return null;
@@ -247,7 +248,7 @@ namespace YarnScapes.Editor
             deadline = EditorApplication.timeSinceStartup + 30;
             while (board.IsRestoringGeometry && EditorApplication.timeSinceStartup < deadline) yield return null;
             Check(report, "real saved wool finishes without losing new stitches", !board.IsRestoringGeometry &&
-                board.GetComponent<PlushYarnBoard>().CellCount == board.FilledCount);
+                board.UsesArtworkReveal && board.GetFilledIndices().Length == board.FilledCount);
             viewport.Fit();
             captured = false;
             board.StartCoroutine(CaptureFrame(Path.Combine(captureFolder, "restored-wool.png"), () => captured = true));

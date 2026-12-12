@@ -1,0 +1,165 @@
+{
+    "scene": "Bootstrap",
+    "buildGUID": "303e32a1c0e2408a830ded058014c31b",
+    "unityVersion": "2022.3.62f2",
+    "development": false,
+    "localFontPreview": false,
+    "rootVisible": true,
+    "logicalWidth": 390,
+    "logicalHeight": 844,
+    "checks": [
+        {
+            "id": "bootstrap",
+            "detail": "Bootstrap / Library",
+            "passed": true
+        },
+        {
+            "id": "settings-entry",
+            "detail": "Settings",
+            "passed": true
+        },
+        {
+            "id": "persist-Music",
+            "detail": "disk True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "persist-Sound",
+            "detail": "disk True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "persist-AutoColor",
+            "detail": "disk True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "persist-ShowCompleted",
+            "detail": "disk True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "persist-availability",
+            "detail": "disk Playable -> All -> Playable",
+            "passed": true
+        },
+        {
+            "id": "exit-dialog",
+            "detail": "DialogCancel=(x:72.00, y:695.00, width:310.00, height:88.00) hit=DialogCancel enabled=True / DialogConfirm=(x:398.00, y:691.00, width:310.00, height:92.00) hit=DialogConfirm enabled=True / Home Library",
+            "passed": true
+        },
+        {
+            "id": "cancel-exit",
+            "detail": "Library",
+            "passed": true
+        },
+        {
+            "id": "unavailable-artwork",
+            "detail": "Unknown catalog ID dismissed by normal error action",
+            "passed": true
+        },
+        {
+            "id": "daily-empty",
+            "detail": "listed=0",
+            "passed": true
+        },
+        {
+            "id": "calendar-months",
+            "detail": "December 2026 -> November 2026 -> December 2026",
+            "passed": true
+        },
+        {
+            "id": "collection-in-progress",
+            "detail": "listed=2",
+            "passed": true
+        },
+        {
+            "id": "collection-completed",
+            "detail": "listed=1",
+            "passed": true
+        },
+        {
+            "id": "camera-detail",
+            "detail": "level_90000003",
+            "passed": true
+        },
+        {
+            "id": "camera-category",
+            "detail": "Objects",
+            "passed": true
+        },
+        {
+            "id": "cancel-replay",
+            "detail": "completed=True",
+            "passed": true
+        },
+        {
+            "id": "detail-settings-return",
+            "detail": "Complete / level_90000003",
+            "passed": true
+        },
+        {
+            "id": "detail-collection-return",
+            "detail": "My / 1",
+            "passed": true
+        },
+        {
+            "id": "restore-sunflower",
+            "detail": "level_90000006 / 240 / 720 / 3",
+            "passed": true
+        },
+        {
+            "id": "spool-live-label",
+            "detail": "selected=2",
+            "passed": true
+        },
+        {
+            "id": "game-persist-Sound",
+            "detail": "disk True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "game-persist-AutoColor",
+            "detail": "disk True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "game-settings-persist",
+            "detail": "disk music True -> False -> True",
+            "passed": true
+        },
+        {
+            "id": "save-error",
+            "detail": "stitches=271",
+            "passed": true
+        },
+        {
+            "id": "stitch-saved-retry",
+            "detail": "before=240, after=271, disk=271",
+            "passed": true
+        },
+        {
+            "id": "replay-resets-selected-piece",
+            "detail": "camera=0 / sunflower=271",
+            "passed": true
+        },
+        {
+            "id": "last-stitch-completes",
+            "detail": "disk=908/908",
+            "passed": true
+        },
+        {
+            "id": "next-artwork",
+            "detail": "level_90000002",
+            "passed": true
+        },
+        {
+            "id": "return-library",
+            "detail": "Library",
+            "passed": true
+        }
+    ],
+    "cardsAtStartup": [],
+    "regularFont": "Rubik Medium (fallback)",
+    "boldFont": "Rubik Bold (fallback)"
+}

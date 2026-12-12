@@ -1,7 +1,5 @@
-"""Recover the application catalog directly from the APK, without network access.
-
-Run with the shared office Python (-I -X utf8). Does not alter pixel maps.
-"""
+"""Build the active gallery. --archive-assets rebuilds the historical APK catalog in a separate Assets snapshot."""
+import argparse
 import hashlib
 import json
 import shutil
@@ -9,7 +7,6 @@ import zipfile
 from pathlib import Path
 
 PROJECT = Path(__file__).resolve().parents[1]
-ASSETS = PROJECT / 'Assets'
 ROOT = PROJECT.parent
 
 
@@ -19,9 +16,17 @@ def write(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline=newline)
 
 
-def main():
+def set_chart_stats(entry, definition):
+    has_background = bool(entry.pop('backgroundYarn', None))
+    cells = definition['cells']
+    entry.update(width=definition['width'], height=definition['height'],
+                 paletteCount=len(definition['palette']) + int(has_background),
+                 paintableCells=len(cells) if has_background else sum(v >= 0 for v in cells))
+
+
+def recover_archive(assets):
     apk = ROOT / 'base.apk'
-    local = json.loads((ASSETS / 'Resources/Levels/level_catalog.json').read_text(encoding='utf-8-sig'))['levels']
+    local = json.loads((assets / 'Resources/Levels/level_catalog.json').read_text(encoding='utf-8-sig'))['levels']
     local = {v['levelId']: v for v in local}
     labels = dict(zip(['New','For You','Animal','Objects','Festival','People','Nature','Cute','Mandala','Emoji','Food','Fantasy','House','Fashion','Faith'],
                       ['最新','为你推荐','动物','物品','节日','人物','自然','可爱','曼陀罗','表情','美食','幻想','房屋','时尚','信仰']))
@@ -32,7 +37,7 @@ def main():
             raw = archive.read(path)
             sources.append({'apkPath': path, 'sha256': hashlib.sha256(raw).hexdigest()})
             # Preserve exact source JSON, including unknown nested fields.
-            dest = ASSETS / 'Original/FrameworkSnapshot' / (name + '.json')
+            dest = assets / 'Original/FrameworkSnapshot' / (name + '.json')
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_bytes(raw)
             return json.loads(raw)
@@ -53,7 +58,7 @@ def main():
                                 available=key in local, evidenceStatus='recovered from base.apk assets/init_data',
                                 width=0, height=0, paletteCount=0, paintableCells=0)
                     if key in local:
-                        file = ASSETS / 'Resources/Levels' / (key+'.json')
+                        file = assets / 'Resources/Levels' / (key+'.json')
                         definition = json.loads(file.read_text(encoding='utf-8-sig'))
                         for field in ['paintId','categories','sourceUrl','pixelMapUrl','gifUrl','unlockType','cornerMarker','distributeFlag','onlineDate','timeZone']:
                             definition[field] = item[field]
@@ -63,8 +68,7 @@ def main():
                         definition['starThreshold'] = 0
                         definition.setdefault('routeStepSeconds', 0.045)
                         write(file, definition)
-                        item.update(width=definition['width'], height=definition['height'], paletteCount=len(definition['palette']),
-                                    paintableCells=sum(v>=0 for v in definition['cells']))
+                        set_chart_stats(item, definition)
                     entries[key] = item
                 if cat['category_uid']=='daily_data':
                     daily.append({'levelId':key,'onlineDate':row.get('online_date',0),'timeZone':row.get('time_zone','UTC'),'sort':row.get('sort',order)})
@@ -72,23 +76,44 @@ def main():
                 categories.append({'id':str(cat['id']),'uid':cat['category_uid'],'name':cat['category_name'],
                                    'label':labels.get(cat['category_name'],cat['category_name']),
                                    'newTag':cat.get('new_tag',False),'forYouTag':cat.get('for_your_tag',False),'levelIds':ids})
-        assert set(local).issubset(entries), 'Local levels missing from source catalog'
+        source_entries = list(entries.values())
+        source_memberships = sum(len(c['levelIds']) for c in categories)
+        for position, (key, entry) in enumerate(local.items()):
+            if key in entries:
+                continue
+            if not entry['sourceResource'].startswith('LevelArtwork/Approved/'):
+                raise ValueError('Recovered level missing from APK catalog: ' + key)
+            definition = json.loads((assets / 'Resources/Levels' / (key + '.json')).read_text(encoding='utf-8-sig'))
+            item = dict(entry, paintId=definition['paintId'], available=True,
+                        evidenceStatus='original knit chart from the generated ' + entry['displayName'] + ' design')
+            set_chart_stats(item, definition)
+            entries[key] = item
+            for category in categories:
+                if category['name'] not in entry['categories'].split(','):
+                    continue
+                ids = category['levelIds']
+                slot = 0
+                if category['name'] == entry['groupCategory']:
+                    preceding = next((k for k in reversed(list(local)[:position]) if k in ids), None)
+                    if preceding is not None:
+                        slot = ids.index(preceding) + 1
+                ids.insert(slot, key)
         catalog={'schemaVersion':2,'sourceApkSha256':hashlib.sha256(apk.read_bytes()).hexdigest(),
                  'categories':categories,'levels':list(entries.values()),'daily':daily}
-        write(ASSETS/'Resources/Framework/catalog.json',catalog)
-        write(ASSETS/'Resources/Framework/app_config.json',{
+        write(assets/'Resources/Framework/catalog.json',catalog)
+        write(assets/'Resources/Framework/app_config.json',{
             'schemaVersion':1,'defaultCategory':'For You','pageSize':12,
             'tabs':['Library','Daily','My'],'hideUnavailableByDefault':True,
             'settings':{'musicEnabled':True,'soundEnabled':True,'autoSwitchColor':True,'showCompleted':True},
             'evidenceStatus':'navigation/categories recovered; Unity layout and pagination reimplemented',
             'remotePolicy':'offline snapshot; no synthetic daily selection, purchases, rewards or remote experiments'})
         report={'sourceApkSha256':catalog['sourceApkSha256'],'categoryCount':len(categories),
-                'categoryRecords':sum(len(c['levelIds']) for c in categories),'dailyRecords':len(daily),
-                'uniqueMetadataLevels':len(entries),'playableLevels':sum(e['available'] for e in entries.values()),
-                'missingLocalLevels':[e['levelId'] for e in entries.values() if not e['available']],
+                'categoryRecords':source_memberships,'dailyRecords':len(daily),
+                'uniqueMetadataLevels':len(source_entries),'playableLevels':sum(e['available'] for e in source_entries),
+                'missingLocalLevels':[e['levelId'] for e in source_entries if not e['available']],
                 'sources':sources,'scope':'All APK metadata; only recovered local image pairs are playable. Not a claim of complete server content.'}
-        write(ASSETS/'Original/framework_recovery_manifest.json',report)
-    ui=ASSETS/'Resources/Framework/UI'
+        write(assets/'Original/framework_recovery_manifest.json',report)
+    ui=assets/'Resources/Framework/UI'
     ui.mkdir(parents=True,exist_ok=True)
     names=['img_library_header','img_daily_header','img_my_head','icon_setting','splash_app_icon',
            'my_page_empty_in_progress_icon','my_page_empty_completed_icon','bg_daily_today',
@@ -96,7 +121,7 @@ def main():
     copied=[]
     for name in names:
         for folder in ['-xxhdpi','-xhdpi','-hdpi','']:
-            source=ASSETS/'Original/Textures'/folder/(name+'.png')
+            source=assets/'Original/Textures'/folder/(name+'.png')
             if source.exists():
                 shutil.copyfile(source,ui/(name+'.png'))
                 copied.append(name)
@@ -106,4 +131,13 @@ def main():
 
 
 if __name__=='__main__':
-    main()
+    from BuildGalleryCollection import build
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--archive-assets', type=Path, help='Separate historical Assets tree with the recovered local level catalog')
+    args = parser.parse_args()
+    if args.archive_assets is None:
+        build()
+    elif args.archive_assets.resolve() == PROJECT / 'Assets' or PROJECT / 'Assets' in args.archive_assets.resolve().parents:
+        parser.error('Archive recovery needs a separate Assets directory.')
+    else:
+        recover_archive(args.archive_assets.resolve())

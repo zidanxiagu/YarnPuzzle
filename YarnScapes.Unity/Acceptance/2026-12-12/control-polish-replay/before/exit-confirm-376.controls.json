@@ -1,0 +1,261 @@
+{
+    "captureSHA256": "8c70ffd898be2706584e7f0c1b5889135eec678d75970a7d8a89dbd388d1f98d",
+    "buildGUID": "f88ab437d8c24263994899526a2954c6",
+    "page": "exit-confirm",
+    "width": 752,
+    "height": 1336,
+    "controls": [
+        {
+            "id": "BrandName",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 100.71875,
+                "y": 44.0,
+                "width": 272.0,
+                "height": 38.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "BrandYarn",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 34.71875,
+                "y": 38.0,
+                "width": 50.0,
+                "height": 50.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "Category_All",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 34.71875,
+                "y": 225.65625,
+                "width": 88.0,
+                "height": 90.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Category_Animal",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 128.71875,
+                "y": 225.65625,
+                "width": 135.375,
+                "height": 90.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Category_Mandala",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 531.25,
+                "y": 225.65625,
+                "width": 140.84375,
+                "height": 90.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Category_Nature",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 270.09375,
+                "y": 225.65625,
+                "width": 118.96875,
+                "height": 90.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Category_New",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 723.28125,
+                "y": 225.65625,
+                "width": 88.0,
+                "height": 90.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Category_Objects",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 395.0625,
+                "y": 225.65625,
+                "width": 130.1875,
+                "height": 90.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "ContinueLast",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 65.5,
+                "y": 548.96875,
+                "width": 310.34375,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DialogBody",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 32.0,
+                "y": 475.0,
+                "width": 688.0,
+                "height": 386.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "DialogCancel",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 72.0,
+                "y": 729.0,
+                "width": 296.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "DialogConfirm",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 384.0,
+                "y": 729.0,
+                "width": 296.0,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "LevelCard_level_90000001",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 34.71875,
+                "y": 780.84375,
+                "width": 331.28125,
+                "height": 294.5
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "LevelCard_level_90000002",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 34.71875,
+                "y": 1095.34375,
+                "width": 331.28125,
+                "height": 294.5
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "LevelCard_level_90000003",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 386.0,
+                "y": 780.84375,
+                "width": 331.28125,
+                "height": 294.5
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "LevelCard_level_90000008",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 386.0,
+                "y": 1095.34375,
+                "width": 331.28125,
+                "height": 294.5
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "OpenSettings",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 649.28125,
+                "y": 19.0,
+                "width": 88.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "SettingsIcon",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 672.28125,
+                "y": 42.0,
+                "width": 42.0,
+                "height": 42.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "TabDaily",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 258.65625,
+                "y": 1218.0,
+                "width": 234.65625,
+                "height": 112.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "TabLibrary",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1218.0,
+                "width": 234.65625,
+                "height": 112.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "TabMy",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 493.3125,
+                "y": 1218.0,
+                "width": 234.6875,
+                "height": 112.0
+            },
+            "button": true,
+            "reachable": false
+        }
+    ]
+}

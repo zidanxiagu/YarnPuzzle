@@ -1,0 +1,2294 @@
+{
+  "scope": "Local macOS approved reference and optional technical font comparison; no game packaging",
+  "reference": {
+    "screens": 20,
+    "headingInstances": 80,
+    "pixelExactScreens": 20,
+    "isolatedSameFaceExactRuns": 80,
+    "distinctTitles": [
+      "Browse pieces",
+      "Collection",
+      "Daily",
+      "Ginger Kitten",
+      "Library",
+      "Lotus Mandala",
+      "No artwork scheduled",
+      "Pocket Camera",
+      "River Otter",
+      "Sunflower",
+      "Yarn colors",
+      "YarnScapes"
+    ],
+    "browser": "Chrome/159.0.8154.59",
+    "sourceFile": "Baskerville.ttc",
+    "sourceSha256": "11f63e492099fbcfb50ad4f2ac373485af16c049fd6c975ef4ea79ae53222ef9",
+    "faces": {
+      "Baskerville": {
+        "family": "Baskerville",
+        "style": "Regular",
+        "postScript": "Baskerville",
+        "version": "13.0d1e10",
+        "copyright": "Digitized data copyright Monotype Typography, Ltd 1991-1997. All rights reserved. Monotype Baskerville\\u2122  is a trademark of Monotype Typography, Ltd which may be registered in certain jurisdictions.",
+        "fsType": 0,
+        "weight": 400,
+        "unitsPerEm": 2048
+      },
+      "Baskerville-SemiBold": {
+        "family": "Baskerville",
+        "style": "SemiBold",
+        "postScript": "Baskerville-SemiBold",
+        "version": "13.0d1e10",
+        "copyright": "Digitized data copyright \\uFFA9  2000 Agfa Monotype Corporation. All rights reserved. Monotype Baskerville\\uFFAA  is a trademark of Agfa Monotype Corporation.",
+        "fsType": 0,
+        "weight": 600,
+        "unitsPerEm": 2048
+      }
+    },
+    "rows": [
+      {
+        "screen": "library-360",
+        "node": "brand",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          16.625,
+          33.8906,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          49.625,
+          34.8906,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "library-360",
+        "node": "title",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "Library",
+        "font": "Baskerville",
+        "size": "43.02px",
+        "weight": "500",
+        "lineHeight": "43.8804px",
+        "tracking": "-1.9359px",
+        "align": "start",
+        "box": [
+          16.625,
+          80,
+          326.75,
+          43.875
+        ],
+        "textRect": [
+          16.625,
+          76,
+          117.2969,
+          50
+        ]
+      },
+      {
+        "screen": "library-360",
+        "node": "h2",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "Sunflower",
+        "font": "Baskerville",
+        "size": "27px",
+        "weight": "500",
+        "lineHeight": "28.08px",
+        "tracking": "-0.972px",
+        "align": "start",
+        "box": [
+          31.7344,
+          236.8281,
+          147.9844,
+          28.0781
+        ],
+        "textRect": [
+          31.7344,
+          234.8281,
+          101.5156,
+          31
+        ]
+      },
+      {
+        "screen": "library-360",
+        "node": "h2:2",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "Browse pieces",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "28.6px",
+        "tracking": "-0.91px",
+        "align": "start",
+        "box": [
+          16.625,
+          379.875,
+          132.625,
+          28.5938
+        ],
+        "textRect": [
+          16.625,
+          378.875,
+          132.625,
+          29
+        ]
+      },
+      {
+        "screen": "library-360",
+        "node": "card-title",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "Ginger Kitten",
+        "font": "Baskerville-SemiBold",
+        "size": "17.64px",
+        "weight": "600",
+        "lineHeight": "19.404px",
+        "tracking": "-0.3528px",
+        "align": "left",
+        "box": [
+          27.625,
+          525.6563,
+          136.375,
+          19.3906
+        ],
+        "textRect": [
+          27.625,
+          524.6563,
+          107.25,
+          20
+        ]
+      },
+      {
+        "screen": "library-360",
+        "node": "card-title:2",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "Pocket Camera",
+        "font": "Baskerville-SemiBold",
+        "size": "17.64px",
+        "weight": "600",
+        "lineHeight": "19.404px",
+        "tracking": "-0.3528px",
+        "align": "left",
+        "box": [
+          196,
+          525.6563,
+          136.375,
+          19.3906
+        ],
+        "textRect": [
+          196,
+          524.6563,
+          119.7031,
+          20
+        ]
+      },
+      {
+        "screen": "library-360",
+        "node": "card-title:3",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "River Otter",
+        "font": "Baskerville-SemiBold",
+        "size": "17.64px",
+        "weight": "600",
+        "lineHeight": "19.404px",
+        "tracking": "-0.3528px",
+        "align": "left",
+        "box": [
+          27.625,
+          693.2344,
+          136.375,
+          19.3906
+        ],
+        "textRect": [
+          27.625,
+          692.2344,
+          89.1719,
+          20
+        ]
+      },
+      {
+        "screen": "library-360",
+        "node": "card-title:4",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "Lotus Mandala",
+        "font": "Baskerville-SemiBold",
+        "size": "17.64px",
+        "weight": "600",
+        "lineHeight": "19.404px",
+        "tracking": "-0.3528px",
+        "align": "left",
+        "box": [
+          196,
+          693.2344,
+          136.375,
+          19.3906
+        ],
+        "textRect": [
+          196,
+          692.2344,
+          118.9688,
+          20
+        ]
+      },
+      {
+        "screen": "daily-360",
+        "node": "brand",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          16.625,
+          33.8906,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          49.625,
+          34.8906,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "daily-360",
+        "node": "title",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "Daily",
+        "font": "Baskerville",
+        "size": "43.02px",
+        "weight": "500",
+        "lineHeight": "43.8804px",
+        "tracking": "-1.9359px",
+        "align": "start",
+        "box": [
+          16.625,
+          80,
+          326.75,
+          43.875
+        ],
+        "textRect": [
+          16.625,
+          76,
+          84,
+          50
+        ]
+      },
+      {
+        "screen": "daily-360",
+        "node": "h2",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "No artwork scheduled",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "normal",
+        "tracking": "normal",
+        "align": "start",
+        "box": [
+          36.625,
+          208.875,
+          286.75,
+          29
+        ],
+        "textRect": [
+          36.625,
+          208.875,
+          228.9375,
+          29
+        ]
+      },
+      {
+        "screen": "collection-360",
+        "node": "brand",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          16.625,
+          33.8906,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          49.625,
+          34.8906,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "collection-360",
+        "node": "title",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "Collection",
+        "font": "Baskerville",
+        "size": "43.02px",
+        "weight": "500",
+        "lineHeight": "43.8804px",
+        "tracking": "-1.9359px",
+        "align": "start",
+        "box": [
+          16.625,
+          80,
+          326.75,
+          43.875
+        ],
+        "textRect": [
+          16.625,
+          76,
+          158.5625,
+          50
+        ]
+      },
+      {
+        "screen": "collection-360",
+        "node": "h2",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "Pocket Camera",
+        "font": "Baskerville-SemiBold",
+        "size": "28px",
+        "weight": "600",
+        "lineHeight": "29.96px",
+        "tracking": "-0.84px",
+        "align": "start",
+        "box": [
+          32.625,
+          467.4688,
+          294.75,
+          29.9531
+        ],
+        "textRect": [
+          32.625,
+          465.4688,
+          186.3594,
+          32
+        ]
+      },
+      {
+        "screen": "weave-360",
+        "node": "title",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "Sunflower",
+        "font": "Baskerville",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "38.76px",
+        "tracking": "-1.71px",
+        "align": "start",
+        "box": [
+          20,
+          83,
+          320,
+          38.75
+        ],
+        "textRect": [
+          20,
+          80,
+          139.7969,
+          43
+        ]
+      },
+      {
+        "screen": "weave-360",
+        "node": "h2",
+        "viewport": [
+          360,
+          800,
+          2
+        ],
+        "text": "Yarn colors",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "28.6px",
+        "tracking": "-0.91px",
+        "align": "start",
+        "box": [
+          18,
+          663.4063,
+          109.3906,
+          28.5938
+        ],
+        "textRect": [
+          18,
+          662.4063,
+          109.3906,
+          29
+        ]
+      },
+      {
+        "screen": "library-376",
+        "node": "brand",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          17.3594,
+          19,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          50.3594,
+          20,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "library-376",
+        "node": "title",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "Library",
+        "font": "Baskerville",
+        "size": "44.932px",
+        "weight": "500",
+        "lineHeight": "45.8306px",
+        "tracking": "-2.02194px",
+        "align": "start",
+        "box": [
+          17.3594,
+          62,
+          341.2813,
+          45.8281
+        ],
+        "textRect": [
+          17.3594,
+          59,
+          122.5156,
+          51
+        ]
+      },
+      {
+        "screen": "library-376",
+        "node": "h2",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "Sunflower",
+        "font": "Baskerville",
+        "size": "28.2px",
+        "weight": "500",
+        "lineHeight": "29.328px",
+        "tracking": "-1.0152px",
+        "align": "start",
+        "box": [
+          32.75,
+          213.1563,
+          155.1719,
+          29.3281
+        ],
+        "textRect": [
+          32.75,
+          211.1563,
+          106.0313,
+          32
+        ]
+      },
+      {
+        "screen": "library-376",
+        "node": "h2:2",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "Browse pieces",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "28.6px",
+        "tracking": "-0.91px",
+        "align": "start",
+        "box": [
+          17.3594,
+          353.8281,
+          132.625,
+          28.5938
+        ],
+        "textRect": [
+          17.3594,
+          352.8281,
+          132.625,
+          29
+        ]
+      },
+      {
+        "screen": "library-376",
+        "node": "card-title",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "Ginger Kitten",
+        "font": "Baskerville-SemiBold",
+        "size": "18.424px",
+        "weight": "600",
+        "lineHeight": "20.2664px",
+        "tracking": "-0.36848px",
+        "align": "left",
+        "box": [
+          28.3594,
+          486.4219,
+          143.6406,
+          20.25
+        ],
+        "textRect": [
+          28.3594,
+          485.4219,
+          111.9844,
+          22
+        ]
+      },
+      {
+        "screen": "library-376",
+        "node": "card-title:2",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "Pocket Camera",
+        "font": "Baskerville-SemiBold",
+        "size": "18.424px",
+        "weight": "600",
+        "lineHeight": "20.2664px",
+        "tracking": "-0.36848px",
+        "align": "left",
+        "box": [
+          204,
+          486.4219,
+          143.6406,
+          20.25
+        ],
+        "textRect": [
+          204,
+          485.4219,
+          125,
+          22
+        ]
+      },
+      {
+        "screen": "library-376",
+        "node": "card-title:3",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "River Otter",
+        "font": "Baskerville-SemiBold",
+        "size": "18.424px",
+        "weight": "600",
+        "lineHeight": "20.2664px",
+        "tracking": "-0.36848px",
+        "align": "left",
+        "box": [
+          28.3594,
+          643.6719,
+          143.6406,
+          20.25
+        ],
+        "textRect": [
+          28.3594,
+          642.6719,
+          93.125,
+          22
+        ]
+      },
+      {
+        "screen": "library-376",
+        "node": "card-title:4",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "Lotus Mandala",
+        "font": "Baskerville-SemiBold",
+        "size": "18.424px",
+        "weight": "600",
+        "lineHeight": "20.2664px",
+        "tracking": "-0.36848px",
+        "align": "left",
+        "box": [
+          204,
+          643.6719,
+          143.6406,
+          20.25
+        ],
+        "textRect": [
+          204,
+          642.6719,
+          124.2344,
+          22
+        ]
+      },
+      {
+        "screen": "daily-376",
+        "node": "brand",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          17.3594,
+          19,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          50.3594,
+          20,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "daily-376",
+        "node": "title",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "Daily",
+        "font": "Baskerville",
+        "size": "44.932px",
+        "weight": "500",
+        "lineHeight": "45.8306px",
+        "tracking": "-2.02194px",
+        "align": "start",
+        "box": [
+          17.3594,
+          62,
+          341.2813,
+          45.8281
+        ],
+        "textRect": [
+          17.3594,
+          59,
+          87.7188,
+          51
+        ]
+      },
+      {
+        "screen": "daily-376",
+        "node": "h2",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "No artwork scheduled",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "normal",
+        "tracking": "normal",
+        "align": "start",
+        "box": [
+          37.3594,
+          192.8281,
+          301.2813,
+          29
+        ],
+        "textRect": [
+          37.3594,
+          192.8281,
+          228.9375,
+          29
+        ]
+      },
+      {
+        "screen": "collection-376",
+        "node": "brand",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          17.3594,
+          19,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          50.3594,
+          20,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "collection-376",
+        "node": "title",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "Collection",
+        "font": "Baskerville",
+        "size": "44.932px",
+        "weight": "500",
+        "lineHeight": "45.8306px",
+        "tracking": "-2.02194px",
+        "align": "start",
+        "box": [
+          17.3594,
+          62,
+          341.2813,
+          45.8281
+        ],
+        "textRect": [
+          17.3594,
+          59,
+          165.6094,
+          51
+        ]
+      },
+      {
+        "screen": "collection-376",
+        "node": "h2",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "Pocket Camera",
+        "font": "Baskerville-SemiBold",
+        "size": "28px",
+        "weight": "600",
+        "lineHeight": "29.96px",
+        "tracking": "-0.84px",
+        "align": "start",
+        "box": [
+          33.3594,
+          417.8281,
+          309.2813,
+          29.9531
+        ],
+        "textRect": [
+          33.3594,
+          415.8281,
+          186.3594,
+          32
+        ]
+      },
+      {
+        "screen": "weave-376",
+        "node": "title",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "Sunflower",
+        "font": "Baskerville",
+        "size": "39.48px",
+        "weight": "500",
+        "lineHeight": "40.2696px",
+        "tracking": "-1.7766px",
+        "align": "start",
+        "box": [
+          20,
+          65,
+          336,
+          40.2656
+        ],
+        "textRect": [
+          20,
+          62,
+          145.2344,
+          45
+        ]
+      },
+      {
+        "screen": "weave-376",
+        "node": "h2",
+        "viewport": [
+          376,
+          668,
+          2
+        ],
+        "text": "Yarn colors",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "28.6px",
+        "tracking": "-0.91px",
+        "align": "start",
+        "box": [
+          18,
+          546.4063,
+          109.3906,
+          28.5938
+        ],
+        "textRect": [
+          18,
+          545.4063,
+          109.3906,
+          29
+        ]
+      },
+      {
+        "screen": "library-390",
+        "node": "brand",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          18.0156,
+          34.3594,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          51.0156,
+          35.3594,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "library-390",
+        "node": "title",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "Library",
+        "font": "Baskerville",
+        "size": "46.605px",
+        "weight": "500",
+        "lineHeight": "47.5371px",
+        "tracking": "-2.09722px",
+        "align": "start",
+        "box": [
+          18.0156,
+          80,
+          353.9688,
+          47.5313
+        ],
+        "textRect": [
+          18.0156,
+          77,
+          127.0625,
+          53
+        ]
+      },
+      {
+        "screen": "library-390",
+        "node": "h2",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "Sunflower",
+        "font": "Baskerville",
+        "size": "29.25px",
+        "weight": "500",
+        "lineHeight": "30.42px",
+        "tracking": "-1.053px",
+        "align": "start",
+        "box": [
+          33.6406,
+          239.3281,
+          161.4531,
+          30.4063
+        ],
+        "textRect": [
+          33.6406,
+          237.3281,
+          109.9688,
+          33
+        ]
+      },
+      {
+        "screen": "library-390",
+        "node": "h2:2",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "Browse pieces",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "28.6px",
+        "tracking": "-0.91px",
+        "align": "start",
+        "box": [
+          18.0156,
+          383.5313,
+          132.625,
+          28.5938
+        ],
+        "textRect": [
+          18.0156,
+          382.5313,
+          132.625,
+          29
+        ]
+      },
+      {
+        "screen": "library-390",
+        "node": "card-title",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "Ginger Kitten",
+        "font": "Baskerville-SemiBold",
+        "size": "19.11px",
+        "weight": "600",
+        "lineHeight": "21.021px",
+        "tracking": "-0.3822px",
+        "align": "left",
+        "box": [
+          29.0156,
+          534.5469,
+          149.9844,
+          21.0156
+        ],
+        "textRect": [
+          29.0156,
+          533.5469,
+          116.1875,
+          22
+        ]
+      },
+      {
+        "screen": "library-390",
+        "node": "card-title:2",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "Pocket Camera",
+        "font": "Baskerville-SemiBold",
+        "size": "19.11px",
+        "weight": "600",
+        "lineHeight": "21.021px",
+        "tracking": "-0.3822px",
+        "align": "left",
+        "box": [
+          211,
+          534.5469,
+          149.9844,
+          21.0156
+        ],
+        "textRect": [
+          211,
+          533.5469,
+          129.6719,
+          22
+        ]
+      },
+      {
+        "screen": "library-390",
+        "node": "card-title:3",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "River Otter",
+        "font": "Baskerville-SemiBold",
+        "size": "19.11px",
+        "weight": "600",
+        "lineHeight": "21.021px",
+        "tracking": "-0.3822px",
+        "align": "left",
+        "box": [
+          29.0156,
+          708.9844,
+          149.9844,
+          21.0156
+        ],
+        "textRect": [
+          29.0156,
+          707.9844,
+          96.6094,
+          22
+        ]
+      },
+      {
+        "screen": "library-390",
+        "node": "card-title:4",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "Lotus Mandala",
+        "font": "Baskerville-SemiBold",
+        "size": "19.11px",
+        "weight": "600",
+        "lineHeight": "21.021px",
+        "tracking": "-0.3822px",
+        "align": "left",
+        "box": [
+          211,
+          708.9844,
+          149.9844,
+          21.0156
+        ],
+        "textRect": [
+          211,
+          707.9844,
+          128.8906,
+          22
+        ]
+      },
+      {
+        "screen": "daily-390",
+        "node": "brand",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          18.0156,
+          34.3594,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          51.0156,
+          35.3594,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "daily-390",
+        "node": "title",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "Daily",
+        "font": "Baskerville",
+        "size": "46.605px",
+        "weight": "500",
+        "lineHeight": "47.5371px",
+        "tracking": "-2.09722px",
+        "align": "start",
+        "box": [
+          18.0156,
+          80,
+          353.9688,
+          47.5313
+        ],
+        "textRect": [
+          18.0156,
+          77,
+          90.9844,
+          53
+        ]
+      },
+      {
+        "screen": "daily-390",
+        "node": "h2",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "No artwork scheduled",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "normal",
+        "tracking": "normal",
+        "align": "start",
+        "box": [
+          38.0156,
+          212.5313,
+          313.9688,
+          29
+        ],
+        "textRect": [
+          38.0156,
+          212.5313,
+          228.9375,
+          29
+        ]
+      },
+      {
+        "screen": "collection-390",
+        "node": "brand",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          18.0156,
+          34.3594,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          51.0156,
+          35.3594,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "collection-390",
+        "node": "title",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "Collection",
+        "font": "Baskerville",
+        "size": "46.605px",
+        "weight": "500",
+        "lineHeight": "47.5371px",
+        "tracking": "-2.09722px",
+        "align": "start",
+        "box": [
+          18.0156,
+          80,
+          353.9688,
+          47.5313
+        ],
+        "textRect": [
+          18.0156,
+          77,
+          171.7656,
+          53
+        ]
+      },
+      {
+        "screen": "collection-390",
+        "node": "h2",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "Pocket Camera",
+        "font": "Baskerville-SemiBold",
+        "size": "28px",
+        "weight": "600",
+        "lineHeight": "29.96px",
+        "tracking": "-0.84px",
+        "align": "start",
+        "box": [
+          34.0156,
+          482.4375,
+          321.9688,
+          29.9531
+        ],
+        "textRect": [
+          34.0156,
+          480.4375,
+          186.3594,
+          32
+        ]
+      },
+      {
+        "screen": "weave-390",
+        "node": "title",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "Sunflower",
+        "font": "Baskerville",
+        "size": "40.95px",
+        "weight": "500",
+        "lineHeight": "41.769px",
+        "tracking": "-1.84275px",
+        "align": "start",
+        "box": [
+          20,
+          83,
+          350,
+          41.7656
+        ],
+        "textRect": [
+          20,
+          80,
+          150.6406,
+          47
+        ]
+      },
+      {
+        "screen": "weave-390",
+        "node": "h2",
+        "viewport": [
+          390,
+          844,
+          2
+        ],
+        "text": "Yarn colors",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "28.6px",
+        "tracking": "-0.91px",
+        "align": "start",
+        "box": [
+          18,
+          707.4063,
+          109.3906,
+          28.5938
+        ],
+        "textRect": [
+          18,
+          706.4063,
+          109.3906,
+          29
+        ]
+      },
+      {
+        "screen": "library-576",
+        "node": "brand",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          26.6094,
+          31.0625,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          59.6094,
+          32.0625,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "library-576",
+        "node": "title",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "Library",
+        "font": "Baskerville",
+        "size": "54px",
+        "weight": "500",
+        "lineHeight": "55.08px",
+        "tracking": "-2.43px",
+        "align": "start",
+        "box": [
+          26.6094,
+          75,
+          522.7813,
+          55.0781
+        ],
+        "textRect": [
+          26.6094,
+          72,
+          147.2344,
+          61
+        ]
+      },
+      {
+        "screen": "library-576",
+        "node": "h2",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "Sunflower",
+        "font": "Baskerville",
+        "size": "36px",
+        "weight": "500",
+        "lineHeight": "37.44px",
+        "tracking": "-1.296px",
+        "align": "start",
+        "box": [
+          54.6094,
+          240.3594,
+          226.625,
+          37.4375
+        ],
+        "textRect": [
+          54.6094,
+          238.3594,
+          135.3438,
+          41
+        ]
+      },
+      {
+        "screen": "library-576",
+        "node": "h2:2",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "Browse pieces",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "28.6px",
+        "tracking": "-0.91px",
+        "align": "start",
+        "box": [
+          26.6094,
+          390.0781,
+          132.625,
+          28.5938
+        ],
+        "textRect": [
+          26.6094,
+          389.0781,
+          132.625,
+          29
+        ]
+      },
+      {
+        "screen": "library-576",
+        "node": "card-title",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "Ginger Kitten",
+        "font": "Baskerville-SemiBold",
+        "size": "20px",
+        "weight": "600",
+        "lineHeight": "22px",
+        "tracking": "-0.4px",
+        "align": "left",
+        "box": [
+          42.6094,
+          565.5469,
+          224.3906,
+          22
+        ],
+        "textRect": [
+          42.6094,
+          564.5469,
+          121.5938,
+          23
+        ]
+      },
+      {
+        "screen": "library-576",
+        "node": "card-title:2",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "Pocket Camera",
+        "font": "Baskerville-SemiBold",
+        "size": "20px",
+        "weight": "600",
+        "lineHeight": "22px",
+        "tracking": "-0.4px",
+        "align": "left",
+        "box": [
+          309,
+          565.5469,
+          224.3906,
+          22
+        ],
+        "textRect": [
+          309,
+          564.5469,
+          135.7188,
+          23
+        ]
+      },
+      {
+        "screen": "library-576",
+        "node": "card-title:3",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "River Otter",
+        "font": "Baskerville-SemiBold",
+        "size": "20px",
+        "weight": "600",
+        "lineHeight": "22px",
+        "tracking": "-0.4px",
+        "align": "left",
+        "box": [
+          42.6094,
+          768.4219,
+          224.3906,
+          22
+        ],
+        "textRect": [
+          42.6094,
+          767.4219,
+          101.1094,
+          23
+        ]
+      },
+      {
+        "screen": "library-576",
+        "node": "card-title:4",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "Lotus Mandala",
+        "font": "Baskerville-SemiBold",
+        "size": "20px",
+        "weight": "600",
+        "lineHeight": "22px",
+        "tracking": "-0.4px",
+        "align": "left",
+        "box": [
+          309,
+          768.4219,
+          224.3906,
+          22
+        ],
+        "textRect": [
+          309,
+          767.4219,
+          134.8906,
+          23
+        ]
+      },
+      {
+        "screen": "daily-576",
+        "node": "brand",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          26.6094,
+          31.0625,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          59.6094,
+          32.0625,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "daily-576",
+        "node": "title",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "Daily",
+        "font": "Baskerville",
+        "size": "54px",
+        "weight": "500",
+        "lineHeight": "55.08px",
+        "tracking": "-2.43px",
+        "align": "start",
+        "box": [
+          26.6094,
+          75,
+          522.7813,
+          55.0781
+        ],
+        "textRect": [
+          26.6094,
+          72,
+          105.4219,
+          61
+        ]
+      },
+      {
+        "screen": "daily-576",
+        "node": "h2",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "No artwork scheduled",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "normal",
+        "tracking": "normal",
+        "align": "start",
+        "box": [
+          46.6094,
+          215.0781,
+          482.7813,
+          29
+        ],
+        "textRect": [
+          46.6094,
+          215.0781,
+          228.9375,
+          29
+        ]
+      },
+      {
+        "screen": "collection-576",
+        "node": "brand",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          26.6094,
+          31.0625,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          59.6094,
+          32.0625,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "collection-576",
+        "node": "title",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "Collection",
+        "font": "Baskerville",
+        "size": "54px",
+        "weight": "500",
+        "lineHeight": "55.08px",
+        "tracking": "-2.43px",
+        "align": "start",
+        "box": [
+          26.6094,
+          75,
+          522.7813,
+          55.0781
+        ],
+        "textRect": [
+          26.6094,
+          72,
+          199.0313,
+          61
+        ]
+      },
+      {
+        "screen": "collection-576",
+        "node": "h2",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "Pocket Camera",
+        "font": "Baskerville-SemiBold",
+        "size": "28px",
+        "weight": "600",
+        "lineHeight": "29.96px",
+        "tracking": "-0.84px",
+        "align": "start",
+        "box": [
+          42.6094,
+          465.4531,
+          490.7813,
+          29.9531
+        ],
+        "textRect": [
+          42.6094,
+          463.4531,
+          186.3594,
+          32
+        ]
+      },
+      {
+        "screen": "weave-576",
+        "node": "title",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "Sunflower",
+        "font": "Baskerville",
+        "size": "46px",
+        "weight": "500",
+        "lineHeight": "46.92px",
+        "tracking": "-2.07px",
+        "align": "start",
+        "box": [
+          29,
+          78,
+          518,
+          46.9063
+        ],
+        "textRect": [
+          29,
+          75,
+          169.2188,
+          52
+        ]
+      },
+      {
+        "screen": "weave-576",
+        "node": "h2",
+        "viewport": [
+          576,
+          768,
+          2
+        ],
+        "text": "Yarn colors",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "28.6px",
+        "tracking": "-0.91px",
+        "align": "start",
+        "box": [
+          33,
+          631.4063,
+          109.3906,
+          28.5938
+        ],
+        "textRect": [
+          33,
+          630.4063,
+          109.3906,
+          29
+        ]
+      },
+      {
+        "screen": "library-700",
+        "node": "brand",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          43,
+          30.7656,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          76,
+          31.7656,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "library-700",
+        "node": "title",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "Library",
+        "font": "Baskerville",
+        "size": "54px",
+        "weight": "500",
+        "lineHeight": "55.08px",
+        "tracking": "-2.43px",
+        "align": "start",
+        "box": [
+          43,
+          75,
+          614,
+          55.0781
+        ],
+        "textRect": [
+          43,
+          72,
+          147.2344,
+          61
+        ]
+      },
+      {
+        "screen": "library-700",
+        "node": "h2",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "Sunflower",
+        "font": "Baskerville",
+        "size": "36px",
+        "weight": "500",
+        "lineHeight": "37.44px",
+        "tracking": "-1.296px",
+        "align": "start",
+        "box": [
+          71,
+          240.3594,
+          275.2188,
+          37.4375
+        ],
+        "textRect": [
+          71,
+          238.3594,
+          135.3438,
+          41
+        ]
+      },
+      {
+        "screen": "library-700",
+        "node": "h2:2",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "Browse pieces",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "28.6px",
+        "tracking": "-0.91px",
+        "align": "start",
+        "box": [
+          43,
+          390.0781,
+          132.625,
+          28.5938
+        ],
+        "textRect": [
+          43,
+          389.0781,
+          132.625,
+          29
+        ]
+      },
+      {
+        "screen": "library-700",
+        "node": "card-title",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "Ginger Kitten",
+        "font": "Baskerville-SemiBold",
+        "size": "20px",
+        "weight": "600",
+        "lineHeight": "22px",
+        "tracking": "-0.4px",
+        "align": "left",
+        "box": [
+          59,
+          561.0625,
+          270,
+          22
+        ],
+        "textRect": [
+          59,
+          560.0625,
+          121.5938,
+          23
+        ]
+      },
+      {
+        "screen": "library-700",
+        "node": "card-title:2",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "Pocket Camera",
+        "font": "Baskerville-SemiBold",
+        "size": "20px",
+        "weight": "600",
+        "lineHeight": "22px",
+        "tracking": "-0.4px",
+        "align": "left",
+        "box": [
+          371,
+          561.0625,
+          270,
+          22
+        ],
+        "textRect": [
+          371,
+          560.0625,
+          135.7188,
+          23
+        ]
+      },
+      {
+        "screen": "library-700",
+        "node": "card-title:3",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "River Otter",
+        "font": "Baskerville-SemiBold",
+        "size": "20px",
+        "weight": "600",
+        "lineHeight": "22px",
+        "tracking": "-0.4px",
+        "align": "left",
+        "box": [
+          59,
+          759.4531,
+          270,
+          22
+        ],
+        "textRect": [
+          59,
+          758.4531,
+          101.1094,
+          23
+        ]
+      },
+      {
+        "screen": "library-700",
+        "node": "card-title:4",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "Lotus Mandala",
+        "font": "Baskerville-SemiBold",
+        "size": "20px",
+        "weight": "600",
+        "lineHeight": "22px",
+        "tracking": "-0.4px",
+        "align": "left",
+        "box": [
+          371,
+          759.4531,
+          270,
+          22
+        ],
+        "textRect": [
+          371,
+          758.4531,
+          134.8906,
+          23
+        ]
+      },
+      {
+        "screen": "daily-700",
+        "node": "brand",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          43,
+          30.7656,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          76,
+          31.7656,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "daily-700",
+        "node": "title",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "Daily",
+        "font": "Baskerville",
+        "size": "54px",
+        "weight": "500",
+        "lineHeight": "55.08px",
+        "tracking": "-2.43px",
+        "align": "start",
+        "box": [
+          43,
+          75,
+          614,
+          55.0781
+        ],
+        "textRect": [
+          43,
+          72,
+          105.4219,
+          61
+        ]
+      },
+      {
+        "screen": "daily-700",
+        "node": "h2",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "No artwork scheduled",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "normal",
+        "tracking": "normal",
+        "align": "start",
+        "box": [
+          63,
+          215.0781,
+          574,
+          29
+        ],
+        "textRect": [
+          63,
+          215.0781,
+          228.9375,
+          29
+        ]
+      },
+      {
+        "screen": "collection-700",
+        "node": "brand",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "YarnScapes",
+        "font": "Baskerville-SemiBold",
+        "size": "19px",
+        "weight": "600",
+        "lineHeight": "19px",
+        "tracking": "-0.57px",
+        "align": "start",
+        "box": [
+          43,
+          30.7656,
+          130.2031,
+          25
+        ],
+        "textRect": [
+          76,
+          31.7656,
+          97.2031,
+          22
+        ]
+      },
+      {
+        "screen": "collection-700",
+        "node": "title",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "Collection",
+        "font": "Baskerville",
+        "size": "54px",
+        "weight": "500",
+        "lineHeight": "55.08px",
+        "tracking": "-2.43px",
+        "align": "start",
+        "box": [
+          43,
+          75,
+          614,
+          55.0781
+        ],
+        "textRect": [
+          43,
+          72,
+          199.0313,
+          61
+        ]
+      },
+      {
+        "screen": "collection-700",
+        "node": "h2",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "Pocket Camera",
+        "font": "Baskerville-SemiBold",
+        "size": "28px",
+        "weight": "600",
+        "lineHeight": "29.96px",
+        "tracking": "-0.84px",
+        "align": "start",
+        "box": [
+          59,
+          458.25,
+          582,
+          29.9531
+        ],
+        "textRect": [
+          59,
+          456.25,
+          186.3594,
+          32
+        ]
+      },
+      {
+        "screen": "weave-700",
+        "node": "title",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "Sunflower",
+        "font": "Baskerville",
+        "size": "46px",
+        "weight": "500",
+        "lineHeight": "46.92px",
+        "tracking": "-2.07px",
+        "align": "start",
+        "box": [
+          44,
+          78,
+          612,
+          46.9063
+        ],
+        "textRect": [
+          44,
+          75,
+          169.2188,
+          52
+        ]
+      },
+      {
+        "screen": "weave-700",
+        "node": "h2",
+        "viewport": [
+          700,
+          740,
+          2
+        ],
+        "text": "Yarn colors",
+        "font": "Baskerville",
+        "size": "26px",
+        "weight": "500",
+        "lineHeight": "28.6px",
+        "tracking": "-0.91px",
+        "align": "start",
+        "box": [
+          48,
+          603.4063,
+          109.3906,
+          28.5938
+        ],
+        "textRect": [
+          48,
+          602.4063,
+          109.3906,
+          29
+        ]
+      }
+    ]
+  },
+  "candidate": {
+    "status": "NOT_SUPPLIED"
+  },
+  "distribution": "RIGHTS_NOT_VERIFIED_BY_TOOL"
+}

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YarnScapes · 界面与关卡设计评审</title>
+  <style>
+    :root { color-scheme: light; --paper:#fbfaf6; --white:#fffefa; --ink:#172b3c; --muted:#485966; --rule:#d6dcd9; --link:#20565c; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:1rem; }
+    body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
+    header, main, footer, nav { width:min(1080px, 100% - 64px); margin:auto; }
+    header { padding:62px 0 24px; }
+    .brand { margin:0; color:var(--muted); letter-spacing:.1em; font-size:13px; font-weight:700; }
+    h1,h2,h3,p,figure { margin:0; }
+    h1 { font-family:Georgia,"Songti SC","STSong",serif; font-weight:650; font-size:clamp(34px,5vw,59px); line-height:1.22; margin:12px 0 15px; letter-spacing:-.045em; }
+    h2 { font-size:clamp(25px,3vw,34px); line-height:1.32; letter-spacing:-.025em; margin-bottom:14px; }
+    h3 { font-size:20px; line-height:1.5; margin:26px 0 7px; }
+    p { max-width:83ch; }
+    p + p { margin-top:10px; }
+    header > p:last-child, .intro, .note, figcaption, footer { color:var(--muted); }
+    nav { display:flex; flex-wrap:wrap; gap:7px 25px; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:11px 0; }
+    a { color:var(--link); text-decoration-thickness:1px; text-underline-offset:4px; }
+    a:focus-visible { outline:3px solid #007c82; outline-offset:4px; border-radius:2px; }
+    nav a { font-weight:650; text-decoration:none; }
+    nav a:hover, summary:hover { text-decoration:underline; }
+    section { padding:42px 0 44px; border-bottom:1px solid var(--rule); }
+    .wrap { margin:18px 0 13px; overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; text-align:left; font-size:15px; }
+    caption { text-align:left; font-weight:700; padding-bottom:8px; }
+    th, td { padding:11px 12px; vertical-align:top; border-bottom:1px solid var(--rule); }
+    thead th { background:#edf1ed; color:#233f4b; font-weight:700; border-top:1px solid var(--rule); }
+    tbody th { white-space:nowrap; font-weight:680; }
+    .data { min-width:530px; font-variant-numeric:tabular-nums; }
+    .wide { min-width:660px; }
+    .note, figcaption { font-size:14px; line-height:1.65; }
+    code { background:#eaf0ed; padding:.1em .3em; border-radius:3px; font: .94em ui-monospace,monospace; }
+    .columns { display:grid; grid-template-columns:1fr 1fr; gap:0 28px; }
+    .columns > div { padding-top:7px; border-top:2px solid #96a9a8; }
+    .columns h3 { margin-top:3px; }
+    .steps { padding-left:1.4em; }
+    .steps li { padding:3px 0 7px .25em; }
+    figure { margin:18px 0 12px; }
+    figure img { display:block; width:100%; height:auto; border:1px solid var(--rule); border-radius:4px; background:var(--white); }
+    figure a { display:block; }
+    figcaption { margin-top:7px; }
+    .direction { padding-top:8px; }
+    footer { font-size:13px; padding:24px 0 42px; }
+    @media (max-width:700px) { header,main,nav,footer { width:calc(100% - 32px); } header { padding-top:32px; } section { padding:29px 0; } .columns { grid-template-columns:1fr; gap:13px; } th,td { padding:8px; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+    @media print { body { font-size:10pt; } header,main,footer { width:100%; } header,section { padding:12pt 0; } nav { display:none; } .wrap { overflow:visible; } .wide,.data { min-width:0; } table { font-size:9pt; } figure,tr,h2,h3 { break-inside:avoid; } figure { margin:9pt 0; } h2,h3 { break-after:avoid; } }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="brand">YARNSCAPES</p>
+    <h1>界面与关卡设计评审</h1>
+    <p>本轮样稿采用暖灰白背景，图库分类字号调至 15 px，延续白色作品卡、插画式底栏和 02 自然绿主按钮。<a href="selected/friendly.html">体验新版样稿</a>，或<a href="selected/friendly-review/index.html">按五种屏幕尺寸对比新旧界面</a>。</p>
+  </header>
+  <nav aria-label="文档目录">
+    <a href="#selected">选定样稿</a><a href="#interface">界面方案</a><a href="#levels">关卡编辑方案</a><a href="#plan">实施计划</a><a href="#compare">最初三版效果图</a>
+  </nav>
+  <main>
+    <section id="selected">
+      <h2>手作图录 · 双列布局</h2>
+      <p>白色作品卡放在暖灰白底上，作品使用统一的浅灰底。图库采用左文右图续织卡和双列作品。底部用叠放的画卡、台历和带书签的作品册表示三个入口，标签使用 15 px 的 Rubik 粗体。</p>
+      <figure><a href="selected/friendly-review/warm-details.jpg"><img src="selected/friendly-review/warm-details.jpg" alt="浅蓝与暖灰白背景前后对照，以及图库分类标签的字号变化"></a><figcaption>同一份向日葵存档与屏幕尺寸，对比上版浅蓝底与新版暖灰白底，以及放大后的图库分类文字。</figcaption></figure>
+      <p class="note"><a href="selected/friendly-review/warm-overview.jpg">五种屏幕比例的四页截图</a> · <a href="selected/controls-review/index.html">上一轮主按钮与线轴对照</a> · <a href="color-and-buttons/index.html">拼豆与填色游戏按钮参考</a></p>
+    </section>
+    <section id="interface">
+      <h2>界面方案 · 作品、进度与下一步</h2>
+      <p class="intro">当前页里，粗标题、饱和按钮、高光描边和状态条经常同时抢眼。先确定每页要回答的问题，再统一字号、间距和颜色职责。作品本身的纱色应当是玩家最先注意到的颜色。</p>
+      <div class="wrap">
+        <table class="wide">
+          <thead><tr><th scope="col">页面</th><th scope="col">当前问题</th><th scope="col">调整方向</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">图库</th><td>推荐图脚标和旁边的进度条重复报百分比，卡片、筛选和行动按钮重量接近。</td><td>推荐区保留一个可读进度和一个继续操作；同一张图只标一次百分比。卡片先读作品，再读标题和状态。</td></tr>
+            <tr><th scope="row">编织</th><td>同屏有导航、进度、针格编号、线轴编号，读数的尺寸和强调方式不一致。</td><td>保留顶部返回和进度，中部让整个画布适配，底部保留带编号的线轴。只突出当前线轴；兼顾捏合放大、重进恢复和浅色针脚上的编号。</td></tr>
+            <tr><th scope="row">收藏</th><td>状态分栏、数量、逐卡脚标和底部继续操作重复，长作品名与角标挤在一行。</td><td>进行中优先显示可继续的作品；已完成页显示整幅成品。标题允许两行，状态和数量各自归位。空收藏提供前往图库的入口。</td></tr>
+            <tr><th scope="row">每日</th><td>当前作品目录没有每日排期，整屏日历容易让人以为能点开某天的作品。</td><td>如实显示本月空态，提供回图库入口。有排期时突出可玩的日期；月底、六行日历、底部安全区一并验收。</td></tr>
+            <tr><th scope="row">设置</th><td>高饱和的大号返回按钮比音乐、音效和自动换色开关更醒目。</td><td>返回统一放进页头。每行只放一项设置与一个开关，开关用位置和开关态双重表达，保持整行容易点按。</td></tr>
+            <tr><th scope="row">完成</th><td>完成标题、收藏提示及多个离开动作挤压作品展示；在短屏上作品区容易碰到提示或按钮。</td><td>页头一行确认，主图完整居中，一项主要去向；再织一次降级为次操作。以短屏检查标题、确认提示、成品和按钮之间的间距。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>三版共用的设计规格</h3>
+      <div class="columns">
+        <div><h3>层级与尺寸</h3><p>以 390 × 844 逻辑尺寸设计。三稿的图库标题分别为 56、43、41，主操作为 16，卡片状态为 12–14。推荐作品名明显大于卡片名。紧凑原型优先把标题收至 28–32，并减少列数或让长标题换行；正文保留可读字号。间距从 4、8、16、24 四档起步。</p></div>
+        <div><h3>颜色与状态</h3><p>每个页面只设一项主要操作色，底面与分隔线低饱和。图册沿用暖白主体底和作品原色；未开始全灰、已织的准确针格恢复原色、完成后整幅彩色。真实线轴保留纱色，选中另加外框和勾号。</p></div>
+      </div>
+      <p class="note" style="margin-top:15px">原型中常规正文、按钮文字的目标对比度为 ≥ 4.5∶1，必要控件边界和选中标记为 ≥ 3∶1，主要触控区目标至少 44 × 44 逻辑单位。上线前以实机渲染及实际字体重测。中英文分开检查字重、数字、字形回退、字体授权和两行标题。</p>
+    </section>
+    <section id="levels">
+      <h2>关卡编辑方案 · 从画面设计到针格试玩</h2>
+      <p>当前编辑器可以搜索关卡、查看尺寸和色数、打开 JSON。13 张新图由脚本采样成 40 × 40 逻辑格，合并相近纱色。玩家选线轴、点中匹配针格后，会沿横、竖、斜八个方向织完同色连通区；可并行启动最多四区。决定体验的是找多久、点几次、每次织出什么。</p>
+      <div class="wrap">
+        <table class="data">
+          <caption>当前数据 · 从已发布针格计算</caption>
+          <thead><tr><th>作品</th><th>可织针</th><th>线色</th><th>同色连通区</th><th>单针区</th><th>最大区</th></tr></thead>
+          <tbody><tr><th>云朵</th><td>736</td><td>3</td><td>23</td><td>11</td><td>430 针</td></tr><tr><th>向日葵</th><td>720</td><td>6</td><td>42</td><td>21</td><td>137 针</td></tr><tr><th>莓果挞</th><td>889</td><td>7</td><td>124</td><td>64</td><td>214 针</td></tr></tbody>
+        </table>
+      </div>
+      <p>云朵和向日葵的针数接近，完整织完各区分别需要 23 和 42 次有效启动；莓果挞有 64 个区一次只能织 1 针。连通区数不包含选线、错点、找格或中断重开，实际感受还要放到手里试。</p>
+      <h3>编辑器怎样工作</h3>
+      <ol class="steps">
+        <li><strong>导入与诊断。</strong>从原画创建草案，在画上叠加连通区编号、单针热图与轮廓。点任一区即可按运行时规则预演起手、走线、时长；选线轴能看到剩余小区散落在哪里。</li>
+        <li><strong>编辑操作层。</strong>用笔刷修改逻辑格，把零碎高光合进邻近线色；支持撤销、锁定眼睛或花心等关键轮廓，调线轴次序。成品图仍显示原画的纤维、阴影与毛边。</li>
+        <li><strong>安排可感知的回报。</strong>开局安排容易找到、数秒内可织出清晰形状的一块；中段安排可选的多线并织；收尾让最后一块能看清。以局部图案实际织完触发反馈；玩家仍可自由选色和改变顺序。</li>
+        <li><strong>试玩与发布。</strong>提供真机尺寸预演，分别尝试按色顺序、自由切换和并行编织。保存源图指纹与作者修改记录，重建后可复现。发布前对比各版针格；涉及已发布针格含义或尺寸变化时，先定新关卡 ID 或明确的存档映射。</li>
+      </ol>
+      <div class="wrap">
+        <table class="wide">
+          <caption>首轮草案 · 以下数字是待试玩校准的目标</caption>
+          <thead><tr><th>样关</th><th>候选目标</th><th>让玩家期待的一刻</th><th>重点观察</th></tr></thead>
+          <tbody>
+            <tr><th>云朵 · 入门</th><td>18–25 区，单针区 ≤ 2</td><td>先找到一块明显的面部区域，几次操作就能认出微笑。</td><td>能否迅速找到首针；430 针的大区是否让人只剩等待。</td></tr>
+            <tr><th>向日葵 · 标准</th><td>30–45 区，单针区 ≤ 6</td><td>一簇花瓣连续铺开，再见到花心显色；也可以先完成自己想织的部位。</td><td>玩家能否辨认刚织好的局部，并主动挑下一块。</td></tr>
+            <tr><th>莓果挞 · 挑战</th><td>50–70 区，单针区 ≤ 12</td><td>交错莓果提供换色和并行机会；一个果实完成时能看到清晰的进展。</td><td>挑战是否来自选择路线，收尾是否仍花很久找最后几针。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">姜猫沿用既有 32 × 32 关卡，含 489 个可织背景格。首轮把它用于历史存档、图册进度和完成效果回归。</p>
+    </section>
+    <section id="plan">
+      <h2>实施计划与验收</h2>
+      <div class="wrap">
+        <table class="wide">
+          <thead><tr><th>阶段</th><th>界面</th><th>关卡设计</th><th>进入下一步的条件</th></tr></thead>
+          <tbody>
+            <tr><th>1 · 方向评审</th><td>已选定 A 的视觉与 B 的排版。</td><td>确认三张样关和需要编辑的核心操作。</td><td>明确界面取向、最重要的任务和要验证的玩法假设。</td></tr>
+            <tr><th>2 · 独立原型</th><td>先实现图库 → 续织 → 完成 → 收藏的小闭环，再补每日、设置和短屏布局。</td><td>在设计副本中做热图、笔刷、撤销和真实走线预演，各生成一份对照稿。</td><td>原型可点通；从相同源图重建可得到相同针格。</td></tr>
+            <tr><th>3 · 对照试玩</th><td>对照现版完成找“继续”、换轴、查看收藏和返回。记录误点、寻找时间、字形与布局问题。</td><td>建议新手与熟手各 3–4 人交叉测试，作品和先后顺序轮换。记录首针、错点、尾段、主动续玩，并请玩家指出最爽和最拖的一处。</td><td>结合逐人记录校准难度。首轮观察目标为新手首个有效点按中位 ≤ 5 秒，最后 10% 针格耗时中位 ≤ 全局耗时的 25%。</td></tr>
+            <tr><th>4 · 确认后迁移</th><td>按获选风格提取颜色、字体、间距和控件，逐页替换。复测五种比例、动态长文案和实际设备安全区。</td><td>只发布通过试玩的草案。对旧存档、部分进度缩略图和重织做回归，再扩至其余作品。</td><td>完成全流程、跨进程恢复及回滚检查；记录实际数据和已知问题。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">浏览器原型已覆盖 360 × 800、376 × 668、390 × 844、576 × 768、700 × 740 五种尺寸，效果图采用 390 × 844。后续迁入 Unity 时，仍需在实际设备复测安全区与编织手势。</p>
+    </section>
+    <section id="compare">
+      <h2>三版 UI 优化效果图</h2>
+      <p>每版都有图库、编织、收藏三个页面，沿用游戏的英文界面语言以便横向对照。向日葵已织 240 / 720 针，水獭也在编织，姜猫未开始，相机已完成。画布和六个线轴取自该向日葵存档的 Unity 渲染，当前选中 4 号金黄线；界面排版为静态设计。可点击图片查看原尺寸。</p>
+      <figure><a href="three-directions.jpg"><img src="three-directions.jpg" alt="同一组游戏内容的三种视觉方向总览"></a><figcaption>并排比较整体层级、作品占比和操作位置。</figcaption></figure>
+      <div class="wrap"><table class="wide">
+        <thead><tr><th>方向</th><th>适合的体验</th><th>原型中优先检查</th></tr></thead>
+        <tbody>
+          <tr><th><a href="#atlas">A · 手作图录</a></th><td>暖纸、酒红、Baskerville 衬线标题搭配 Rubik 正文，纵向编目。适合希望读作品名、慢慢挑选的玩家。</td><td>长图册纵向浏览的距离。小字号仍用无衬线，核对中文后备字形。</td></tr>
+          <tr><th><a href="#studio">B · 线轴工坊</a></th><td>浅冷绿与森林绿，Rubik 的粗、中、常规字重建立层级，Menlo 用于针数。推荐带接双列网格，延续浏览习惯。</td><td>两列小卡的长标题、小块局部颜色和选中态。上线可用支持等宽数字的正文字体呈现针数。</td></tr>
+          <tr><th><a href="#exhibit">C · 夜间展厅</a></th><td>深靛背景与杏黄动作色，Avenir Next 标题与正文。居中大作品和水平浏览最有利于欣赏纱线细节。</td><td>是否能发现左右滑动，深色环境下暖白画框与细灰针格是否舒适。</td></tr>
+        </tbody>
+      </table></div>
+      <p>以图库“Continue”的实色字色与底色计算，三稿对比度分别为 A 8.86∶1、B 9.13∶1、C 9.36∶1。以上来自设计色值；小字号、选中标记和实际触控范围将在可操作原型中复测。</p>
+      <p>评审采用相同的三个任务：找到向日葵并续织、指出当前线轴、在收藏中找到相机。选定的组合保留 A 的手作视觉和 B 的浏览顺序。</p>
+      <div id="atlas" class="direction"><h3>A · 手作图录</h3><figure><a href="A-atlas.png"><img src="A-atlas.png" loading="lazy" alt="手作图录方向的图库、编织与收藏页面"></a></figure></div>
+      <div id="studio" class="direction"><h3>B · 线轴工坊</h3><figure><a href="B-studio.png"><img src="B-studio.png" loading="lazy" alt="线轴工坊方向的图库、编织与收藏页面"></a></figure></div>
+      <div id="exhibit" class="direction"><h3>C · 夜间展厅</h3><figure><a href="C-exhibit.png"><img src="C-exhibit.png" loading="lazy" alt="夜间展厅方向的图库、编织与收藏页面"></a></figure></div>
+    </section>
+  </main>
+  <footer>项目依据　<a href="../../../Acceptance/2026-12-12/gallery-progress/gallery-three-states.png">当前缩略图三态</a> · <a href="../../../Assets/Editor/FrameworkVerification.cs">现有关卡目录</a> · <a href="../../../Tools/BuildGalleryCollection.py">图片与针格生成</a> · <a href="../../../Packages/com.weavekit.runtime/Runtime/Core/RegionRoutePlanner.cs">运行时连通规则</a></footer>
+</body>
+</html>

@@ -1,0 +1,1047 @@
+{
+  "scope": "Bootstrap local-font preview macOS Player library, five DPR2 viewports. All crops use unmodified ScreenCapture PNGs.",
+  "buildGUID": "e1a339b4af2340edaa3a5db2e23309a9",
+  "baselineSha256": "bc689067bdbfc2ef254c06e99751971fe9816f5e109e80edeaa3098863ea2c96",
+  "views": [
+    {
+      "width": 360,
+      "height": 800,
+      "regions": {
+        "full": {
+          "reference": "comparison/library-360-reference.webp",
+          "actual": "actual/library-360.png",
+          "diff": "comparison/library-360.diff.png",
+          "pixels": 1152000,
+          "differentPixels": 145004,
+          "maxChannelDelta": 221
+        },
+        "heading": {
+          "reference": "comparison/library-360-heading-reference.png",
+          "actual": "comparison/library-360-heading-game.png",
+          "diff": "comparison/library-360-heading-diff.png",
+          "pixels": 57552,
+          "differentPixels": 4081,
+          "maxChannelDelta": 211,
+          "referenceBoxes": [
+            [
+              33,
+              160,
+              687,
+              248
+            ]
+          ]
+        },
+        "categories": {
+          "reference": "comparison/library-360-categories-reference.png",
+          "actual": "comparison/library-360-categories-game.png",
+          "diff": null,
+          "pixels": 60822,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              33,
+              271,
+              687,
+              364
+            ]
+          ]
+        },
+        "hero": {
+          "reference": "comparison/library-360-hero-reference.png",
+          "actual": "comparison/library-360-hero-game.png",
+          "diff": "comparison/library-360-hero-diff.png",
+          "pixels": 217782,
+          "differentPixels": 46405,
+          "maxChannelDelta": 221,
+          "referenceBoxes": [
+            [
+              33,
+              393,
+              687,
+              726
+            ]
+          ]
+        },
+        "card": {
+          "reference": "comparison/library-360-card-reference.png",
+          "actual": "comparison/library-360-card-game.png",
+          "diff": "comparison/library-360-card-diff.png",
+          "pixels": 100489,
+          "differentPixels": 18830,
+          "maxChannelDelta": 207,
+          "referenceBoxes": [
+            [
+              33,
+              836,
+              350,
+              1153
+            ]
+          ]
+        },
+        "nav": {
+          "reference": "comparison/library-360-nav-reference.png",
+          "actual": "comparison/library-360-nav-game.png",
+          "diff": null,
+          "pixels": 96480,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              0,
+              1466,
+              720,
+              1600
+            ]
+          ]
+        },
+        "icons": {
+          "reference": "comparison/library-360-icons-reference.png",
+          "actual": "comparison/library-360-icons-game.png",
+          "diff": null,
+          "pixels": 18228,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              87,
+              1480,
+              185,
+              1542
+            ],
+            [
+              311,
+              1480,
+              409,
+              1542
+            ],
+            [
+              535,
+              1480,
+              633,
+              1542
+            ]
+          ]
+        }
+      },
+      "controls": [
+        {
+          "id": "bootstrap",
+          "detail": "Bootstrap / Home / Library",
+          "passed": true
+        },
+        {
+          "id": "catalog-order",
+          "detail": "level_90000001, level_90000003, level_90000002, level_90000008",
+          "passed": true
+        },
+        {
+          "id": "category-Animals",
+          "detail": "Animal | 2 | level_90000001,level_90000002",
+          "passed": true
+        },
+        {
+          "id": "category-Nature",
+          "detail": "Nature | 1 | level_90000006",
+          "passed": true
+        },
+        {
+          "id": "category-Objects",
+          "detail": "Objects | 1 | level_90000003",
+          "passed": true
+        },
+        {
+          "id": "category-Mandala",
+          "detail": "Mandala | 1 | level_90000008",
+          "passed": true
+        },
+        {
+          "id": "category-All",
+          "detail": "All | 14 | level_90000001,level_90000003,level_90000002,level_90000008,level_90000004,level_90000005,level_90000006,level_90000007,level_90000009,level_90000010,level_90000011,level_90000012,level_90000013,level_90000014",
+          "passed": true
+        },
+        {
+          "id": "settings-open",
+          "detail": "Settings",
+          "passed": true
+        },
+        {
+          "id": "settings-return",
+          "detail": "Library",
+          "passed": true
+        },
+        {
+          "id": "daily",
+          "detail": "December 2026",
+          "passed": true
+        },
+        {
+          "id": "collection",
+          "detail": "1 completed • 2 in progress",
+          "passed": true
+        },
+        {
+          "id": "resume",
+          "detail": "level_90000006 | 240/720",
+          "passed": true
+        },
+        {
+          "id": "card-open",
+          "detail": "level_90000001",
+          "passed": true
+        },
+        {
+          "id": "returned-to-library",
+          "detail": "Home / Library",
+          "passed": true
+        }
+      ],
+      "fontRegular": "macOS CoreText / Baskerville",
+      "fontBold": "macOS CoreText / Baskerville-SemiBold",
+      "nativeMetadata": "actual/library-360.json",
+      "trace": "actual/library-360.interactions.json"
+    },
+    {
+      "width": 376,
+      "height": 668,
+      "regions": {
+        "full": {
+          "reference": "comparison/library-376-reference.webp",
+          "actual": "actual/library-376.png",
+          "diff": "comparison/library-376.diff.png",
+          "pixels": 1004672,
+          "differentPixels": 119367,
+          "maxChannelDelta": 221
+        },
+        "heading": {
+          "reference": "comparison/library-376-heading-reference.png",
+          "actual": "comparison/library-376-heading-game.png",
+          "diff": "comparison/library-376-heading-diff.png",
+          "pixels": 62928,
+          "differentPixels": 3798,
+          "maxChannelDelta": 210,
+          "referenceBoxes": [
+            [
+              34,
+              124,
+              718,
+              216
+            ]
+          ]
+        },
+        "categories": {
+          "reference": "comparison/library-376-categories-reference.png",
+          "actual": "comparison/library-376-categories-game.png",
+          "diff": null,
+          "pixels": 63612,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              34,
+              225,
+              718,
+              318
+            ]
+          ]
+        },
+        "hero": {
+          "reference": "comparison/library-376-hero-reference.png",
+          "actual": "comparison/library-376-hero-game.png",
+          "diff": "comparison/library-376-hero-diff.png",
+          "pixels": 227772,
+          "differentPixels": 50702,
+          "maxChannelDelta": 221,
+          "referenceBoxes": [
+            [
+              34,
+              347,
+              718,
+              680
+            ]
+          ]
+        },
+        "card": {
+          "reference": "comparison/library-376-card-reference.png",
+          "actual": "comparison/library-376-card-game.png",
+          "diff": "comparison/library-376-card-diff.png",
+          "pixels": 98272,
+          "differentPixels": 16106,
+          "maxChannelDelta": 220,
+          "referenceBoxes": [
+            [
+              34,
+              780,
+              366,
+              1076
+            ]
+          ]
+        },
+        "nav": {
+          "reference": "comparison/library-376-nav-reference.png",
+          "actual": "comparison/library-376-nav-game.png",
+          "diff": null,
+          "pixels": 90240,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              0,
+              1216,
+              752,
+              1336
+            ]
+          ]
+        },
+        "icons": {
+          "reference": "comparison/library-376-icons-reference.png",
+          "actual": "comparison/library-376-icons-game.png",
+          "diff": null,
+          "pixels": 18414,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              92,
+              1223,
+              191,
+              1285
+            ],
+            [
+              326,
+              1223,
+              425,
+              1285
+            ],
+            [
+              561,
+              1223,
+              660,
+              1285
+            ]
+          ]
+        }
+      },
+      "controls": [
+        {
+          "id": "bootstrap",
+          "detail": "Bootstrap / Home / Library",
+          "passed": true
+        },
+        {
+          "id": "catalog-order",
+          "detail": "level_90000001, level_90000003, level_90000002, level_90000008",
+          "passed": true
+        },
+        {
+          "id": "category-Animals",
+          "detail": "Animal | 2 | level_90000001,level_90000002",
+          "passed": true
+        },
+        {
+          "id": "category-Nature",
+          "detail": "Nature | 1 | level_90000006",
+          "passed": true
+        },
+        {
+          "id": "category-Objects",
+          "detail": "Objects | 1 | level_90000003",
+          "passed": true
+        },
+        {
+          "id": "category-Mandala",
+          "detail": "Mandala | 1 | level_90000008",
+          "passed": true
+        },
+        {
+          "id": "category-All",
+          "detail": "All | 14 | level_90000001,level_90000003,level_90000002,level_90000008,level_90000004,level_90000005,level_90000006,level_90000007,level_90000009,level_90000010,level_90000011,level_90000012,level_90000013,level_90000014",
+          "passed": true
+        },
+        {
+          "id": "extra-category",
+          "detail": "Food | level_90000010 | gestures=2",
+          "passed": true
+        },
+        {
+          "id": "exit-dialog",
+          "detail": "dialog=(x:46.00, y:485.02, width:660.01, height:365.96), cancel=(x:84.28, y:510.64, width:280.50, height:102.47), leave=(x:387.22, y:510.64, width:280.50, height:102.47)",
+          "passed": true
+        },
+        {
+          "id": "exit-cancel",
+          "detail": "Library",
+          "passed": true
+        },
+        {
+          "id": "completed-card",
+          "detail": "Complete / level_90000003",
+          "passed": true
+        },
+        {
+          "id": "completed-return",
+          "detail": "Library",
+          "passed": true
+        },
+        {
+          "id": "settings-open",
+          "detail": "Settings",
+          "passed": true
+        },
+        {
+          "id": "hide-completed",
+          "detail": "visible cards=13",
+          "passed": true
+        },
+        {
+          "id": "restore-completed",
+          "detail": "visible cards=14",
+          "passed": true
+        },
+        {
+          "id": "settings-return",
+          "detail": "Library",
+          "passed": true
+        },
+        {
+          "id": "daily",
+          "detail": "December 2026",
+          "passed": true
+        },
+        {
+          "id": "collection",
+          "detail": "1 completed • 2 in progress",
+          "passed": true
+        },
+        {
+          "id": "resume",
+          "detail": "level_90000006 | 240/720",
+          "passed": true
+        },
+        {
+          "id": "card-open",
+          "detail": "level_90000001",
+          "passed": true
+        },
+        {
+          "id": "short-scroll",
+          "detail": "gestures=3, normalized=1 to 0, last=level_90000014",
+          "passed": true
+        },
+        {
+          "id": "last-card-open",
+          "detail": "level_90000014",
+          "passed": true
+        },
+        {
+          "id": "restore-scroll",
+          "detail": "last card remains reachable: level_90000014",
+          "passed": true
+        },
+        {
+          "id": "returned-to-library",
+          "detail": "Home / Library",
+          "passed": true
+        }
+      ],
+      "fontRegular": "macOS CoreText / Baskerville",
+      "fontBold": "macOS CoreText / Baskerville-SemiBold",
+      "nativeMetadata": "actual/library-376.json",
+      "trace": "actual/library-376.interactions.json"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "regions": {
+        "full": {
+          "reference": "comparison/library-390-reference.webp",
+          "actual": "actual/library-390.png",
+          "diff": "comparison/library-390.diff.png",
+          "pixels": 1316640,
+          "differentPixels": 156460,
+          "maxChannelDelta": 221
+        },
+        "heading": {
+          "reference": "comparison/library-390-heading-reference.png",
+          "actual": "comparison/library-390-heading-game.png",
+          "diff": "comparison/library-390-heading-diff.png",
+          "pixels": 67968,
+          "differentPixels": 2940,
+          "maxChannelDelta": 210,
+          "referenceBoxes": [
+            [
+              36,
+              160,
+              744,
+              256
+            ]
+          ]
+        },
+        "categories": {
+          "reference": "comparison/library-390-categories-reference.png",
+          "actual": "comparison/library-390-categories-game.png",
+          "diff": null,
+          "pixels": 65844,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              36,
+              279,
+              744,
+              372
+            ]
+          ]
+        },
+        "hero": {
+          "reference": "comparison/library-390-hero-reference.png",
+          "actual": "comparison/library-390-hero-game.png",
+          "diff": "comparison/library-390-hero-diff.png",
+          "pixels": 235764,
+          "differentPixels": 51817,
+          "maxChannelDelta": 221,
+          "referenceBoxes": [
+            [
+              36,
+              401,
+              744,
+              734
+            ]
+          ]
+        },
+        "card": {
+          "reference": "comparison/library-390-card-reference.png",
+          "actual": "comparison/library-390-card-game.png",
+          "diff": "comparison/library-390-card-diff.png",
+          "pixels": 113520,
+          "differentPixels": 20275,
+          "maxChannelDelta": 211,
+          "referenceBoxes": [
+            [
+              36,
+              844,
+              380,
+              1174
+            ]
+          ]
+        },
+        "nav": {
+          "reference": "comparison/library-390-nav-reference.png",
+          "actual": "comparison/library-390-nav-game.png",
+          "diff": null,
+          "pixels": 104520,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              0,
+              1554,
+              780,
+              1688
+            ]
+          ]
+        },
+        "icons": {
+          "reference": "comparison/library-390-icons-reference.png",
+          "actual": "comparison/library-390-icons-game.png",
+          "diff": null,
+          "pixels": 18228,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              97,
+              1568,
+              195,
+              1630
+            ],
+            [
+              341,
+              1568,
+              439,
+              1630
+            ],
+            [
+              585,
+              1568,
+              683,
+              1630
+            ]
+          ]
+        }
+      },
+      "controls": [
+        {
+          "id": "bootstrap",
+          "detail": "Bootstrap / Home / Library",
+          "passed": true
+        },
+        {
+          "id": "catalog-order",
+          "detail": "level_90000001, level_90000003, level_90000002, level_90000008",
+          "passed": true
+        },
+        {
+          "id": "category-Animals",
+          "detail": "Animal | 2 | level_90000001,level_90000002",
+          "passed": true
+        },
+        {
+          "id": "category-Nature",
+          "detail": "Nature | 1 | level_90000006",
+          "passed": true
+        },
+        {
+          "id": "category-Objects",
+          "detail": "Objects | 1 | level_90000003",
+          "passed": true
+        },
+        {
+          "id": "category-Mandala",
+          "detail": "Mandala | 1 | level_90000008",
+          "passed": true
+        },
+        {
+          "id": "category-All",
+          "detail": "All | 14 | level_90000001,level_90000003,level_90000002,level_90000008,level_90000004,level_90000005,level_90000006,level_90000007,level_90000009,level_90000010,level_90000011,level_90000012,level_90000013,level_90000014",
+          "passed": true
+        },
+        {
+          "id": "settings-open",
+          "detail": "Settings",
+          "passed": true
+        },
+        {
+          "id": "settings-return",
+          "detail": "Library",
+          "passed": true
+        },
+        {
+          "id": "daily",
+          "detail": "December 2026",
+          "passed": true
+        },
+        {
+          "id": "collection",
+          "detail": "1 completed • 2 in progress",
+          "passed": true
+        },
+        {
+          "id": "resume",
+          "detail": "level_90000006 | 240/720",
+          "passed": true
+        },
+        {
+          "id": "card-open",
+          "detail": "level_90000001",
+          "passed": true
+        },
+        {
+          "id": "returned-to-library",
+          "detail": "Home / Library",
+          "passed": true
+        }
+      ],
+      "fontRegular": "macOS CoreText / Baskerville",
+      "fontBold": "macOS CoreText / Baskerville-SemiBold",
+      "nativeMetadata": "actual/library-390.json",
+      "trace": "actual/library-390.interactions.json"
+    },
+    {
+      "width": 576,
+      "height": 768,
+      "regions": {
+        "full": {
+          "reference": "comparison/library-576-reference.webp",
+          "actual": "actual/library-576.png",
+          "diff": "comparison/library-576.diff.png",
+          "pixels": 1769472,
+          "differentPixels": 171905,
+          "maxChannelDelta": 220
+        },
+        "heading": {
+          "reference": "comparison/library-576-heading-reference.png",
+          "actual": "comparison/library-576-heading-game.png",
+          "diff": "comparison/library-576-heading-diff.png",
+          "pixels": 116106,
+          "differentPixels": 3825,
+          "maxChannelDelta": 210,
+          "referenceBoxes": [
+            [
+              53,
+              150,
+              1099,
+              261
+            ]
+          ]
+        },
+        "categories": {
+          "reference": "comparison/library-576-categories-reference.png",
+          "actual": "comparison/library-576-categories-game.png",
+          "diff": null,
+          "pixels": 97278,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              53,
+              284,
+              1099,
+              377
+            ]
+          ]
+        },
+        "hero": {
+          "reference": "comparison/library-576-hero-reference.png",
+          "actual": "comparison/library-576-hero-game.png",
+          "diff": "comparison/library-576-hero-diff.png",
+          "pixels": 356686,
+          "differentPixels": 58989,
+          "maxChannelDelta": 220,
+          "referenceBoxes": [
+            [
+              53,
+              406,
+              1099,
+              747
+            ]
+          ]
+        },
+        "card": {
+          "reference": "comparison/library-576-card-reference.png",
+          "actual": "comparison/library-576-card-game.png",
+          "diff": "comparison/library-576-card-diff.png",
+          "pixels": 198531,
+          "differentPixels": 30261,
+          "maxChannelDelta": 200,
+          "referenceBoxes": [
+            [
+              53,
+              857,
+              566,
+              1244
+            ]
+          ]
+        },
+        "nav": {
+          "reference": "comparison/library-576-nav-reference.png",
+          "actual": "comparison/library-576-nav-game.png",
+          "diff": null,
+          "pixels": 154368,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              0,
+              1402,
+              1152,
+              1536
+            ]
+          ]
+        },
+        "icons": {
+          "reference": "comparison/library-576-icons-reference.png",
+          "actual": "comparison/library-576-icons-game.png",
+          "diff": null,
+          "pixels": 18228,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              159,
+              1416,
+              257,
+              1478
+            ],
+            [
+              527,
+              1416,
+              625,
+              1478
+            ],
+            [
+              895,
+              1416,
+              993,
+              1478
+            ]
+          ]
+        }
+      },
+      "controls": [
+        {
+          "id": "bootstrap",
+          "detail": "Bootstrap / Home / Library",
+          "passed": true
+        },
+        {
+          "id": "catalog-order",
+          "detail": "level_90000001, level_90000003, level_90000002, level_90000008",
+          "passed": true
+        },
+        {
+          "id": "category-Animals",
+          "detail": "Animal | 2 | level_90000001,level_90000002",
+          "passed": true
+        },
+        {
+          "id": "category-Nature",
+          "detail": "Nature | 1 | level_90000006",
+          "passed": true
+        },
+        {
+          "id": "category-Objects",
+          "detail": "Objects | 1 | level_90000003",
+          "passed": true
+        },
+        {
+          "id": "category-Mandala",
+          "detail": "Mandala | 1 | level_90000008",
+          "passed": true
+        },
+        {
+          "id": "category-All",
+          "detail": "All | 14 | level_90000001,level_90000003,level_90000002,level_90000008,level_90000004,level_90000005,level_90000006,level_90000007,level_90000009,level_90000010,level_90000011,level_90000012,level_90000013,level_90000014",
+          "passed": true
+        },
+        {
+          "id": "settings-open",
+          "detail": "Settings",
+          "passed": true
+        },
+        {
+          "id": "settings-return",
+          "detail": "Library",
+          "passed": true
+        },
+        {
+          "id": "daily",
+          "detail": "December 2026",
+          "passed": true
+        },
+        {
+          "id": "collection",
+          "detail": "1 completed • 2 in progress",
+          "passed": true
+        },
+        {
+          "id": "resume",
+          "detail": "level_90000006 | 240/720",
+          "passed": true
+        },
+        {
+          "id": "card-open",
+          "detail": "level_90000001",
+          "passed": true
+        },
+        {
+          "id": "returned-to-library",
+          "detail": "Home / Library",
+          "passed": true
+        }
+      ],
+      "fontRegular": "macOS CoreText / Baskerville",
+      "fontBold": "macOS CoreText / Baskerville-SemiBold",
+      "nativeMetadata": "actual/library-576.json",
+      "trace": "actual/library-576.interactions.json"
+    },
+    {
+      "width": 700,
+      "height": 740,
+      "regions": {
+        "full": {
+          "reference": "comparison/library-700-reference.webp",
+          "actual": "actual/library-700.png",
+          "diff": "comparison/library-700.diff.png",
+          "pixels": 2072000,
+          "differentPixels": 151496,
+          "maxChannelDelta": 220
+        },
+        "heading": {
+          "reference": "comparison/library-700-heading-reference.png",
+          "actual": "comparison/library-700-heading-game.png",
+          "diff": "comparison/library-700-heading-diff.png",
+          "pixels": 136308,
+          "differentPixels": 3011,
+          "maxChannelDelta": 210,
+          "referenceBoxes": [
+            [
+              86,
+              150,
+              1314,
+              261
+            ]
+          ]
+        },
+        "categories": {
+          "reference": "comparison/library-700-categories-reference.png",
+          "actual": "comparison/library-700-categories-game.png",
+          "diff": null,
+          "pixels": 114204,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              86,
+              284,
+              1314,
+              377
+            ]
+          ]
+        },
+        "hero": {
+          "reference": "comparison/library-700-hero-reference.png",
+          "actual": "comparison/library-700-hero-game.png",
+          "diff": "comparison/library-700-hero-diff.png",
+          "pixels": 418748,
+          "differentPixels": 63376,
+          "maxChannelDelta": 220,
+          "referenceBoxes": [
+            [
+              86,
+              406,
+              1314,
+              747
+            ]
+          ]
+        },
+        "card": {
+          "reference": "comparison/library-700-card-reference.png",
+          "actual": "comparison/library-700-card-game.png",
+          "diff": "comparison/library-700-card-diff.png",
+          "pixels": 228312,
+          "differentPixels": 27651,
+          "maxChannelDelta": 220,
+          "referenceBoxes": [
+            [
+              86,
+              857,
+              690,
+              1235
+            ]
+          ]
+        },
+        "nav": {
+          "reference": "comparison/library-700-nav-reference.png",
+          "actual": "comparison/library-700-nav-game.png",
+          "diff": null,
+          "pixels": 179560,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              30,
+              1346,
+              1370,
+              1480
+            ]
+          ]
+        },
+        "icons": {
+          "reference": "comparison/library-700-icons-reference.png",
+          "actual": "comparison/library-700-icons-game.png",
+          "diff": null,
+          "pixels": 18414,
+          "differentPixels": 0,
+          "maxChannelDelta": 0,
+          "referenceBoxes": [
+            [
+              220,
+              1360,
+              319,
+              1422
+            ],
+            [
+              650,
+              1360,
+              749,
+              1422
+            ],
+            [
+              1081,
+              1360,
+              1180,
+              1422
+            ]
+          ]
+        }
+      },
+      "controls": [
+        {
+          "id": "bootstrap",
+          "detail": "Bootstrap / Home / Library",
+          "passed": true
+        },
+        {
+          "id": "catalog-order",
+          "detail": "level_90000001, level_90000003, level_90000002, level_90000008",
+          "passed": true
+        },
+        {
+          "id": "category-Animals",
+          "detail": "Animal | 2 | level_90000001,level_90000002",
+          "passed": true
+        },
+        {
+          "id": "category-Nature",
+          "detail": "Nature | 1 | level_90000006",
+          "passed": true
+        },
+        {
+          "id": "category-Objects",
+          "detail": "Objects | 1 | level_90000003",
+          "passed": true
+        },
+        {
+          "id": "category-Mandala",
+          "detail": "Mandala | 1 | level_90000008",
+          "passed": true
+        },
+        {
+          "id": "category-All",
+          "detail": "All | 14 | level_90000001,level_90000003,level_90000002,level_90000008,level_90000004,level_90000005,level_90000006,level_90000007,level_90000009,level_90000010,level_90000011,level_90000012,level_90000013,level_90000014",
+          "passed": true
+        },
+        {
+          "id": "settings-open",
+          "detail": "Settings",
+          "passed": true
+        },
+        {
+          "id": "settings-return",
+          "detail": "Library",
+          "passed": true
+        },
+        {
+          "id": "daily",
+          "detail": "December 2026",
+          "passed": true
+        },
+        {
+          "id": "collection",
+          "detail": "1 completed • 2 in progress",
+          "passed": true
+        },
+        {
+          "id": "resume",
+          "detail": "level_90000006 | 240/720",
+          "passed": true
+        },
+        {
+          "id": "card-open",
+          "detail": "level_90000001",
+          "passed": true
+        },
+        {
+          "id": "returned-to-library",
+          "detail": "Home / Library",
+          "passed": true
+        }
+      ],
+      "fontRegular": "macOS CoreText / Baskerville",
+      "fontBold": "macOS CoreText / Baskerville-SemiBold",
+      "nativeMetadata": "actual/library-700.json",
+      "trace": "actual/library-700.interactions.json"
+    }
+  ]
+}

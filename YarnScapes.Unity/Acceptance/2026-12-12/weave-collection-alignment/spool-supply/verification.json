@@ -1,0 +1,88 @@
+{
+  "source": "Native OSXPlayer, Bootstrap level_90000006. Readback of WoundSpoolGraphic.mainTexture from Metal. Separate opt-in proof changed remainingStitches with a fixed capacity of 100; it did not modify the saved game.",
+  "texture": "128x256 ARGB32 with mipmaps; cached until remaining stitches change",
+  "supplyValues": [
+    100,
+    75,
+    50,
+    25,
+    0,
+    100
+  ],
+  "allSixRecoveredAfterRenderTextureRelease": true,
+  "rgbaThreshold": "The center band (37 <= y < 220) counts pixels whose absolute RGB difference vs an empty reel exceeds 35 on any channel.",
+  "spools": [
+    {
+      "spool": 1,
+      "windingPixels": [
+        17095,
+        15762,
+        12777,
+        9014,
+        0
+      ],
+      "returnToFullRGBABytesIdentical": true,
+      "fullPixelsSha256": "3ac35feab0937adab75fc04d2f920bb122ad5fa5f1ee90e3443c768dd6b59c4b"
+    },
+    {
+      "spool": 2,
+      "windingPixels": [
+        17084,
+        15704,
+        12781,
+        9023,
+        0
+      ],
+      "returnToFullRGBABytesIdentical": true,
+      "fullPixelsSha256": "d23711310f26f736eb14c7313e78c55269dbec89a7e94ff41020a51d8a747994"
+    },
+    {
+      "spool": 3,
+      "windingPixels": [
+        16869,
+        15455,
+        12577,
+        8886,
+        0
+      ],
+      "returnToFullRGBABytesIdentical": true,
+      "fullPixelsSha256": "c44c35d9028d53299dad023c2b3d0254da4fbd2a4a3f7cc5aad510aa18c0f787"
+    },
+    {
+      "spool": 4,
+      "windingPixels": [
+        17086,
+        15776,
+        12761,
+        9001,
+        0
+      ],
+      "returnToFullRGBABytesIdentical": true,
+      "fullPixelsSha256": "ecc3f6f35b0d31b30b5455e062f64aa51313189869e74555f556c35e48d91557"
+    },
+    {
+      "spool": 5,
+      "windingPixels": [
+        16766,
+        15400,
+        12523,
+        8854,
+        0
+      ],
+      "returnToFullRGBABytesIdentical": true,
+      "fullPixelsSha256": "e53650ab33cd39171103d0c3a754adf738e8d6279b8d44502fd94b0139d5e605"
+    },
+    {
+      "spool": 6,
+      "windingPixels": [
+        17085,
+        15728,
+        12758,
+        8998,
+        0
+      ],
+      "returnToFullRGBABytesIdentical": true,
+      "fullPixelsSha256": "5e076f7b8a1511918ee39e4c80f60aca160f9ef15de156a34f41479b5f2ff857"
+    }
+  ]
+}

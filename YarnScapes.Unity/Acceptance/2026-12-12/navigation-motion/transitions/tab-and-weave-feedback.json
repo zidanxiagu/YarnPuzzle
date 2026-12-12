@@ -1,0 +1,76 @@
+{
+  "buildGUID": "0ba360a28e5b40e68058b97d10c40429",
+  "unityVersion": "2022.3.62f2",
+  "scene": "Bootstrap",
+  "logicalViewport": [
+    390,
+    844
+  ],
+  "checks": [
+    {
+      "id": "active-tab-is-idle",
+      "detail": "same scroll instance, 0.3700001 -> 0.3700001",
+      "passed": true
+    },
+    {
+      "id": "active-tab-cancels-away",
+      "detail": "same LibraryScroll, normalized 0.3700001",
+      "passed": true
+    },
+    {
+      "id": "explicit-same-page-refresh",
+      "detail": "old scroll was replaced",
+      "passed": true
+    },
+    {
+      "id": "wrong-ink-fades-in",
+      "detail": "alpha=0.01180053, initial=0",
+      "passed": true
+    },
+    {
+      "id": "repeat-no-flash",
+      "detail": "stable full alpha, single live toast",
+      "passed": true
+    },
+    {
+      "id": "repeat-extends-deadline",
+      "detail": "full alpha at 1.042485 s after second tap",
+      "passed": true
+    },
+    {
+      "id": "timed-fade",
+      "detail": "alpha=0.9760276; age=1.913347",
+      "passed": true
+    },
+    {
+      "id": "expires-in-two-seconds",
+      "detail": "1.996704 s",
+      "passed": true
+    },
+    {
+      "id": "selecting-spool-dismisses",
+      "detail": "fading alpha=0.9483635",
+      "passed": true
+    },
+    {
+      "id": "reserved-region-updates-toast",
+      "detail": "active=1",
+      "passed": true
+    },
+    {
+      "id": "four-active-threads-feedback",
+      "detail": "active=4",
+      "passed": true
+    },
+    {
+      "id": "toast-allows-stitching",
+      "detail": "filled=4",
+      "passed": true
+    },
+    {
+      "id": "exit-removes-toast-and-saves",
+      "detail": "saved=4",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+    "screenshotSHA256": "7500c608fd213925824cf121852fab62dd2008eb3c224f1239b0c784eb80dbdf",
+    "buildGUID": "15e463a8031e44a2a7e1a913fc1c9863",
+    "headingRegular": "macOS CoreText / Baskerville",
+    "headingBold": "macOS CoreText / Baskerville-SemiBold",
+    "labels": [
+        {
+            "id": "BackLabel",
+            "owner": "BackHome",
+            "text": "Library",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 78.0,
+                "y": 19.0,
+                "width": 200.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Number",
+            "owner": "Color_1",
+            "text": "1",
+            "asset": "WarmSpoolFiguresMedium",
+            "ink": "000000FF",
+            "fontSize": 14.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 59.0,
+                "y": 1263.0,
+                "width": 44.0,
+                "height": 44.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_2",
+            "text": "2",
+            "asset": "WarmSpoolFiguresMedium",
+            "ink": "FFFFFFFF",
+            "fontSize": 14.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 177.0,
+                "y": 1263.0,
+                "width": 44.0,
+                "height": 44.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_3",
+            "text": "3",
+            "asset": "WarmSpoolFiguresMedium",
+            "ink": "000000FF",
+            "fontSize": 14.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 295.0,
+                "y": 1263.0,
+                "width": 44.0,
+                "height": 44.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_4",
+            "text": "4",
+            "asset": "WarmSpoolFiguresMedium",
+            "ink": "000000FF",
+            "fontSize": 14.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 413.0,
+                "y": 1263.0,
+                "width": 44.0,
+                "height": 44.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_5",
+            "text": "5",
+            "asset": "WarmSpoolFiguresMedium",
+            "ink": "FFFFFFFF",
+            "fontSize": 14.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 531.0,
+                "y": 1263.0,
+                "width": 44.0,
+                "height": 44.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "Number",
+            "owner": "Color_6",
+            "text": "6",
+            "asset": "WarmSpoolFiguresMedium",
+            "ink": "000000FF",
+            "fontSize": 14.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 649.0,
+                "y": 1263.0,
+                "width": 44.0,
+                "height": 44.0
+            },
+            "isSpool": true
+        },
+        {
+            "id": "DialogMessage",
+            "owner": "DialogBody",
+            "text": "Your stitches are still here. Try saving again.",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 30.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 72.0,
+                "y": 601.0,
+                "width": 608.0,
+                "height": 92.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "DialogTitle",
+            "owner": "DialogBody",
+            "text": "Couldn't save progress",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 54.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 72.0,
+                "y": 515.0,
+                "width": 608.0,
+                "height": 74.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "SelectedSpool",
+            "owner": "PaletteHeader",
+            "text": "Spool 4 selected",
+            "asset": "PageRubik-Regular",
+            "ink": "536258FF",
+            "fontSize": 26.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 389.5999755859375,
+                "y": 1092.8125,
+                "width": 326.4000244140625,
+                "height": 57.1875
+            },
+            "isSpool": false
+        },
+        {
+            "id": "YarnColors",
+            "owner": "PaletteHeader",
+            "text": "Yarn colors",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 52.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 36.0,
+                "y": 1090.8125,
+                "width": 380.79998779296877,
+                "height": 57.1875
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "RetrySave",
+            "text": "Try again",
+            "asset": "PageRubik-Medium",
+            "ink": "FFFFFFFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 412.0,
+                "y": 729.0,
+                "width": 240.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "Caption",
+            "owner": "StayHere",
+            "text": "Stay here",
+            "asset": "PageRubik-Medium",
+            "ink": "26704DFF",
+            "fontSize": 32.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 98.0,
+                "y": 729.0,
+                "width": 240.0,
+                "height": 88.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "StitchProgress",
+            "owner": "WeaveChrome",
+            "text": "271 / 720 stitches",
+            "asset": "WarmProgressFiguresRegular",
+            "ink": "536258FF",
+            "fontSize": 28.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 40.0,
+                "y": 234.53125,
+                "width": 672.0,
+                "height": 34.0
+            },
+            "isSpool": false
+        },
+        {
+            "id": "WeaveTitle",
+            "owner": "WeaveChrome",
+            "text": "Sunflower",
+            "asset": "Baskerville",
+            "ink": "23292500",
+            "fontSize": 79.0,
+            "bounds": {
+                "serializedVersion": "2",
+                "x": 40.0,
+                "y": 128.0,
+                "width": 672.0,
+                "height": 80.53125
+            },
+            "isSpool": false
+        }
+    ],
+    "tray": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 1072.8125,
+        "width": 752.0,
+        "height": 263.1875
+    },
+    "board": {
+        "serializedVersion": "2",
+        "x": 44.0,
+        "y": 334.53125,
+        "width": 664.0,
+        "height": 694.28125
+    }
+}

@@ -1,0 +1,153 @@
+{
+    "captureSHA256": "f5011244e9d390b49ace85b06ae53a50d507b6be8caf89252fc5c36fc7d54864",
+    "buildGUID": "f88ab437d8c24263994899526a2954c6",
+    "page": "save-error",
+    "width": 752,
+    "height": 1336,
+    "controls": [
+        {
+            "id": "BackHome",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 26.0,
+                "y": 19.0,
+                "width": 252.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Color_1",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 26.0,
+                "y": 1168.0,
+                "width": 110.0,
+                "height": 144.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Color_2",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 144.0,
+                "y": 1168.0,
+                "width": 110.0,
+                "height": 144.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Color_3",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 262.0,
+                "y": 1168.0,
+                "width": 110.0,
+                "height": 144.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Color_4",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 380.0,
+                "y": 1168.0,
+                "width": 110.0,
+                "height": 144.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Color_5",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 498.0,
+                "y": 1168.0,
+                "width": 110.0,
+                "height": 144.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "Color_6",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 616.0,
+                "y": 1168.0,
+                "width": 110.0,
+                "height": 144.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DialogBody",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 32.0,
+                "y": 475.0,
+                "width": 688.0,
+                "height": 386.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "GameSettings",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 644.0,
+                "y": 19.0,
+                "width": 88.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "RetrySave",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 384.0,
+                "y": 729.0,
+                "width": 296.0,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "SettingsIcon",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 667.0,
+                "y": 42.0,
+                "width": 42.0,
+                "height": 42.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "StayHere",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 72.0,
+                "y": 729.0,
+                "width": 296.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        }
+    ]
+}

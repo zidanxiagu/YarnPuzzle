@@ -1,0 +1,1857 @@
+{
+  "status": "BLOCKED",
+  "baselineId": "approved-warm-2026-12-12",
+  "requiredCases": 20,
+  "checkedCases": 20,
+  "passedCases": 0,
+  "maxPermittedChannelDelta": 0,
+  "errors": [],
+  "cases": [
+    {
+      "id": "library-360",
+      "expectedPixels": [
+        720,
+        1600
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-library-360.webp",
+      "actual": "actual/library-360.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 1600
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 720.0,
+        "height": 1600.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "progressPercent": 33
+      },
+      "capturedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 33,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false,
+        "libraryRoot": "WarmLibraryCanvas",
+        "regularHeading": "macOS CoreText / Baskerville",
+        "semiboldHeading": "macOS CoreText / Baskerville-SemiBold",
+        "screen": "Home",
+        "tab": "Library",
+        "currentLevel": "",
+        "controls": [
+          "Category_All",
+          "Category_Animal",
+          "Category_Cute",
+          "Category_Emoji",
+          "Category_Faith",
+          "Category_Fantasy",
+          "Category_Fashion",
+          "Category_Festival",
+          "Category_Food",
+          "Category_For You",
+          "Category_House",
+          "Category_Mandala",
+          "Category_Nature",
+          "Category_New",
+          "Category_Objects",
+          "Category_People",
+          "ContinueLast",
+          "LevelCard_level_90000001",
+          "LevelCard_level_90000002",
+          "LevelCard_level_90000003",
+          "LevelCard_level_90000004",
+          "LevelCard_level_90000005",
+          "LevelCard_level_90000006",
+          "LevelCard_level_90000007",
+          "LevelCard_level_90000008",
+          "LevelCard_level_90000009",
+          "LevelCard_level_90000010",
+          "LevelCard_level_90000011",
+          "LevelCard_level_90000012",
+          "LevelCard_level_90000013",
+          "LevelCard_level_90000014",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 14,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 18
+      },
+      "actualPixels": [
+        720,
+        1600
+      ],
+      "pixels": 1152000,
+      "differentPixels": 145004,
+      "maxChannelDelta": 221,
+      "differenceBounds": [
+        33,
+        71,
+        720,
+        1466
+      ],
+      "difference": "difference/library-360.diff.png",
+      "passed": false
+    },
+    {
+      "id": "daily-360",
+      "expectedPixels": [
+        720,
+        1600
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-daily-360.webp",
+      "actual": "actual/daily-360.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 1600
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 720.0,
+        "height": 1600.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "empty": true
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "No artwork scheduled",
+        "month": "December 2026",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": true,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Home",
+        "tab": "Daily",
+        "currentLevel": "",
+        "controls": [
+          "BrowseLibrary",
+          "OpenDailyCalendar",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 0,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        720,
+        1600
+      ],
+      "pixels": 1152000,
+      "differentPixels": 25661,
+      "maxChannelDelta": 219,
+      "differenceBounds": [
+        33,
+        71,
+        687,
+        781
+      ],
+      "difference": "difference/daily-360.diff.png",
+      "passed": false
+    },
+    {
+      "id": "collection-360",
+      "expectedPixels": [
+        720,
+        1600
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-collection-360.webp",
+      "actual": "actual/collection-360.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 1600
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 720.0,
+        "height": 1600.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "group": "completed",
+        "completedCount": 1
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "completed",
+        "summary": "1 finished piece",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 1,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Home",
+        "tab": "My",
+        "currentLevel": "",
+        "controls": [
+          "BrowseLibrary",
+          "LevelCard_level_90000003",
+          "MyCompleted",
+          "MyInProgress",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 1,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        720,
+        1600
+      ],
+      "pixels": 1152000,
+      "differentPixels": 113455,
+      "maxChannelDelta": 220,
+      "differenceBounds": [
+        33,
+        71,
+        687,
+        1207
+      ],
+      "difference": "difference/collection-360.diff.png",
+      "passed": false
+    },
+    {
+      "id": "weave-360",
+      "expectedPixels": [
+        720,
+        1600
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-weave-360.webp",
+      "actual": "actual/weave-360.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 1600
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 720.0,
+        "height": 1600.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "title": "Sunflower",
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341"
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "Sunflower",
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "empty": false,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Playing",
+        "tab": "Library",
+        "currentLevel": "level_90000006",
+        "controls": [
+          "BackHome",
+          "Color_1",
+          "Color_2",
+          "Color_3",
+          "Color_4",
+          "Color_5",
+          "Color_6",
+          "GameSettings"
+        ],
+        "listed": 14,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        720,
+        1600
+      ],
+      "pixels": 1152000,
+      "differentPixels": 212163,
+      "maxChannelDelta": 246,
+      "differenceBounds": [
+        0,
+        74,
+        720,
+        1568
+      ],
+      "difference": "difference/weave-360.diff.png",
+      "passed": false
+    },
+    {
+      "id": "library-376",
+      "expectedPixels": [
+        752,
+        1336
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-library-376.webp",
+      "actual": "actual/library-376.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 752,
+        "height": 1336
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 752.0,
+        "height": 1336.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "progressPercent": 33
+      },
+      "capturedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 33,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false,
+        "libraryRoot": "WarmLibraryCanvas",
+        "regularHeading": "macOS CoreText / Baskerville",
+        "semiboldHeading": "macOS CoreText / Baskerville-SemiBold",
+        "screen": "Home",
+        "tab": "Library",
+        "currentLevel": "level_90000002",
+        "controls": [
+          "Category_All",
+          "Category_Animal",
+          "Category_Cute",
+          "Category_Emoji",
+          "Category_Faith",
+          "Category_Fantasy",
+          "Category_Fashion",
+          "Category_Festival",
+          "Category_Food",
+          "Category_For You",
+          "Category_House",
+          "Category_Mandala",
+          "Category_Nature",
+          "Category_New",
+          "Category_Objects",
+          "Category_People",
+          "ContinueLast",
+          "LevelCard_level_90000001",
+          "LevelCard_level_90000002",
+          "LevelCard_level_90000003",
+          "LevelCard_level_90000004",
+          "LevelCard_level_90000005",
+          "LevelCard_level_90000006",
+          "LevelCard_level_90000007",
+          "LevelCard_level_90000008",
+          "LevelCard_level_90000009",
+          "LevelCard_level_90000010",
+          "LevelCard_level_90000011",
+          "LevelCard_level_90000012",
+          "LevelCard_level_90000013",
+          "LevelCard_level_90000014",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 14,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 18
+      },
+      "actualPixels": [
+        752,
+        1336
+      ],
+      "pixels": 1004672,
+      "differentPixels": 119367,
+      "maxChannelDelta": 221,
+      "differenceBounds": [
+        34,
+        42,
+        752,
+        1216
+      ],
+      "difference": "difference/library-376.diff.png",
+      "passed": false
+    },
+    {
+      "id": "daily-376",
+      "expectedPixels": [
+        752,
+        1336
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-daily-376.webp",
+      "actual": "actual/daily-376.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 752,
+        "height": 1336
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 752.0,
+        "height": 1336.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "empty": true
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "No artwork scheduled",
+        "month": "December 2026",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": true,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Home",
+        "tab": "Daily",
+        "currentLevel": "level_90000002",
+        "controls": [
+          "BrowseLibrary",
+          "OpenDailyCalendar",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 0,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        752,
+        1336
+      ],
+      "pixels": 1004672,
+      "differentPixels": 26683,
+      "maxChannelDelta": 220,
+      "differenceBounds": [
+        34,
+        42,
+        718,
+        700
+      ],
+      "difference": "difference/daily-376.diff.png",
+      "passed": false
+    },
+    {
+      "id": "collection-376",
+      "expectedPixels": [
+        752,
+        1336
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-collection-376.webp",
+      "actual": "actual/collection-376.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 752,
+        "height": 1336
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 752.0,
+        "height": 1336.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "group": "completed",
+        "completedCount": 1
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "completed",
+        "summary": "1 finished piece",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 1,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Home",
+        "tab": "My",
+        "currentLevel": "level_90000002",
+        "controls": [
+          "BrowseLibrary",
+          "LevelCard_level_90000003",
+          "MyCompleted",
+          "MyInProgress",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 1,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        752,
+        1336
+      ],
+      "pixels": 1004672,
+      "differentPixels": 86164,
+      "maxChannelDelta": 220,
+      "differenceBounds": [
+        34,
+        42,
+        718,
+        1108
+      ],
+      "difference": "difference/collection-376.diff.png",
+      "passed": false
+    },
+    {
+      "id": "weave-376",
+      "expectedPixels": [
+        752,
+        1336
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-weave-376.webp",
+      "actual": "actual/weave-376.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 752,
+        "height": 1336
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 752.0,
+        "height": 1336.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "title": "Sunflower",
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341"
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "Sunflower",
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "empty": false,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Playing",
+        "tab": "Library",
+        "currentLevel": "level_90000006",
+        "controls": [
+          "BackHome",
+          "Color_1",
+          "Color_2",
+          "Color_3",
+          "Color_4",
+          "Color_5",
+          "Color_6",
+          "GameSettings"
+        ],
+        "listed": 14,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        752,
+        1336
+      ],
+      "pixels": 1004672,
+      "differentPixels": 224588,
+      "maxChannelDelta": 246,
+      "differenceBounds": [
+        0,
+        45,
+        752,
+        1310
+      ],
+      "difference": "difference/weave-376.diff.png",
+      "passed": false
+    },
+    {
+      "id": "library-390",
+      "expectedPixels": [
+        780,
+        1688
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-library-390.webp",
+      "actual": "actual/library-390.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 780,
+        "height": 1688
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 780.0,
+        "height": 1688.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "progressPercent": 33
+      },
+      "capturedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 33,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false,
+        "libraryRoot": "WarmLibraryCanvas",
+        "regularHeading": "macOS CoreText / Baskerville",
+        "semiboldHeading": "macOS CoreText / Baskerville-SemiBold",
+        "screen": "Home",
+        "tab": "Library",
+        "currentLevel": "level_90000002",
+        "controls": [
+          "Category_All",
+          "Category_Animal",
+          "Category_Cute",
+          "Category_Emoji",
+          "Category_Faith",
+          "Category_Fantasy",
+          "Category_Fashion",
+          "Category_Festival",
+          "Category_Food",
+          "Category_For You",
+          "Category_House",
+          "Category_Mandala",
+          "Category_Nature",
+          "Category_New",
+          "Category_Objects",
+          "Category_People",
+          "ContinueLast",
+          "LevelCard_level_90000001",
+          "LevelCard_level_90000002",
+          "LevelCard_level_90000003",
+          "LevelCard_level_90000004",
+          "LevelCard_level_90000005",
+          "LevelCard_level_90000006",
+          "LevelCard_level_90000007",
+          "LevelCard_level_90000008",
+          "LevelCard_level_90000009",
+          "LevelCard_level_90000010",
+          "LevelCard_level_90000011",
+          "LevelCard_level_90000012",
+          "LevelCard_level_90000013",
+          "LevelCard_level_90000014",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 14,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 18
+      },
+      "actualPixels": [
+        780,
+        1688
+      ],
+      "pixels": 1316640,
+      "differentPixels": 156460,
+      "maxChannelDelta": 221,
+      "differenceBounds": [
+        36,
+        0,
+        780,
+        1522
+      ],
+      "difference": "difference/library-390.diff.png",
+      "passed": false
+    },
+    {
+      "id": "daily-390",
+      "expectedPixels": [
+        780,
+        1688
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-daily-390.webp",
+      "actual": "actual/daily-390.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 780,
+        "height": 1688
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 780.0,
+        "height": 1688.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "empty": true
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "No artwork scheduled",
+        "month": "December 2026",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": true,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Home",
+        "tab": "Daily",
+        "currentLevel": "level_90000002",
+        "controls": [
+          "BrowseLibrary",
+          "OpenDailyCalendar",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 0,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        780,
+        1688
+      ],
+      "pixels": 1316640,
+      "differentPixels": 26092,
+      "maxChannelDelta": 220,
+      "differenceBounds": [
+        36,
+        72,
+        744,
+        739
+      ],
+      "difference": "difference/daily-390.diff.png",
+      "passed": false
+    },
+    {
+      "id": "collection-390",
+      "expectedPixels": [
+        780,
+        1688
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-collection-390.webp",
+      "actual": "actual/collection-390.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 780,
+        "height": 1688
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 780.0,
+        "height": 1688.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "group": "completed",
+        "completedCount": 1
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "completed",
+        "summary": "1 finished piece",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 1,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Home",
+        "tab": "My",
+        "currentLevel": "level_90000002",
+        "controls": [
+          "BrowseLibrary",
+          "LevelCard_level_90000003",
+          "MyCompleted",
+          "MyInProgress",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 1,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        780,
+        1688
+      ],
+      "pixels": 1316640,
+      "differentPixels": 122237,
+      "maxChannelDelta": 220,
+      "differenceBounds": [
+        36,
+        72,
+        744,
+        1237
+      ],
+      "difference": "difference/collection-390.diff.png",
+      "passed": false
+    },
+    {
+      "id": "weave-390",
+      "expectedPixels": [
+        780,
+        1688
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-weave-390.webp",
+      "actual": "actual/weave-390.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 780,
+        "height": 1688
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 780.0,
+        "height": 1688.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "title": "Sunflower",
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341"
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "Sunflower",
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "empty": false,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Playing",
+        "tab": "Library",
+        "currentLevel": "level_90000006",
+        "controls": [
+          "BackHome",
+          "Color_1",
+          "Color_2",
+          "Color_3",
+          "Color_4",
+          "Color_5",
+          "Color_6",
+          "GameSettings"
+        ],
+        "listed": 14,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        780,
+        1688
+      ],
+      "pixels": 1316640,
+      "differentPixels": 246846,
+      "maxChannelDelta": 245,
+      "differenceBounds": [
+        0,
+        75,
+        780,
+        1658
+      ],
+      "difference": "difference/weave-390.diff.png",
+      "passed": false
+    },
+    {
+      "id": "library-576",
+      "expectedPixels": [
+        1152,
+        1536
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-library-576.webp",
+      "actual": "actual/library-576.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1152,
+        "height": 1536
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1152.0,
+        "height": 1536.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "progressPercent": 33
+      },
+      "capturedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 33,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false,
+        "libraryRoot": "WarmLibraryCanvas",
+        "regularHeading": "macOS CoreText / Baskerville",
+        "semiboldHeading": "macOS CoreText / Baskerville-SemiBold",
+        "screen": "Home",
+        "tab": "Library",
+        "currentLevel": "level_90000002",
+        "controls": [
+          "Category_All",
+          "Category_Animal",
+          "Category_Cute",
+          "Category_Emoji",
+          "Category_Faith",
+          "Category_Fantasy",
+          "Category_Fashion",
+          "Category_Festival",
+          "Category_Food",
+          "Category_For You",
+          "Category_House",
+          "Category_Mandala",
+          "Category_Nature",
+          "Category_New",
+          "Category_Objects",
+          "Category_People",
+          "ContinueLast",
+          "LevelCard_level_90000001",
+          "LevelCard_level_90000002",
+          "LevelCard_level_90000003",
+          "LevelCard_level_90000004",
+          "LevelCard_level_90000005",
+          "LevelCard_level_90000006",
+          "LevelCard_level_90000007",
+          "LevelCard_level_90000008",
+          "LevelCard_level_90000009",
+          "LevelCard_level_90000010",
+          "LevelCard_level_90000011",
+          "LevelCard_level_90000012",
+          "LevelCard_level_90000013",
+          "LevelCard_level_90000014",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 14,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 18
+      },
+      "actualPixels": [
+        1152,
+        1536
+      ],
+      "pixels": 1769472,
+      "differentPixels": 171905,
+      "maxChannelDelta": 220,
+      "differenceBounds": [
+        53,
+        66,
+        1152,
+        1402
+      ],
+      "difference": "difference/library-576.diff.png",
+      "passed": false
+    },
+    {
+      "id": "daily-576",
+      "expectedPixels": [
+        1152,
+        1536
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-daily-576.webp",
+      "actual": "actual/daily-576.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1152,
+        "height": 1536
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1152.0,
+        "height": 1536.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "empty": true
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "No artwork scheduled",
+        "month": "December 2026",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": true,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Home",
+        "tab": "Daily",
+        "currentLevel": "level_90000002",
+        "controls": [
+          "BrowseLibrary",
+          "OpenDailyCalendar",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 0,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        1152,
+        1536
+      ],
+      "pixels": 1769472,
+      "differentPixels": 29337,
+      "maxChannelDelta": 220,
+      "differenceBounds": [
+        53,
+        66,
+        1099,
+        744
+      ],
+      "difference": "difference/daily-576.diff.png",
+      "passed": false
+    },
+    {
+      "id": "collection-576",
+      "expectedPixels": [
+        1152,
+        1536
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-collection-576.webp",
+      "actual": "actual/collection-576.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1152,
+        "height": 1536
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1152.0,
+        "height": 1536.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "group": "completed",
+        "completedCount": 1
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "completed",
+        "summary": "1 finished piece",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 1,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Home",
+        "tab": "My",
+        "currentLevel": "level_90000002",
+        "controls": [
+          "BrowseLibrary",
+          "LevelCard_level_90000003",
+          "MyCompleted",
+          "MyInProgress",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 1,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        1152,
+        1536
+      ],
+      "pixels": 1769472,
+      "differentPixels": 105513,
+      "maxChannelDelta": 220,
+      "differenceBounds": [
+        53,
+        66,
+        1099,
+        1203
+      ],
+      "difference": "difference/collection-576.diff.png",
+      "passed": false
+    },
+    {
+      "id": "weave-576",
+      "expectedPixels": [
+        1152,
+        1536
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-weave-576.webp",
+      "actual": "actual/weave-576.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1152,
+        "height": 1536
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1152.0,
+        "height": 1536.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "title": "Sunflower",
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341"
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "Sunflower",
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "empty": false,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Playing",
+        "tab": "Library",
+        "currentLevel": "level_90000006",
+        "controls": [
+          "BackHome",
+          "Color_1",
+          "Color_2",
+          "Color_3",
+          "Color_4",
+          "Color_5",
+          "Color_6",
+          "GameSettings"
+        ],
+        "listed": 14,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        1152,
+        1536
+      ],
+      "pixels": 1769472,
+      "differentPixels": 325644,
+      "maxChannelDelta": 245,
+      "differenceBounds": [
+        0,
+        69,
+        1152,
+        1506
+      ],
+      "difference": "difference/weave-576.diff.png",
+      "passed": false
+    },
+    {
+      "id": "library-700",
+      "expectedPixels": [
+        1400,
+        1480
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-library-700.webp",
+      "actual": "actual/library-700.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1400,
+        "height": 1480
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1400.0,
+        "height": 1480.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "progressPercent": 33
+      },
+      "capturedState": {
+        "category": "All",
+        "resumeTitle": "Sunflower",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 33,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false,
+        "libraryRoot": "WarmLibraryCanvas",
+        "regularHeading": "macOS CoreText / Baskerville",
+        "semiboldHeading": "macOS CoreText / Baskerville-SemiBold",
+        "screen": "Home",
+        "tab": "Library",
+        "currentLevel": "level_90000002",
+        "controls": [
+          "Category_All",
+          "Category_Animal",
+          "Category_Cute",
+          "Category_Emoji",
+          "Category_Faith",
+          "Category_Fantasy",
+          "Category_Fashion",
+          "Category_Festival",
+          "Category_Food",
+          "Category_For You",
+          "Category_House",
+          "Category_Mandala",
+          "Category_Nature",
+          "Category_New",
+          "Category_Objects",
+          "Category_People",
+          "ContinueLast",
+          "LevelCard_level_90000001",
+          "LevelCard_level_90000002",
+          "LevelCard_level_90000003",
+          "LevelCard_level_90000004",
+          "LevelCard_level_90000005",
+          "LevelCard_level_90000006",
+          "LevelCard_level_90000007",
+          "LevelCard_level_90000008",
+          "LevelCard_level_90000009",
+          "LevelCard_level_90000010",
+          "LevelCard_level_90000011",
+          "LevelCard_level_90000012",
+          "LevelCard_level_90000013",
+          "LevelCard_level_90000014",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 14,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 18
+      },
+      "actualPixels": [
+        1400,
+        1480
+      ],
+      "pixels": 2072000,
+      "differentPixels": 151496,
+      "maxChannelDelta": 220,
+      "differenceBounds": [
+        86,
+        65,
+        1370,
+        1346
+      ],
+      "difference": "difference/library-700.diff.png",
+      "passed": false
+    },
+    {
+      "id": "daily-700",
+      "expectedPixels": [
+        1400,
+        1480
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-daily-700.webp",
+      "actual": "actual/daily-700.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1400,
+        "height": 1480
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1400.0,
+        "height": 1480.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "empty": true
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "No artwork scheduled",
+        "month": "December 2026",
+        "group": "",
+        "summary": "",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": true,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Home",
+        "tab": "Daily",
+        "currentLevel": "level_90000002",
+        "controls": [
+          "BrowseLibrary",
+          "OpenDailyCalendar",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 0,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        1400,
+        1480
+      ],
+      "pixels": 2072000,
+      "differentPixels": 27010,
+      "maxChannelDelta": 220,
+      "differenceBounds": [
+        86,
+        65,
+        1314,
+        744
+      ],
+      "difference": "difference/daily-700.diff.png",
+      "passed": false
+    },
+    {
+      "id": "collection-700",
+      "expectedPixels": [
+        1400,
+        1480
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-collection-700.webp",
+      "actual": "actual/collection-700.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1400,
+        "height": 1480
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1400.0,
+        "height": 1480.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "group": "completed",
+        "completedCount": 1
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "completed",
+        "summary": "1 finished piece",
+        "title": "",
+        "levelId": "",
+        "filledIndicesSha256": "",
+        "progressPercent": 0,
+        "completedCount": 1,
+        "filled": 0,
+        "total": 0,
+        "selectedSpool": 0,
+        "empty": false,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Home",
+        "tab": "My",
+        "currentLevel": "level_90000002",
+        "controls": [
+          "BrowseLibrary",
+          "LevelCard_level_90000003",
+          "MyCompleted",
+          "MyInProgress",
+          "OpenSettings",
+          "TabDaily",
+          "TabLibrary",
+          "TabMy"
+        ],
+        "listed": 1,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        1400,
+        1480
+      ],
+      "pixels": 2072000,
+      "differentPixels": 97007,
+      "maxChannelDelta": 220,
+      "differenceBounds": [
+        86,
+        65,
+        1314,
+        1189
+      ],
+      "difference": "difference/collection-700.diff.png",
+      "passed": false
+    },
+    {
+      "id": "weave-700",
+      "expectedPixels": [
+        1400,
+        1480
+      ],
+      "errors": [
+        "pixels differ"
+      ],
+      "reference": "reference/warm-weave-700.webp",
+      "actual": "actual/weave-700.png",
+      "expectedSafeArea": {
+        "x": 0,
+        "y": 0,
+        "width": 1400,
+        "height": 1480
+      },
+      "capturedSafeArea": {
+        "serializedVersion": "2",
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1400.0,
+        "height": 1480.0
+      },
+      "unityVersion": "2022.3.62f2",
+      "buildGUID": "62b48a7076a1424bbd596351e629c62c",
+      "expectedState": {
+        "title": "Sunflower",
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341"
+      },
+      "capturedState": {
+        "category": "",
+        "resumeTitle": "",
+        "status": "",
+        "month": "",
+        "group": "",
+        "summary": "",
+        "title": "Sunflower",
+        "levelId": "level_90000006",
+        "filledIndicesSha256": "1c051cdc78f39f19fa384c7fd4c1d7d827675e0c6096f6674caf1d775103c341",
+        "progressPercent": 0,
+        "completedCount": 0,
+        "filled": 240,
+        "total": 720,
+        "selectedSpool": 4,
+        "empty": false,
+        "libraryRoot": "",
+        "regularHeading": "",
+        "semiboldHeading": "",
+        "screen": "Playing",
+        "tab": "Library",
+        "currentLevel": "level_90000006",
+        "controls": [
+          "BackHome",
+          "Color_1",
+          "Color_2",
+          "Color_3",
+          "Color_4",
+          "Color_5",
+          "Color_6",
+          "GameSettings"
+        ],
+        "listed": 14,
+        "savedLevels": 3,
+        "musicEnabled": true,
+        "soundEnabled": true,
+        "noticesSaveError": false,
+        "nativeHeadingLayers": 0
+      },
+      "actualPixels": [
+        1400,
+        1480
+      ],
+      "pixels": 2072000,
+      "differentPixels": 288508,
+      "maxChannelDelta": 246,
+      "differenceBounds": [
+        30,
+        68,
+        1370,
+        1450
+      ],
+      "difference": "difference/weave-700.diff.png",
+      "passed": false
+    }
+  ],
+  "baselineSha256": "bc689067bdbfc2ef254c06e99751971fe9816f5e109e80edeaa3098863ea2c96"
+}

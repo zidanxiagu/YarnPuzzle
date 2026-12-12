@@ -1,0 +1,153 @@
+{
+    "captureSHA256": "59393b2bab09dde3670c92825f32ba38f419b0ea5074e25f47a7bb5aa46db3d6",
+    "buildGUID": "d678010448b14b30802b622a50745a65",
+    "page": "replay-confirm",
+    "width": 752,
+    "height": 1336,
+    "controls": [
+        {
+            "id": "CompleteBack",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 20.71875,
+                "y": 19.0,
+                "width": 252.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "CompleteHome",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 34.71875,
+                "y": 959.6512451171875,
+                "width": 682.5625,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "DialogBody",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 32.0,
+                "y": 508.0,
+                "width": 688.0,
+                "height": 320.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "DialogCancel",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 72.0,
+                "y": 696.0,
+                "width": 296.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "DialogConfirm",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 384.0,
+                "y": 696.0,
+                "width": 296.0,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": true
+        },
+        {
+            "id": "NextArtwork",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 34.71875,
+                "y": 1069.6512451171875,
+                "width": 333.28125,
+                "height": 92.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "OpenSettings",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 645.28125,
+                "y": 15.0,
+                "width": 96.0,
+                "height": 96.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "ReplayArtwork",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 384.0,
+                "y": 1069.6512451171875,
+                "width": 333.28125,
+                "height": 88.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "SettingsIcon",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 663.28125,
+                "y": 33.0,
+                "width": 60.0,
+                "height": 60.0
+            },
+            "button": false,
+            "reachable": false
+        },
+        {
+            "id": "TabDaily",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 258.65625,
+                "y": 1218.0,
+                "width": 234.65625,
+                "height": 112.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "TabLibrary",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 24.0,
+                "y": 1218.0,
+                "width": 234.65625,
+                "height": 112.0
+            },
+            "button": true,
+            "reachable": false
+        },
+        {
+            "id": "TabMy",
+            "pixels": {
+                "serializedVersion": "2",
+                "x": 493.3125,
+                "y": 1218.0,
+                "width": 234.6875,
+                "height": 112.0
+            },
+            "button": true,
+            "reachable": false
+        }
+    ]
+}

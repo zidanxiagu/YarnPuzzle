@@ -189,20 +189,28 @@ def make_definition(entry: dict, level_id: str, finished_path: Path, source_png:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--catalog", default="../Assets/Original/level_catalog.json")
-    parser.add_argument("--asset-dir", default="../Assets/Resources/LevelImages/Local")
-    parser.add_argument("--levels-dir", default="../Assets/Resources/Levels")
-    parser.add_argument("--manifest", default="../Assets/Original/recovered_level_manifest.json")
-    parser.add_argument("--runtime-catalog", default="../Assets/Resources/Levels/level_catalog.json")
+    from BuildGalleryCollection import build, LEVELS, PROJECT
+    parser = argparse.ArgumentParser(description="Build the current gallery, or extract the original charts into an explicit archive.")
+    parser.add_argument("--catalog", default=PROJECT / "Assets/Original/level_catalog.json")
+    parser.add_argument("--asset-dir", help="Recovered Local images directory of the archive")
+    parser.add_argument("--levels-dir", help="Output directory of the archived charts")
+    parser.add_argument("--manifest", help="Archive manifest output")
+    parser.add_argument("--runtime-catalog", help="Write a separate historical APK catalog instead of building the active gallery")
     parser.add_argument("--overwrite", action="store_true")
     args = parser.parse_args()
 
+    if args.runtime_catalog is None or Path(args.runtime_catalog).resolve() == LEVELS / "level_catalog.json":
+        build()
+        return
+
     catalog_path = Path(args.catalog).resolve()
-    asset_dir = Path(args.asset_dir).resolve()
-    levels_dir = Path(args.levels_dir).resolve()
-    manifest_path = Path(args.manifest).resolve()
     runtime_catalog_path = Path(args.runtime_catalog).resolve()
+    levels_dir = Path(args.levels_dir or runtime_catalog_path.parent).resolve()
+    asset_dir = Path(args.asset_dir or levels_dir.parent / "LevelImages/Local").resolve()
+    manifest_path = Path(args.manifest or levels_dir.parent / "recovered_level_manifest.json").resolve()
+    active_assets = PROJECT / "Assets"
+    if any(p == active_assets or active_assets in p.parents for p in (asset_dir, levels_dir, manifest_path, runtime_catalog_path)):
+        parser.error("Historical chart outputs must be outside the Unity Assets tree.")
     asset_dir.mkdir(parents=True, exist_ok=True)
     levels_dir.mkdir(parents=True, exist_ok=True)
 
@@ -247,7 +255,7 @@ def main() -> None:
             "paletteCount": len(definition.get("palette", palette if 'palette' in locals() else [])),
             "paintableCells": sum(v >= 0 for v in definition.get("cells", cells if 'cells' in locals() else [])),
             "pixelMapSha256": hashlib.sha256(finished.read_bytes()).hexdigest(),
-            "levelJson": str(level_json.relative_to(catalog_path.parents[1])).replace("\\", "/"),
+            "levelJson": level_json.relative_to(levels_dir.parent).as_posix(),
         })
 
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
@@ -262,17 +270,27 @@ def main() -> None:
     write_text_meta(manifest_path)
 
     runtime_catalog_path.parent.mkdir(parents=True, exist_ok=True)
+    runtime_levels = [{
+        "levelId": item["levelResource"].split("/")[-1],
+        "displayName": item["displayName"],
+        "groupCategory": item["groupCategory"],
+        "categories": item["categories"],
+        "sourceResource": item["sourceResource"],
+        "finishedResource": item["finishedResource"],
+        "unfilledResource": item["unfilledResource"],
+    } for item in manifest]
+    # Keep authored background dyes and original knit charts when refreshing the APK entries.
+    if runtime_catalog_path.exists():
+        by_id = {e["levelId"]: e for e in runtime_levels}
+        prior = json.loads(runtime_catalog_path.read_text(encoding="utf-8-sig"))
+        for position, entry in enumerate(prior["levels"]):
+            current = by_id.get(entry["levelId"])
+            if current is not None and entry.get("backgroundYarn"):
+                current["backgroundYarn"] = entry["backgroundYarn"]
+            elif current is None and entry.get("sourceResource", "").startswith("LevelArtwork/Approved/"):
+                runtime_levels.insert(position, entry)
     runtime_catalog_path.write_text(json.dumps({
-        "schemaVersion": 1,
-        "levels": [{
-            "levelId": item["levelResource"].split("/")[-1],
-            "displayName": item["displayName"],
-            "groupCategory": item["groupCategory"],
-            "categories": item["categories"],
-            "sourceResource": item["sourceResource"],
-            "finishedResource": item["finishedResource"],
-            "unfilledResource": item["unfilledResource"],
-        } for item in manifest],
+        "schemaVersion": 1, "levels": runtime_levels,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     write_text_meta(runtime_catalog_path)
     print(json.dumps({

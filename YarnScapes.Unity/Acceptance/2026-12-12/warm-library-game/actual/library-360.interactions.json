@@ -1,0 +1,100 @@
+{
+    "scene": "Bootstrap",
+    "buildGUID": "e1a339b4af2340edaa3a5db2e23309a9",
+    "unityVersion": "2022.3.62f2",
+    "development": false,
+    "localFontPreview": true,
+    "rootVisible": true,
+    "logicalWidth": 360,
+    "logicalHeight": 800,
+    "checks": [
+        {
+            "id": "bootstrap",
+            "detail": "Bootstrap / Home / Library",
+            "passed": true
+        },
+        {
+            "id": "catalog-order",
+            "detail": "level_90000001, level_90000003, level_90000002, level_90000008",
+            "passed": true
+        },
+        {
+            "id": "category-Animals",
+            "detail": "Animal | 2 | level_90000001,level_90000002",
+            "passed": true
+        },
+        {
+            "id": "category-Nature",
+            "detail": "Nature | 1 | level_90000006",
+            "passed": true
+        },
+        {
+            "id": "category-Objects",
+            "detail": "Objects | 1 | level_90000003",
+            "passed": true
+        },
+        {
+            "id": "category-Mandala",
+            "detail": "Mandala | 1 | level_90000008",
+            "passed": true
+        },
+        {
+            "id": "category-All",
+            "detail": "All | 14 | level_90000001,level_90000003,level_90000002,level_90000008,level_90000004,level_90000005,level_90000006,level_90000007,level_90000009,level_90000010,level_90000011,level_90000012,level_90000013,level_90000014",
+            "passed": true
+        },
+        {
+            "id": "settings-open",
+            "detail": "Settings",
+            "passed": true
+        },
+        {
+            "id": "settings-return",
+            "detail": "Library",
+            "passed": true
+        },
+        {
+            "id": "daily",
+            "detail": "December 2026",
+            "passed": true
+        },
+        {
+            "id": "collection",
+            "detail": "1 completed • 2 in progress",
+            "passed": true
+        },
+        {
+            "id": "resume",
+            "detail": "level_90000006 | 240/720",
+            "passed": true
+        },
+        {
+            "id": "card-open",
+            "detail": "level_90000001",
+            "passed": true
+        },
+        {
+            "id": "returned-to-library",
+            "detail": "Home / Library",
+            "passed": true
+        }
+    ],
+    "cardsAtStartup": [
+        "level_90000001",
+        "level_90000003",
+        "level_90000002",
+        "level_90000008",
+        "level_90000004",
+        "level_90000005",
+        "level_90000006",
+        "level_90000007",
+        "level_90000009",
+        "level_90000010",
+        "level_90000011",
+        "level_90000012",
+        "level_90000013",
+        "level_90000014"
+    ],
+    "regularFont": "macOS CoreText / Baskerville",
+    "boldFont": "macOS CoreText / Baskerville-SemiBold"
+}

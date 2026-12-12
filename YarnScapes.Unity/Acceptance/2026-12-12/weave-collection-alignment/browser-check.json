@@ -1,0 +1,57 @@
+{
+  "cases": 105,
+  "linkedImages": 80,
+  "checks": [
+    {
+      "page": "weave",
+      "width": 360,
+      "passed": 11
+    },
+    {
+      "page": "weave",
+      "width": 376,
+      "passed": 11
+    },
+    {
+      "page": "weave",
+      "width": 390,
+      "passed": 11
+    },
+    {
+      "page": "weave",
+      "width": 576,
+      "passed": 11
+    },
+    {
+      "page": "weave",
+      "width": 700,
+      "passed": 11
+    },
+    {
+      "page": "collection",
+      "width": 360,
+      "passed": 10
+    },
+    {
+      "page": "collection",
+      "width": 376,
+      "passed": 10
+    },
+    {
+      "page": "collection",
+      "width": 390,
+      "passed": 10
+    },
+    {
+      "page": "collection",
+      "width": 576,
+      "passed": 10
+    },
+    {
+      "page": "collection",
+      "width": 700,
+      "passed": 10
+    }
+  ],
+  "failures": []
+}

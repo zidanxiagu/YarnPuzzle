@@ -1,0 +1,9 @@
+{
+  "default": [
+    "daily",
+    "390"
+  ],
+  "cases": 80,
+  "decodedImages": 160,
+  "broken": []
+}

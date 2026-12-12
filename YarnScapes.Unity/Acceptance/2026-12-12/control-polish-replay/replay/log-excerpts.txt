@@ -1,0 +1,40 @@
+user-editor
+MissingComponentException: There is no 'CanvasRenderer' attached to the "TabularFigures" game object, but a script is trying to access it.
+You probably need to add a CanvasRenderer to the game object "TabularFigures". Or your script needs to check if the component is attached before using it.
+  at (wrapper managed-to-native) UnityEngine.CanvasRenderer.EnableRectClipping_Injected(UnityEngine.CanvasRenderer,UnityEngine.Rect&)
+  at UnityEngine.CanvasRenderer.EnableRectClipping (UnityEngine.Rect rect) [0x00000] in <1e16c88620db4f549b84d41faa146715>:0 
+  at UnityEngine.UI.MaskableGraphic.SetClipRect (UnityEngine.Rect clipRect, System.Boolean validRect) [0x00003] in ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/MaskableGraphic.cs:158 
+  at UnityEngine.UI.RectMask2D.PerformClipping () [0x000c3] in ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/RectMask2D.cs:252 
+  at UnityEngine.UI.ClipperRegistry.Cull () [0x00010] in ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Culling/ClipperRegistry.cs:47 
+  at UnityEngine.UI.CanvasUpdateRegistry.PerformUpdate () [0x000d2] in ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/CanvasUpdateRegistry.cs:201 
+  at UnityEngine.Canvas.SendWillRenderCanvases () [0x00001] in /Users/bokken/build/output/unity/unity/Modules/UI/ScriptBindings/UICanvas.bindings.cs:104 
+  at UnityEngine.Canvas.ForceUpdateCanvases () [0x00007] in /Users/bokken/build/output/unity/unity/Modules/UI/ScriptBindings/UICanvas.bindings.cs:92 
+  at YarnScapesRuntime.EnsureSelectedSpoolVisible () [0x00000] in /Assets/Scripts/YarnScapesRuntime.cs:393 
+  at YarnScapesRuntime.LayoutWeave () [0x00bb6] in /Assets/Scripts/YarnScapesWarmWeave.cs:317 
+  at YarnScapesRuntime.BuildInterface () [0x002f6] in /Assets/Scripts/YarnScapesRuntime.cs:177 
+  at YarnScapesRuntime.Start () [0x000bd] in /Assets/Scripts/YarnScapesRuntime.cs:88 
+
+isolated-editor-before
+MissingComponentException: There is no 'CanvasRenderer' attached to the "TabularFigures" game object, but a script is trying to access it.
+You probably need to add a CanvasRenderer to the game object "TabularFigures". Or your script needs to check if the component is attached before using it.
+  at (wrapper managed-to-native) UnityEngine.CanvasRenderer.EnableRectClipping_Injected(UnityEngine.CanvasRenderer,UnityEngine.Rect&)
+  at UnityEngine.CanvasRenderer.EnableRectClipping (UnityEngine.Rect rect) [0x00000] in <1e16c88620db4f549b84d41faa146715>:0 
+  at UnityEngine.UI.MaskableGraphic.SetClipRect (UnityEngine.Rect clipRect, System.Boolean validRect) [0x00003] in ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/MaskableGraphic.cs:158 
+  at UnityEngine.UI.RectMask2D.PerformClipping () [0x000c3] in ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/RectMask2D.cs:252 
+  at UnityEngine.UI.ClipperRegistry.Cull () [0x00010] in ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/Culling/ClipperRegistry.cs:47 
+  at UnityEngine.UI.CanvasUpdateRegistry.PerformUpdate () [0x000d2] in ./Library/PackageCache/com.unity.ugui@1.0.0/Runtime/UI/Core/CanvasUpdateRegistry.cs:201 
+  at (wrapper delegate-invoke) <Module>.invoke_void()
+  at UnityEngine.Canvas.SendWillRenderCanvases () [0x00001] in /Users/bokken/build/output/unity/unity/Modules/UI/ScriptBindings/UICanvas.bindings.cs:104 
+  at UnityEngine.Canvas.ForceUpdateCanvases () [0x00007] in /Users/bokken/build/output/unity/unity/Modules/UI/ScriptBindings/UICanvas.bindings.cs:92 
+  at YarnScapesRuntime.EnsureSelectedSpoolVisible () [0x00000] in Assets/Scripts/YarnScapesRuntime.cs:393 
+  at YarnScapesRuntime.LayoutWeave () [0x00bb6] in Assets/Scripts/YarnScapesWarmWeave.cs:317 
+  at YarnScapesRuntime.BuildInterface () [0x002f6] in Assets/Scripts/YarnScapesRuntime.cs:177 
+  at YarnScapesRuntime.Start () [0x000bd] in Assets/Scripts/YarnScapesRuntime.cs:88 
+
+isolated-editor-after
+Approved warm capture completed.
+
+isolated-player
+Captured /private/tmp/yarn-replay-editor-ee7c7_5p/player/replay-reopened-390
+Approved warm capture completed.
+
