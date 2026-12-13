@@ -104,7 +104,7 @@ def recover_archive(assets):
         write(assets/'Resources/Framework/app_config.json',{
             'schemaVersion':1,'defaultCategory':'For You','pageSize':12,
             'tabs':['Library','Daily','My'],'hideUnavailableByDefault':True,
-            'settings':{'musicEnabled':True,'soundEnabled':True,'autoSwitchColor':True,'showCompleted':True},
+            'settings':{'musicEnabled':True,'soundEnabled':True,'showCompleted':True},
             'evidenceStatus':'navigation/categories recovered; Unity layout and pagination reimplemented',
             'remotePolicy':'offline snapshot; no synthetic daily selection, purchases, rewards or remote experiments'})
         report={'sourceApkSha256':catalog['sourceApkSha256'],'categoryCount':len(categories),

@@ -67,6 +67,8 @@ namespace YarnScapes.Core
         public int totalCells;
         public bool completed;
         public int rewardGems;
+        // Zero-based. Legacy saves default to the first spool. -1 waits for a manual choice.
+        public int selectedColor;
         public int[] filledIndices = Array.Empty<int>();
     }
 

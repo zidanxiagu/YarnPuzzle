@@ -9,19 +9,51 @@ Library, featured and collection thumbnails start in grayscale. Each saved stitc
 Rebuild the catalog and the new charts with `python3 Tools/BuildGalleryCollection.py` (Pillow required). Use `--check` to verify them. The 13 new 40×40 charts derive their playable cells from the PNG alpha mask. Archived gallery resources and their previous catalogs live in `Design/Archive/RetiredGallery/` outside the player’s Resources folders.
 
 
-## Gameplay feedback fixes (2026-11-20)
+## Stitch and spool feedback (2026-12-13)
 
-Spools now use `WoundSpoolGraphic` and a cylinder-projected continuous winding.
-The upper flange occludes the yarn; a side outlet and outward thread tangent keep
-the animated strand away from the numbered cap. Palette control geometry is retained.
-`WeavingAudio` owns one loop instead of stacking a four-second clip every stitch.
-Region completion releases it within 60 ms; cancellation, reset, mute and leaving
-stop it immediately. Music and other effects use separate sources.
-`BoardViewportInput.FocusColor` centers its target, including border cells, with
-bounded overscroll while zoomed. Fit resets the pan; resizing retains a focused cell.
+The [current mix](Acceptance/2026-12-13/b2-volume-plus3/Plus3.wav) raises the music
+and all five effects by 3 dB relative to the [balanced recording](Acceptance/2026-12-13/b2-audio-mix/Balanced.wav).
+The [earlier audio comparison](Acceptance/2026-12-13/b2-audio-mix/index.html) includes
+both Unity listener recordings with music enabled, from the first spool pick
+to the end of the reveal. The [earlier C + 4 recording](Acceptance/2026-12-13/b2-c4/C4.mp4)
+shows the stitch animation with music muted before the volume changes.
+[Slow motion](Acceptance/2026-12-13/b2-stitch-feedback/Settle.mp4) shows the same
+flower and empty spool at one third speed.
 
-Actual player screenshots and opt-in UI/gameplay checks are in
-[gameplay-feedback-fixes](Acceptance/2026-11-20/gameplay-feedback-fixes/).
+- The reel, outlet and shadow tilt together about the lower rim. A damped spring
+  responds to the unwinding yarn. The number and button stay still.
+- WeavingAudio plays C (fine thread through the needle) across all active
+  needles. Cue 4 (a short shimmer) plays with the region highlight. Its
+  700 ms tail can continue after the sweep stops. Nearly simultaneous
+  finishes share a shimmer. Mismatches and spool selection keep their own cues.
+- Run `python3 Tools/BakeWeavingAudio.py` with NumPy and SciPy to rebuild
+  the five effects from the masters in `Design/Audio/Weaving` and the cue
+  synthesizer. The reference is the loudest K-weighted 100 ms of C at normal
+  tension. The two needle sounds and the final reward are balanced separately
+  in the 4.60 s settlement clip. Edit the masters to avoid compounding gains.
+- The original music loop stays intact. `MusicLevels` in `YarnScapesRuntime`
+  interpolates the measured gain for each three-second phrase. Recheck these
+  levels if the track changes. The settlement fade takes precedence.
+  Keep `MusicOutputGain` in sync with `OUTPUT_GAIN_DB` in the audio bake.
+  Both apply the output boost once, after balancing.
+- Each needle tracks its own committed cells. After a region finishes, those loops
+  catch the light for up to 580 ms. A temporary mask keeps this separate from saved
+  progress and the fitted overview. Reduce motion leaves a brief stationary tint.
+- The last stitch on each spool requests a single light touch, including the last
+  color of the artwork. The result animation skips a second pulse. Haptic feedback
+  can be switched off independently of sound and movement.
+
+The opt-in Bootstrap player run with `--approved-warm-output <fresh-directory> --b2-review`
+checks concurrent patches, sound and motion settings, single-color completion,
+the last stitch, and manual color selection. The desktop `--b2-feedback` mode
+uses a separate test save and writes RGBA frames, timing CSVs and the game mix
+as floating-point PCM. Allow several GB for raw footage. Native haptic strength
+must be evaluated on physical devices.
+
+For an audio-only run, add `--full-mix` to `--approved-warm-output <fresh-directory> --b2-feedback`.
+This plays the final two patches of the sunflower with music and effects enabled
+and writes interleaved float PCM to `mix.f32`. The player log includes the
+sample rate, channel count and build ID.
 
 ## Historical artwork integration (2026-11-20)
 
@@ -243,15 +275,21 @@ smoke test using an isolated temporary save. The report is written to
 2. Open `Assets/Scenes/Bootstrap.unity`.
 3. Press Play.
 
-Click a bottom spool to highlight its remaining stitches. Both manual and automatic
-spool changes keep the board at its current position and zoom.
-At 1.15× zoom and above, every unworked stitch shows its number. White numbers
-match the selected spool. Other numbers use opaque charcoal ink with a narrow white
-outline. Their unworked yarn gradually lightens as you zoom in, up to 3.5×.
-Click a highlighted stitch to weave its connected region. While it runs, tap
-another separate region or choose a different spool to start a second thread.
-Up to four regions can weave together. Each spool turns and unwinds according
-to the stitches drawn by all threads of that color.
+At full view, all unworked stitches matching the current spool appear in
+charcoal against lighter gray yarn. No digits, next-region marker or hidden
+button are shown. As cells grow from 16 to 18.25 logical pixels, the selected
+numbers fade in white. At 22 to 27 pixels, other numbers fade in to two-thirds
+opacity so they remain secondary. The yarn relief and silhouette stay
+visible through the faint guide lines. Selected labels stop growing at 20
+logical pixels and other labels at 17. A separate zoom gate keeps the fitted
+view quiet on tablets.
+Spool changes and region completion preserve the current zoom and position.
+Find a stitch in Settings locates an unworked cell on the selected spool only.
+Click a highlighted stitch to weave its connected region. Up to four separate
+regions of the same color can weave at once. Other spools become available
+when all active threads finish. After the last stitch of a color, the board
+clears the selection and waits for the player to choose a spool. Saved games
+retain the selected spool or the pending choice.
 Drag the artwork to pan. Pinch with two fingers or use the mouse wheel to zoom
 (1–8×). A double-tap or double-click toggles between a close view and the full
 artwork. Swipe the spool strip to reach the remaining colors. Progress saves

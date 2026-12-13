@@ -18,13 +18,29 @@ namespace YarnScapes.Presentation
         }
 
         internal static void Build(RectTransform content,Vector2 logical,Action back,string backName,
-            Option[] options,string message=null,string backCaption="Library",Func<string> latestError=null)
+            Option[] options,string message=null,string backCaption="Library",Func<string> latestError=null,
+            Action findStitch=null,Action fitBoard=null)
         {
             var body = WarmUI.Scroll(content,"SettingsScroll",out _);
             float pad = WarmUI.Padding(logical.x);
             float width = content.rect.width - 2*pad;
             float y = WarmUI.Mast(body,logical.x,logical.y,null,back,backName,backCaption)+4;
             y += WarmUI.Title(body,"Settings",logical.x,pad,y,width) + (logical.y<=710 ? 5 : 12);
+            if (findStitch != null && fitBoard != null)
+            {
+                float half = (width-10)*.5f;
+                void BoardAction(string name,string caption,string icon,float x,Action action)
+                {
+                    var button=B2UI.Panel(body,name,x,y,half,44,"#FFFFFF",14,"#DCE2D7");
+                    float start=(half-26-B2UI.Measure(caption,14,500))*.5f;
+                    B2UI.Skin(button,"Icon",icon,start,12,20,20);
+                    var text=B2UI.Text(button,"Caption",caption,start+26,0,half-start-26,44,14,500,"#236E4B");
+                    WarmUI.Hit(button,()=>{ back(); action(); },text);
+                }
+                BoardAction("FindStitch","Find a stitch","target",pad,findStitch);
+                BoardAction("FitBoard","Fit to screen","fit",pad+half+10,fitBoard);
+                y+=54;
+            }
             Text error = null;
             foreach (var option in options)
             {

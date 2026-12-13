@@ -1,0 +1,394 @@
+{
+    "scene": "Bootstrap",
+    "buildGUID": "c5ec73a069314df685d9739ff2da3d35",
+    "unityVersion": "2022.3.62f2",
+    "development": false,
+    "localFontPreview": false,
+    "rootVisible": true,
+    "logicalWidth": 390,
+    "logicalHeight": 844,
+    "checks": [
+        {
+            "id": "navigation",
+            "detail": "Library, Daily, Collection",
+            "passed": true
+        },
+        {
+            "id": "compact-library",
+            "detail": "(390.00, 646.00)",
+            "passed": true
+        },
+        {
+            "id": "featured-size",
+            "detail": "4 colors",
+            "passed": true
+        },
+        {
+            "id": "color-grammar",
+            "detail": "Singular and double-digit counts",
+            "passed": true
+        },
+        {
+            "id": "palette-5",
+            "detail": "5 colors",
+            "passed": true
+        },
+        {
+            "id": "palette-6",
+            "detail": "6 colors",
+            "passed": true
+        },
+        {
+            "id": "palette-7",
+            "detail": "7 colors",
+            "passed": true
+        },
+        {
+            "id": "new-player",
+            "detail": "level_90000001",
+            "passed": true
+        },
+        {
+            "id": "knit-guide-on-registered-bed",
+            "detail": "kitten, 2.4x",
+            "passed": true
+        },
+        {
+            "id": "swipe-feed",
+            "detail": "Animal",
+            "passed": true
+        },
+        {
+            "id": "category-tap",
+            "detail": "Nature",
+            "passed": true
+        },
+        {
+            "id": "featured-palette",
+            "detail": "6 colors",
+            "passed": true
+        },
+        {
+            "id": "swipe-categories",
+            "detail": "New",
+            "passed": true
+        },
+        {
+            "id": "month",
+            "detail": "December 2026 / November 2026",
+            "passed": true
+        },
+        {
+            "id": "empty-daily",
+            "detail": "Library",
+            "passed": true
+        },
+        {
+            "id": "white-collection",
+            "detail": "White card and completion check",
+            "passed": true
+        },
+        {
+            "id": "collection-palette",
+            "detail": "5 colors  ·  908 stitches",
+            "passed": true
+        },
+        {
+            "id": "in-progress",
+            "detail": "2",
+            "passed": true
+        },
+        {
+            "id": "completed",
+            "detail": "1",
+            "passed": true
+        },
+        {
+            "id": "compact-resume",
+            "detail": "6 colors",
+            "passed": true
+        },
+        {
+            "id": "progress-level_90000003",
+            "detail": "5 colors / Completed",
+            "passed": true
+        },
+        {
+            "id": "progress-level_90000002",
+            "detail": "4 colors / 33%",
+            "passed": true
+        },
+        {
+            "id": "expanded-board",
+            "detail": "(x:16.00, y:290.00, width:748.00, height:1238.00) / (x:-70.00, y:448.00, width:920.00, height:922.00)",
+            "passed": true
+        },
+        {
+            "id": "resume",
+            "detail": "level_90000006 / 33%",
+            "passed": true
+        },
+        {
+            "id": "sixth-spool",
+            "detail": "All six colors playable",
+            "passed": true
+        },
+        {
+            "id": "color",
+            "detail": "Spool 4 selected without moving the fitted board",
+            "passed": true
+        },
+        {
+            "id": "pinch-out",
+            "detail": "zoom=2",
+            "passed": true
+        },
+        {
+            "id": "pinch-in",
+            "detail": "zoom=1",
+            "passed": true
+        },
+        {
+            "id": "find-stitch",
+            "detail": "zoom=3.2",
+            "passed": true
+        },
+        {
+            "id": "fit-board",
+            "detail": "zoom=1",
+            "passed": true
+        },
+        {
+            "id": "grid-100",
+            "detail": "cell=11.5, current=False, others=False",
+            "passed": true
+        },
+        {
+            "id": "grid-115",
+            "detail": "cell=13.23385, current=False, others=False",
+            "passed": true
+        },
+        {
+            "id": "grid-150",
+            "detail": "cell=17.26154, current=True, others=False",
+            "passed": true
+        },
+        {
+            "id": "grid-180",
+            "detail": "cell=20.71385, current=True, others=False",
+            "passed": true
+        },
+        {
+            "id": "grid-320",
+            "detail": "cell=36.82461, current=True, others=True",
+            "passed": true
+        },
+        {
+            "id": "grid-800",
+            "detail": "cell=92.06154, current=True, others=True",
+            "passed": true
+        },
+        {
+            "id": "grid-240",
+            "detail": "cell=27.61846, current=True, others=True",
+            "passed": true
+        },
+        {
+            "id": "grid-switch",
+            "detail": "pan=(-67.62, -191.68)",
+            "passed": true
+        },
+        {
+            "id": "grid-return",
+            "detail": "pan=(-67.62, -191.68)",
+            "passed": true
+        },
+        {
+            "id": "wrong-area-cue",
+            "detail": "Wrong stitch plays a brief cue without weaving",
+            "passed": true
+        },
+        {
+            "id": "wrong-area-released",
+            "detail": "No sound left over",
+            "passed": true
+        },
+        {
+            "id": "grid-petal",
+            "detail": "stitches=33",
+            "passed": true
+        },
+        {
+            "id": "smooth-yarn",
+            "detail": "Continuous yarn across a full route, no tap voice",
+            "passed": true
+        },
+        {
+            "id": "patch-sheen-no-haptic",
+            "detail": "One region, spool still available",
+            "passed": true
+        },
+        {
+            "id": "grid-no-refocus",
+            "detail": "zoom=2.4, pan=(-67.62, -191.68)",
+            "passed": true
+        },
+        {
+            "id": "full-patch",
+            "detail": "273 / 38%",
+            "passed": true
+        },
+        {
+            "id": "stitch-save-reload",
+            "detail": "273",
+            "passed": true
+        },
+        {
+            "id": "manual-color-settings",
+            "detail": "No automatic color choice",
+            "passed": true
+        },
+        {
+            "id": "settings-return",
+            "detail": "Home",
+            "passed": true
+        },
+        {
+            "id": "optional-fourth",
+            "detail": "4 × 94",
+            "passed": true
+        },
+        {
+            "id": "size-376",
+            "detail": "752 × 1336",
+            "passed": true
+        },
+        {
+            "id": "size-576",
+            "detail": "1152 × 1536",
+            "passed": true
+        },
+        {
+            "id": "only-four-selected",
+            "detail": "4 remaining=32",
+            "passed": true
+        },
+        {
+            "id": "lock-on-first-tap",
+            "detail": "Only spool 4 can weave",
+            "passed": true
+        },
+        {
+            "id": "same-spool-parallel",
+            "detail": "Two regions, one spool",
+            "passed": true
+        },
+        {
+            "id": "short-region-glint",
+            "detail": "Short region cue over the continuing sweep",
+            "passed": true
+        },
+        {
+            "id": "short-region-sheen",
+            "detail": "Short region finishes while the larger patch keeps weaving",
+            "passed": true
+        },
+        {
+            "id": "last-thread-lock",
+            "detail": "Main petal still weaving",
+            "passed": true
+        },
+        {
+            "id": "color-finished",
+            "detail": "Last region gets a sheen and one color haptic",
+            "passed": true
+        },
+        {
+            "id": "independent-glint-tail",
+            "detail": "Sparkle can finish after yarn stops",
+            "passed": true
+        },
+        {
+            "id": "empty-reel-rest",
+            "detail": "Reel settled, highlight cleared and audio released",
+            "passed": true
+        },
+        {
+            "id": "manual-spool-wait",
+            "detail": "No selected spool or highlighted stitches",
+            "passed": true
+        },
+        {
+            "id": "waiting-rejects-fill",
+            "detail": "Empty reel and a board tap cannot choose a new color",
+            "passed": true
+        },
+        {
+            "id": "manual-game-settings",
+            "detail": "No automatic color choice",
+            "passed": true
+        },
+        {
+            "id": "find-does-not-select",
+            "detail": "No spool chosen",
+            "passed": true
+        },
+        {
+            "id": "manual-choice-resumes",
+            "detail": "Remains unselected after reloading",
+            "passed": true
+        },
+        {
+            "id": "manual-spool-restart",
+            "detail": "Player chose spool 1",
+            "passed": true
+        },
+        {
+            "id": "manual-fill-restarts",
+            "detail": "Manual selection enables weaving",
+            "passed": true
+        },
+        {
+            "id": "muted-wrong-area",
+            "detail": "Muted mismatch",
+            "passed": true
+        },
+        {
+            "id": "quiet-pull",
+            "detail": "Muted single stitch with reduced motion",
+            "passed": true
+        },
+        {
+            "id": "quiet-color",
+            "detail": "Tint only, no haptic",
+            "passed": true
+        },
+        {
+            "id": "last-color-pulse",
+            "detail": "Save and pulse on last stitch",
+            "passed": true
+        },
+        {
+            "id": "no-double-touch",
+            "detail": "No duplicate pulse during settlement",
+            "passed": true
+        }
+    ],
+    "cardsAtStartup": [
+        "level_90000003",
+        "level_90000002",
+        "level_90000008",
+        "level_90000007",
+        "level_90000004",
+        "level_90000005",
+        "level_90000006",
+        "level_90000009",
+        "level_90000010",
+        "level_90000011",
+        "level_90000012",
+        "level_90000013",
+        "level_90000014"
+    ],
+    "regularFont": "Rubik Regular",
+    "boldFont": "Rubik Bold"
+}

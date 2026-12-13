@@ -1,6 +1,7 @@
 using System;
 using System.Runtime.InteropServices;
 using UnityEngine;
+using YarnScapes.Core;
 
 namespace YarnScapes.Presentation
 {
@@ -27,6 +28,14 @@ namespace YarnScapes.Presentation
         [DllImport(ObjC, EntryPoint = "objc_msgSend")] private static extern IntPtr SendObject(IntPtr target, IntPtr selector);
         [DllImport(ObjC, EntryPoint = "objc_msgSend")] private static extern byte SendBool(IntPtr target, IntPtr selector);
 #endif
+
+        // A color is complete at its last stitch. A short touch does not depend
+        // on music, the settlement animation or the reduce-motion preference.
+        public void ColorCompleted(AppSettings settings)
+        {
+            if (!isActiveAndEnabled || settings.hapticsDisabled) return;
+            RequestTouch(colorComplete: true);
+        }
 
         // Read once when entering a settlement. Android's animator preference is a
         // platform query, not a per-frame animation input.
@@ -86,12 +95,16 @@ namespace YarnScapes.Presentation
 #endif
             if (elapsed < RewardTime) return;
             rewardPassed = true;
-            if (!hapticsEnabled) return;
+            if (hapticsEnabled) RequestTouch(colorComplete: false);
+        }
+
+        private void RequestTouch(bool colorComplete)
+        {
             TouchRequests++;
 #if UNITY_IOS && !UNITY_EDITOR
-            WovenCompletionTouch(2);
+            WovenCompletionTouch(colorComplete ? 3 : 2);
 #elif UNITY_ANDROID && !UNITY_EDITOR
-            AndroidTouch();
+            AndroidTouch(colorComplete);
 #endif
         }
 
@@ -126,7 +139,7 @@ namespace YarnScapes.Presentation
         }
 
 #if UNITY_ANDROID && !UNITY_EDITOR
-        private void AndroidTouch()
+        private void AndroidTouch(bool colorComplete)
         {
             int ticket = sequence;
             try
@@ -145,7 +158,7 @@ namespace YarnScapes.Presentation
                             using (var api = new AndroidJavaClass("android.os.Build$VERSION"))
                             using (var feedback = new AndroidJavaClass("android.view.HapticFeedbackConstants"))
                             {
-                                string kind = api.GetStatic<int>("SDK_INT") >= 30 ? "CONFIRM" : "CLOCK_TICK";
+                                string kind = !colorComplete && api.GetStatic<int>("SDK_INT") >= 30 ? "CONFIRM" : "CLOCK_TICK";
                                 if (view.Call<bool>("hasWindowFocus"))
                                     view.Call<bool>("performHapticFeedback", feedback.GetStatic<int>(kind));
                             }

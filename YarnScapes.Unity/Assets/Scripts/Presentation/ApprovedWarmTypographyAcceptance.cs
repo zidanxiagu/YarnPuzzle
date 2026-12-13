@@ -25,7 +25,9 @@ namespace YarnScapes.Presentation
                 buttons.All(b=>
                 {
                     var ring=b.transform.Find("Material/SelectionRing");
-                    return ring && ring.gameObject.activeInHierarchy==(b.name=="Color_"+number);
+                    var mark=b.transform.Find("NumberMark");
+                    bool active=b.name=="Color_"+number;
+                    return ring && mark && ring.gameObject.activeInHierarchy==active && mark.gameObject.activeInHierarchy==active;
                 }) &&
                 !FindObjectsOfType<Text>().Any(t=>t.text.StartsWith("Spool ",StringComparison.OrdinalIgnoreCase)
                     && t.text.EndsWith(" selected",StringComparison.OrdinalIgnoreCase));
@@ -112,22 +114,18 @@ namespace YarnScapes.Presentation
                 reviewPath=Path.Combine(Output,"spool-checks-"+size.x+".json");
                 Record("fixture-palette",buttons.Length==(dense?12:6) && initial.Length==0,
                     buttons.Length+" spools, "+initial.Length+" stitches");
-                Record("ordinary-number-text",labels.All(t=>t && t.enabled && t.font &&
-                    t.canvasRenderer.GetAlpha()>.99f && t.color==(Color)WarmUI.Ink &&
-                    !t.GetComponent<Image>() && !t.transform.parent.Find("YarnNumber")) && labels.Select(t=>t.text).SequenceEqual(
+                Record("ordinary-number-text",labels.Select((t,i)=>t && t.enabled && t.font &&
+                    t.canvasRenderer.GetAlpha()>.99f && t.color==B2UI.C(i==board.SelectedColor ? "#AC4407" : "#35483A") &&
+                    !t.GetComponent<Image>() && !t.transform.parent.Find("YarnNumber")).All(ok=>ok) && labels.Select(t=>t.text).SequenceEqual(
                         Enumerable.Range(1,buttons.Length).Select(n=>n.ToString())),
                     "text "+string.Join(",",labels.Select(t=>t?t.text:"missing"))+" / #"+
                     (labels[0]?ColorUtility.ToHtmlStringRGBA(labels[0].color):"none"));
-                Record("tray-title",HasText("Yarn colors") && !GameObject.Find("SelectedSpool"),"Yarn colors, no SelectedSpool row");
+                Record("compact-tray",HasGameHeader(board) && !GameObject.Find("YarnColors") && !GameObject.Find("StitchTip") &&
+                    Reachable("GameSettings") && Reachable("BackHome"),"Progress, navigation and spools");
                 if(longSample)
                 {
-                    var title=GameObject.Find("WeaveTitle").GetComponent<Text>();
-                    var progress=GameObject.Find("StitchProgress").GetComponent<Text>();
-                    Record("wrapped-long-title",title.text.Length>=30 &&
-                        TopPixels(title.rectTransform).yMax<=TopPixels(progress.rectTransform).yMin+.1f &&
-                        title.cachedTextGenerator.lineCount>=3 &&
-                        title.rectTransform.rect.height+2>=title.fontSize*title.cachedTextGenerator.lineCount*.95f,
-                        title.text+"; native title="+TopPixels(title.rectTransform)+"; progress="+TopPixels(progress.rectTransform));
+                    Record("long-level-progress-only",HasGameHeader(board),
+                        "The level name does not consume board space");
                     yield return Capture("long-title-weave",size);
                 }
                 int pages=0;

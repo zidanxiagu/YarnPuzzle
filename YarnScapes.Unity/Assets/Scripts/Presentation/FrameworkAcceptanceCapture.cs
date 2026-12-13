@@ -120,7 +120,7 @@ namespace YarnScapes.Presentation
             board.StitchProgressed -= watchFirstStitch;
             Require("first_stitch_forms_before_it_enters_saved_progress", sawOpenLoop);
             var motion=app.Game.GetComponentInChildren<WeavingAudio>();
-            Require("weaving_sound_starts_with_region",board.IsFilling&&motion.IsPlaying);
+            Require("weaving_sound_starts_with_region",board.IsFilling&&motion.IsSweeping);
             yield return new WaitForEndOfFrame();Capture("04b_active_weave.png");
             while (board.FilledCount == 0 && board.IsFilling && Time.realtimeSinceStartup < stitchDeadline) yield return null;
             Require("first_stitch_committed", board.GetFilledIndices().Contains(seed));
@@ -136,8 +136,13 @@ namespace YarnScapes.Presentation
             var regionSave = new LocalProgressStore(savePath).Get(app.CurrentLevelId);
             Require("completed_region_autosaves_exact_stitches",regionSave!=null && regionSave.filledIndices.SequenceEqual(board.GetFilledIndices()));
             yield return new WaitForSecondsRealtime(.4f);
-            Require("weaving_sound_stops_after_region_without_tail",!motion.IsPlaying);
-            Require("weaving_sound_has_one_owned_voice",motion.GetComponents<AudioSource>().Length==1);
+            Require("pull_fades_after_region",!motion.IsSweeping);
+            var voices=motion.GetComponents<AudioSource>();
+            Require("one_sweep_and_one_cue_source",voices.Length==2 && voices.Count(s=>s.loop)==1);
+            // The 700 ms sparkle continues after the pull fades.
+            Require("region_cue_rings_out",motion.IsPlaying);
+            yield return new WaitForSecondsRealtime(.45f);
+            Require("region_cue_decays",!motion.IsPlaying);
             // Exercise mute and cancellation on a fresh real region.
             var remainingColor=Enumerable.Range(0,colors).First(x=>board.Remaining(x)>0);
             GameObject.Find("Color_"+(remainingColor+1)).GetComponent<Button>().onClick.Invoke();
@@ -148,7 +153,7 @@ namespace YarnScapes.Presentation
             Click("GameSound");yield return new WaitForEndOfFrame();
             Require("muting_weave_stops_motion_without_stopping_music",!motion.IsPlaying&&app.Game.GetComponent<AudioSource>().isPlaying);
             Click("GameSound");yield return new WaitForEndOfFrame();
-            Require("unmuting_resumes_only_active_motion",motion.IsPlaying==board.IsFilling);
+            Require("unmuting_resumes_only_active_motion",motion.IsSweeping==board.IsFilling);
             Click("GameMusic");yield return new WaitForEndOfFrame();
             Click("GameSettingsBack");yield return new WaitForEndOfFrame();
             yield return new WaitForEndOfFrame(); Capture("04_playing.png");
@@ -219,7 +224,7 @@ namespace YarnScapes.Presentation
             Click("DialogCancel"); yield return new WaitForEndOfFrame();
             Check("no_duplicate_sessions",FindObjectsOfType<PixelBoardRenderer>().Length==0);
         }
-        // Run on an isolated live game with auto-switch enabled and another spool left to work.
+        // Finish one spool while other colors are still available.
         public static IEnumerator VerifySpoolViewport(YarnScapesRuntime game, int color, bool zoomed, Action<string, bool> check)
         {
             var board = game.GetComponentInChildren<PixelBoardRenderer>();
@@ -265,8 +270,10 @@ namespace YarnScapes.Presentation
                 while (board.IsFilling && Time.realtimeSinceStartup < deadline) yield return null;
             }
             yield return null;
-            check("automatic_spool_keeps_" + pose, board.Remaining(color) == 0 && board.SelectedColor != color &&
-                HasGuide(board, board.SelectedColor) && Mathf.Approximately(viewport.Zoom, zoom) && Vector2.Distance(viewport.Pan, pan) < .01f);
+            board.ArtworkView.Upload();
+            check("manual_choice_pending_at_" + pose, board.Remaining(color) == 0 && board.SelectedColor == -1 &&
+                board.ArtworkView.ProgressTexture.GetPixels32().All(pixel => pixel.g == 0) &&
+                Mathf.Approximately(viewport.Zoom, zoom) && Vector2.Distance(viewport.Pan, pan) < .01f);
         }
         private static bool HasGuide(PixelBoardRenderer board, int color)
         {

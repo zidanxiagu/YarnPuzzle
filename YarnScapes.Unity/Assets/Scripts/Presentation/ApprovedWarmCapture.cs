@@ -22,7 +22,7 @@ namespace YarnScapes.Presentation
         private static readonly string Output = ReadOutput();
         internal static readonly string SaveDirectory = Output == null ? null :
             Path.Combine(Output, ".fixture-" + Guid.NewGuid().ToString("N"));
-        internal static DateTime Today => Output == null ? DateTime.Today : new DateTime(2026, 12, 12);
+        internal static DateTime Today => Output == null ? DateTime.Today : new DateTime(2026, 12, B2Review ? 13 : 12);
         private static readonly Vector2Int[] Sizes = {
             new Vector2Int(360,800), new Vector2Int(376,668), new Vector2Int(390,844),
             new Vector2Int(576,768), new Vector2Int(700,740)
@@ -78,6 +78,18 @@ namespace YarnScapes.Presentation
                 throw new IOException("Use a fresh capture output directory.");
             yield return Await(() => GameObject.Find("TabLibrary") != null, "library startup");
             app = FindObjectOfType<YarnScapesApp>();
+#if UNITY_STANDALONE
+            if (Array.IndexOf(Environment.GetCommandLineArgs(), "--b2-feedback") >= 0)
+            {
+                yield return RunFeedbackFilm();
+                yield break;
+            }
+#endif
+            if (B2Review)
+            {
+                yield return RunB2Review();
+                yield break;
+            }
             if (Array.IndexOf(Environment.GetCommandLineArgs(), "--warm-interaction-film") >= 0)
             {
                 yield return RunMotionReview();
@@ -182,7 +194,7 @@ namespace YarnScapes.Presentation
                 savedLevels = app.Progress.Records.Length, musicEnabled = app.Progress.Settings.musicEnabled,
                 soundEnabled = app.Progress.Settings.soundEnabled, noticesSaveError = app.Progress.LastError != null
             };
-            switch (page)
+            switch (page.StartsWith("grid-", StringComparison.Ordinal) ? "weave" : page)
             {
                 case "startup":
                     state.title=Label("BrandName");
@@ -196,14 +208,18 @@ namespace YarnScapes.Presentation
                     state.filled = record?.filledCells ?? 0;
                     state.total = record?.totalCells ?? 0;
                     break;
+                case "first":
+                case "nature":
+                case "animals":
+                case "new":
                 case "library":
                     state.category = app.CategoryName;
                     var libraryCanvas = GameObject.Find("WarmLibraryCanvas");
                     if (libraryCanvas)
                     {
                         state.libraryRoot = libraryCanvas.name;
-                        state.regularHeading = WarmLibraryFonts.HeadingSource(false);
-                        state.semiboldHeading = WarmLibraryFonts.HeadingSource(true);
+                        state.regularHeading = "Rubik Regular";
+                        state.semiboldHeading = "Rubik Bold";
                         state.nativeHeadingLayers = libraryCanvas.GetComponentsInChildren<RawImage>()
                             .Count(layer => layer.GetType().Name == "WarmPreviewHeadingInk" && layer.enabled && layer.texture);
                     }
@@ -229,11 +245,14 @@ namespace YarnScapes.Presentation
                 case "spools":
                 case "dense-spools":
                 case "long-title-weave":
+                case "pinch":
+                case "kitten":
                 case "weave":
                     var board = FindObjectOfType<PixelBoardRenderer>();
                     state.levelId = app.CurrentLevelId;
                     string title = YarnScapesApp.ArtworkTitle(app.Repository.Find(state.levelId));
                     state.title = FindObjectsOfType<Text>().FirstOrDefault(label => label.text == title)?.text ?? "";
+                    state.progressPercent = ParseInt(Label("StitchedPercent").TrimEnd('%'));
                     state.filled = board.FilledCount;
                     state.total = board.TotalCount;
                     state.selectedSpool = board.SelectedColor + 1;
@@ -248,15 +267,15 @@ namespace YarnScapes.Presentation
 
         private static void VerifyFooterCaptions(HomeTab selected)
         {
-            var bold = Resources.Load<Font>("Fonts/Rubik-Bold");
             foreach (HomeTab tab in Enum.GetValues(typeof(HomeTab)))
             {
                 var button = GameObject.Find("Tab" + tab)?.GetComponent<Button>();
                 var label = button ? button.GetComponentInChildren<Text>() : null;
                 var mesh = label ? label.canvasRenderer.GetMesh() : null;
-                Color32 expectedColor = tab == selected ? WarmUI.Green : WarmUI.Muted;
-                if (!bold || !label || !mesh || label.font != bold || label.fontStyle != FontStyle.Normal ||
-                    !Mathf.Approximately(label.fontSize * label.rectTransform.localScale.x, 15) ||
+                Color32 expectedColor = B2UI.C(tab == selected ? "#216C48" : "#516358");
+                var face = WarmLibraryFonts.PageRubik(tab == selected ? 700 : 500);
+                if (!face || !label || !mesh || label.font != face || label.fontStyle != FontStyle.Normal ||
+                    !Mathf.Approximately(label.fontSize * label.rectTransform.localScale.x, 13.5f) ||
                     !((Color32)label.color).Equals(expectedColor) || mesh.vertexCount != 4 * label.text.Length)
                     throw new InvalidOperationException("Navigation font, color or glyph count for " + tab);
                 var rect = label.rectTransform.rect;
@@ -286,7 +305,7 @@ namespace YarnScapes.Presentation
             }
             finally { Destroy(tex); }
             var metadata = new Frame {
-                fixtureId = page == "dense-spools" || page.StartsWith("long-title-",StringComparison.Ordinal) ? "isolated-12-color-sunflower" :
+                fixtureId = B2Review ? "b2-" + page : page == "dense-spools" || page.StartsWith("long-title-",StringComparison.Ordinal) ? "isolated-12-color-sunflower" :
                     page == "spools" ? "empty-sunflower-spool-audit" :
                     page == "collection-empty" || page == "startup" ? "warm-empty-store-v1" :
                     page == "save-error" ? "warm-stitch-and-save-failure-v1" :

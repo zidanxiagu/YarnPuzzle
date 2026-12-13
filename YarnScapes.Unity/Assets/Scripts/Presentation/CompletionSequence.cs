@@ -23,18 +23,19 @@ namespace YarnScapes.Presentation
         private Image curtain;
         private Action next, collection;
         private string title;
-        private bool reduced, navigating;
+        private bool reduced, navigating, colorTouchSent;
         private int slowFrames;
         private Vector2 size;
         private float startTime, appearance;
 
         internal void Begin(RectTransform mat, string nameOfPiece, string resource, Vector2? lastStitch,
-            AppSettings preferences, bool animate, Action openNext, Action openCollection)
+            AppSettings preferences, bool animate, Action openNext, Action openCollection, bool colorTouchSent = false)
         {
             root = (RectTransform)transform;
             viewport = mat;
             title = nameOfPiece;
             settings = preferences;
+            this.colorTouchSent = colorTouchSent;
             next = openNext;
             collection = openCollection;
             reduced = settings.reduceMotion || CompletionFeedback.SystemReducedMotion;
@@ -137,7 +138,7 @@ namespace YarnScapes.Presentation
                 slowFrames=Time.unscaledDeltaTime>1f/50f ? slowFrames+1 : 0;
                 if (slowFrames>=5) picture.SetLowCostRefraction(true);
             }
-            feedback.Tick(Elapsed,settings.soundEnabled,!settings.hapticsDisabled,reduced);
+            feedback.Tick(Elapsed,settings.soundEnabled,!settings.hapticsDisabled && !colorTouchSent,reduced);
             Paint();
             if (Elapsed>=Duration) IsPlaying=false;
         }

@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using WeaveKit.Core;
@@ -19,6 +20,23 @@ namespace WeaveKit.Unity
         };
         private static readonly int GridSize = Shader.PropertyToID("_GridSize");
         private static readonly int UnselectedFade = Shader.PropertyToID("_UnselectedFade");
+        private static readonly int StitchChart = Shader.PropertyToID("_StitchChart");
+        private Vector4 chart;
+        // The sheen is separate from progress so changing spools or saving never
+        // interrupts an earlier region or bakes a highlight into restored yarn.
+        private static readonly int SheenMap = Shader.PropertyToID("_SheenMap");
+        private static readonly int SheenActive = Shader.PropertyToID("_SheenActive");
+        private Texture2D sheen;
+        private Color32[] sheenPixels;
+        private struct LoopLight
+        {
+            public int Pixel;
+            public float Start;
+            public bool Spark, Reduced;
+        }
+        private readonly List<LoopLight> lights = new List<LoopLight>();
+        public bool IsFinishingRegion => lights.Count != 0;
+        private bool layeredGuide;
         private Color32[] pixels;
         private byte[] guideTones;
         private byte[] fringeOwners;
@@ -54,7 +72,8 @@ namespace WeaveKit.Unity
                 overviewResolution = SystemInfo.SupportsRenderTextureFormat(RenderTextureFormat.ARGB32)
                     ? settings.OverviewResolution : 0;
                 guideTones = CreateGuideTones(settings.Palette);
-                if (settings.UnworkedArtwork != null && grid.TotalCount < grid.Cells.Count)
+                layeredGuide = settings.LayeredStitchGuide;
+                if ((settings.UnworkedArtwork != null || layeredGuide) && grid.TotalCount < grid.Cells.Count)
                     fringeOwners = FindFringeOwners();
                 ownedMaterial.SetTexture("_FiberTex", Resources.Load<Texture2D>("WeaveKit/Wool/wool_filaments"));
                 ownedMaterial.SetTexture("_KnitSwatch", Resources.Load<Texture2D>("WeaveKit/Wool/Stockinette"));
@@ -123,7 +142,7 @@ namespace WeaveKit.Unity
         private int PixelIndex(int cell) => (grid.Height - 1 - cell / grid.Width) * grid.Width + cell % grid.Width;
         public void Refresh(int selected)
         {
-            if (guideTones != null) SetGuideFocus(state.Remaining(selected) > 0);
+            if (guideTones != null) SetGuideFocus(!layeredGuide && state.Remaining(selected) > 0);
             for (var i = 0; i < pixels.Length; i++)
             {
                 var paintable = grid.IsPaintable(i);
@@ -163,6 +182,18 @@ namespace WeaveKit.Unity
             }
             if (!atFit) ShowOverview(false);
         }
+        internal void SetStitchChart(float width, float readableSize)
+        {
+            // The spool mask stays visible even when the fitted board has no labels or grid.
+            float seams = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(12, 21, readableSize));
+            float detail = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(12, 25, readableSize));
+            var next = new Vector4(width, seams, detail, Mathf.Lerp(.90f, 1f, detail));
+            if (chart == next) return;
+            chart = next;
+            SetRenderVector(StitchChart, chart);
+            if (atFit) overviewDirty = true;
+        }
+
         internal void SetUnselectedFade(float fade)
         {
             ownedMaterial.SetFloat(UnselectedFade, fade);
@@ -186,7 +217,83 @@ namespace WeaveKit.Unity
             var rendered = image.materialForRendering;
             if (rendered != null && rendered != ownedMaterial) rendered.SetVector(property, value);
         }
-        private void LateUpdate() { Upload(); }
+        // Only committed stitches for the needle that just finished. Parallel
+        // needles can finish in any order, including within the same frame.
+        public void FinishRegion(IReadOnlyList<int> stitches, bool reducedMotion)
+        {
+            if (guideTones == null || stitches.Count == 0) return;
+            if (!sheen)
+            {
+                sheen = new Texture2D(grid.Width, grid.Height, TextureFormat.RGBA32, false, true)
+                { name = "Completed stitches", filterMode = FilterMode.Point, wrapMode = TextureWrapMode.Clamp };
+                sheenPixels = new Color32[pixels.Length];
+                ownedMaterial.SetTexture(SheenMap, sheen);
+                var rendered = image.materialForRendering;
+                if (rendered && rendered != ownedMaterial) rendered.SetTexture(SheenMap, sheen);
+            }
+            // Short diagonal travel independent of region size, with a common
+            // interval where the entire newly knitted patch catches the light.
+            float Along(int cell) => cell % grid.Width - .58f * (cell / grid.Width);
+            float lo = Along(stitches[0]), hi = lo;
+            for (int i=1; i<stitches.Count; i++)
+            {
+                float s = Along(stitches[i]);
+                lo = Mathf.Min(lo,s);
+                hi = Mathf.Max(hi,s);
+            }
+            float travel = reducedMotion ? 0 : Mathf.Min(.19f, (hi-lo)*.042f);
+            float now = Time.unscaledTime;
+            for (int i=0; i<stitches.Count; i++)
+            {
+                int cell = stitches[i];
+                lights.Add(new LoopLight { Pixel = PixelIndex(cell), Reduced = reducedMotion,
+                    Start = now + travel * Mathf.InverseLerp(lo, hi, Along(cell)),
+                    Spark = !reducedMotion && i % 8 == 0 });
+            }
+            ShowOverview(false);
+            SetRenderVector(SheenActive, Vector4.one);
+        }
+
+        internal void ClearSheen()
+        {
+            if (!sheen) return;
+            lights.Clear();
+            Array.Clear(sheenPixels, 0, sheenPixels.Length);
+            SetRenderVector(SheenActive, Vector4.zero);
+            overviewDirty = true;
+        }
+
+        private void UpdateSheen()
+        {
+            if (lights.Count == 0) return;
+            float now = Time.unscaledTime;
+            for (int i=lights.Count-1; i>=0; i--)
+            {
+                var light = lights[i];
+                float t = (now-light.Start) / (light.Reduced ? .22f : .39f);
+                if (t < 0) continue;
+                if (t >= 1)
+                {
+                    sheenPixels[light.Pixel] = default;
+                    lights[i] = lights[lights.Count-1];
+                    lights.RemoveAt(lights.Count-1);
+                    continue;
+                }
+                float power = Mathf.SmoothStep(0,1,t/.26f) * Mathf.SmoothStep(0,1,(1-t)/.67f);
+                sheenPixels[light.Pixel] = new Color32((byte)(power*(light.Reduced ? 112 : 255)),
+                    (byte)(255*t), (byte)(light.Spark ? 255 : 0), (byte)(light.Reduced ? 0 : 255));
+            }
+            if (lights.Count == 0)
+            {
+                SetRenderVector(SheenActive, Vector4.zero);
+                overviewDirty = true;
+                return;
+            }
+            sheen.SetPixels32(sheenPixels);
+            sheen.Apply(false, false);
+        }
+
+        private void LateUpdate() { UpdateSheen(); Upload(); }
         public void Upload()
         {
             if (progress == null) return;
@@ -197,7 +304,7 @@ namespace WeaveKit.Unity
                 dirty = false;
                 overviewDirty = true;
             }
-            if (overviewResolution <= 0 || !atFit || activeSlots != 0) return;
+            if (overviewResolution <= 0 || !atFit || activeSlots != 0 || IsFinishingRegion) return;
             if (overviewDirty || !overview || !overview.IsCreated()) RebuildOverview();
             ShowOverview(overviewResolution > 0);
         }
@@ -252,6 +359,7 @@ namespace WeaveKit.Unity
             if (overview) { overview.Release(); DestroyOwned(overview); }
             if (ownedMaterial != null) DestroyOwned(ownedMaterial);
             if (progress != null) DestroyOwned(progress);
+            if (sheen != null) DestroyOwned(sheen);
         }
         private static void DestroyOwned(UnityEngine.Object value)
         {

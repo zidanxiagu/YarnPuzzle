@@ -5,6 +5,8 @@ namespace WeaveKit.Unity
 {
     public interface ICellPositionSource { Vector3 CellWorldPosition(int index); }
     public interface IBoardZoomFeedback { void SetViewZoom(float zoom); }
+    // Optional for boards whose label threshold depends on the fitted cell size.
+    public interface IBoardNumberPolicy { bool NumbersVisibleAt(float zoom, float defaultThreshold); }
     public interface IBoardViewportTarget : ICellPositionSource
     {
         RectTransform Rect { get; }
@@ -30,6 +32,7 @@ namespace WeaveKit.Unity
         // Preserve an authored textile image and reveal it using the unchanged logical grid.
         public bool RevealFilledArtwork;
         public bool KnitStitches;
+        public bool LayeredStitchGuide;
         // Longest side of the idle overview; zoom and needle motion use full-resolution fabric.
         public int OverviewResolution;
         // Optional undyed cloth photographed in the same coordinates as FilledTexture.
@@ -68,6 +71,8 @@ namespace WeaveKit.Unity
     public sealed class ViewportSettings
     {
         public float Padding = 28f;
+        // Fraction of the centered board to keep visible at 1x. A full grid is the default.
+        public Vector2 FitFraction = Vector2.one;
         public bool SnapFitToLogicalPixels;
         public float MaxZoom = 8f;
         public float FocusZoom = 3.2f;

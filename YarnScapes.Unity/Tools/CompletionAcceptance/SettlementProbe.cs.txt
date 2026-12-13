@@ -59,8 +59,10 @@ namespace YarnScapes.Presentation
                 targetFPS=Application.targetFrameRate,vSync=QualitySettings.vSyncCount,filledBefore=board.FilledCount,total=board.TotalCount,
                 selected=board.SelectedColor,lastIndex=last};
             Verify(kind+" restored all but one stitch",board.FilledCount+1==board.TotalCount && board.SelectedColor==level.cells[last]);
+            var colorTouch=board.GetComponentInParent<CompletionFeedback>();
             TapBoard(board,last);
             yield return Await(()=>FindObjectOfType<CompletionSequence>() && app.ScreenState==AppScreen.Complete,"last stitch sequence");
+            Verify(kind+" last color respects haptics",colorTouch.TouchRequests==(app.Progress.Settings.hapticsDisabled ? 0 : 1));
             var record=ReadFromDisk().Get(levelId);
             evidence.savedRestored=record!=null && record.completed && record.filledIndices.OrderBy(i=>i).SequenceEqual(valid);
             Verify(kind+" saved all exact cells before result actions",evidence.savedRestored);
@@ -133,8 +135,8 @@ namespace YarnScapes.Presentation
                 WriteEvidence();
                 Verify(kind+" captions and buttons appear in order",evidence.noPrematureBadge && evidence.noPrematureClicks &&
                     evidence.firstSaved>=3.55f && evidence.firstAction>=3.73f && evidence.actionsReachable);
-                Verify(kind+" one reward touch and one audio playback",evidence.audioStarts==1 && evidence.audioSources==1 &&
-                    evidence.maxTouches==1 && evidence.firstTouch>=2.77f && evidence.stable);
+                Verify(kind+" no duplicate touch and one audio playback",evidence.audioStarts==1 && evidence.audioSources==1 &&
+                    evidence.maxTouches==0 && evidence.firstTouch<0 && evidence.stable);
                 if(stills) Verify(kind+" captured each milestone",milestone==clipTimes.Length);
                 foreach(var e in stillFrames)File.WriteAllBytes(Path.Combine(evidenceDir,e.Key+".png"),e.Value.EncodeToPNG());
                 for(int i=0;i<movieImages.Count;i++)File.WriteAllBytes(Path.Combine(evidenceDir,"frame-"+i.ToString("D3")+".jpg"),movieImages[i].EncodeToJPG(92));

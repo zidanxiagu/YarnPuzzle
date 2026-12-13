@@ -18,7 +18,6 @@ public sealed partial class YarnScapesRuntime
     private Vector2Int lastScreen;
     private Rect lastSafe;
     private RectTransform[] materials;
-    private static Sprite circle;
 
     private static float Unit(float value) => Mathf.Floor(value * 64) / 64;
 
@@ -60,7 +59,7 @@ public sealed partial class YarnScapesRuntime
     {
         palettePanel = WarmUI.Box(weaveFrame.Content,"Palette",0,0,1,1);
         var trayPaper = palettePanel.gameObject.AddComponent<Image>();
-        trayPaper.color = Color.white;
+        trayPaper.color = Color.clear;
         trayPaper.raycastTarget = false;
         paletteHeader = WarmUI.Box(palettePanel,"PaletteHeader",0,0,1,1);
         var clip = WarmUI.Box(palettePanel,"PaletteViewport",0,0,1,1);
@@ -78,6 +77,7 @@ public sealed partial class YarnScapesRuntime
         paletteScroll.onValueChanged.AddListener(UpdatePalettePager);
 
         materials = new RectTransform[level.palette.Length];
+        numberMarks = new RectTransform[level.palette.Length];
     }
 
     private Button PalettePager(string id,int direction)
@@ -114,66 +114,142 @@ public sealed partial class YarnScapesRuntime
         button.onClick.AddListener(()=>SelectColor(index));
         paletteButtons[index]=button;
 
-        var material=materials[index]=WarmUI.Box(hit,"Material",0,0,46,46);
-        var ring = Disc(material,"SelectionRing",WarmUI.Green);
-        Stretch(ring.rectTransform);
-        var inset = Disc(ring.rectTransform,"SelectedMat",new Color32(241,244,233,255));
-        Stretch(inset.rectTransform);
-        inset.rectTransform.offsetMin=new Vector2(2,2);
-        inset.rectTransform.offsetMax=new Vector2(-2,-2);
+        var material=materials[index]=WarmUI.Box(hit,"Material",0,0,54,65);
+        var ring=B2UI.Panel(material,"SelectionRing",0,0,54,65,"#FFF4DF",18,"#26704D",2);
         paletteChecks[index]=ring.gameObject;
-        var visual=WarmUI.Box(material,"SpoolVisual",0,0,30,37);
+        var visual=WarmUI.Box(material,"SpoolVisual",0,0,31,49);
         visual.anchorMin=visual.anchorMax=visual.pivot=Vector2.one*.5f;
         visual.anchoredPosition=Vector2.zero;
         reels[index]=WoundSpoolGraphic.Create(visual,board.GetColor(index));
         reels[index].SetSupply(board.Remaining(index),reelCapacities[index]);
 
-        var label = WarmUI.Box(hit,"Number",0,0,44,20).gameObject.AddComponent<Text>();
-        label.text = (index+1).ToString();
-        label.font = WarmLibraryFonts.PageRubik(500);
-        label.fontSize = Mathf.RoundToInt(WarmLibraryFonts.BodySize);
-        label.color = WarmUI.Ink;
-        label.alignment = TextAnchor.MiddleCenter;
-        label.horizontalOverflow = HorizontalWrapMode.Overflow;
-        label.verticalOverflow = VerticalWrapMode.Overflow;
-        label.supportRichText = false;
-        label.raycastTarget = false;
+        if (reels[index].mainTexture is RenderTexture winding)
+            B2GameShadow.Add(visual,winding,2,.145f);
+        var mark=numberMarks[index]=B2UI.Panel(hit,"NumberMark",0,0,26,26,"#FBE1C7",10,"#F3BA82");
+        mark.anchorMin=mark.anchorMax=mark.pivot=new Vector2(.5f,0);
+        var label=B2UI.Text(hit,"Number",(index+1).ToString(),0,0,44,26,16,500,"#35483A",TextAnchor.MiddleCenter);
+        label.rectTransform.anchorMin=label.rectTransform.anchorMax=label.rectTransform.pivot=new Vector2(.5f,0);
         paletteLabels[index]=label;
     }
 
-    private static Image Disc(RectTransform parent,string name,Color color)
+    private RectTransform[] numberMarks;
+    private const string GameGreen="#236E4B";
+    private const TextAnchor Center=TextAnchor.MiddleCenter;
+
+    // Fit the entire playable grid, excluding only symmetric empty margins.
+    // Leave room for the raised yarn edges. The grid, artwork and hit testing
+    // continue to share the same transform, including at 1x.
+    private static Vector2 PatternFitFraction(LevelDefinition pattern)
     {
-        if (!circle)
+        int w=pattern.width, h=pattern.height;
+        int emptyX=w, emptyY=h;
+        for (int i=0;i<pattern.cells.Length;i++)
         {
-            const int side=128;
-            var texture=new Texture2D(side,side,TextureFormat.RGBA32,false);
-            var pixels=new Color32[side*side];
-            for (int y=0;y<side;y++)
-            for (int x=0;x<side;x++)
-            {
-                float radius=new Vector2(x+.5f-side*.5f,y+.5f-side*.5f).magnitude;
-                pixels[y*side+x]=new Color32(255,255,255,(byte)(255*Mathf.Clamp01(side*.5f+.5f-radius)));
-            }
-            texture.SetPixels32(pixels);
-            texture.Apply(false,true);
-            texture.filterMode=FilterMode.Bilinear;
-            texture.wrapMode=TextureWrapMode.Clamp;
-            circle=Sprite.Create(texture,new Rect(0,0,side,side),Vector2.one*.5f,100,0,SpriteMeshType.FullRect);
+            int color=pattern.cells[i];
+            if (color<0 || color==pattern.emptyCellValue) continue;
+            int x=i%w, y=i/w;
+            emptyX=Mathf.Min(emptyX,Mathf.Min(x,w-1-x));
+            emptyY=Mathf.Min(emptyY,Mathf.Min(y,h-1-y));
         }
-        var img=WarmUI.Box(parent,name,0,0,1,1).gameObject.AddComponent<Image>();
-        img.sprite=circle;
-        img.color=color;
-        img.raycastTarget=false;
-        return img;
+        if (emptyX==w) return Vector2.one;
+        float Visible(int empty, int dimension) =>
+            Mathf.Clamp(1-2*Mathf.Max(0,empty-1.25f)/dimension,.8f,1f);
+        return new Vector2(Visible(emptyX,w),Visible(emptyY,h));
     }
 
-    // Browser border-radius backgrounds snap their two paint edges to logical pixels;
-    // the image and the interaction area keep their own fractional grid coordinates.
-    private static void AlignSpoolDisk(RectTransform rect,float originX,float originY,float x,float y,float size)
+    // Only the explicit settings action may focus a stitch. Changing spools or
+    // finishing a region must leave both the gesture anchor and zoom untouched.
+    private void FindStitch()
     {
-        float left=Mathf.Floor(originX+x+.5f), top=Mathf.Floor(originY+y+.5f);
-        float right=Mathf.Floor(originX+x+size+.5f), bottom=Mathf.Floor(originY+y+size+.5f);
-        Position(rect,left-originX,top-originY,right-left,bottom-top);
+        if (!viewportInput.enabled || completing) return;
+        if (board.SelectedColor < 0)
+        {
+            ShowWeaveFeedback("Choose a spool first");
+            return;
+        }
+        int cell=board.FindAvailable(board.SelectedColor);
+        if (cell>=0) viewportInput.FocusCell(cell);
+    }
+
+    private void DrawGameHeader(float width, float height)
+    {
+        var mast=WarmUI.Box(chromeLayer,"WeaveMast",0,0,width,height);
+        float center=height*.5f;
+        const float edge=13, buttonSize=44, gap=12;
+        RectTransform RoundButton(string name, float x)
+        {
+            var button=WarmUI.Box(mast,name,x,center-buttonSize/2,buttonSize,buttonSize);
+            B2UI.Panel(button,"Shadow",1,2.5f,42,42,"#364C3018",21);
+            B2UI.Panel(button,"Face",1,1,42,42,"#FFFFFF",21,"#DBE1D6");
+            return button;
+        }
+
+        var back=RoundButton(HomeRequested!=null?"BackHome":"LevelPicker",edge);
+        var arrow=B2UI.Skin(back,"BackArrow","back",8,9,26,26);
+        WarmUI.Hit(back,()=>{if(HomeRequested!=null) LeaveLevel();else ShowLevelPicker();},arrow);
+        if (!settlement)
+        {
+            var gear=RoundButton("GameSettings",width-edge-buttonSize);
+            WarmUI.Hit(gear,ShowGameSettings,B2UI.Skin(gear,"Gear","gear",8,8,28,28));
+        }
+
+        // A fixed label slot keeps the bar length stable from 0% through 100%.
+        const float inset=edge+buttonSize+gap, labelWidth=46, barHeight=12;
+        float barWidth=width-2*inset-labelWidth-6;
+        var track=B2UI.Panel(mast,"GameProgress",inset,center-barHeight/2,barWidth,barHeight,"#D7E5D6",barHeight/2);
+        var fill=WarmUI.Box(track,"Fill",0,0,0,barHeight);
+        progressFill=WarmUI.Surface(fill,B2UI.C(GameGreen),barHeight/2);
+        progressPercent=B2UI.Text(mast,"StitchedPercent","",width-inset-labelWidth,center-12,
+            labelWidth,24,16,700,GameGreen,Center,-.3f);
+        displayedStitches=-1;
+        UpdateProgressBar();
+    }
+
+    private void DrawGameBoard(float width,float boardTop,float boardH)
+    {
+        const float inset=7, padding=12;
+        float boardW=width-2*inset;
+        var panel=WarmUI.Box(chromeLayer,"BoardPanel",inset,boardTop,boardW,boardH);
+        B2UI.Skin(panel,"BoardMat","gameBoard",0,0,boardW,boardH);
+        Position(boardWindow.rectTransform,inset+1,boardTop+padding,boardW-2,Mathf.Max(1,boardH-2*padding));
+    }
+
+    private void DrawPalette(float width,float trayTop,float trayHeight,float bottomInset,bool compact)
+    {
+        Position(palettePanel,0,trayTop,width,trayHeight+bottomInset);
+        Position(paletteHeader,0,0,width,trayHeight+bottomInset);
+        B2UI.Skin(paletteHeader,"TraySurface","gameTray",0,0,width,trayHeight+bottomInset);
+        float stripW=width-28,stripX=14;
+        int columns=Mathf.Clamp(Mathf.FloorToInt(stripW/48),1,6);
+        bool paged=paletteButtons.Length>columns;
+        previousColors.gameObject.SetActive(paged);
+        moreColors.gameObject.SetActive(paged);
+        float buttonHeight=compact?85:97;
+        float stripY=(trayHeight-buttonHeight)*.5f;
+        if (paged)
+        {
+            Position((RectTransform)previousColors.transform,4,stripY+(buttonHeight-44)*.5f,44,44);
+            Position((RectTransform)moreColors.transform,width-48,stripY+(buttonHeight-44)*.5f,44,44);
+            stripW=Mathf.Max(1,width-96);
+            stripX=48;
+            columns=Mathf.Clamp(Mathf.FloorToInt(stripW/57),1,6);
+        }
+        Position(paletteScroll.viewport,stripX,stripY,stripW,buttonHeight);
+        float slotW=Mathf.Min(stripW/columns,57);
+        float stride=(stripW-slotW)/Mathf.Max(1,columns-1);
+        float stripContent=Mathf.Max(stripW,stride*(paletteButtons.Length-1)+slotW);
+        Position(paletteScroll.content,0,0,stripContent,buttonHeight);
+        for (int i=0;i<paletteButtons.Length;i++)
+        {
+            float x=Unit(i*stride);
+            Position((RectTransform)paletteButtons[i].transform,x,0,slotW,buttonHeight);
+            float s=Mathf.Min((slotW-2)/54,(buttonHeight-32)/65);
+            Position(materials[i],(slotW-54*s)*.5f,0,54,65);
+            materials[i].localScale=Vector3.one*s;
+        }
+        RefreshPalette();
+        EnsureSelectedSpoolVisible();
+        UpdatePalettePager(paletteScroll.normalizedPosition);
     }
 
     private static void ClearDecorations(RectTransform parent)
@@ -200,102 +276,19 @@ public sealed partial class YarnScapesRuntime
         weaveFrame.Configure(false,bottomInset);
         Canvas.ForceUpdateCanvases();
         float width=weaveFrame.Content.rect.width, height=weaveFrame.Content.rect.height;
-        var logical=logicalViewport.rect.size;
-        bool compact=logical.y<=710,wide=logical.x>=520;
-        float edge=wide?25:16, textInset=edge+4, trayInset=wide?28:13;
-        const float numberHeight=20, numberGap=2;
-        float buttonHeight=(compact?46:54)+numberGap+numberHeight;
-        float headHeight=Unit(WarmLibraryFonts.SubtitleSize*1.2f);
-        float trayTopInset=compact?7:10, stripGap=compact?4:5;
-        float trayHeight=1+trayTopInset+headHeight+stripGap+buttonHeight+Mathf.Max(0,8-bottomInset);
+        bool compact=height<765;
+        float trayHeight=compact?109:125;
         float trayTop=height-trayHeight;
+        float boardTop=compact?56:68;
 
         ClearDecorations(chromeLayer);
         ClearDecorations(paletteHeader);
         Position(chromeLayer,0,0,width,height);
-        // Mast uses the shared page padding; the weave page indents four more units from its board.
-        float mastDelta=textInset-WarmUI.Padding(logical.x);
-        var mast=WarmUI.Box(chromeLayer,"WeaveMast",mastDelta,0,width-2*mastDelta,compact?58:76);
-        var origin=GetComponentInParent<YarnScapesApp>();
-        string returnLabel=origin && origin.Tab==HomeTab.My?"Collection":origin && origin.Tab==HomeTab.Daily?"Daily":"Library";
-        float mastHeight=WarmUI.Mast(mast,logical.x,logical.y,settlement ? (System.Action)null : ShowGameSettings,
-            ()=>{if(HomeRequested!=null) LeaveLevel();else ShowLevelPicker();},
-            HomeRequested!=null?"BackHome":"LevelPicker",returnLabel,"GameSettings");
-        float titleTop=mastHeight+7;
-        float titleWidth=width-2*textInset;
-        string title=YarnScapesApp.FriendlyTitle(level.levelId,level.displayName);
-        float titleHeight=WarmUI.Title(chromeLayer,title,logical.x,textInset,titleTop-1,titleWidth,"WeaveTitle");
-        float textTop=titleTop+titleHeight+12;
-        progressText=WarmUI.Label(chromeLayer,"StitchProgress","",textInset,textTop,titleWidth,17,14,WarmUI.Muted);
-        progressText.font=Resources.Load<Font>("Fonts/WarmProgressFiguresRegular");
-        var track=WarmUI.Box(chromeLayer,"GameProgress",textInset,textTop+25,titleWidth,4);
-        var trackInk=WarmLibraryPrimitives.Paint(track,WarmLibraryPrimitives.Kind.Track).rectTransform;
-        var fillSlot=WarmUI.Box(trackInk,"Fill",0,0,trackInk.rect.width,4);
-        progressFill=WarmLibraryPrimitives.Paint(fillSlot,WarmLibraryPrimitives.Kind.Fill);
-        displayedStitches=-1;
-        UpdateProgressText();
+        DrawGameHeader(width,boardTop);
+        DrawGameBoard(width,boardTop,trayTop-8-boardTop);
+        DrawPalette(width,trayTop,trayHeight,bottomInset,compact);
+        if (viewportInput.Zoom<=1f) viewportInput.Fit();
 
-        float boardTop=textTop+44;
-        float boardW=width-2*edge, boardH=Mathf.Max(1,trayTop-16-boardTop);
-        var panel=WarmUI.Box(chromeLayer,"BoardPanel",edge,boardTop,boardW,boardH);
-        // The drawing board shares the 9-unit hero outline, around a 4-unit inner mat.
-        WarmLibraryPrimitives.Paint(panel,WarmLibraryPrimitives.Kind.Hero);
-        var mat=WarmUI.Box(panel,"BoardMat",6,6,boardW-12,boardH-12);
-        WarmLibraryPrimitives.Paint(mat,WarmLibraryPrimitives.Kind.CardMat);
-        Position(boardWindow.rectTransform,edge+6,boardTop+6,boardW-12,boardH-12);
-        viewportSettings.Padding=.06f*Mathf.Min(mat.rect.width,mat.rect.height);
-
-        // Extend only the tray paper beneath the home indicator. All hit targets stay in the safe frame.
-        Position(palettePanel,0,trayTop,width,trayHeight+bottomInset);
-        Position(paletteHeader,0,0,width,1+trayTopInset+headHeight+stripGap);
-        var border=WarmUI.Box(paletteHeader,"Divider",0,0,width,1).gameObject.AddComponent<Image>();
-        border.color=WarmUI.Line;
-        border.raycastTarget=false;
-        float headTop=1+trayTopInset, headX=trayInset+5, headWidth=width-2*headX;
-        WarmUI.Label(paletteHeader,"YarnColors","Yarn colors",headX,headTop,headWidth,headHeight,
-            WarmLibraryFonts.SubtitleSize,WarmUI.Ink,false,500);
-        float stripW=width-2*trayInset;
-        int columns=Mathf.Max(1,Mathf.Min(6,Mathf.FloorToInt((stripW+4)/48)));
-        bool paged=paletteButtons.Length>columns;
-        previousColors.gameObject.SetActive(paged);
-        moreColors.gameObject.SetActive(paged);
-        float stripX=trayInset, stripY=headTop+headHeight+stripGap;
-        if (paged)
-        {
-            Position((RectTransform)previousColors.transform,trayInset,stripY+(buttonHeight-44)*.5f,44,44);
-            Position((RectTransform)moreColors.transform,width-trayInset-44,stripY+(buttonHeight-44)*.5f,44,44);
-            stripW=Mathf.Max(1,stripW-88);
-            stripX+=44;
-            columns=Mathf.Max(1,Mathf.Min(6,Mathf.FloorToInt((stripW+4)/48)));
-        }
-        Position(paletteScroll.viewport,stripX,stripY,stripW,buttonHeight);
-        float slotW=Mathf.Max(44,(stripW+4)/columns-4);
-        float stripContent=Mathf.Max(stripW,(slotW+4)*paletteButtons.Length-4);
-        Position(paletteScroll.content,0,0,stripContent,buttonHeight);
-        for(int i=0;i<paletteButtons.Length;i++)
-        {
-            float slotX=Unit((slotW+4)*i);
-            float cellW=Unit((slotW+4)*(i+1))-4-slotX;
-            Position((RectTransform)paletteButtons[i].transform,slotX,0,cellW,buttonHeight);
-            float disk=Mathf.Min(compact?46:54,cellW);
-            float top=Unit((buttonHeight-disk-numberGap-numberHeight)*.5f), diskX=Unit((cellW-disk)*.5f);
-            Position(materials[i],diskX,top,disk,disk);
-            float originX=stripX+slotX, originY=trayTop+stripY;
-            var selectionRing=paletteChecks[i].GetComponent<Image>();
-            AlignSpoolDisk(selectionRing.rectTransform,originX+diskX,originY+top,0,0,disk);
-            WarmSpoolSelectionRing.StyleRing(selectionRing,circle,weaveCanvas.scaleFactor);
-            var reel=(RectTransform)reels[i].transform.parent;
-            float centerX=originX+diskX+disk*.5f, centerY=originY+top+disk*.5f;
-            float imageH=Unit(disk*.81f), imageW=imageH*125/200;
-            float left=Mathf.Floor(centerX-imageW*.5f+.5f), right=Mathf.Floor(centerX+imageW*.5f+.5f);
-            float upper=Mathf.Floor(centerY-imageH*.5f+.5f), lower=Mathf.Floor(centerY+imageH*.5f+.5f);
-            reel.sizeDelta=new Vector2(right-left,lower-upper);
-            reel.anchoredPosition=new Vector2((left+right)*.5f-centerX,centerY-(upper+lower)*.5f);
-            Position(paletteLabels[i].rectTransform,0,top+disk+numberGap,cellW,numberHeight);
-        }
-        RefreshPalette();
-        EnsureSelectedSpoolVisible();
-        UpdatePalettePager(paletteScroll.normalizedPosition);
         if (levelPickerOverlay)
         {
             string overlay=levelPickerOverlay.name;

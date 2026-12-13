@@ -15,11 +15,13 @@ namespace WeaveKit.Unity
         private RectTransform viewport;
         private float fitScale = 1, zoom = 1;
         private bool dragged, pinching, returningToFit, waitingForRelease;
-        private Vector2 lastSize;
+        private Vector2 lastSize, fittedSize;
         private int focusedCell = -1;
         private bool HasTarget => board != null && !(board is Object native && native == null) && board.Rect != null;
         public float Zoom => zoom;
-        public bool NumbersVisible => settings != null && zoom >= settings.NumberZoom;
+        public bool IsPinching => pinching || Input.touchCount > 1;
+        public bool NumbersVisible => HasTarget && settings != null && (board is IBoardNumberPolicy policy
+            ? policy.NumbersVisibleAt(zoom, settings.NumberZoom) : zoom >= settings.NumberZoom);
         public Vector2 Pan => HasTarget ? board.Rect.anchoredPosition : Vector2.zero;
 
         public void Initialize(IBoardViewportTarget target, ViewportSettings options = null, Camera uiCamera = null)
@@ -65,8 +67,12 @@ namespace WeaveKit.Unity
         private void RecalculateFit()
         {
             var size = viewport.rect.size;
-            var newScale = Mathf.Max(.01f, Mathf.Min((size.x - settings.Padding) / board.Rect.rect.width,
-                (size.y - settings.Padding) / board.Rect.rect.height));
+            var fraction = settings.FitFraction;
+            fittedSize = Vector2.Scale(board.Rect.rect.size, new Vector2(
+                fraction.x > 0 ? Mathf.Min(1,fraction.x) : 1,
+                fraction.y > 0 ? Mathf.Min(1,fraction.y) : 1));
+            var newScale = Mathf.Max(.01f, Mathf.Min((size.x - settings.Padding) / fittedSize.x,
+                (size.y - settings.Padding) / fittedSize.y));
             // Preserve the cell at the viewport center when the safe area or window changes.
             if (lastSize != Vector2.zero && focusedCell < 0)
                 board.Rect.anchoredPosition *= newScale / fitScale;
@@ -132,8 +138,11 @@ namespace WeaveKit.Unity
         public void FocusColor(int color)
         {
             if (!HasTarget || returningToFit) return;
-            var index = board.FindUnfilled(color);
-            if (index < 0) return;
+            FocusCell(board.FindUnfilled(color));
+        }
+        public void FocusCell(int index)
+        {
+            if (!HasTarget || returningToFit || index < 0) return;
             focusedCell = index;
             zoom = Mathf.Clamp(Mathf.Max(zoom, settings.FocusZoom), 1, Mathf.Max(1, settings.MaxZoom));
             board.Rect.localScale = Vector3.one * (fitScale * zoom);
@@ -152,7 +161,8 @@ namespace WeaveKit.Unity
             // At zoom, permit the outermost cells to reach the viewport center.
             // Interpolate the extra room near Fit to avoid a snap when zooming out.
             var overscroll = Mathf.Clamp01((zoom - 1) / .25f);
-            var half = (board.Rect.rect.size * (fitScale * zoom) - viewport.rect.size * (1 - overscroll)) * .5f;
+            var extent = Vector2.Lerp(fittedSize,board.Rect.rect.size,overscroll);
+            var half = (extent * (fitScale * zoom) - viewport.rect.size * (1 - overscroll)) * .5f;
             var p = board.Rect.anchoredPosition;
             p.x = Mathf.Clamp(p.x, -Mathf.Max(0, half.x), Mathf.Max(0, half.x));
             p.y = Mathf.Clamp(p.y, -Mathf.Max(0, half.y), Mathf.Max(0, half.y));
@@ -188,7 +198,7 @@ namespace WeaveKit.Unity
         public void OnBeginDrag(PointerEventData e) { dragged = true; }
         public void OnDrag(PointerEventData e)
         {
-            if (!HasTarget || returningToFit || waitingForRelease || Input.touchCount > 1 || pinching) return;
+            if (!HasTarget || returningToFit || waitingForRelease || IsPinching) return;
             focusedCell = -1;
             Vector2 now, before;
             RectTransformUtility.ScreenPointToLocalPointInRectangle(viewport, e.position, e.pressEventCamera, out now);
@@ -198,7 +208,7 @@ namespace WeaveKit.Unity
         public void OnEndDrag(PointerEventData e) { }
         public void OnPointerClick(PointerEventData e)
         {
-            if (!HasTarget || returningToFit || waitingForRelease || dragged || pinching || e.button != PointerEventData.InputButton.Left) return;
+            if (!HasTarget || returningToFit || waitingForRelease || dragged || IsPinching || e.button != PointerEventData.InputButton.Left) return;
             if (e.clickCount == 2) ZoomAt(zoom < 2 ? settings.FocusZoom : 1, e.position);
             else board.ClickScreenPoint(e.position, e.pressEventCamera);
         }

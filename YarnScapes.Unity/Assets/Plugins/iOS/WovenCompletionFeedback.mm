@@ -14,8 +14,10 @@ extern "C" void WovenCompletionTouch(int phase)
 {
     void (^apply)(void) = ^{
         static UIImpactFeedbackGenerator *generator;
+        // 0 releases, 1 prepares, 2 accompanies the result animation.
+        // 3 is a standalone color-completion tap, independent of animation.
         if (phase == 0 || UIApplication.sharedApplication.applicationState != UIApplicationStateActive
-            || UIAccessibilityIsReduceMotionEnabled())
+            || (phase != 3 && UIAccessibilityIsReduceMotionEnabled()))
         {
             generator = nil;
             return;

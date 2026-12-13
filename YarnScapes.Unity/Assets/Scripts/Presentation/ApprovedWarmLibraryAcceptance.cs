@@ -89,50 +89,23 @@ namespace YarnScapes.Presentation
                 rootVisible=GameObject.Find("WarmLibraryViewport")!=null,logicalWidth=size.x,logicalHeight=size.y };
             Record("bootstrap",review.scene=="Bootstrap" && review.rootVisible && app.Tab==HomeTab.Library,
                 "Bootstrap / "+app.ScreenState+" / "+app.Tab);
-            review.regularFont=WarmLibraryFonts.HeadingSource(false);
-            review.boldFont=WarmLibraryFonts.HeadingSource(true);
+            review.regularFont="Rubik Regular";
+            review.boldFont="Rubik Bold";
             review.cardsAtStartup=LibraryCards().Select(b=>b.name.Substring(CardPrefix.Length)).ToList();
             Record("catalog-order",review.cardsAtStartup.Take(4).SequenceEqual(new[]{"level_90000001","level_90000003","level_90000002","level_90000008"}),
                 string.Join(", ",review.cardsAtStartup.Take(4)));
-            var captions=new[]{"Animals","Nature","Objects","Mandala","All"};
-            foreach(string caption in captions)
+            // A featured piece (or both pieces in a two-item category) is shown in
+            // the large card layout instead of being duplicated in the grid.
+            foreach (string name in new[]{"Animal","Nature","Objects","Mandala","All"})
             {
-                var strip=FindObjectOfType<ApprovedWarmCategories>();
-                var tab=strip.GetComponentsInChildren<Button>().First(b=>b.GetComponentInChildren<Text>().text==caption);
-                yield return UseButton(tab);
-                string category=app.CategoryName;
-                var expected=app.Repository.Category(category,true).Where(x=>app.Progress.Settings.showCompleted || app.Progress.Get(x.levelId)?.completed!=true)
-                    .Select(x=>x.levelId).ToArray();
-                var actual=LibraryCards().Where(b=>b.IsInteractable()).Select(b=>b.name.Substring(CardPrefix.Length)).ToArray();
-                var observed=FindObjectOfType<ApprovedWarmCategories>();
-                Record("category-"+caption,observed.GetCaption(observed.Selected)==caption &&
-                    expected.Length>0 && actual.Length==expected.Length && new HashSet<string>(actual).SetEquals(expected),
-                    category+" | "+actual.Length+" | "+string.Join(",",actual));
+                yield return SelectLibraryCategory(name);
+                CheckLibraryCategory(name);
             }
-            if(size.y==668)
+            if (size.y==668)
             {
-                var extra=GameObject.Find("Category_Food").GetComponent<Button>();
-                var horizontal=extra.GetComponentInParent<ScrollRect>();
-                int swipes=0;
-                while(!FindHit(extra,out _,out _) && swipes<40)
-                {
-                    Swipe(horizontal, true, true);
-                    swipes++;
-                    yield return null;
-                }
-                yield return UseButton(extra);
-                var matching=app.Repository.Category("Food",true).Select(x=>x.levelId);
-                var cards=LibraryCards().Select(b=>b.name.Substring(CardPrefix.Length)).ToArray();
-                Record("extra-category",swipes>0 && app.CategoryName=="Food" && new HashSet<string>(cards).SetEquals(matching),
-                    "Food | "+string.Join(",",cards)+" | gestures="+swipes);
-                var all=GameObject.Find("Category_All").GetComponent<Button>();
-                horizontal=all.GetComponentInParent<ScrollRect>();
-                for(int i=0;i<40 && !FindHit(all,out _,out _);i++)
-                {
-                    Swipe(horizontal,true,false);
-                    yield return null;
-                }
-                yield return UseButton(all);
+                yield return SelectLibraryCategory("Food");
+                CheckLibraryCategory("Food");
+                yield return SelectLibraryCategory("All");
             }
             if(size.y==668)
             {
@@ -221,6 +194,39 @@ namespace YarnScapes.Presentation
                 app.ScreenState+" / "+app.Tab);
         }
 
+        private IEnumerator SelectLibraryCategory(string name)
+        {
+            for (int i=0; i<24; i++)
+            {
+                var target = GameObject.Find("Category_"+name).GetComponent<Button>();
+                if (Reachable(target.name))
+                {
+                    if (app.CategoryName!=name) yield return UseButton(target);
+                    yield break;
+                }
+                var scroll = target.GetComponentInParent<ScrollRect>();
+                bool ahead = ScreenRect((RectTransform)target.transform).center.x > Screen.width/2f;
+                Swipe(scroll,true,ahead);
+                yield return null;
+                yield return Settled();
+            }
+            throw new InvalidOperationException("Unreachable category "+name);
+        }
+
+        private void CheckLibraryCategory(string name)
+        {
+            var expected=app.Repository.Category(name,true)
+                .Where(x=>app.Progress.Settings.showCompleted || app.Progress.Get(x.levelId)?.completed!=true)
+                .Select(YarnScapesApp.ArtworkTitle).OrderBy(s=>s).ToArray();
+            var root=GameObject.Find("LibraryBody");
+            var featured=root.GetComponentsInChildren<Text>().Where(t=>t.name=="resume-title").Select(t=>t.text);
+            var cards=LibraryCards().Where(b=>b.IsInteractable()).Select(b=>
+                YarnScapesApp.ArtworkTitle(app.Repository.Find(b.name.Substring(CardPrefix.Length))));
+            var actual=cards.Concat(featured).OrderBy(s=>s).ToArray();
+            Record("category-"+name,app.CategoryName==name && expected.Length>0 && actual.SequenceEqual(expected),
+                app.CategoryName+" | "+string.Join(",",actual));
+        }
+
         private static IEnumerator UseButton(string name)
         {
             yield return Settled();
@@ -296,6 +302,9 @@ namespace YarnScapes.Presentation
             if(hits.Count==0 || hits[0].gameObject.GetComponentInParent<ScrollRect>()!=scroll) throw new InvalidOperationException("Scroll gesture missed the library");
             p.pointerPressRaycast=hits[0];
             ExecuteEvents.Execute(scroll.gameObject,p,ExecuteEvents.initializePotentialDrag);
+            // The EventSystem begins dragging after the pointer crosses its drag threshold.
+            p.delta = (to-from).normalized * (EventSystem.current.pixelDragThreshold+1);
+            p.position = from + p.delta;
             ExecuteEvents.Execute(scroll.gameObject,p,ExecuteEvents.beginDragHandler);
             p.position=to;p.delta=to-from;
             ExecuteEvents.Execute(scroll.gameObject,p,ExecuteEvents.dragHandler);

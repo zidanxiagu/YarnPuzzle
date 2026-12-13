@@ -20,6 +20,7 @@ namespace WeaveKit.Unity
         private Texture2D atlas;
         private Font font;
         private bool populating;
+        private float labelAlpha = 1f, emRatio;
         private readonly UIVertex[] quad = new UIVertex[4];
         private string[] labels;
         private bool IsNumberLayer => layer == Layer.Numbers || layer == Layer.SelectedNumbers || layer == Layer.UnselectedNumbers;
@@ -56,6 +57,17 @@ namespace WeaveKit.Unity
 
         public void Refresh(int colorIndex) { selected = colorIndex; SetVerticesDirty(); }
 
+        // Reuse the atlas and don't rebuild any meshes when only panning.
+        internal void SetLabelStyle(float opacity, float ratio)
+        {
+            if (opacity <= 0f) { enabled = false; return; }
+            bool changed = !Mathf.Approximately(emRatio, ratio) || !Mathf.Approximately(labelAlpha, opacity);
+            emRatio = ratio;
+            labelAlpha = opacity;
+            if (!enabled) enabled = true;
+            else if (changed) SetVerticesDirty();
+        }
+
         protected override void OnEnable() { base.OnEnable(); Font.textureRebuilt += FontRebuilt; }
         protected override void OnDisable() { Font.textureRebuilt -= FontRebuilt; base.OnDisable(); }
         private void FontRebuilt(Font changed)
@@ -72,7 +84,8 @@ namespace WeaveKit.Unity
             var rect = rectTransform.rect;
             var width = rect.width / grid.Width;
             var height = rect.height / grid.Height;
-            var keyline = layer == Layer.SelectedNumbers || layer == Layer.UnselectedNumbers ? Mathf.Min(width, height) * .055f : 0f;
+            var keyline = emRatio == 0 && (layer == Layer.SelectedNumbers || layer == Layer.UnselectedNumbers)
+                ? Mathf.Min(width, height) * .055f : 0f;
             var numberWidth = width * .96f - 2f * keyline;
             var fontSize = Mathf.Max(1, Mathf.RoundToInt(settings.Width / grid.Width * .64f * 6));
             populating = true;
@@ -128,9 +141,22 @@ namespace WeaveKit.Unity
                 if (font.GetCharacterInfo(c, out var glyph, size, settings.NumberFontStyle))
                 { advance += glyph.advance; minY = Mathf.Min(minY, glyph.minY); maxY = Mathf.Max(maxY, glyph.maxY); }
             if (minY == int.MaxValue || availableWidth <= 0) return;
-            // Keep one atlas size across the board. Only wide labels shrink, and switching
-            // spools preserves their size because both states reserve the same keyline space.
+            // Use the same glyph atlas for both layers. In the chart view, leave
+            // some horizontal padding even when the thread number has several digits.
             var divisor = text.Length > 2 ? Mathf.Max(6f, advance / availableWidth) : 6f;
+            var outlineColor = Color.white;
+            if (emRatio > 0f)
+            {
+                divisor = Mathf.Max(advance / (availableWidth * .86f), size * grid.Width / (emRatio * rectTransform.rect.width));
+                tint.a *= labelAlpha;
+                // On cutout motifs a white digit can overhang a transparent stitch.
+                // Protect its silhouette without putting a backing behind the cell.
+                if (layer == Layer.SelectedNumbers && grid.TotalCount < grid.Cells.Count)
+                {
+                    outline = .055f * size / divisor;
+                    outlineColor = new Color(0f, 0f, 0f, .46f * tint.a);
+                }
+            }
             var x = centerX - advance / (2f * divisor);
             var baseline = centerY - (minY + maxY) / (2f * divisor);
             foreach (var c in text)
@@ -138,14 +164,12 @@ namespace WeaveKit.Unity
                 {
                     float left = x + glyph.minX / divisor, right = x + glyph.maxX / divisor;
                     float bottom = baseline + glyph.minY / divisor, top = baseline + glyph.maxY / divisor;
-                    // A local light keyline separates dark ink from shadows in the wool.
-                    // Only the glyph silhouette is redrawn; gaps in the number still show the fabric.
                     if (outline > 0)
                     {
-                        AddGlyph(-outline, 0f, Color.white);
-                        AddGlyph(outline, 0f, Color.white);
-                        AddGlyph(0f, -outline, Color.white);
-                        AddGlyph(0f, outline, Color.white);
+                        AddGlyph(-outline, 0f, outlineColor);
+                        AddGlyph(outline, 0f, outlineColor);
+                        AddGlyph(0f, -outline, outlineColor);
+                        AddGlyph(0f, outline, outlineColor);
                     }
                     AddGlyph(0f, 0f, tint);
 

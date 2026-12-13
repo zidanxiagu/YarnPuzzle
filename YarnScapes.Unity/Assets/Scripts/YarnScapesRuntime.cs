@@ -24,8 +24,8 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
     public RectTransform BoardRect => board != null ? board.Rect : null;
     private string approvedArtworkLease;
     private LevelDefinition level;
-    private Text progressText;
     private Image progressFill;
+    private Text progressPercent;
     private int displayedStitches = -1;
     private GameObject[] paletteChecks;
     private Text feedbackText;
@@ -35,7 +35,6 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
     private GameObject completionOverlay;
     private GameObject levelPickerOverlay;
     private Transform canvasRoot;
-    private int selectedColor;
     private AudioSource audioSource;
     private BoardViewportInput viewportInput;
     private struct WorkingStrand
@@ -43,6 +42,7 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         public YarnThreadGraphic Thread;
         public int ColorIndex;
         public float Phase;
+        public System.Collections.Generic.List<int> Stitches;
     }
     private readonly WorkingStrand[] strands = new WorkingStrand[PixelBoardRenderer.MaxConcurrentRoutes];
     private int lastStitch = -1;
@@ -54,8 +54,10 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
     private int[] reelCapacities;
     private Text[] paletteLabels;
     private ScrollRect paletteScroll;
-    private AudioSource effectsSource;
     private WeavingAudio weavingAudio;
+    private CompletionFeedback colorFeedback;
+    private bool systemReducedMotion;
+    private bool ReduceMotion => systemReducedMotion || progressStore.Settings.reduceMotion;
     public static bool AcceptanceMode => System.Array.IndexOf(System.Environment.GetCommandLineArgs(), "--acceptance-output") >= 0;
 
     public static void RequestLevel(string levelId)
@@ -156,10 +158,20 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         var artTexture = LevelArtwork.Acquire(level.levelId);
         if (artTexture != null) approvedArtworkLease = level.levelId;
         else artTexture = Resources.Load<Texture2D>(level.artImageResource);
-        board.Build(YarnScapesComposition.Grid(level), YarnScapesComposition.BoardSettings(level, yarnSprite, artTexture), HandleCellClicked);
+        var view = YarnScapesComposition.BoardSettings(level, yarnSprite, artTexture);
+        view.LayeredStitchGuide = view.KnitStitches;
+        if (view.LayeredStitchGuide)
+        {
+            view.SelectedNumberColor = Color.white;
+            view.NumberColor = new Color32(52, 52, 52, 170);
+        }
+        board.Build(YarnScapesComposition.Grid(level), view, HandleCellClicked);
+        if (board.UsesArtworkReveal)
+            B2GameShadow.Add(board.Rect, board.ArtworkView.Artwork, board.Rect.rect.width * 5 / 362);
         viewportInput = boardViewport.gameObject.AddComponent<BoardViewportInput>();
         viewportSettings = new ViewportSettings { Padding = 0, SnapFitToLogicalPixels = board.UsesArtworkReveal };
-        if (!board.UsesArtworkReveal) viewportSettings.NumberZoom = 1f;
+        if (board.UsesArtworkReveal) viewportSettings.FitFraction = PatternFitFraction(level);
+        else viewportSettings.NumberZoom = 1f;
         viewportInput.Initialize(board, viewportSettings);
         var saved = progressStore.Get(level.levelId);
         if (!AcceptanceMode && saved != null && saved.filledIndices != null)
@@ -167,6 +179,8 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
             board.RestoreProgress(saved.filledIndices, true);
         }
 
+        colorFeedback = gameObject.AddComponent<CompletionFeedback>();
+        systemReducedMotion = CompletionFeedback.SystemReducedMotion;
         CreatePaletteStrip();
         paletteButtons = new Button[level.palette.Length];
         reels = new WoundSpoolGraphic[level.palette.Length];
@@ -178,13 +192,15 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         for (var i = 0; i < level.palette.Length; i++)
         {
             CreatePaletteButton(paletteScroll.content, i);
+            reels[i].ReduceMotion = ReduceMotion;
         }
-        if (board.FilledCount < board.TotalCount)
-            while (board.Remaining(selectedColor) == 0) selectedColor++;
-        board.SelectColor(selectedColor);
+        // Resume the player's choice, including the pause between two colors.
+        int initialColor = AcceptanceMode ? 0 : saved?.selectedColor ?? 0;
+        if (board.FilledCount == 0 && board.Remaining(initialColor) == 0)
+            initialColor = System.Array.FindIndex(reelCapacities, count => count > 0);
+        if (board.Remaining(initialColor) > 0) board.SelectColor(initialColor);
 
         LayoutWeave();
-        viewportInput.Fit();
         var sparkleSprite = CreateSprite(Resources.Load<Texture2D>("Textures/pixel_sparkle_tintable"));
         var threadTexture = Resources.Load<Texture2D>(board.UsesArtworkReveal ? "WeaveKit/Wool/WorkingYarn" : "WeaveKit/thread_strip");
         var threadStyle = new ThreadStyle { SourceExitOffset = new Vector2(33,44), Width = 2.8f, ShadowWidth = 3.4f, ShadowOffset = .9f, TextureRepeatLength = 66, TipSize = 13 };
@@ -198,7 +214,8 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
             thread.SourceViewport = paletteScroll.viewport;
             if (board.UsesArtworkReveal) thread.InitializeKnitting(board, boardViewport.rectTransform, threadTexture, threadStyle);
             else thread.Initialize(board, sparkleSprite, threadTexture, threadStyle);
-            strands[slot] = new WorkingStrand { Thread = thread, ColorIndex = -1 };
+            strands[slot] = new WorkingStrand { Thread = thread, ColorIndex = -1,
+                Stitches = new System.Collections.Generic.List<int>(64) };
         }
         board.RouteStarted += BeginRoute;
         board.RouteStitchProgressed += DrawStitch;
@@ -213,15 +230,14 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         if (music != null)
         {
             audioSource.clip = music;
-            audioSource.volume = 0.14f;
+            audioSource.volume = MusicVolume(0);
             if (progressStore.Settings.musicEnabled) audioSource.Play();
         }
-        effectsSource = gameObject.AddComponent<AudioSource>();
-        effectsSource.playOnAwake = false;
         var motionAudio = new GameObject("WeavingSound");
         motionAudio.transform.SetParent(transform, false);
         weavingAudio = motionAudio.AddComponent<WeavingAudio>();
-        UpdateProgressText();
+        weavingAudio.Initialize(progressStore.Settings);
+        UpdateProgressBar();
         RefreshPalette();
         if (!AcceptanceMode && board.FilledCount==board.TotalCount)
         {
@@ -261,11 +277,14 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
     private void SaveCurrentProgress()
     {
         if (!AcceptanceMode && board != null && level != null && progressStore != null)
-            progressStore.SaveLevel(level, board.FilledCount, board.FilledCount == board.TotalCount, board.GetFilledIndices());
+            progressStore.SaveLevel(level, board.FilledCount, board.FilledCount == board.TotalCount,
+                board.GetFilledIndices(), board.SelectedColor);
     }
     private void OnApplicationPause(bool paused)
     {
-        if (paused) { StopSounds(); if (!leaving) SaveCurrentProgress(); }
+        if (weavingAudio) weavingAudio.SetPaused(paused);
+        if (paused) { if (!leaving) SaveCurrentProgress(); }
+        else if (weavingAudio && board && board.IsFilling && !leaving) weavingAudio.Begin();
     }
     private void OnApplicationFocus(bool focused)
     {
@@ -287,7 +306,6 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
     private void StopSounds()
     {
         if (weavingAudio != null) weavingAudio.Stop();
-        if (effectsSource != null) effectsSource.Stop();
     }
     private void OnApplicationQuit() { if (!leaving) SaveCurrentProgress(); }
     private void CloseGameOverlay()
@@ -317,26 +335,23 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
             {
                 progressStore.Settings.soundEnabled = !progressStore.Settings.soundEnabled;
                 if (!progressStore.Settings.soundEnabled) StopSounds();
-                else if (board.IsFilling) weavingAudio.Begin(true);
+                else if (board.IsFilling) weavingAudio.Begin();
                 progressStore.SaveSettings();
             }),
-            new WarmSettingsPage.Option("GameHaptics","Completion haptics",()=>!progressStore.Settings.hapticsDisabled,()=>
+            new WarmSettingsPage.Option("GameHaptics","Haptic feedback",()=>!progressStore.Settings.hapticsDisabled,()=>
             {
                 progressStore.Settings.hapticsDisabled=!progressStore.Settings.hapticsDisabled;
                 progressStore.SaveSettings();
             }),
-            new WarmSettingsPage.Option("GameReduceMotion","Reduce completion motion",()=>progressStore.Settings.reduceMotion,()=>
+            new WarmSettingsPage.Option("GameReduceMotion","Reduce motion",()=>progressStore.Settings.reduceMotion,()=>
             {
                 progressStore.Settings.reduceMotion=!progressStore.Settings.reduceMotion;
-                progressStore.SaveSettings();
-            }),
-            new WarmSettingsPage.Option("GameAutoSwitch","Auto-select next color",() => progressStore.Settings.autoSwitchColor,() =>
-            {
-                progressStore.Settings.autoSwitchColor = !progressStore.Settings.autoSwitchColor;
+                foreach (var reel in reels) reel.ReduceMotion = ReduceMotion;
                 progressStore.SaveSettings();
             })
         };
-        WarmSettingsPage.Build(page,logicalViewport.rect.size,CloseGameOverlay,"GameSettingsBack",options,progressStore.LastError,"Weaving",()=>progressStore.LastError);
+        WarmSettingsPage.Build(page,logicalViewport.rect.size,CloseGameOverlay,"GameSettingsBack",options,
+            progressStore.LastError,"Weaving",()=>progressStore.LastError,FindStitch,viewportInput.Fit);
     }
 
     private void ShowLevelPicker()
@@ -372,17 +387,38 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         }
     }
 
+    // Match the +3 dB output gain baked into the five effects in BakeWeavingAudio.py.
+    private static readonly float MusicOutputGain = Mathf.Pow(10f, 3f / 20f);
+
+    // Measured at the centre of each 3 s phrase of background_music.
+    // Trim towards -43 LUFS before output gain. The original MP3
+    // and its dynamics within each phrase stay intact.
+    private static readonly float[] MusicLevels = {
+        .151f, .164f, .165f, .149f, .151f, .153f, .161f, .155f, .139f, .139f,
+        .130f, .136f, .146f, .153f, .149f, .126f, .124f, .146f, .141f, .136f,
+        .123f, .122f, .140f, .128f, .128f, .119f, .156f, .145f, .152f, .170f, .151f
+    };
+
+    private static float MusicVolume(float seconds)
+    {
+        float position = Mathf.Clamp(seconds / 3f - .5f, 0, MusicLevels.Length - 1);
+        int i = (int)position;
+        return MusicOutputGain * Mathf.Lerp(MusicLevels[i], MusicLevels[Mathf.Min(i + 1, MusicLevels.Length - 1)], position - i);
+    }
+
     private void Update()
     {
         if (board != null && (lastScreen.x != Screen.width || lastScreen.y != Screen.height || lastSafe != Screen.safeArea))
             LayoutWeave();
-        if (board != null && board.IsFilling) UpdateProgressText();
+        if (board != null && board.IsFilling) UpdateProgressBar();
         UpdateWeaveFeedback();
         if (settlement)
         {
             if (HomeRequested==null && Input.GetKeyDown(KeyCode.Escape)) settlement.Skip();
             return;
         }
+        // During settlement only FadeMusicForCompletion owns the volume.
+        if (audioSource && audioSource.isPlaying) audioSource.volume = MusicVolume(audioSource.time);
         if (Input.GetKeyDown(KeyCode.Escape) && HomeRequested != null)
         {
             if (levelPickerOverlay != null) CloseGameOverlay();
@@ -390,32 +426,46 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         }
     }
 
-    private void SelectColor(int index, bool playFeedback = true)
+    private void SelectColor(int index)
     {
-        selectedColor = index;
-        board.SelectColor(index);
-        RefreshPalette();
+        // TryFill reserves its route immediately, one frame before BeginRoute.
+        if (board.IsFilling || board.Remaining(index) == 0 || completing || leaving) return;
+        if (board.SelectedColor != index)
+        {
+            // The previous yarn may still be fading after its last stitch.
+            foreach (var strand in strands) strand.Thread.Clear();
+            board.SelectColor(index);
+            RefreshPalette();
+        }
         EnsureSelectedSpoolVisible();
         HideWeaveFeedback();
-        if (playFeedback) Play("thread_start");
+        weavingAudio.SelectSpool();
     }
 
     private void RefreshPalette()
     {
+        bool weaving = board.IsFilling;
         for (var i = 0; i < paletteButtons.Length; i++)
         {
-            var remaining = board.Remaining(i);
-            bool active = i == selectedColor;
+            bool active = i == board.SelectedColor;
             paletteChecks[i].SetActive(active);
-            reels[i].transform.parent.localScale = Vector3.one * (active ? 1.1f : 1f);
-            paletteButtons[i].interactable = remaining > 0;
+            numberMarks[i].gameObject.SetActive(active);
+            var numeral = (B2Label)paletteLabels[i];
+            numeral.Weight = active ? 700 : 500;
+            numeral.font = WarmLibraryFonts.PageRubik(numeral.Weight);
+            paletteLabels[i].color = active ? new Color32(172,68,7,255) : new Color32(53,72,58,255);
+            var visual = (RectTransform)reels[i].transform.parent;
+            visual.sizeDelta = active ? new Vector2(33,52) : new Vector2(31,49);
+            visual.anchoredPosition = new Vector2(0, active ? -.5f : -1f);
+            paletteButtons[i].interactable = board.Remaining(i) > 0 && (!weaving || active);
         }
     }
 
     private void EnsureSelectedSpoolVisible()
     {
+        if (board.SelectedColor < 0) return;
         Canvas.ForceUpdateCanvases();
-        var rect = paletteButtons[selectedColor].GetComponent<RectTransform>();
+        var rect = paletteButtons[board.SelectedColor].GetComponent<RectTransform>();
         var left = rect.anchoredPosition.x - rect.rect.width * rect.pivot.x + paletteScroll.content.anchoredPosition.x;
         var right = left + rect.rect.width;
         var shift = left < 8 ? 8 - left : right > paletteScroll.viewport.rect.width - 8 ? paletteScroll.viewport.rect.width - 8 - right : 0;
@@ -427,8 +477,14 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
 
     private void HandleCellClicked(int index)
     {
-        if (board.TryFill(index, selectedColor))
+        if (board.SelectedColor < 0)
         {
+            if (!completing) ShowWeaveFeedback("Choose a spool first");
+            return;
+        }
+        if (board.TryFill(index, board.SelectedColor))
+        {
+            if (board.ActiveRouteCount == 1) RefreshPalette();
             HideWeaveFeedback();
             return;
         }
@@ -437,7 +493,7 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         else
         {
             ShowWeaveFeedback("Choose the matching color");
-            Play("cluster");
+            weavingAudio.WrongArea();
         }
     }
 
@@ -485,15 +541,17 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
 
     private void BeginRoute(int slot, int color, int seed)
     {
+        strands[slot].Stitches.Clear();
         strands[slot].ColorIndex = color;
         strands[slot].Phase = 0;
         strands[slot].Thread.Begin(reels[color].Outlet, seed, board.GetColor(color));
-        weavingAudio.Begin(progressStore.Settings.soundEnabled);
+        weavingAudio.Begin();
     }
 
     private void DrawStitch(int slot, int cell, float phase)
     {
         strands[slot].Thread.SetStitchPhase(cell, phase);
+        weavingAudio.Pull(slot, phase);
         strands[slot].Phase = phase;
         UpdateReel(strands[slot].ColorIndex);
     }
@@ -501,10 +559,12 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
     private void CommitStitch(int slot, int cell)
     {
         lastStitch = cell;
+        strands[slot].Stitches.Add(cell);
+        weavingAudio.ReleasePull(slot);
         if (!board.UsesArtworkReveal) strands[slot].Thread.Reach(cell);
         strands[slot].Phase = 0;
         UpdateReel(strands[slot].ColorIndex);
-        UpdateProgressText();
+        UpdateProgressBar();
     }
 
     // All needles on the same spool draw from its one supply, including partial pulls.
@@ -519,11 +579,13 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
     private void CancelRoute(int slot, int color)
     {
         if (strands[slot].Thread != null) strands[slot].Thread.Clear();
+        if (weavingAudio) weavingAudio.ReleasePull(slot);
         strands[slot].ColorIndex = -1;
         if (board != null && reels[color] != null) UpdateReel(color);
         if (board == null || !board.IsFilling)
         {
             if (weavingAudio != null) weavingAudio.Stop();
+            if (!leaving && board && isActiveAndEnabled) RefreshPalette();
             SaveInterruptedProgress();
         }
     }
@@ -533,25 +595,24 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         strands[slot].Thread.End();
         strands[slot].ColorIndex = -1;
         UpdateReel(color);
-        if (!board.IsFilling)
+        if (!board.IsFilling) weavingAudio.End();
+        if (strands[slot].Stitches.Count > 0)
         {
-            if (board.FilledCount==board.TotalCount) weavingAudio.Stop();
-            else weavingAudio.End();
+            if (board.UsesArtworkReveal)
+                board.ArtworkView.FinishRegion(strands[slot].Stitches, ReduceMotion);
+            weavingAudio.RegionFinished();
         }
-        SaveCurrentProgress();
+        if (board.SelectedColor == color && board.Remaining(color) == 0)
+        {
+            colorFeedback.ColorCompleted(progressStore.Settings);
+            board.ClearSelection();
+        }
         RefreshPalette();
-        if (board.FilledCount == board.TotalCount)
+        SaveCurrentProgress();
+        if (board.FilledCount == board.TotalCount && !board.IsFilling && !completing)
         {
-            if (!board.IsFilling && !completing) { completing=true; StartCoroutine(CompleteRoutine()); }
-            return;
-        }
-        if (board.Remaining(selectedColor) == 0 && progressStore.Settings.autoSwitchColor)
-        {
-            for (var i = 1; i < level.palette.Length; i++)
-            {
-                var next = (selectedColor + i) % level.palette.Length;
-                if (board.AvailableCount(next) > 0) { SelectColor(next, playFeedback: false); return; }
-            }
+            completing = true;
+            StartCoroutine(CompleteRoutine());
         }
     }
 
@@ -559,6 +620,9 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
     {
         if (viewportInput.Zoom>1.001f || viewportInput.Pan.sqrMagnitude>.01f)
             yield return viewportInput.ReturnToFit(level.completionDelaySeconds);
+        // At fit there is no camera transition to keep the last region visible.
+        if (board.UsesArtworkReveal)
+            while (board.ArtworkView.IsFinishingRegion) yield return null;
         FinishLevel();
     }
 
@@ -570,7 +634,8 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         bool saved=stored!=null && stored.completed && stored.filledCells==board.TotalCount && progressStore.LastError==null;
         if (!saved && !SaveForTransition(FinishLevel)) return;
         HideWeaveFeedback();
-        StopSounds();
+        // The pull has already stopped. Let the last glint decay naturally,
+        // including when reduced motion shortens the visual finish.
         if (LevelCompleted != null) { LevelCompleted(level.levelId); return; }
         PresentStandaloneCompletion(true);
     }
@@ -600,7 +665,8 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         Vector2? focus=lastStitch<0 ? (Vector2?)null :
             new Vector2((lastStitch%level.width+.5f)/level.width,(lastStitch/level.width+.5f)/level.height);
         settlement.Begin(boardWindow.rectTransform,YarnScapesApp.FriendlyTitle(level.levelId,level.displayName),
-            resource,focus,progressStore.Settings,animate,next,collection);
+            resource,focus,progressStore.Settings,animate,next,collection,
+            colorFeedback.TouchRequests > 0);
     }
 
     private IEnumerator FadeMusicForCompletion()
@@ -645,26 +711,17 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         }));
     }
 
-    private void UpdateProgressText()
+    private void UpdateProgressBar()
     {
-        if (progressText == null || board == null || board.FilledCount == displayedStitches) return;
+        if (!progressFill || board == null || board.FilledCount == displayedStitches) return;
         displayedStitches = board.FilledCount;
-        progressText.text = displayedStitches + " / " + board.TotalCount + " stitches";
-        float width = ((RectTransform)progressFill.rectTransform.parent).rect.width;
-        float workedWidth = width * displayedStitches / Mathf.Max(1,board.TotalCount);
+        float fraction = (float)displayedStitches / Mathf.Max(1,board.TotalCount);
+        int percent = displayedStitches == 0 ? 0 : displayedStitches == board.TotalCount ? 100 :
+            Mathf.Clamp(Mathf.RoundToInt(100f * fraction), 1, 99);
+        progressPercent.text = percent + "%";
+        var track = (RectTransform)progressFill.rectTransform.parent;
         progressFill.enabled = displayedStitches > 0;
-        var cap = displayedStitches == board.TotalCount ? WarmLibraryPrimitives.Kind.AccentTrack : WarmLibraryPrimitives.Kind.Fill;
-        progressFill.sprite = WarmLibraryPrimitives.SpriteFor(cap);
-        progressFill.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, Mathf.Floor(workedWidth + .5f));
-    }
-
-    private void Play(string clipName)
-    {
-        var clip = Resources.Load<AudioClip>("Audio/" + clipName);
-        if (clip != null && effectsSource != null && progressStore.Settings.soundEnabled)
-        {
-            effectsSource.PlayOneShot(clip, 0.8f);
-        }
+        progressFill.rectTransform.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, track.rect.width * fraction);
     }
 
     private Sprite CreateSprite(Texture2D texture)

@@ -70,7 +70,7 @@ namespace YarnScapes.Editor
                 var bedReference = ReadPixels(bed, null, width, height);
                 var grades = VerifyGrayGuides(grid, unselected, bedReference, width, height);
                 var selection = VerifySelection(grid, reveal, source, mat, unselected, width, height);
-                // A spool can run out while the player has auto-switch turned off.
+                // Exhausting a spool returns the board to its unselected appearance.
                 Refresh(reveal, 2);
                 for (int i = 0; i < grid.Cells.Count; i++)
                 {

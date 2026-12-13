@@ -1,5 +1,7 @@
 using System;
 using System.Linq;
+using System.Collections.Generic;
+using YarnScapes.Infrastructure;
 using UnityEngine;
 using UnityEngine.UI;
 using YarnScapes.Core;
@@ -9,10 +11,12 @@ namespace YarnScapes.Presentation
 {
     public sealed partial class YarnScapesApp
     {
-        // Display order for the four pieces in the approved Library opening spread.
+        // Display order for the five pieces in the approved Library opening spread.
         // Every other catalog entry follows in repository order and remains accessible.
-        private static readonly string[] OpeningPieces = { "level_90000001", "level_90000003", "level_90000002", "level_90000008" };
+        private static readonly string[] OpeningPieces = { "level_90000001", "level_90000003", "level_90000002", "level_90000008", "level_90000007" };
         private static readonly string[] OpeningCategories = { "All", "Animal", "Nature", "Objects", "Mandala" };
+        private readonly Dictionary<string,LevelDefinition> libraryCharts = new Dictionary<string,LevelDefinition>();
+        private readonly ResourcesLevelRepository libraryLevels = new ResourcesLevelRepository();
         private Canvas pageCanvas;
         private RectTransform pageViewport;
         private ScrollRect pageScroll;
@@ -95,23 +99,36 @@ namespace YarnScapes.Presentation
             var items = catalog.ToArray();
             browseSequence = items.Where(entry => entry.available).Select(entry => entry.levelId).ToArray();
 
+            var pieces = items.Select(ToLibraryPiece).ToArray();
             WarmLibraryPage.Piece featured = null;
             if (CategoryName == "All")
             {
                 var recent = LastPlayableLevelId();
-                var next = items.FirstOrDefault(e => e.levelId == recent && IsUnfinished(e)) ??
+                bool InProgress(WarmLibraryPage.Piece p) => p.Available && p.Progress > 0 && !p.Completed;
+                featured = pieces.FirstOrDefault(p => p.Id == recent && InProgress(p)) ??
                     Progress.Records.Reverse().Where(r => r.filledCells > 0 && !r.completed)
-                        .Select(r => items.FirstOrDefault(e => e.available && e.levelId == r.levelId)).FirstOrDefault(e => e != null) ??
-                    items.FirstOrDefault(IsUnfinished);
-                if (next != null) featured = ToLibraryPiece(next);
+                        .Select(r => pieces.FirstOrDefault(p => p.Id == r.levelId && InProgress(p))).FirstOrDefault(p => p != null) ??
+                    pieces.FirstOrDefault(p => p.Available && !p.Completed);
             }
+            else
+            {
+                string spotlight = CategoryName == "New" ? "level_90000004" :
+                    CategoryName == "For You" ? "level_90000007" : null;
+                featured = pieces.FirstOrDefault(p => p.Available && p.Id == spotlight);
+            }
+            featured ??= pieces.FirstOrDefault(p => p.Available);
 
             return new WarmLibraryPage.Bindings {
-                Categories = categories, SelectedCategory = selected, Resume = featured,
-                Pieces = items.Select(ToLibraryPiece).ToArray(),
+                Categories = categories, SelectedCategory = selected, Resume = featured, Pieces = pieces,
                 SelectCategory = index =>
                 {
-                    if (index >= 0 && index < categories.Length) { CategoryName = categories[index]; ShowHome(HomeTab.Library); }
+                    if (index < 0 || index >= categories.Length || categories[index] == CategoryName) return;
+                    // Apply the selected category when swapping the feed, so a cancelled
+                    // transition cannot leave the header and content on different tabs.
+                    transitions.Navigate(() => {
+                        CategoryName = categories[index];
+                        BuildHome(HomeTab.Library);
+                    }, ScreenBounds(pageScroll.viewport));
                 },
                 OpenSettings = ShowSettings, OpenPiece = OpenLevel,
                 Continue = () => { if (featured != null) OpenLevel(featured.Id); },
@@ -121,17 +138,28 @@ namespace YarnScapes.Presentation
                     Progress.SaveSettings();
                     ShowHome(HomeTab.Library);
                 },
-                DrawArtwork = DrawWarmArtwork
+                DrawArtwork = DrawWarmArtwork,
+                DrawFinished = DrawFinishedPattern
             };
         }
 
-        private bool IsUnfinished(CatalogLevel entry) => entry.available && Progress.Get(entry.levelId)?.completed != true;
+        private void DrawFinishedPattern(RectTransform rect,WarmLibraryPage.Piece piece)
+        {
+            var entry = Repository.Find(piece.Id);
+            if (entry == null || !entry.available) return;
+            var preview = CreateArtwork(rect);
+            preview.Set(entry.sourceResource);
+            preview.GetComponent<RawImage>().color = Color.clear;
+        }
 
         private WarmLibraryPage.Piece ToLibraryPiece(CatalogLevel entry)
         {
             var saved = Progress.Get(entry.levelId);
             int total = saved != null && saved.totalCells > 0 ? saved.totalCells : entry.paintableCells;
+            if (!libraryCharts.TryGetValue(entry.levelId,out var chart) && entry.available)
+                libraryCharts[entry.levelId] = chart = libraryLevels.Load(entry.levelId);
             return new WarmLibraryPage.Piece {
+                Chart = chart, Filled = saved?.filledCells ?? 0, Total = total,
                 Id = entry.levelId, Title = ArtworkTitle(entry), Available = entry.available,
                 Progress = saved?.completed == true ? 1f : (saved != null && total > 0 ? Mathf.Clamp01((float)saved.filledCells / total) : 0f),
                 Completed = saved?.completed == true

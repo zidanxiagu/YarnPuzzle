@@ -37,7 +37,7 @@ namespace YarnScapes.Core
     public enum ArtworkAvailability { CatalogDefault, Playable, All }
     [Serializable] public sealed class AppSettings
     {
-        public bool musicEnabled = true, soundEnabled = true, autoSwitchColor = true, showCompleted = true;
+        public bool musicEnabled = true, soundEnabled = true, showCompleted = true;
         // Opt-outs default to false, including in saves made before these settings existed.
         public bool hapticsDisabled, reduceMotion;
         public ArtworkAvailability availability;

@@ -11,7 +11,6 @@
   "settings": {
     "musicEnabled": true,
     "soundEnabled": true,
-    "autoSwitchColor": true,
     "showCompleted": true
   },
   "evidenceStatus": "navigation/categories recovered; Unity layout and pagination reimplemented",

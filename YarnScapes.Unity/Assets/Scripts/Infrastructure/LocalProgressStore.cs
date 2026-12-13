@@ -64,7 +64,7 @@ namespace YarnScapes.Infrastructure
             return snapshot.levels.FirstOrDefault(x => x.levelId == levelId);
         }
 
-        public void SaveLevel(LevelDefinition level, int filledCells, bool completed, int[] filledIndices = null)
+        public void SaveLevel(LevelDefinition level, int filledCells, bool completed, int[] filledIndices = null, int selectedColor = 0)
         {
             var list = new List<LevelProgressRecord>(snapshot.levels ?? Array.Empty<LevelProgressRecord>());
             var record = list.FirstOrDefault(x => x.levelId == level.levelId);
@@ -78,6 +78,7 @@ namespace YarnScapes.Infrastructure
             record.filledCells = record.filledIndices.Length;
             record.totalCells = level.cells?.Count(value => value >= 0 && value != level.emptyCellValue) ?? 0;
             record.completed = record.totalCells > 0 && record.filledCells == record.totalCells;
+            record.selectedColor = record.completed ? -1 : selectedColor;
             if (!record.completed) record.rewardGems = 0;
             snapshot.levels = list.ToArray();
             snapshot.lastLevelId = level.levelId;

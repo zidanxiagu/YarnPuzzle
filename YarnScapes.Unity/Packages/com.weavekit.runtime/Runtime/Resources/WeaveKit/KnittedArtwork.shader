@@ -7,6 +7,8 @@ Shader "WeaveKit/UI/KnittedArtwork"
         [HideInInspector] _OverviewTex("Current fitted fabric", 2D) = "black" {}
         [HideInInspector] _SampleOverview("Display fitted fabric", Float) = 0
         _ProgressTex("Logical cell progress", 2D) = "white" {}
+        [HideInInspector] _SheenMap("Loop light, phase, glint, motion", 2D) = "black" {}
+        [HideInInspector] _SheenActive("Showing completed stitches", Vector) = (0,0,0,0)
         _UnworkedTex("Undyed fabric registered to the artwork", 2D) = "white" {}
         _FiberTex("Wool grain and loose filaments", 2D) = "gray" {}
         _KnitSwatch("Four columns and two courses of undyed stockinette", 2D) = "white" {}
@@ -16,6 +18,7 @@ Shader "WeaveKit/UI/KnittedArtwork"
         [HideInInspector] _ActiveStitch1("Second needle", Vector) = (0,0,0,0)
         [HideInInspector] _ActiveStitch2("Third needle", Vector) = (0,0,0,0)
         [HideInInspector] _ActiveStitch3("Fourth needle", Vector) = (0,0,0,0)
+        [HideInInspector] _StitchChart("Cell width, seams, pale ground, selection", Vector) = (0,0,0,0)
         _GuideHalo("Selected stitch edge light", Range(0,.15)) = .11
         _UnselectedFade("Unselected guide transparency", Range(0,1)) = 0
         _StencilComp("Stencil comparison",Float)=8
@@ -48,7 +51,9 @@ Shader "WeaveKit/UI/KnittedArtwork"
             float4 _ActiveStitch1, _ActiveStitch2, _ActiveStitch3;
             float4 _MainTex_TexelSize, _KnitSwatch_TexelSize;
             float _HasUnworkedTex, _GuideHalo, _UnselectedFade, _SampleOverview;
-            sampler2D _OverviewTex;
+            sampler2D _OverviewTex, _SheenMap;
+            float4 _SheenActive;
+            float4 _StitchChart;
             struct appdata { float4 vertex : POSITION; float2 uv : TEXCOORD0; fixed4 color : COLOR; };
             struct v2f { float4 pos : SV_POSITION; float2 uv : TEXCOORD0; float2 local : TEXCOORD1; fixed4 color : COLOR; };
             v2f vert(appdata v)
@@ -133,7 +138,8 @@ Shader "WeaveKit/UI/KnittedArtwork"
             {
                 // The course boundary follows the two legs down to the toe of the V.
                 float across = saturate(2.0 * abs(board.x - column - .5));
-                float bottom = .71 + .32 * (.5 - smoothstep(0.0, 1.0, across));
+                // Center each chart loop on its digit so the row below cannot tint it.
+                float bottom = (_StitchChart.x > 0 ? .975 : .71) + .32 * (.5 - smoothstep(0.0, 1.0, across));
                 return board.y + 1.0 - bottom;
             }
 
@@ -196,7 +202,9 @@ Shader "WeaveKit/UI/KnittedArtwork"
                     + WoolLight(uv - acrossUV, uvDx, uvDy));
                 float fiber = tex2Dgrad(_FiberTex, board * .05,
                     uvDx * grid * float2(.05,-.05), uvDy * grid * float2(.05,-.05)).r;
-                float2 reach = normalize(tangent * grid * abs(texel)) * (.22 + .035 * fiber);
+                // Keep the short loose ends local on numbered charts, especially for single stitches.
+                float reachScale = _StitchChart.x > 0 ? .48 : 1.0;
+                float2 reach = normalize(tangent * grid * abs(texel)) * ((.22 + .035 * fiber) * reachScale);
                 float feather = clamp(.055 + .55 * pixel, .055, .15);
                 float3 center = FabricMask(board, grid, feather, dyedFiber).xyz;
                 float3 ahead = FabricMask(board + reach, grid, feather, dyedFiber).xyz;
@@ -206,7 +214,7 @@ Shader "WeaveKit/UI/KnittedArtwork"
                 if (behind.x > high.x) high = behind;
                 if (behind.x < low.x) low = behind;
                 float raised = smoothstep(0.0, 1.0, .47 + ridge * 5.0);
-                return lerp(center, lerp(low, high, raised), .86);
+                return lerp(center, lerp(low, high, raised), _StitchChart.x > 0 ? .62 : .86);
             }
 
             fixed4 ToCanvas(fixed4 pixel, v2f i)
@@ -219,6 +227,99 @@ Shader "WeaveKit/UI/KnittedArtwork"
                 clip(color.a - .001);
                 #endif
                 return color;
+            }
+
+            float BedLight(v2f i, float2 board, float2 grid, float2 uvDx, float2 uvDy, float light, float3 registeredBed)
+            {
+                float3 bed;
+                if (_HasUnworkedTex > .5)
+                    bed = _GridSize.z > .5 ? registeredBed : tex2Dgrad(_UnworkedTex, i.uv, uvDx, uvDy).rgb;
+                else
+                {
+                    // A generic neutral bed for levels without a registered underlay.
+                    // Preserve the original's fine relief without copying its dye pattern.
+                    float3 ivory = float3(.96, .90, .79);
+                    float2 swatchUV = float2(board.x * .25, (.24 - board.y) * .5);
+                    float2 swatchScale = grid * float2(.25, .5);
+                    float3 wool = _KnitSwatch_TexelSize.z >= 32.0
+                        ? tex2Dgrad(_KnitSwatch, swatchUV, uvDx * swatchScale, uvDy * swatchScale).rgb : ivory;
+                    float2 tap = 2.5 * _MainTex_TexelSize.xy;
+                    float relief = clamp(light - .5 * (WoolLight(i.uv + tap, uvDx, uvDy)
+                        + WoolLight(i.uv - tap, uvDx, uvDy)), -.11, .11);
+                    bed = wool * (1.0 + .75 * relief);
+                }
+                // Preserve the photographed twist and shadows around each guide's neutral tone.
+                // Guide tones are stored as display-space bytes in the linear progress texture.
+                #ifndef UNITY_COLORSPACE_GAMMA
+                bed = LinearToGammaSpace(bed);
+                #endif
+                return dot(bed, float3(.2126, .7152, .0722));
+            }
+
+            // Preserve the actual twist of each strand. A low-frequency sample
+            // removes most of the dye value, leaving the relief in registration
+            // with the finished yarn even on motifs without an undyed photograph.
+            float YarnRelief(float2 uv, float2 grid, float light)
+            {
+                float mip = max(0.0, log2(_MainTex_TexelSize.z / grid.x));
+                float3 localDye = tex2Dlod(_MainTex, float4(uv, 0, mip)).rgb;
+                float mean = dot(localDye, float3(.299,.587,.114));
+                #ifndef UNITY_COLORSPACE_GAMMA
+                mean = LinearToGammaSpaceExact(mean);
+                light = LinearToGammaSpaceExact(light);
+                #endif
+                return clamp((light-mean)/(.20+.72*mean), -.45, .38);
+            }
+
+            float ChartGray(float2 board, float4 mask, float relief)
+            {
+                float focus = smoothstep(.15,.85,mask.y) * _StitchChart.w;
+                float detail = _StitchChart.z;
+                // Reserve the charcoal range for the selected spool at every scale.
+                float tone = lerp(.54+.33*mask.w, .68+.19*mask.w, detail);
+                float gray = saturate(tone + relief*lerp(.60,.39,detail));
+                float charcoal = clamp(.305 + .43*relief, .115, .425);
+                gray = lerp(gray, charcoal, focus);
+
+                // A hairline only on unfinished stitches. No solid square backing,
+                // perimeter stroke or changes to the original artwork silhouette.
+                float2 d = abs(frac(board)-.5);
+                float edge = (.5-max(d.x,d.y))*_StitchChart.x;
+                float seam = (1.0-smoothstep(.02,.74,edge))*_StitchChart.y;
+                return lerp(gray, focus, .085*seam);
+            }
+
+            // Light the same V-shaped loops used by the reveal mask. Their
+            // surface lifts, catches a warm reflection and settles back in place.
+            float3 FinishLoops(float3 cloth, float2 uv, float2 board, float2 grid,
+                float2 uvDx, float2 uvDy, float coverage)
+            {
+                float2 course = float2(board.x, CoursePosition(board, floor(board.x)));
+                float2 cell = floor(course);
+                if (any(cell < 0) || any(cell >= grid)) return cloth;
+                float2 lookup = (cell+.5) / grid;
+                float4 pulse = tex2Dlod(_SheenMap, float4(lookup.x, 1.0-lookup.y, 0, 0));
+                if (pulse.r <= 0) return cloth;
+                float2 p = frac(course) - .5;
+                float feather = 1.0-smoothstep(.27,.505,max(abs(p.x),abs(p.y)));
+                float weight = coverage * pulse.r * feather;
+                float t = pulse.g;
+                float bounce = 1.0 - 1.32*smoothstep(.30,.75,t);
+                float2 offset = float2(-p.x*.12, p.y*.12-.085*bounce) * weight * pulse.a;
+                float3 raised = tex2Dgrad(_MainTex, uv+offset/grid, uvDx, uvDy).rgb;
+                cloth = lerp(cloth, raised, coverage * pulse.a * feather);
+                float sweep = dot(p,float2(.74,-.43)) - (t-.37)*2.35;
+                float band = (1.0-smoothstep(.015,.23,abs(sweep))) * pulse.a;
+                float3 cream = float3(1.0,.965,.81);
+                float3 shine = (max(cream,cloth)-cloth)*(.32+.34*band) + cloth*.17;
+                // A few fibres glint at the crest. The whole region gets the
+                // reflection, even a single stitch or a dark spool.
+                float2 q = abs(board - cell - float2(.555,.485));
+                float rays = min(q.x,q.y)*7.5 + max(q.x,q.y);
+                float star = 1.0 - smoothstep(.04,.45,rays);
+                float gleam = pulse.b * (1.0-smoothstep(.04,.33,abs(t-.36)));
+                shine += cream * gleam * (star*1.5 + .43*saturate(1-length(q)*4));
+                return saturate(cloth + shine*weight);
             }
 
             fixed4 frag(v2f i) : SV_Target
@@ -235,10 +336,18 @@ Shader "WeaveKit/UI/KnittedArtwork"
                 float2 uvDx = ddx(i.uv), uvDy = ddy(i.uv);
                 float4 art = tex2D(_MainTex, i.uv);
 
+                bool layered = _StitchChart.x > 0;
+                if (layered && art.a <= 0) return ToCanvas(art, i);
+
                 float3 registeredBed = 0;
                 float dyedFiber = 0;
                 // Only sparse charts have unpaintable cells that can contain a neighbor's loose fibers.
-                if (_GridSize.z > .5)
+                if (layered && _HasUnworkedTex < .5)
+                {
+                    // The alpha of the cutout already describes its loose fibers.
+                    dyedFiber = 1.0;
+                }
+                else if (_GridSize.z > .5)
                 {
                     registeredBed = tex2D(_UnworkedTex, i.uv).rgb;
                     float3 dyed = art.rgb, bare = registeredBed;
@@ -270,49 +379,40 @@ Shader "WeaveKit/UI/KnittedArtwork"
                 if (mask.x < 1.0 || mask.z > 0.0)
                 {
                     float3 bed;
-                    if (_HasUnworkedTex > .5)
-                        bed = _GridSize.z > .5 ? registeredBed : tex2Dgrad(_UnworkedTex, i.uv, uvDx, uvDy).rgb;
+                    if (layered)
+                    {
+                        // Some boards have a registered neutral weave rather than a mip chain.
+                        float grain = _HasUnworkedTex > .5
+                            ? (BedLight(i, board, grid, uvDx, uvDy, light, registeredBed) - .80) * 1.45
+                            : YarnRelief(i.uv, grid, light);
+                        float gray = ChartGray(board, mask, grain);
+                        bed = gray.xxx;
+                    }
                     else
                     {
-                        // A generic neutral bed for levels without a registered underlay.
-                        // Preserve the original's fine relief without copying its dye pattern.
-                        float3 ivory = float3(.96, .90, .79);
-                        float2 swatchUV = float2(board.x * .25, (.24 - board.y) * .5);
-                        float2 swatchScale = grid * float2(.25, .5);
-                        float3 wool = _KnitSwatch_TexelSize.z >= 32.0
-                            ? tex2Dgrad(_KnitSwatch, swatchUV, uvDx * swatchScale, uvDy * swatchScale).rgb : ivory;
-                        float2 tap = 2.5 * _MainTex_TexelSize.xy;
-                        float relief = clamp(light - .5 * (WoolLight(i.uv + tap, uvDx, uvDy)
-                            + WoolLight(i.uv - tap, uvDx, uvDy)), -.11, .11);
-                        bed = wool * (1.0 + .75 * relief);
+                        float woolLight = BedLight(i, board, grid, uvDx, uvDy, light, registeredBed);
+                        // Fade the guide dye toward bare wool while retaining the relief of the underlay.
+                        float tone = lerp(lerp(mask.w, 1.0, .32 * _GridSize.w), .96, _UnselectedFade);
+                        float halo = 0.0;
+                        if (_GridSize.w > .5)
+                        {
+                            float selected = mask.y;
+                            tone = lerp(tone, .31, smoothstep(.15, .85, selected));
+                            // Most of the light sits just outside the group. Inside a group,
+                            // a softer glint follows each loop where it meets the next row.
+                            float outline = smoothstep(.01, .18, selected) * (1.0 - smoothstep(.20, .65, selected));
+                            float courseEdge = abs(frac(CoursePosition(board, floor(board.x)) + .5) - .5);
+                            float loopRim = selected * .30 * (1.0 - smoothstep(.02, .16, courseEdge));
+                            halo = _GuideHalo * max(outline, loopRim);
+                        }
+                        // Taper the deepest shadows on charcoal and the brightest fibers on chalk
+                        // so both ends of the wider guide range retain their photographic detail.
+                        float relief = woolLight - .80;
+                        float headroom = relief < 0.0 ? tone / .80 : (1.0 - tone) / .20;
+                        const float unworkedBrightness = .88;
+                        float gray = unworkedBrightness * saturate(tone + relief * min(.70, headroom) + halo);
+                        bed = gray.xxx;
                     }
-                    // Preserve the photographed twist and shadows around each guide's neutral tone.
-                    // Guide tones are stored as display-space bytes in the linear progress texture.
-                    #ifndef UNITY_COLORSPACE_GAMMA
-                    bed = LinearToGammaSpace(bed);
-                    #endif
-                    float woolLight = dot(bed, float3(.2126, .7152, .0722));
-                    // Fade the guide dye toward bare wool while retaining the relief of the underlay.
-                    float tone = lerp(lerp(mask.w, 1.0, .32 * _GridSize.w), .96, _UnselectedFade);
-                    float halo = 0.0;
-                    if (_GridSize.w > .5)
-                    {
-                        float selected = mask.y;
-                        tone = lerp(tone, .31, smoothstep(.15, .85, selected));
-                        // Most of the light sits just outside the group. Inside a group,
-                        // a softer glint follows each loop where it meets the next row.
-                        float outline = smoothstep(.01, .18, selected) * (1.0 - smoothstep(.20, .65, selected));
-                        float courseEdge = abs(frac(CoursePosition(board, floor(board.x)) + .5) - .5);
-                        float loopRim = selected * .30 * (1.0 - smoothstep(.02, .16, courseEdge));
-                        halo = _GuideHalo * max(outline, loopRim);
-                    }
-                    // Taper the deepest shadows on charcoal and the brightest fibers on chalk
-                    // so both ends of the wider guide range retain their photographic detail.
-                    float relief = woolLight - .80;
-                    float headroom = relief < 0.0 ? tone / .80 : (1.0 - tone) / .20;
-                    const float unworkedBrightness = .88;
-                    float gray = unworkedBrightness * saturate(tone + relief * min(.70, headroom) + halo);
-                    bed = gray.xxx;
                     #ifndef UNITY_COLORSPACE_GAMMA
                     bed = GammaToLinearSpace(bed);
                     #endif
@@ -327,6 +427,8 @@ Shader "WeaveKit/UI/KnittedArtwork"
                     }
                     cloth = lerp(bed, yarn, mask.x);
                 }
+                UNITY_BRANCH if (_SheenActive.x > .5 && mask.x > 0.0)
+                    cloth = FinishLoops(cloth, i.uv, board, grid, uvDx, uvDy, mask.x);
                 return ToCanvas(fixed4(cloth, art.a), i);
             }
             ENDCG

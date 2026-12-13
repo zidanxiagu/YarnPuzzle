@@ -164,7 +164,8 @@ namespace YarnScapes.Presentation
             Check("cell_pointer_hit", Click(correctPoint));
             var selectedDuringFill = board.SelectedColor;
             Click(Center(GameObject.Find("Color_2").GetComponent<RectTransform>()));
-            Check("spool_switch_keeps_the_first_route_weaving", board.SelectedColor == 1 && board.IsFilling);
+            Check("other_spools_locked_during_weaving", board.SelectedColor == selectedDuringFill &&
+                board.ActiveRouteCount == 1 && !GameObject.Find("Color_2").GetComponent<Button>().interactable);
             yield return new WaitForSecondsRealtime(.18f);
             var threadGraphic = FindObjectsOfType<YarnThreadGraphic>().FirstOrDefault(t => t.IsVisible);
             Check("thread_visible_during_fill", threadGraphic != null);

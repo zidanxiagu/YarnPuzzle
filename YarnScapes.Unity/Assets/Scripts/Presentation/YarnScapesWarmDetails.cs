@@ -38,9 +38,8 @@ namespace YarnScapes.Presentation
             var options = new[] {
                 Option("Music","Music",()=>prefs.musicEnabled,()=>prefs.musicEnabled=!prefs.musicEnabled),
                 Option("Sound","Weaving sounds",()=>prefs.soundEnabled,()=>prefs.soundEnabled=!prefs.soundEnabled),
-                Option("Haptics","Completion haptics",()=>!prefs.hapticsDisabled,()=>prefs.hapticsDisabled=!prefs.hapticsDisabled),
-                Option("ReduceMotion","Reduce completion motion",()=>prefs.reduceMotion,()=>prefs.reduceMotion=!prefs.reduceMotion),
-                Option("AutoColor","Auto-select next color",()=>prefs.autoSwitchColor,()=>prefs.autoSwitchColor=!prefs.autoSwitchColor),
+                Option("Haptics","Haptic feedback",()=>!prefs.hapticsDisabled,()=>prefs.hapticsDisabled=!prefs.hapticsDisabled),
+                Option("ReduceMotion","Reduce motion",()=>prefs.reduceMotion,()=>prefs.reduceMotion=!prefs.reduceMotion),
                 Option("ShowCompleted","Show completed artwork",()=>prefs.showCompleted,()=>prefs.showCompleted=!prefs.showCompleted),
                 Option("Available","Only playable artwork",()=>OnlyAvailable,
                     ()=>prefs.availability=OnlyAvailable ? ArtworkAvailability.All : ArtworkAvailability.Playable)

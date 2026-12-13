@@ -1,0 +1,17 @@
+Balanced seconds 12.331, sample peak -21.87 dBFS, 4x peak -21.78 dBFS
+Event spread 1.11 dB
+Plus3 seconds 12.331, sample peak -18.87 dBFS, 4x peak -18.78 dBFS
+Event spread 1.01 dB
+Event        old100msK new100msK peak-diff source-gain (dB)
+music          -41.64   -38.64     +3.00      +3.00
+pick           -33.09   -30.09     +3.00      +3.00
+wrong          -32.71   -30.17     +2.55      +2.74
+single         -32.79   -29.82     +2.97      +2.85
+glint          -33.22   -30.21     +3.01      +3.02
+pickAgain      -33.74   -30.53     +3.20      +3.19
+weave          -33.07   -30.09     +2.98      +3.00
+glintLast      -33.55   -30.55     +3.00      +2.99
+needle1        -33.80   -30.80     +3.00      +3.00
+needle2        -33.83   -30.83     +3.00      +3.00
+reward         -33.69   -30.69     +3.00      +3.00
+Median gain 3.00 dB, max deviation from +3 dB 0.26 dB

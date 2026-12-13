@@ -27,7 +27,7 @@ namespace YarnScapes.Presentation.Blueprint
                 paper = Slot(backdrop, "Page", new Color32(245, 245, 240, 255));
                 Content = Slot(paper, "Content", null);
                 Navigation = Slot(paper, "Navigation", new Color32(255, 255, 255, 255));
-                divider = Slot(Navigation, "Divider", new Color32(219, 221, 214, 255));
+                divider = Slot(Navigation, "Divider", new Color32(220, 226, 217, 255));
             }
             Layout();
         }
@@ -45,7 +45,7 @@ namespace YarnScapes.Presentation.Blueprint
             CenterColumn(outerLine, width + (viewport.width >= 520f ? 2f : 0f));
 
             float barHeight = navigationVisible
-                ? 1f + (viewport.height <= 710f ? 56f : 63f) + Mathf.Max(3f, bottomInset)
+                ? 72f + bottomInset
                 : 0f;
             Content.offsetMin = new Vector2(0, barHeight);
             Navigation.gameObject.SetActive(navigationVisible);

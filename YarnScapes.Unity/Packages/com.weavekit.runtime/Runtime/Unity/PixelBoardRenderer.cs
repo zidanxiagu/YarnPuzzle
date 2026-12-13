@@ -6,7 +6,7 @@ using WeaveKit.Core;
 
 namespace WeaveKit.Unity
 {
-    public sealed class PixelBoardRenderer : MonoBehaviour, IBoardViewportTarget, IBoardZoomFeedback
+    public sealed class PixelBoardRenderer : MonoBehaviour, IBoardViewportTarget, IBoardZoomFeedback, IBoardNumberPolicy
     {
         public const float BoardSize = 960f;
         public const int MaxConcurrentRoutes = 4;
@@ -340,6 +340,7 @@ namespace WeaveKit.Unity
         public void ResetBoard()
         {
             CancelFills(); state.Reset();
+            if (artworkReveal != null) artworkReveal.ClearSheen();
             pendingGeometry.Clear();
             if (UsesPlushGeometry) { plushBoard.Clear(); Array.Clear(geometryReady, 0, geometryReady.Length); }
             if (cells != null) foreach (var cell in cells) if (cell != null) cell.ResetAnimation();
@@ -350,6 +351,21 @@ namespace WeaveKit.Unity
             if (color < 0 || color >= level.ColorCount) throw new ArgumentOutOfRangeException(nameof(color));
             selectedColor = color; RefreshUnfilled();
         }
+        public void ClearSelection()
+        {
+            if (selectedColor < 0) return;
+            selectedColor = -1;
+            RefreshUnfilled();
+        }
+        // This rect inherits canvas logical units. Its local scale already includes
+        // fit, pinch and pixel snapping. Wide screens still need a deliberate zoom.
+        private float CellWidth => Rect.rect.width * Mathf.Abs(Rect.localScale.x) / level.Width;
+        private static float ReadableSize(float width, float zoom) =>
+            Mathf.Min(width, 12f + 40f * Mathf.Max(0f, zoom - 1f));
+        private bool LayeredGuide => unselectedNumberBatches.Length > 0 && settings.LayeredStitchGuide;
+        public bool NumbersVisibleAt(float zoom, float defaultThreshold) => LayeredGuide
+            ? ReadableSize(CellWidth, zoom) > 16f : zoom >= defaultThreshold;
+
         public void SetNumberVisibility(bool visible)
         {
             if (showNumbers == visible) return;
@@ -359,6 +375,8 @@ namespace WeaveKit.Unity
                 RefreshUnfilled();
                 return;
             }
+            // SetViewZoom will enable the two layered batches independently.
+            if (visible && LayeredGuide) return;
             foreach (var batch in numberBatches) batch.enabled = visible;
             foreach (var batch in unselectedNumberBatches) batch.enabled = visible;
         }
@@ -366,6 +384,21 @@ namespace WeaveKit.Unity
         {
             if (unselectedNumberBatches.Length == 0) return;
             artworkReveal.SetOverviewZoom(zoom);
+            if (LayeredGuide)
+            {
+                float width = CellWidth;
+                float size = ReadableSize(width, zoom);
+                // Keep all matching stitches visible at fit. Only the labels start hidden.
+                artworkReveal.SetStitchChart(width, size);
+                if (!showNumbers) return;
+                float current = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(16, 18.25f, size));
+                float others = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(22, 27, size));
+                float activeEm = Mathf.Clamp(.60f * width, 12f, 20f) / width;
+                float otherEm = Mathf.Clamp(.51f * width, 11f, 17f) / width;
+                foreach (var batch in numberBatches) batch.SetLabelStyle(current, activeEm);
+                foreach (var batch in unselectedNumberBatches) batch.SetLabelStyle(others, otherEm);
+                return;
+            }
             float fade = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(1, 3.5f, zoom));
             if (Mathf.Approximately(fade, zoomFade)) return;
             zoomFade = fade;

@@ -20,6 +20,58 @@ namespace YarnScapes.Presentation
         private string TestSaveFile => Path.Combine(SaveDirectory, "progress.json");
         private LocalProgressStore ReadFromDisk() => new LocalProgressStore(TestSaveFile, app.Repository.Config.settings, app.Repository);
 
+        private static bool HasGameHeader(PixelBoardRenderer board)
+        {
+            var mast = GameObject.Find("WeaveMast");
+            var track = mast ? mast.transform.Find("GameProgress") as RectTransform : null;
+            var fill = track ? track.Find("Fill")?.GetComponent<Image>() : null;
+            var percent = mast ? mast.transform.Find("StitchedPercent")?.GetComponent<Text>() : null;
+            if (!board || !fill || !percent || track.rect.width <= 0 ||
+                GameObject.Find("WeaveTitle") || GameObject.Find("PatternPreview") || GameObject.Find("StitchCount") ||
+                GameObject.Find("StitchProgress") || GameObject.Find("ZoomControls") || GameObject.Find("ZoomAmount") ||
+                GameObject.Find("ZoomIn") || GameObject.Find("ZoomOut")) return false;
+            var back = mast.transform.Find("BackHome") as RectTransform;
+            var gear = mast.transform.Find("GameSettings") as RectTransform;
+            if (!back || !gear || !FitsSafeArea(ScreenRect(back)) || !FitsSafeArea(ScreenRect(gear))) return false;
+            var bar = ScreenRect(track);
+            var label = ScreenRect(percent.rectTransform);
+            float expected = (float)board.FilledCount / Mathf.Max(1, board.TotalCount);
+            int value = expected<=0 ? 0 : expected>=1 ? 100 : Mathf.Clamp(Mathf.RoundToInt(100*expected),1,99);
+            return fill.enabled == (board.FilledCount > 0) && percent.text==value+"%" &&
+                Mathf.Abs(fill.rectTransform.rect.width - expected * track.rect.width) < .1f &&
+                ScreenRect(back).xMax < bar.xMin && bar.xMax < label.xMin && label.xMax < ScreenRect(gear).xMin &&
+                Mathf.Abs(bar.center.y - ScreenRect(gear).center.y)<1 && Mathf.Abs(bar.center.y - ScreenRect(back).center.y)<1;
+        }
+
+        private IEnumerator CheckBoardGestures(PixelBoardRenderer board)
+        {
+            var input=board.GetComponentInParent<BoardViewportInput>();
+            var bounds=ScreenRect((RectTransform)input.transform);
+            var c=bounds.center;
+            var d=Vector2.right*(bounds.width*.1f);
+            int filled=board.FilledCount;
+            // Use screen-space finger positions through the same path as two live touches.
+            input.Pinch(c-2*d,c+2*d,c-d,c+d);
+            yield return null;
+            yield return new WaitForEndOfFrame();
+            Record("pinch-out",Mathf.Approximately(input.Zoom,2) && input.NumbersVisible &&
+                NoGridTarget() && board.FilledCount==filled,"zoom="+input.Zoom);
+            if (B2Review) yield return Capture("pinch",new Vector2Int(390,844));
+            input.Pinch(c-d,c+d,c-2*d,c+2*d);
+            yield return null;
+            yield return new WaitForEndOfFrame();
+            Record("pinch-in",Mathf.Approximately(input.Zoom,1) && !input.NumbersVisible && NoGridTarget() &&
+                board.FilledCount==filled && HasGameHeader(board),"zoom="+input.Zoom);
+            yield return UseVisible("GameSettings");
+            if (B2Review) yield return Capture("game-settings",new Vector2Int(390,844));
+            yield return UseVisible("FindStitch");
+            Record("find-stitch",input.enabled && input.Zoom>1f && Reachable("GameSettings"),"zoom="+input.Zoom);
+            yield return UseVisible("GameSettings");
+            yield return UseVisible("FitBoard");
+            Record("fit-board",input.enabled && Mathf.Approximately(input.Zoom,1) && !input.NumbersVisible && NoGridTarget() &&
+                board.FilledCount==filled && HasGameHeader(board),"zoom="+input.Zoom);
+        }
+
         private IEnumerator RunGameReview()
         {
             yield return Await(() => UnityEngine.Rendering.SplashScreen.isFinished, "startup splash");
@@ -67,7 +119,8 @@ namespace YarnScapes.Presentation
                 yield return UseSettingsGear("OpenSettings","gallery-settings-edge");
                 Record("settings-entry", app.ScreenState == AppScreen.Settings && Reachable("SettingsBack"), app.ScreenState.ToString());
                 yield return Capture("settings", size);
-                foreach (var control in new[] {"Music","Sound","AutoColor","ShowCompleted"})
+                Record("library-manual-color", !GameObject.Find("Setting_AutoColor"), "Manual spool selection");
+                foreach (var control in new[] {"Music","Sound","ShowCompleted"})
                 {
                     bool originalPref = Pref(ReadFromDisk(), control);
                     yield return UseVisible("Setting_" + control);
@@ -94,19 +147,20 @@ namespace YarnScapes.Presentation
                 yield return UseVisible("DialogCancel");
                 Record("unavailable-artwork", app.ScreenState == AppScreen.Home && !GameObject.Find("DialogBody"),"Unknown catalog ID dismissed by normal error action");
                 yield return UseVisible("TabDaily");
-                Record("daily-empty", app.Tab == HomeTab.Daily && app.ListedPlayableCount == 0 && Reachable("OpenDailyCalendar"),
+                Record("daily-empty", app.Tab == HomeTab.Daily && app.ListedPlayableCount == 0 &&
+                    Label("DailyStatus") == "No artwork scheduled" && Reachable("NextMonth"),
                     "listed=" + app.ListedPlayableCount);
                 yield return Capture("daily", size);
                 if(ControlPolishReview) yield return CheckHomeGearRoundTrip("daily-settings");
-                yield return UseVisible("OpenDailyCalendar");
                 string month = Label("CurrentMonth");
-                yield return Capture("calendar", size);
                 yield return UseVisible("PreviousMonth");
+                yield return Capture("calendar", size);
                 string prev = Label("CurrentMonth");
                 yield return UseVisible("NextMonth");
                 Record("calendar-months", month.Length > 0 && prev.Length > 0 && prev != month && Label("CurrentMonth") == month,
                     month + " -> " + prev + " -> " + Label("CurrentMonth"));
-                yield return UseVisible("CloseDailyCalendar");
+                yield return UseVisible("BrowseLibrary");
+                Record("daily-browse", app.Tab == HomeTab.Library && Reachable("TabMy"), app.Tab.ToString());
                 yield return UseVisible("TabMy");
                 yield return UseVisible("MyInProgress");
                 Record("collection-in-progress", !app.ShowingCompleted && app.ListedPlayableCount == 2,
@@ -144,23 +198,23 @@ namespace YarnScapes.Presentation
                     board.SelectedColor == 3, app.CurrentLevelId + " / " + board.FilledCount + " / " + board.TotalCount + " / " + board.SelectedColor);
                 yield return Capture("weave", size);
                 yield return UseVisible("Color_2");
-                Record("spool-live-label", SelectionMatches(board,2) && HasText("240 / 720 stitches"),
-                    "spool " + (board.SelectedColor + 1) + ", one visible ring, no selection sentence; " + Label("StitchProgress"));
+                Record("spool-live-label", SelectionMatches(board,2) && HasGameHeader(board) &&
+                    NoGridTarget() && !GameObject.Find("StitchTip"),
+                    "spool " + (board.SelectedColor + 1) + ", no automatic target");
+                yield return CheckBoardGestures(board);
                 yield return UseSettingsGear("GameSettings","weave-settings-edge");
                 yield return Capture("game-settings", size);
                 bool old = ReadFromDisk().Settings.musicEnabled;
                 yield return UseVisible("GameMusic");
                 bool other = ReadFromDisk().Settings.musicEnabled;
                 yield return UseVisible("GameMusic");
-                foreach (var opt in new[] { "Sound", "AutoColor" })
-                {
-                    string button = opt=="Sound" ? "GameSound" : "GameAutoSwitch";
-                    bool on=Pref(ReadFromDisk(),opt);
-                    yield return UseVisible(button);
-                    bool changed=Pref(ReadFromDisk(),opt);
-                    yield return UseVisible(button);
-                    Record("game-persist-"+opt, changed!=on && Pref(ReadFromDisk(),opt)==on, "disk "+on+" -> "+changed+" -> "+on);
-                }
+                Record("game-manual-color", !GameObject.Find("GameAutoSwitch"), "Manual spool selection");
+                bool sound=ReadFromDisk().Settings.soundEnabled;
+                yield return UseVisible("GameSound");
+                bool changedSound=ReadFromDisk().Settings.soundEnabled;
+                yield return UseVisible("GameSound");
+                Record("game-persist-Sound", changedSound!=sound && ReadFromDisk().Settings.soundEnabled==sound,
+                    "disk "+sound+" -> "+changedSound+" -> "+sound);
                 yield return UseVisible("GameSettingsBack");
                 Record("game-settings-persist", other != old && ReadFromDisk().Settings.musicEnabled == old &&
                     app.ScreenState == AppScreen.Playing && board.FilledCount == 240, "disk music " + old + " -> " + other + " -> " + old);
@@ -340,13 +394,11 @@ namespace YarnScapes.Presentation
             switch (id) {
                 case "Music": return disk.Settings.musicEnabled;
                 case "Sound": return disk.Settings.soundEnabled;
-                case "AutoColor": return disk.Settings.autoSwitchColor;
                 case "ShowCompleted": return disk.Settings.showCompleted;
                 default: throw new ArgumentException(id);
             }
         }
 
-        private static bool HasText(string text) => FindObjectsOfType<Text>().Any(t => t.text == text);
 
         private static void TapBoard(PixelBoardRenderer board, int index)
         {

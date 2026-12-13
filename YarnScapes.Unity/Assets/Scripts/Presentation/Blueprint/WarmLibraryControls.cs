@@ -8,8 +8,8 @@ namespace YarnScapes.Presentation.Blueprint
 {
     public static class WarmLibraryControls
     {
-        private static readonly string[] NavCaptions = { "Library", "Daily", "Collection" };
-        private static readonly string[] NavLabelIds = { "nav-home-label", "nav-daily-label", "nav-collection-label" };
+        private static readonly string[] NavCaptions = { "Library", "Daily", "Collection", "More" };
+        private static readonly string[] NavLabelIds = { "nav-home-label", "nav-daily-label", "nav-collection-label", "nav-more-label" };
 
         // DOM text range advances at 15px in the approved Rubik font, in CSS layout units (1/64px).
         // Additional categories size themselves to the larger of the regular and selected native text.
@@ -93,60 +93,65 @@ namespace YarnScapes.Presentation.Blueprint
             return categories;
         }
 
+        // A fourth destination is opt-in. With no handler it has no hit area or
+        // empty slot, and the three normal destinations use the full bar width.
         public static void Navigation(RectTransform navigationSlot, Vector2 viewportSize,
-            HomeTab selected, Action<HomeTab> onSelected)
+            HomeTab selected, Action<HomeTab> onSelected, Action onMore = null)
         {
-            int density = Density(viewportSize.x);
-            float width = navigationSlot.rect.width;
-            float height = viewportSize.y <= 710 ? 56 : 63;
-            float span = Mathf.Max(0, width-24);
-            float originLeft = (viewportSize.x-width)*.5f;
-            float originTop = viewportSize.y-navigationSlot.rect.height;
-            var glyphs = new ApprovedWarmNavGlyph[3];
-            var labels = new WarmLibraryNavLabel[3];
-            for (int i=0; i<3; i++)
+            int count = onMore == null ? 3 : 4;
+            float span = Mathf.Max(0,navigationSlot.rect.width-14) / count;
+            var keys = new[] { "library","daily","collection","more" };
+            var icons = new Image[count];
+            var halos = new RectTransform[count];
+            var labels = new B2Label[count];
+
+            void Highlight(HomeTab current)
             {
-                var tab = (HomeTab)i;
-                string id = "Tab"+tab;
-                var buttonRect = navigationSlot.Find(id) as RectTransform;
-                if (!buttonRect) buttonRect = Box(navigationSlot, id, 0, 0, 0, 0);
-                float left = 12 + Mathf.Floor(span*i/3*64)/64;
-                float right = 12 + Mathf.Floor(span*(i+1)/3*64)/64;
-                Place(buttonRect, left, 1, right-left, height);
-                var hit = buttonRect.GetComponent<Image>() ?? buttonRect.gameObject.AddComponent<Image>();
-                hit.color = Color.clear;
-                var button = buttonRect.GetComponent<Button>() ?? buttonRect.gameObject.AddComponent<Button>();
-                WarmButtonMotion.Attach(button);
-                button.transition = Selectable.Transition.None;
-                button.targetGraphic = hit;
-                var glyph = buttonRect.GetComponent<ApprovedWarmNavGlyph>() ?? buttonRect.gameObject.AddComponent<ApprovedWarmNavGlyph>();
-                glyph.Bind(tab, selected==tab, viewportSize, new Vector2(originLeft+left,originTop+1));
-                glyphs[i] = glyph;
-                var labelRect = buttonRect.Find(NavLabelIds[i]) as RectTransform;
-                if (!labelRect) labelRect = Box(buttonRect, NavLabelIds[i], 0, 0, 0, 0);
-                Place(labelRect, 0, (height-51)*.5f + 33, (right-left)*density, 18*density);
-                labelRect.localScale = Vector3.one/density;
-                var label = labelRect.GetComponent<Text>() ?? labelRect.gameObject.AddComponent<Text>();
-                label.fontSize = 15*density;
-                label.text = NavCaptions[i];
-                label.alignment = TextAnchor.MiddleCenter;
-                label.supportRichText = label.raycastTarget = false;
-                label.horizontalOverflow = HorizontalWrapMode.Overflow;
-                label.verticalOverflow = VerticalWrapMode.Overflow;
-                var artwork = buttonRect.GetComponent<WarmLibraryNavLabel>() ?? buttonRect.gameObject.AddComponent<WarmLibraryNavLabel>();
-                artwork.Bind(label, selected==tab);
-                labels[i] = artwork;
+                for (int j=0; j<count; j++)
+                {
+                    bool active = j == (int)current;
+                    halos[j].gameObject.SetActive(active);
+                    icons[j].sprite = B2UI.SpriteFor(keys[j] + (active ? "On" : ""));
+                    var label = labels[j];
+                    label.Weight = active ? 700 : 500;
+                    label.font = WarmLibraryFonts.PageRubik(label.Weight);
+                    label.color = B2UI.C(active ? "#216C48" : "#516358");
+                }
+            }
+
+            var extra = navigationSlot.Find("TabMore");
+            if (extra) extra.gameObject.SetActive(onMore!=null);
+            for (int i=0; i<count; i++)
+            {
+                int index=i;
+                string id = i==3 ? "TabMore" : "Tab"+(HomeTab)i;
+                var slot = navigationSlot.Find(id) as RectTransform;
+                if (!slot)
+                {
+                    slot = Box(navigationSlot,id,0,0,span,70);
+                    WarmUI.Hit(slot,null).transition = Selectable.Transition.None;
+                    B2UI.Panel(slot,"Highlight",0,8,61,32,"#E1F1E7",16);
+                    B2UI.Skin(slot,"Icon",keys[i],0,8.5f,49,31);
+                    B2UI.Text(slot,NavLabelIds[i],NavCaptions[i],0,43.5f,span,18,13.5f,500,
+                        "#516358",TextAnchor.MiddleCenter,-.14f);
+                }
+                Place(slot,7+span*i,1,span,70);
+                halos[i]=(RectTransform)slot.Find("Highlight");
+                icons[i]=slot.Find("Icon").GetComponent<Image>();
+                labels[i]=slot.Find(NavLabelIds[i]).GetComponent<B2Label>();
+                Place(halos[i],(span-61)/2,8,61,32);
+                Place(icons[i].rectTransform,(span-49)/2,8.5f,49,31);
+                labels[i].rectTransform.sizeDelta = new Vector2(span*2,36);
+                var button = slot.GetComponent<Button>();
                 button.onClick.RemoveAllListeners();
                 button.onClick.AddListener(() => {
-                    for (int j=0; j<glyphs.Length; j++)
-                    {
-                        bool active = (HomeTab)j==tab;
-                        glyphs[j].SetSelected(active);
-                        labels[j].SetSelected(active);
-                    }
+                    if (index==3) { onMore?.Invoke(); return; }
+                    var tab=(HomeTab)index;
+                    Highlight(tab);
                     onSelected?.Invoke(tab);
                 });
             }
+            Highlight(selected);
         }
 
         private static int Density(float logicalWidth)

@@ -18,9 +18,9 @@ MAIN = list(PAGES)[:4]
 SUPPLEMENT = list(PAGES)[4:8]
 REGIONS = {"library":["filters","hero","grid","footer"],"daily":["calendar-empty","secondary","footer"],
            "collection":["segment","widecard","secondary","footer"],"weave":["weave-track","board","spool-tray"]}
-EXPECTED_CHECKS = {"bootstrap","settings-entry","persist-Music","persist-Sound","persist-AutoColor","persist-ShowCompleted",
+EXPECTED_CHECKS = {"bootstrap","settings-entry","persist-Music","persist-Sound","library-manual-color","persist-ShowCompleted",
                   "exit-dialog","cancel-exit","daily-empty","calendar-months","collection-in-progress","collection-completed",
-                  "camera-detail","camera-category","cancel-replay","restore-sunflower","spool-live-label","game-settings-persist","save-error","persist-availability","unavailable-artwork","detail-settings-return","detail-collection-return","game-persist-Sound","game-persist-AutoColor",
+                  "camera-detail","camera-category","cancel-replay","restore-sunflower","spool-live-label","game-settings-persist","save-error","persist-availability","unavailable-artwork","detail-settings-return","detail-collection-return","game-persist-Sound","game-manual-color",
                   "stitch-saved-retry","replay-resets-selected-piece","last-stitch-completes","next-artwork","return-library"}
 
 def read(path):
