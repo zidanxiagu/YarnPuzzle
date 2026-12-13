@@ -59,10 +59,10 @@ def make(folder):
         builds.add(meta.get('buildGUID'))
         if meta.get('developmentBuild') or not meta.get('localFontPreviewBuild') or not interactions.get('localFontPreview'):
             raise ValueError(f'{name}: expected an explicit local-font preview without a development watermark')
-        if interactions['regularFont']!='macOS CoreText / Baskerville' or interactions['boldFont']!='macOS CoreText / Baskerville-SemiBold':
-            raise ValueError(f'{name}: the two installed preview typefaces were not used')
+        if interactions['regularFont']!='Newsreader-Regular (bundled)' or interactions['boldFont']!='Newsreader-Medium (bundled)':
+            raise ValueError(f'{name}: the display face is not the bundled serif')
         if not meta['state'].get('nativeHeadingLayers') or meta['state'].get('libraryRoot')!='WarmLibraryCanvas':
-            raise ValueError(f'{name}: no native title layers on the live gallery')
+            raise ValueError(f'{name}: no serif title labels on the live gallery')
         full=inspect_case(spec,PROJECT,folder/'actual',media,'library',view)
         full['errors']=[x for x in full['errors'] if x!='pixels differ']
         if full['errors']: raise ValueError(f'{name} metadata: {full["errors"]}')

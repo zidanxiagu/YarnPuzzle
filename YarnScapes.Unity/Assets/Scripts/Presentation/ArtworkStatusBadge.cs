@@ -29,9 +29,9 @@ namespace YarnScapes.Presentation
                 progress?.completed == true ? ArtworkProgressState.Completed :
                 progress != null && progress.filledCells > 0 ? ArtworkProgressState.InProgress : ArtworkProgressState.NotStarted;
             var percentage = available ? Percent(progress) : 0;
-            var caption = state == ArtworkProgressState.Completed ? "Completed" :
-                state == ArtworkProgressState.InProgress ? "In progress · " + percentage + "%" :
-                state == ArtworkProgressState.Unavailable ? "Coming soon" : "Not started";
+            var caption = state == ArtworkProgressState.Completed ? WarmText.Get("library.completed") :
+                state == ArtworkProgressState.InProgress ? WarmText.Format("library.inProgressPercent", percentage) :
+                state == ArtworkProgressState.Unavailable ? WarmText.Get("library.comingSoon") : WarmText.Get("library.notStarted");
             var face = state == ArtworkProgressState.Completed ? YarnTheme.Hex(0xD8F8EA) :
                 state == ArtworkProgressState.InProgress ? YarnTheme.Hex(0xFFE49A) :
                 state == ArtworkProgressState.NotStarted ? YarnTheme.Hex(0xE4E7EB) : YarnTheme.Ivory;

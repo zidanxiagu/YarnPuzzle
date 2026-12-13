@@ -24,15 +24,17 @@ namespace YarnScapes.Presentation
             float pad = WarmUI.Padding(logical.x);
             float width = content.rect.width - 2*pad;
             float y = WarmUI.Mast(body,logical.x,logical.y,null,back,backName,backCaption)+4;
-            y += WarmUI.Title(body,"Settings",logical.x,pad,y,width) + (logical.y<=710 ? 5 : 12);
+            y += WarmUI.Title(body,WarmText.Get("page.settings"),logical.x,pad,y,width) + (logical.y<=710 ? 5 : 12);
             Text error = null;
             foreach (var option in options)
             {
                 var row = WarmUI.Box(body,option.Id,pad,y,width,70);
-                WarmUI.Label(row,"SettingName",option.Caption,0,0,width-49,69,16,new Color32(52,68,60,255));
+                var name = WarmUI.Label(row,"SettingName",option.Caption,0,0,width-49,69,16,new Color32(52,68,60,255));
+                // German and Russian labels run past the switch without this.
+                WarmUI.Fit(name,12);
                 var box = WarmUI.Box(row,"Switch",width-25,23,22,22);
-                var outline = WarmUI.Surface(box,WarmUI.Green,4);
-                var middle = WarmUI.Surface(WarmUI.Box(box,"Face",1.5f,1.5f,19,19),Color.white,3);
+                var outline = WarmUI.Surface(box,WarmUI.Green,WarmLibraryFonts.RadiusSmall);
+                var middle = WarmUI.Surface(WarmUI.Box(box,"Face",1.5f,1.5f,19,19),Color.white,WarmLibraryFonts.RadiusSmall-1);
                 var tick = WarmUI.Box(box,"Checked",0,0,22,22);
                 WarmUI.Stroke(tick,new Vector2(5,11),new Vector2(9,15),Color.white,2);
                 WarmUI.Stroke(tick,new Vector2(9,15),new Vector2(17,6),Color.white,2);
@@ -52,8 +54,9 @@ namespace YarnScapes.Presentation
                 Refresh();
                 y+=70;
             }
-            error = WarmUI.Label(body,"SettingsMessage",message ?? "",pad,y+10,width,44,14,WarmUI.Muted);
+            error = WarmUI.Label(body,"SettingsMessage",message ?? "",pad,y+10,width,44,WarmLibraryFonts.CaptionSize,WarmUI.Muted);
             body.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical,Mathf.Max(content.rect.height,y+62));
+            WarmFocus.Begin(body);
         }
     }
 }

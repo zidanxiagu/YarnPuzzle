@@ -8,6 +8,14 @@ namespace YarnScapes.Presentation
     internal static class WarmLibraryPrimitives
     {
         internal enum Kind { Hero, Card, HeroMat, CardMat, Primary, Track, Fill, Yarn, Settings, Arrow, Fresh, Progress, Complete, Calendar, AccentTrack, Segment, SegmentActive, WideCard, Outline }
+
+        // The baked track is 1.31:1 against white, so an empty bar had no visible edge. The
+        // trough stays as baked and a darker rail is drawn behind it: the rail reaches 3.28:1
+        // on white (the WCAG 1.4.11 floor for an informative graphic), and the fill keeps
+        // 4.58:1 against the trough. Image.color multiplies the sprite, so every tint here
+        // below white only darkens; larger values are impossible and would clip.
+        internal static readonly Color TrackRail = new Color(122/255f,148/255f,132/255f,1f);
+
         private static readonly int[] Width = {25,21,15,13,44,12,12,25,21,17,13,13,13,20,12,21,17,23,17};
         private static readonly int[] Height = {25,21,15,13,46,4,4,25,21,17,13,13,13,20,4,21,41,23,17};
         private static readonly int[] Radius = {10,8,6,5,14,2,2,0,0,0,0,0,0,0,2,8,6,9,6};

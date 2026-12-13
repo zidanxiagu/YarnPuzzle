@@ -51,8 +51,8 @@ namespace YarnScapes.Presentation
             picture.Configure(resource,lastStitch);
             ribbons = CompletionRibbons.Create(root);
             skip = WarmUI.Box(root,"SkipCompletion",0,0,64,40);
-            WarmUI.Surface(skip,WarmUI.Paper,9);
-            WarmUI.Label(skip,"Caption","Skip",0,0,64,40,15,WarmUI.Green,weight:500,align:TextAnchor.MiddleCenter);
+            WarmUI.Surface(skip,WarmUI.Paper,WarmLibraryFonts.RadiusMedium);
+            WarmUI.Label(skip,"Caption",WarmText.Get("complete.skip"),0,0,64,40,WarmLibraryFonts.SegmentSize,WarmUI.Green,weight:500,align:TextAnchor.MiddleCenter);
             WarmUI.Hit(skip,Skip);
             feedback = gameObject.AddComponent<CompletionFeedback>();
             Layout();
@@ -82,8 +82,8 @@ namespace YarnScapes.Presentation
             float margin=Mathf.Clamp(w*.046f,14,30);
             float cardTop=h*.207f, cardBottom=h*.703f;
             var rim=WarmUI.Box((RectTransform)surround.transform,"Frame",margin,cardTop,w-2*margin,cardBottom-cardTop);
-            WarmUI.Surface(rim,WarmUI.Line,9);
-            WarmUI.Surface(WarmUI.Box(rim,"Paper",1,1,w-2*margin-2,cardBottom-cardTop-2),WarmUI.Paper,8);
+            WarmUI.Surface(rim,WarmUI.Line,WarmLibraryFonts.RadiusMedium);
+            WarmUI.Surface(WarmUI.Box(rim,"Paper",1,1,w-2*margin-2,cardBottom-cardTop-2),WarmUI.Paper,WarmLibraryFonts.RadiusMedium-1);
             var heading=WarmUI.Label((RectTransform)surround.transform,"ResultTitle",title,margin,h*.085f,w-2*margin,h*.115f,
                 Mathf.Clamp(w*.101f,28,44),WarmUI.Ink,true,align:TextAnchor.MiddleCenter,fitTitle:true);
             heading.resizeTextForBestFit=true;
@@ -94,14 +94,15 @@ namespace YarnScapes.Presentation
             float labelTop=cardBottom-Mathf.Clamp(h*.060f,32,52);
             var center=WarmUI.Box((RectTransform)saved.transform,"Status",w*.5f-89,labelTop,178,30);
             WarmLibraryPrimitives.Paint(WarmUI.Box(center,"Check",2,7,16,16),WarmLibraryPrimitives.Kind.Complete);
-            WarmUI.Label(center,"Label","Saved to collection",23,0,155,30,16,WarmUI.Green,weight:500);
+            WarmUI.Label(center,"Label",WarmText.Get("complete.saved"),23,0,155,30,WarmLibraryFonts.BodySize,WarmUI.Green,weight:500);
             actions=Full(layout,"CompletionActions").gameObject.AddComponent<CanvasGroup>();
             float btnX=margin+4, btnWidth=w-2*btnX;
             float buttonY=Mathf.Max(cardBottom+12,h- Mathf.Clamp(h*.179f,106,151));
-            var primary=WarmUI.Button((RectTransform)actions.transform,"NextArtwork",next!=null?"Next artwork":"List complete",
+            var primary=WarmUI.Button((RectTransform)actions.transform,"NextArtwork",
+                WarmText.Get(next!=null?"detail.next":"detail.listComplete"),
                 btnX,buttonY,btnWidth,()=>Navigate(next),true,true);
             primary.interactable=next!=null;
-            WarmUI.Button((RectTransform)actions.transform,"ViewCollection","View collection",
+            WarmUI.Button((RectTransform)actions.transform,"ViewCollection",WarmText.Get("complete.viewCollection"),
                 btnX,buttonY+54,btnWidth,()=>Navigate(collection),arrow:true);
 
             // The gameplay shell and its mat share this top-left coordinate space.
@@ -114,6 +115,8 @@ namespace YarnScapes.Presentation
             float mastHeight=h<=710 ? 58 : w>=520 ? 71 : 76;
             float mastTop=h<=710 ? 5 : Mathf.Clamp(h*.021f,11,21);
             skip.anchoredPosition=new Vector2(w-margin-64,20-(mastHeight+mastTop)*.5f);
+            // Skip first, then the two actions: the completion overlay replaces the whole chrome.
+            WarmFocus.BeginExactly((RectTransform)transform);
         }
 
         private void Update()

@@ -55,6 +55,9 @@ namespace YarnScapes.Presentation.Blueprint
                         button.spriteState=new SpriteState { pressedSprite=Resources.Load<Sprite>(skin.resource+"-pressed"),disabledSprite=Resources.Load<Sprite>(skin.resource+"-disabled") };
                     }
                     var action = node.action; button.onClick.AddListener(() => ActionRequested?.Invoke(action));
+                    // The scaffold is a capture fixture, so it keeps its sprite transition and its
+                    // captured geometry; only the ring and a readable name are added.
+                    WarmUI.Prepare(button,null,node.text,motion:false,transition:null);
                 }
             }
             Fit();

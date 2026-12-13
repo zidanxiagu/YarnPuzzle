@@ -67,7 +67,10 @@ namespace YarnScapes.Presentation
             yield return new WaitForSecondsRealtime(2);
             var app=FindObjectOfType<YarnScapesApp>();Require("home_loaded",app!=null&&app.Tab==HomeTab.Library);
             var fixtures = app.Repository.Category("All", true).Select(entry=>entry.levelId).Take(3).ToArray();
-            Require("bundled_rounded_font",YarnTheme.Bold.name.Contains("Fredoka"));
+            // Fredoka is a round-7 leftover kept only for the design-reference scene, which
+            // addresses it by GUID. What ships in the warm UI is Rubik; assert that instead.
+            Require("bundled_rounded_font",WarmLibraryFonts.Rubik(500)!=null &&
+                WarmLibraryFonts.Rubik(500).name.Contains("Rubik"));
             Require("selected_library_is_round7_cyan",GameObject.Find("TabLibrary").GetComponent<ThemeButtonFeedback>().Surface.Face==YarnTheme.Selected);
             Require("selected_library_uses_ink_text_and_icon",GameObject.Find("nav-home-label").GetComponent<Text>().color==YarnTheme.Ink &&
                 GameObject.Find("TabLibrary").GetComponentInChildren<YarnIcon>().color==YarnTheme.Ink);

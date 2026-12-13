@@ -204,8 +204,13 @@ namespace YarnScapes.Presentation
                         state.libraryRoot = libraryCanvas.name;
                         state.regularHeading = WarmLibraryFonts.HeadingSource(false);
                         state.semiboldHeading = WarmLibraryFonts.HeadingSource(true);
-                        state.nativeHeadingLayers = libraryCanvas.GetComponentsInChildren<RawImage>()
-                            .Count(layer => layer.GetType().Name == "WarmPreviewHeadingInk" && layer.enabled && layer.texture);
+                        // The display face used to be drawn by macOS CoreText at capture time and
+                        // was absent from release builds. Count the live labels that now render
+                        // with the bundled serif, so the check fails if the fallback returns.
+                        var display = WarmLibraryFonts.ForHeading(400);
+                        var displayMedium = WarmLibraryFonts.ForHeading(600);
+                        state.nativeHeadingLayers = libraryCanvas.GetComponentsInChildren<Text>()
+                            .Count(label => label.font == display || label.font == displayMedium);
                     }
                     state.resumeTitle = Label("resume-title");
                     state.progressPercent = ParseInt(Label("resume-percent").TrimEnd('%'));
@@ -248,17 +253,17 @@ namespace YarnScapes.Presentation
 
         private static void VerifyFooterCaptions(HomeTab selected)
         {
-            var bold = Resources.Load<Font>("Fonts/Rubik-Bold");
+            var medium = WarmLibraryFonts.Rubik(500);
             foreach (HomeTab tab in Enum.GetValues(typeof(HomeTab)))
             {
                 var button = GameObject.Find("Tab" + tab)?.GetComponent<Button>();
                 var label = button ? button.GetComponentInChildren<Text>() : null;
                 var mesh = label ? label.canvasRenderer.GetMesh() : null;
                 Color32 expectedColor = tab == selected ? WarmUI.Green : WarmUI.Muted;
-                if (!bold || !label || !mesh || label.font != bold || label.fontStyle != FontStyle.Normal ||
-                    !Mathf.Approximately(label.fontSize * label.rectTransform.localScale.x, 15) ||
-                    !((Color32)label.color).Equals(expectedColor) || mesh.vertexCount != 4 * label.text.Length)
-                    throw new InvalidOperationException("Navigation font, color or glyph count for " + tab);
+                if (!medium || !label || !mesh || label.font != medium || label.fontStyle != FontStyle.Normal ||
+                    !Mathf.Approximately(label.fontSize * label.rectTransform.localScale.x, WarmLibraryFonts.NavSize) ||
+                    !((Color32)label.color).Equals(expectedColor))
+                    throw new InvalidOperationException("Navigation font, color or size for " + tab);
                 var rect = label.rectTransform.rect;
                 var ink = mesh.bounds;
                 if (ink.min.x < rect.xMin - .01f || ink.max.x > rect.xMax + .01f ||

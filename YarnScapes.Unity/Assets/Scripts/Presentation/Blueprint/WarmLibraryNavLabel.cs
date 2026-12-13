@@ -11,7 +11,9 @@ namespace YarnScapes.Presentation.Blueprint
         public void Bind(Text label, bool selected)
         {
             caption = label;
-            caption.font = WarmLibraryFonts.Rubik(700);
+            // Medium, not Bold. The footer used to out-weigh the page title; the selected
+            // state is carried by colour, which is the approved signal anyway.
+            caption.font = WarmLibraryFonts.Rubik(500);
             caption.fontStyle = FontStyle.Normal;
             SetSelected(selected);
         }

@@ -12,10 +12,10 @@ namespace YarnScapes.Presentation
     {
         private bool showDailyCalendar;
         private DateTime? chosenDailyDate;
-        internal string DisplayedDailyMonth => month.ToString("MMMM yyyy", CultureInfo.InvariantCulture);
+        internal string DisplayedDailyMonth => WarmText.Month(month);
         private static readonly Color32 WarmTint = new Color32(231, 242, 235, 255);
         private static readonly Color32 WarmHeading = new Color32(35, 41, 37, 255);
-        private const string DailyExplanation = "You can choose a piece from the library.";
+        private const string DailyExplanation = "daily.explanation";
 
         private void BuildWarmHome(HomeTab tab)
         {
@@ -24,11 +24,13 @@ namespace YarnScapes.Presentation
             float x = WarmUI.Padding(logical.x);
             float w = shell.Content.rect.width - 2*x;
             float y = WarmUI.Mast(body, logical.x, logical.y, ShowSettings) + 4;
-            y += WarmUI.Title(body, tab == HomeTab.Daily ? "Daily" : "Collection", logical.x, x, y, w);
+            y += WarmUI.Title(body, WarmText.Get(tab == HomeTab.Daily ? "page.daily" : "page.collection"),
+                logical.x, x, y, w);
             float bottom = tab == HomeTab.Daily
                 ? WarmDaily(body, x, y, w)
                 : WarmCollection(body, x, y, w, logical.y);
             body.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, bottom + 16);
+            WarmFocus.Begin(body);
         }
 
         private float WarmDaily(RectTransform body, float x, float y, float w)
@@ -44,16 +46,18 @@ namespace YarnScapes.Presentation
             if (schedule.Length == 0 && !showDailyCalendar)
             {
                 y += 24;
-                var lines = WrapHomeText(DailyExplanation, WarmLibraryFonts.BodySize, w-40);
-                const float lineHeight = 22;
+                var lines = WrapHomeText(WarmText.Get(DailyExplanation), WarmLibraryFonts.BodySize, w-40);
+                // Derived from the ladder, not pinned at 22: the body is 17 at 1.25 leading, so
+                // a fixed 22 would clip the descent of the second line.
+                float lineHeight = Mathf.Ceil(WarmLibraryFonts.BodySize*WarmLibraryFonts.LineSpacing);
                 float h = 112 + lines.Length*lineHeight;
                 var card = WarmUI.Box(body, "DailyEmpty", x, y, w, h);
-                WarmLibraryPrimitives.Paint(card, Kind.Card);
+                PanelSoftShadow.Elevate(WarmLibraryPrimitives.Paint(card, Kind.Card),.055f,2.5f);
                 var open = WarmUI.Box(card, "OpenDailyCalendar", 8, 15, 44, 44);
                 var icon = WarmUI.Box(open, "CalendarIcon", 12, 12, 20, 20);
                 WarmLibraryPrimitives.Paint(icon,Kind.Calendar);
                 WarmUI.Hit(open, () => { showDailyCalendar = true; ShowHome(HomeTab.Daily); });
-                WarmUI.Label(card, "DailyStatus", "No artwork scheduled", 20,60,w-40,26,WarmLibraryFonts.SubtitleSize,WarmHeading,weight:500);
+                WarmUI.Label(card, "DailyStatus", WarmText.Get("daily.noArtwork"), 20,60,w-40,26,WarmLibraryFonts.FeatureSize,WarmHeading,weight:500);
                 for (int i=0; i<lines.Length; i++)
                     WarmUI.Label(card, "DailyDescription"+i, lines[i], 20,92+i*lineHeight,w-40,lineHeight,WarmLibraryFonts.BodySize,WarmUI.Muted);
                 y += h + 24;
@@ -66,7 +70,7 @@ namespace YarnScapes.Presentation
                 prev.interactable = month.Year > 1 || month.Month > 1;
                 var next = HomeSmallButton(monthBar,"NextMonth","›",w-44,0,44,44, () => MoveDailyMonth(1));
                 next.interactable = month < new DateTime(9999,12,1);
-                WarmUI.Label(monthBar,"CurrentMonth",DisplayedDailyMonth,48,0,w-96,44,WarmLibraryFonts.SubtitleSize,WarmHeading,weight:500,
+                WarmUI.Label(monthBar,"CurrentMonth",DisplayedDailyMonth,48,0,w-96,44,WarmLibraryFonts.FeatureSize,WarmHeading,weight:500,
                     align:TextAnchor.MiddleCenter);
                 y += 52;
                 y += DailyGrid(body, x, y, w, entries, today);
@@ -85,26 +89,26 @@ namespace YarnScapes.Presentation
                 }
                 if (todayItems.Length > 0)
                 {
-                    WarmUI.Button(body,"OpenToday","Today's artwork",x,y,w,
+                    WarmUI.Button(body,"OpenToday",WarmText.Get("daily.todayArtwork"),x,y,w,
                         () => SelectDailyDate(today,todayItems),true,true);
                     y += 58;
                 }
                 else
                 {
-                    string status = entries.Length == 0 ? "No artwork scheduled" :
-                        playable.Length == 0 ? "No playable artwork this month" : "Choose a marked day to weave";
+                    string status = entries.Length == 0 ? WarmText.Get("daily.noArtwork") :
+                        playable.Length == 0 ? WarmText.Get("daily.noPlayable") : WarmText.Get("daily.chooseDay");
                     WarmUI.Label(body,"DailyStatus",status,x,y,w,30,WarmLibraryFonts.BodySize,WarmUI.Muted);
                     y += 42;
                 }
                 if (schedule.Length == 0)
                 {
-                    WarmUI.Button(body,"CloseDailyCalendar","Close calendar",x,y,w,() => {
+                    WarmUI.Button(body,"CloseDailyCalendar",WarmText.Get("daily.closeCalendar"),x,y,w,() => {
                         showDailyCalendar = false; chosenDailyDate = null; ShowHome(HomeTab.Daily);
                     });
                     y += 54;
                 }
             }
-            WarmUI.Button(body,"BrowseLibrary","Browse library",x,y,w,BrowseWarmLibrary,false,true);
+            WarmUI.Button(body,"BrowseLibrary",WarmText.Get("daily.browseLibrary"),x,y,w,BrowseWarmLibrary,false,true);
             return y+44;
         }
 
@@ -124,15 +128,17 @@ namespace YarnScapes.Presentation
 
         private float DailyGrid(RectTransform body, float x, float y, float width, DailyEntry[] entries, DateTime today)
         {
-            int start = (int)month.DayOfWeek, days = DateTime.DaysInMonth(month.Year,month.Month);
+            // The grid starts on this culture's first weekday: Sunday in en-US, Monday in de-DE.
+            // Hard-coding Sunday silently shifted every date in most of Europe.
+            int start = WarmText.ColumnOf(month), days = DateTime.DaysInMonth(month.Year,month.Month);
             int weeks = (start+days+6)/7;
             float cellW = (width-12)/7, cellH = 46;
             float height = 42+weeks*cellH+7;
             var grid = WarmUI.Box(body,"Calendar",x,y,width,height);
-            WarmLibraryPrimitives.Paint(grid,Kind.Card);
-            var names = DateTimeFormatInfo.InvariantInfo.AbbreviatedDayNames;
+            PanelSoftShadow.Elevate(WarmLibraryPrimitives.Paint(grid,Kind.Card),.05f,2.5f);
+            var names = WarmText.WeekdayColumns();
             for (int i=0; i<7; i++)
-                WarmUI.Label(grid,"Weekday"+i,names[i],6+i*cellW,7,cellW,29,WarmLibraryFonts.CalendarNoteSize,WarmUI.Muted,align:TextAnchor.MiddleCenter);
+                WarmUI.Label(grid,"Weekday"+i,names[i],6+i*cellW,7,cellW,29,WarmLibraryFonts.CaptionSize,WarmUI.Muted,align:TextAnchor.MiddleCenter);
             for (int day=1; day<=days; day++)
             {
                 var date = month.AddDays(day-1);
@@ -144,14 +150,16 @@ namespace YarnScapes.Presentation
                 if (current || live)
                 {
                     var back = WarmUI.Box(cell,"DateHighlight",2,2,cellW-4,cellH-4);
-                    WarmUI.Surface(back, current ? WarmUI.Green : WarmTint, 5);
+                    WarmUI.Surface(back, current ? WarmUI.Green : WarmTint, WarmLibraryFonts.RadiusSmall);
                 }
-                string availability = live ? "Play" : assigned.Length>0 ? (date>today ? "Soon" : "Locked") : current ? "Today" : "";
-                WarmUI.Label(cell,"DayNumber",day.ToString(),0, availability.Length==0 ? 0 : 3,cellW,
+                string availability = live ? WarmText.Get("daily.play")
+                    : assigned.Length>0 ? WarmText.Get(date>today ? "daily.soon" : "daily.locked")
+                    : current ? WarmText.Get("daily.today") : "";
+                WarmUI.Label(cell,"DayNumber",WarmText.Number(day),0, availability.Length==0 ? 0 : 3,cellW,
                     availability.Length==0 ? cellH : 22,16,current ? (Color32)Color.white : WarmUI.Ink,
                     weight: current || live ? 500 : 400,align:TextAnchor.MiddleCenter);
                 if (availability.Length>0)
-                    WarmUI.Label(cell,"DayAvailability",availability,0,24,cellW,16,WarmLibraryFonts.CalendarNoteSize,
+                    WarmUI.Label(cell,"DayAvailability",availability,0,24,cellW,16,WarmLibraryFonts.CaptionSize,
                         current ? (Color32)Color.white : live ? WarmUI.Green : WarmUI.Muted, align:TextAnchor.MiddleCenter);
                 var action = WarmUI.Hit(cell, () => SelectDailyDate(date,available));
                 action.interactable = live;
@@ -173,27 +181,32 @@ namespace YarnScapes.Presentation
                 bool active = complete == myCompleted;
                 float tx = complete ? 7+tabW : 4;
                 float tw = complete ? width-4-tx : tabW;
-                var tab = WarmUI.Box(tabs,complete ? "MyCompleted" : "MyInProgress",tx,2,tw,45);
+                var tab = WarmUI.Box(tabs,complete ? "MyCompleted" : "MyInProgress",tx,2,tw,41);
                 if (active)
                 {
-                    var face = WarmUI.Box(tab,"SelectedSurface",0,2,tw,41);
+                    // The selected half is the approved solid green face (4.75:1 against the
+                    // cream track), not the 1.15:1 tint the audit measured. The face fills the
+                    // pill exactly so no cream edge is left showing under it.
+                    var face = WarmUI.Box(tab,"SelectedSurface",0,0,tw,41);
                     WarmLibraryPrimitives.Paint(face,Kind.SegmentActive);
                 }
-                WarmUI.Label(tab,"Caption",complete ? "Completed" : "In progress",0,1.75f,tw,41,15,
+                WarmUI.Label(tab,"Caption",WarmText.Get(complete ? "collection.completed" : "collection.inProgress"),
+                    0,0,tw,41,Mathf.RoundToInt(WarmLibraryFonts.SegmentSize),
                     active ? (Color32)Color.white : WarmUI.Muted,weight:active ? 500 : 400,align:TextAnchor.MiddleCenter);
                 WarmUI.Hit(tab,() => ChangeCollectionFilter(complete,tabs));
             }
             y += 49+23;
-            string count = myCompleted ? items.Length + (items.Length==1 ? " finished piece" : " finished pieces")
-                : items.Length + (items.Length==1 ? " piece in progress" : " pieces in progress");
-            WarmUI.Label(body,"summary",count,x,y,width,17,14,WarmUI.Muted);
+            string count = myCompleted
+                ? WarmText.Count("collection.finished.one","collection.finished.other",items.Length)
+                : WarmText.Count("collection.ongoing.one","collection.ongoing.other",items.Length);
+            WarmUI.Label(body,"summary",count,x,y,width,17,WarmLibraryFonts.CaptionSize,WarmUI.Muted);
             y += 30;
             if (items.Length == 0)
             {
-                var message = myCompleted ? "Your finished pieces will live here." : "Start weaving to see your pieces here.";
+                var message = WarmText.Get(myCompleted ? "collection.emptyFinished" : "collection.emptyInProgress");
                 var empty = WarmUI.Box(body,"EmptyCollection",x,y,width,78);
-                WarmLibraryPrimitives.Paint(empty,Kind.Card);
-                WarmUI.Label(empty,"EmptyMessage",message,15,10,width-30,58,16,WarmUI.Muted);
+                PanelSoftShadow.Elevate(WarmLibraryPrimitives.Paint(empty,Kind.Card),.05f,2.5f);
+                WarmUI.Label(empty,"EmptyMessage",message,15,10,width-30,58,WarmLibraryFonts.BodySize,WarmUI.Muted);
                 y += 78;
             }
             for (int i=0; i<items.Length; i++)
@@ -202,7 +215,7 @@ namespace YarnScapes.Presentation
                 y+=CollectionCard(body,items[i],x,y,width,viewportHeight);
             }
             y += 17;
-            WarmUI.Button(body,"BrowseLibrary","Browse library",x,y,width,BrowseWarmLibrary,false,true);
+            WarmUI.Button(body,"BrowseLibrary",WarmText.Get("collection.browseLibrary"),x,y,width,BrowseWarmLibrary,false,true);
             return y+44;
         }
 
@@ -212,11 +225,11 @@ namespace YarnScapes.Presentation
             float innerW = width-32;
             string title = ArtworkTitle(entry);
             var lines = WrapHomeText(title,WarmLibraryFonts.FeatureSize,innerW,500);
-            const float lineH = 28;
+            float lineH = Mathf.Round(WarmLibraryFonts.FeatureSize*WarmLibraryFonts.LineSpacing);
             float titleH = lineH*lines.Length;
             float h = 14+matH+14+titleH+9+17+12;
             var card = WarmUI.Box(body,"LevelCard_"+entry.levelId,x,y,width,h);
-            WarmLibraryPrimitives.Paint(card,Kind.WideCard);
+            PanelSoftShadow.Elevate(WarmLibraryPrimitives.Paint(card,Kind.WideCard),.06f,3f);
             var mat = WarmUI.Box(card,"ArtworkMat",7,7,width-14,matH);
             WarmLibraryPrimitives.Paint(mat,Kind.CardMat);
             var art = WarmUI.Box(mat,"ArtViewport",10,10,mat.rect.width-20,matH-20);
@@ -226,8 +239,8 @@ namespace YarnScapes.Presentation
                 WarmUI.Label(card,"PieceTitle"+(i==0?"":i.ToString()),lines[i],16,ty+i*lineH,innerW,lineH,WarmLibraryFonts.FeatureSize,WarmHeading,weight:500);
             float sy = ty+titleH+9;
             float ctaW = myCompleted ? 98 : 84;
-            WarmUI.Label(card,"PieceCategory",ArtworkCategory(entry),16,sy-.5f,Mathf.Max(1,innerW-ctaW-10),17,14,WarmUI.Muted);
-            WarmUI.Label(card,"PieceAction",myCompleted ? "Open piece" : "Continue",width-16-ctaW,sy-.5f,ctaW-23,17,14,WarmUI.Green,
+            WarmUI.Label(card,"PieceCategory",ArtworkCategory(entry),16,sy-.5f,Mathf.Max(1,innerW-ctaW-10),17,WarmLibraryFonts.CaptionSize,WarmUI.Muted);
+            WarmUI.Label(card,"PieceAction",WarmText.Get(myCompleted ? "collection.openPiece" : "collection.continue"),width-16-ctaW,sy-.5f,ctaW-23,17,WarmLibraryFonts.CaptionSize,WarmUI.Green,
                 weight:500,align:TextAnchor.MiddleRight);
             var arrow = WarmUI.Box(card,"OpenArrow",width-32,sy+.5f,16,16);
             WarmLibraryPrimitives.Paint(arrow,Kind.Arrow).color=WarmUI.Green;
@@ -240,8 +253,8 @@ namespace YarnScapes.Presentation
         private static Button HomeSmallButton(RectTransform parent,string name,string text,float x,float y,float w,float h,Action act)
         {
             var rect=WarmUI.Box(parent,name,x,y,w,h);
-            WarmUI.Surface(rect,WarmTint,5);
-            WarmUI.Label(rect,"Caption",text,0,0,w,h,22,WarmUI.Green,weight:500,align:TextAnchor.MiddleCenter);
+            WarmUI.Surface(rect,WarmTint,WarmLibraryFonts.RadiusSmall);
+            WarmUI.Label(rect,"Caption",text,0,0,w,h,WarmLibraryFonts.FeatureSize,WarmUI.Green,weight:500,align:TextAnchor.MiddleCenter);
             return WarmUI.Hit(rect,act);
         }
 
@@ -250,7 +263,7 @@ namespace YarnScapes.Presentation
             if (string.IsNullOrEmpty(value)) return new[]{""};
             var font=WarmLibraryFonts.PageRubik(weight);
             var settings=new TextGenerationSettings {font=font,fontSize=Mathf.RoundToInt(size*4),scaleFactor=1,
-                lineSpacing=1,richText=false,horizontalOverflow=HorizontalWrapMode.Overflow,
+                lineSpacing=WarmLibraryFonts.LineSpacing,richText=false,horizontalOverflow=HorizontalWrapMode.Overflow,
                 verticalOverflow=VerticalWrapMode.Overflow,generationExtents=Vector2.one*8192,fontStyle=FontStyle.Normal};
             var generator=new TextGenerator();
             float Advance(string text) => generator.GetPreferredWidth(text,settings)/4f;

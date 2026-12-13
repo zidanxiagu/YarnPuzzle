@@ -8,8 +8,12 @@ namespace YarnScapes.Presentation.Blueprint
 {
     public static class WarmLibraryControls
     {
-        private static readonly string[] NavCaptions = { "Library", "Daily", "Collection" };
+        private static readonly string[] NavCaptions = { "tab.library", "tab.daily", "tab.collection" };
         private static readonly string[] NavLabelIds = { "nav-home-label", "nav-daily-label", "nav-collection-label" };
+
+        // Ready to continue reading the strip. A dead column before the last tab hid the
+        // fact that anything was scrollable at all.
+        private const float PeekWidth = 22f;
 
         // DOM text range advances at 15px in the approved Rubik font, in CSS layout units (1/64px).
         // Additional categories size themselves to the larger of the regular and selected native text.
@@ -38,9 +42,8 @@ namespace YarnScapes.Presentation.Blueprint
             for (int i = 0; i < geometry.Length; i++)
             {
                 var id = categoryIds[i];
-                string caption = captionForId != null ? captionForId(id) : (id == "Animal" ? "Animals" : id);
+                string caption = captionForId != null ? captionForId(id) : WarmText.Category(id);
                 bool first = i == 0;
-                if (i == 5) x = Mathf.Max(x, rect.width + 3);
                 float advance;
                 if (!CategoryAdvances.TryGetValue(caption, out advance))
                     advance = Mathf.Max(Measure(regular, caption, density), Measure(medium, caption, density));
@@ -53,6 +56,44 @@ namespace YarnScapes.Presentation.Blueprint
                 };
                 x += width + 3;
                 if (id == selectedId) selected = i;
+            }
+
+            // If the tabs miss the strip by less than a finger, tighten the padding until they
+            // fit. Six short English labels do fit at 390; long translations fall through to
+            // the scrolling branch below, which now always shows a sliver of the next tab.
+            float needed = x - 3;
+            if (needed > rect.width)
+            {
+                for (float tighter = padding - 1; tighter >= 2; tighter -= 1)
+                {
+                    float test = 0;
+                    for (int i = 0; i < geometry.Length; i++)
+                    {
+                        var id = categoryIds[i];
+                        string caption = captionForId != null ? captionForId(id) : WarmText.Category(id);
+                        if (!CategoryAdvances.TryGetValue(caption, out var advance))
+                            advance = Mathf.Max(Measure(regular, caption, density), Measure(medium, caption, density));
+                        test += Mathf.Max(44, advance + 2 * (i == 0 ? 3 : tighter)) + 3;
+                    }
+                    if (test - 3 > rect.width) continue;
+                    padding = tighter;
+                    x = 0;
+                    for (int i = 0; i < geometry.Length; i++)
+                    {
+                        var id = categoryIds[i];
+                        string caption = captionForId != null ? captionForId(id) : WarmText.Category(id);
+                        if (!CategoryAdvances.TryGetValue(caption, out var advance))
+                            advance = Mathf.Max(Measure(regular, caption, density), Measure(medium, caption, density));
+                        float pad = i == 0 ? 3 : padding;
+                        float width = Mathf.Max(44, advance + 2 * pad);
+                        geometry[i].left = x;
+                        geometry[i].width = width;
+                        geometry[i].textLeft = i == 0 ? pad : (width-advance)*.5f;
+                        geometry[i].underlineWidth = i == 0 ? 18 : width-2*pad;
+                        x += width + 3;
+                    }
+                    break;
+                }
             }
 
             var strip = Box(parent, "CategoryStrip", rect.x, rect.y, rect.width, rect.height);
@@ -90,7 +131,43 @@ namespace YarnScapes.Presentation.Blueprint
                 content.anchoredPosition = new Vector2(-toSelected, 0);
             }
             categories.SelectionChanged += i => onSelected?.Invoke(categoryIds[i]);
+            if (overflow > 0) AddScrollAffordance(strip, rect.width, rect.height);
             return categories;
+        }
+
+        // Fade the trailing edge so the clipped tab reads as "more to the right" rather than
+        // as a strip that ends mid-word.
+        private static void AddScrollAffordance(RectTransform strip, float width, float height)
+        {
+            var fade = Box(strip, "ScrollFade", width - PeekWidth, 0, PeekWidth, height);
+            fade.SetAsLastSibling();
+            var image = fade.gameObject.AddComponent<Image>();
+            image.raycastTarget = false;
+            image.sprite = FadeSprite();
+            image.type = Image.Type.Simple;
+            image.color = new Color(1, 1, 1, 1);
+        }
+
+        private static Sprite fadeSprite;
+
+        // Paper on the right, transparent on the left. Built once, in code, so the atlas
+        // bake does not need a new tile.
+        private static Sprite FadeSprite()
+        {
+            if (fadeSprite) return fadeSprite;
+            const int steps = 64;
+            var texture = new Texture2D(steps, 1, TextureFormat.RGBA32, false) {
+                name = "CategoryScrollFade", wrapMode = TextureWrapMode.Clamp, filterMode = FilterMode.Bilinear
+            };
+            var paper = (Color)WarmUI.Paper;
+            for (int x = 0; x < steps; x++)
+            {
+                float t = 1 - x / (float)(steps - 1);
+                texture.SetPixel(x, 0, new Color(paper.r, paper.g, paper.b, Mathf.SmoothStep(0, 1, t)));
+            }
+            texture.Apply(false, true);
+            return fadeSprite = Sprite.Create(texture, new Rect(0, 0, steps, 1), new Vector2(.5f, .5f), 100,
+                0, SpriteMeshType.FullRect);
         }
 
         public static void Navigation(RectTransform navigationSlot, Vector2 viewportSize,
@@ -116,9 +193,10 @@ namespace YarnScapes.Presentation.Blueprint
                 var hit = buttonRect.GetComponent<Image>() ?? buttonRect.gameObject.AddComponent<Image>();
                 hit.color = Color.clear;
                 var button = buttonRect.GetComponent<Button>() ?? buttonRect.gameObject.AddComponent<Button>();
-                WarmButtonMotion.Attach(button);
-                button.transition = Selectable.Transition.None;
-                button.targetGraphic = hit;
+                // Glyph plus caption is the footer's own artwork, so it keeps Transition.None.
+                // The ring and spoken name come from the shared preparer; the caption is loaded
+                // after this point, so it re-attaches there once the localised text is known.
+                WarmUI.Prepare(button,hit,null,motion:true,transition:null);
                 var glyph = buttonRect.GetComponent<ApprovedWarmNavGlyph>() ?? buttonRect.gameObject.AddComponent<ApprovedWarmNavGlyph>();
                 glyph.Bind(tab, selected==tab, viewportSize, new Vector2(originLeft+left,originTop+1));
                 glyphs[i] = glyph;
@@ -127,14 +205,26 @@ namespace YarnScapes.Presentation.Blueprint
                 Place(labelRect, 0, (height-51)*.5f + 33, (right-left)*density, 18*density);
                 labelRect.localScale = Vector3.one/density;
                 var label = labelRect.GetComponent<Text>() ?? labelRect.gameObject.AddComponent<Text>();
-                label.fontSize = 15*density;
-                label.text = NavCaptions[i];
+                label.fontSize = Mathf.RoundToInt(WarmLibraryFonts.NavSize)*density;
+                label.text = WarmText.Get(NavCaptions[i]);
                 label.alignment = TextAnchor.MiddleCenter;
                 label.supportRichText = label.raycastTarget = false;
                 label.horizontalOverflow = HorizontalWrapMode.Overflow;
                 label.verticalOverflow = VerticalWrapMode.Overflow;
+                // Medium, not Bold: the footer used to be the heaviest type in the app and
+                // competed with the page title. Localised captions shrink instead of clipping.
+                label.resizeTextForBestFit = true;
+                // The nav caption is now 13, so the floor has to sit below it or a long German
+                // label has nowhere left to shrink to. 10 is still legible at the footer's
+                // 3x density on a phone.
+                label.resizeTextMinSize = Mathf.Max(1, Mathf.RoundToInt(10*density));
+                label.resizeTextMaxSize = label.fontSize;
+                if (WarmText.IsRightToLeft) label.alignment = TextAnchor.MiddleCenter;
                 var artwork = buttonRect.GetComponent<WarmLibraryNavLabel>() ?? buttonRect.gameObject.AddComponent<WarmLibraryNavLabel>();
                 artwork.Bind(label, selected==tab);
+                // The caption now exists; this is the footer's accessible name ("Library", not
+                // "TabLibrary" and not "nav-home-label").
+                WarmFocusRing.Attach(button,label.text);
                 labels[i] = artwork;
                 button.onClick.RemoveAllListeners();
                 button.onClick.AddListener(() => {
@@ -157,7 +247,8 @@ namespace YarnScapes.Presentation.Blueprint
         private static float Measure(Font font, string text, int density)
         {
             var settings = new TextGenerationSettings {
-                font = font, fontSize = 15*density, scaleFactor = 1, lineSpacing = 1, richText = false,
+                font = font, fontSize = Mathf.RoundToInt(WarmLibraryFonts.NavSize)*density, scaleFactor = 1,
+                lineSpacing = 1, richText = false,
                 textAnchor = TextAnchor.UpperLeft, horizontalOverflow = HorizontalWrapMode.Overflow,
                 verticalOverflow = VerticalWrapMode.Overflow, generationExtents = new Vector2(100000, 200)
             };

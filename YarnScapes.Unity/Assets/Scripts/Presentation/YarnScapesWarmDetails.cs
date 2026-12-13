@@ -8,14 +8,15 @@ namespace YarnScapes.Presentation
 {
     public sealed partial class YarnScapesApp
     {
-        private string TabCaption => Tab==HomeTab.My ? "Collection" : Tab==HomeTab.Daily ? "Daily" : "Library";
+        private string TabCaption => Tab==HomeTab.My ? WarmText.Get("tab.collection")
+            : Tab==HomeTab.Daily ? WarmText.Get("tab.daily") : WarmText.Get("tab.library");
 
         private static string ArtworkCategory(CatalogLevel entry)
         {
             var category = (entry.categories ?? "").Split(',').Select(value => value.Trim())
                 .FirstOrDefault(value => value.Length>0 && value!="New" && value!="For You" && value!="All");
             if (string.IsNullOrEmpty(category)) category=entry.groupCategory ?? "Artwork";
-            return category=="Animal" ? "Animals" : category;
+            return WarmText.Category(category);
         }
 
         private void ShowSettings() => transitions.Navigate(BuildSettings);
@@ -36,17 +37,23 @@ namespace YarnScapes.Presentation
                 });
             }
             var options = new[] {
-                Option("Music","Music",()=>prefs.musicEnabled,()=>prefs.musicEnabled=!prefs.musicEnabled),
-                Option("Sound","Weaving sounds",()=>prefs.soundEnabled,()=>prefs.soundEnabled=!prefs.soundEnabled),
-                Option("Haptics","Completion haptics",()=>!prefs.hapticsDisabled,()=>prefs.hapticsDisabled=!prefs.hapticsDisabled),
-                Option("ReduceMotion","Reduce completion motion",()=>prefs.reduceMotion,()=>prefs.reduceMotion=!prefs.reduceMotion),
-                Option("AutoColor","Auto-select next color",()=>prefs.autoSwitchColor,()=>prefs.autoSwitchColor=!prefs.autoSwitchColor),
-                Option("ShowCompleted","Show completed artwork",()=>prefs.showCompleted,()=>prefs.showCompleted=!prefs.showCompleted),
-                Option("Available","Only playable artwork",()=>OnlyAvailable,
+                Option("Music",WarmText.Get("settings.music"),()=>prefs.musicEnabled,()=>prefs.musicEnabled=!prefs.musicEnabled),
+                Option("Sound",WarmText.Get("settings.sounds"),()=>prefs.soundEnabled,()=>prefs.soundEnabled=!prefs.soundEnabled),
+                Option("Haptics",WarmText.Get("settings.haptics"),()=>!prefs.hapticsDisabled,()=>
+                {
+                    prefs.hapticsDisabled=!prefs.hapticsDisabled;
+                    // Press feedback reads this flag directly so a toggle takes effect on the
+                    // very next tap instead of after the next page rebuild.
+                    WarmHaptics.SetEnabled(!prefs.hapticsDisabled);
+                }),
+                Option("ReduceMotion",WarmText.Get("settings.reduceMotion"),()=>prefs.reduceMotion,()=>prefs.reduceMotion=!prefs.reduceMotion),
+                Option("AutoColor",WarmText.Get("settings.autoColor"),()=>prefs.autoSwitchColor,()=>prefs.autoSwitchColor=!prefs.autoSwitchColor),
+                Option("ShowCompleted",WarmText.Get("settings.showCompleted"),()=>prefs.showCompleted,()=>prefs.showCompleted=!prefs.showCompleted),
+                Option("Available",WarmText.Get("settings.onlyPlayable"),()=>OnlyAvailable,
                     ()=>prefs.availability=OnlyAvailable ? ArtworkAvailability.All : ArtworkAvailability.Playable)
             };
             WarmSettingsPage.Build(shell.Content,logical,ReturnFromSettings,"SettingsBack",options,message,
-                settingsOrigin==AppScreen.Complete ? "Artwork" : TabCaption,()=>message);
+                settingsOrigin==AppScreen.Complete ? WarmText.Get("page.weavePicker") : TabCaption,()=>message);
         }
 
         private void ReturnFromSettings()
@@ -80,21 +87,23 @@ namespace YarnScapes.Presentation
             preview.GetComponent<RawImage>().color=Color.clear;
             y+=imageHeight+32;
 
-            WarmUI.Label(body,"PieceCategory",ArtworkCategory(entry),pad,y,width-108,23,16,WarmUI.Muted);
+            WarmUI.Label(body,"PieceCategory",ArtworkCategory(entry),pad,y,width-108,23,WarmLibraryFonts.BodySize,WarmUI.Muted);
             var check=WarmUI.Box(body,"FinishedCheck",pad+width-87,y+5,13,13);
             WarmLibraryPrimitives.Paint(check,WarmLibraryPrimitives.Kind.Complete);
-            WarmUI.Label(body,"FinishedStatus","Completed",pad+width-72,y,72,23,WarmLibraryFonts.CaptionSize,WarmUI.Green,
+            WarmUI.Label(body,"FinishedStatus",WarmText.Get("detail.completed"),pad+width-72,y,72,23,WarmLibraryFonts.CaptionSize,WarmUI.Green,
                 align:TextAnchor.MiddleRight);
             y+=47;
-            WarmUI.Button(body,"CompleteHome","Back to library",pad,y,width,()=>ShowHome(HomeTab.Library),arrow:true);
+            WarmUI.Button(body,"CompleteHome",WarmText.Get("detail.backToLibrary"),pad,y,width,()=>ShowHome(HomeTab.Library),arrow:true);
             y+=55;
             var next=NextUnfinished(entry.levelId);
-            float half=(width-8)/2;
-            var nextButton=WarmUI.Button(body,"NextArtwork",next==null?"List complete":"Next artwork",
+            float half=(width-12)/2;
+            var nextButton=WarmUI.Button(body,"NextArtwork",
+                WarmText.Get(next==null?"detail.listComplete":"detail.next"),
                 pad,y,half,()=>{if(next!=null)OpenLevel(next);},next!=null);
             nextButton.interactable=next!=null;
-            WarmUI.Button(body,"ReplayArtwork","Weave again",pad+half+8,y,half,()=>ConfirmReplay(entry.levelId));
+            WarmUI.Button(body,"ReplayArtwork",WarmText.Get("detail.weaveAgain"),pad+half+12,y,half,()=>ConfirmReplay(entry.levelId));
             body.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical,y+64);
+            WarmFocus.Begin(body);
         }
     }
 }

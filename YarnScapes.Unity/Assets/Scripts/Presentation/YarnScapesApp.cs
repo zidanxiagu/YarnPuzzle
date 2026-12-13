@@ -35,9 +35,15 @@ namespace YarnScapes.Presentation
 
         private System.Collections.IEnumerator Start()
         {
+            // Resolve the device language before anything draws a caption. A build with no
+            // translation table still runs: WarmText falls back to its English source.
+            WarmText.Apply(Application.systemLanguage);
             Repository=new FrameworkRepository();
             var testPath=FrameworkAcceptanceCapture.OutputDirectory ?? ThemeAcceptanceCapture.OutputDirectory ?? ApprovedWarmCapture.SaveDirectory ?? LibraryTabReturnProbe.SaveDirectory;
             Progress=new LocalProgressStore(testPath==null?null:System.IO.Path.Combine(testPath,"progress.json"),Repository.Config.settings,Repository);
+            // Press feedback must honour the saved preference before the first tap, not only
+            // after the player opens settings once.
+            WarmHaptics.SetEnabled(!Progress.Settings.hapticsDisabled);
             CategoryName="All";
             var today=ApprovedWarmCapture.Today;
             month=new DateTime(today.Year,today.Month,1);
@@ -49,8 +55,8 @@ namespace YarnScapes.Presentation
             transitions.Reveal();
             float centerX=splash.rect.width*.5f, centerY=splash.rect.height*.5f;
             WarmUI.BrandMark(splash,centerX-32,centerY-66,64);
-            WarmUI.Label(splash,"BrandName","YarnScapes",0,centerY+6,splash.rect.width,45,35,
-                WarmUI.Ink,true,600,TextAnchor.MiddleCenter,-1);
+            WarmUI.Label(splash,"BrandName",WarmText.Get("brand"),0,centerY+6,splash.rect.width,45,35,
+                WarmUI.Ink,true,600,TextAnchor.MiddleCenter,WarmLibraryFonts.BrandTracking(35));
             yield return new WaitForSecondsRealtime(.5f);
             homeReady = true;
             ShowHome(OpenCollectionOnStart ? HomeTab.My : HomeTab.Library);
@@ -85,9 +91,12 @@ namespace YarnScapes.Presentation
             U.Place((RectTransform)art.transform, 0, 0, 1, 1);
             return art.GetComponent<KnitGalleryPreview>();
         }
-        public static string ArtworkTitle(LevelCatalogEntry entry)=>entry==null?"Your artwork":FriendlyTitle(entry.levelId,entry.displayName);
+        public static string ArtworkTitle(LevelCatalogEntry entry)=>entry==null?WarmText.Get("detail.untitled"):FriendlyTitle(entry.levelId,entry.displayName);
         public static string FriendlyTitle(string id,string fallback)
         {
+            // Artwork names are content, not chrome, but they are read aloud and shipped on
+            // every card. A translation table may override them by id without touching code.
+            if (WarmText.TryGet("artwork."+id, out var translated)) return translated;
             switch(id)
             {
                 case "level_326863":return "Rainbow Star";case "level_326861":return "Cozy Cat";
@@ -95,7 +104,7 @@ namespace YarnScapes.Presentation
                 case "level_332201":return "Autumn Harvest";case "level_374985":return "Toy Basket";
                 case "level_325102":return "Wild Spirit";case "level_338372":return "Little Garden";
                 case "level_305683":return "Candy Circle";case "level_374992":return "Pop Party";
-                default:return string.IsNullOrWhiteSpace(fallback)?"Your artwork":fallback;
+                default:return string.IsNullOrWhiteSpace(fallback)?WarmText.Get("detail.untitled"):fallback;
             }
         }
         public void OpenLevel(string id)
@@ -210,28 +219,31 @@ namespace YarnScapes.Presentation
         {
             if (modal != null) return;
             CancelNavigation();
-            modal = ArtworkDialog.Show(pageViewport,"AppDialog","Artwork unavailable",text,"DialogCancel","Got it",CloseModal);
+            modal = ArtworkDialog.Show(pageViewport,"AppDialog",WarmText.Get("dialog.unavailable.title"),text,
+                "DialogCancel",WarmText.Get("dialog.gotIt"),CloseModal);
         }
 
         private void ConfirmReplay(string id)
         {
             if (modal != null) return;
             CancelNavigation();
-            modal = ArtworkDialog.Show(pageViewport,"AppDialog","Start again?","This artwork's progress will be cleared.",
-                "DialogCancel","Cancel",CloseModal,"DialogConfirm","Start again",()=>RestartArtwork(id),destructive:true);
+            modal = ArtworkDialog.Show(pageViewport,"AppDialog",WarmText.Get("dialog.replay.title"),
+                WarmText.Get("dialog.replay.body"),
+                "DialogCancel",WarmText.Get("dialog.cancel"),CloseModal,
+                "DialogConfirm",WarmText.Get("dialog.replay.confirm"),()=>RestartArtwork(id),destructive:true);
         }
 
         private void RestartArtwork(string id)
         {
             CloseModal();
-            if (new ResourcesLevelRepository().Load(id)==null) { Notice("This artwork could not be opened. Please try another piece."); return; }
+            if (new ResourcesLevelRepository().Load(id)==null) { Notice(WarmText.Get("dialog.unavailable.body")); return; }
             transitions.Navigate(()=>
             {
                 Progress.DeleteLevel(id);
                 if (Progress.LastError==null) { BuildGame(id); return; }
-                modal=ArtworkDialog.Show(pageViewport,"AppDialog","Couldn't save changes",
-                    "Your finished piece is still in your collection.","DialogCancel","Cancel",CloseModal,
-                    "DialogConfirm","Try again",()=>RestartArtwork(id));
+                modal=ArtworkDialog.Show(pageViewport,"AppDialog",WarmText.Get("dialog.saveChanges.title"),
+                    WarmText.Get("dialog.saveChanges.body"),"DialogCancel",WarmText.Get("dialog.cancel"),CloseModal,
+                    "DialogConfirm",WarmText.Get("dialog.retry"),()=>RestartArtwork(id));
             });
         }
 
@@ -239,10 +251,18 @@ namespace YarnScapes.Presentation
         {
             if (modal != null) return;
             CancelNavigation();
-            modal = ArtworkDialog.Show(pageViewport,"AppDialog","Leave the game?",text,"DialogCancel","Cancel",CloseModal,
-                "DialogConfirm","Leave",()=>{CloseModal();transitions.Navigate(confirm);});
+            modal = ArtworkDialog.Show(pageViewport,"AppDialog",WarmText.Get("dialog.leave.title"),text,
+                "DialogCancel",WarmText.Get("dialog.cancel"),CloseModal,
+                "DialogConfirm",WarmText.Get("dialog.leave.confirm"),()=>{CloseModal();transitions.Navigate(confirm);});
         }
-        private void CloseModal() { WarmOverlayFade.Dismiss(modal); modal=null; }
+        private void CloseModal()
+        {
+            WarmOverlayFade.Dismiss(modal);
+            modal=null;
+            // The dialog's controls died with it. Re-register the page underneath, or navigation
+            // has no live control left to start from and the ring stays hidden until a rebuild.
+            if (pageViewport) WarmFocus.Begin(pageViewport);
+        }
         private void Update()
         {
             if (Input.GetKeyDown(KeyCode.Escape)) HandleHomeBack();
@@ -260,7 +280,7 @@ namespace YarnScapes.Presentation
             else if (ScreenState==AppScreen.Settings) ReturnFromSettings();
             else if (ScreenState==AppScreen.Complete) ShowHome(Tab);
             else if (Tab!=HomeTab.Library) ShowHome(HomeTab.Library);
-            else Confirm("Your progress has been saved.",Application.Quit);
+            else Confirm(WarmText.Get("dialog.leave.body"),Application.Quit);
         }
     }
 }

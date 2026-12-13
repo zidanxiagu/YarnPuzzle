@@ -252,9 +252,9 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         if (AcceptanceMode || progressStore.LastError == null) return true;
         CloseGameOverlay();
         viewportInput.enabled = false;
-        levelPickerOverlay = ArtworkDialog.Show((RectTransform)canvasRoot, "SaveError", "Couldn't save progress",
-            "Your stitches are still here. Try saving again.", "StayHere", "Stay here", CloseGameOverlay,
-            "RetrySave", "Try again", () => { CloseGameOverlay(); retry(); });
+        levelPickerOverlay = ArtworkDialog.Show((RectTransform)canvasRoot, "SaveError", WarmText.Get("dialog.saveProgress.title"),
+            WarmText.Get("dialog.saveProgress.body"), "StayHere", WarmText.Get("dialog.stayHere"), CloseGameOverlay,
+            "RetrySave", WarmText.Get("dialog.retry"), () => { CloseGameOverlay(); retry(); });
         return false;
     }
 
@@ -296,6 +296,8 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         {
             WarmOverlayFade.Dismiss(levelPickerOverlay);
             levelPickerOverlay = null;
+            // Same reason as the app dialog: the overlay owned the ring order it replaced.
+            if (weaveFrame) WarmFocus.Begin(weaveFrame.Content);
         }
         viewportInput.enabled = completionOverlay == null;
     }
@@ -307,36 +309,36 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         var page = CreateOverlay("GameSettingsOverlay");
         levelPickerOverlay = page.gameObject;
         var options = new[] {
-            new WarmSettingsPage.Option("GameMusic","Music",() => progressStore.Settings.musicEnabled,() =>
+            new WarmSettingsPage.Option("GameMusic",WarmText.Get("settings.music"),() => progressStore.Settings.musicEnabled,() =>
             {
                 progressStore.Settings.musicEnabled = !progressStore.Settings.musicEnabled;
                 if (audioSource) { if (progressStore.Settings.musicEnabled) audioSource.Play(); else audioSource.Stop(); }
                 progressStore.SaveSettings();
             }),
-            new WarmSettingsPage.Option("GameSound","Weaving sounds",() => progressStore.Settings.soundEnabled,() =>
+            new WarmSettingsPage.Option("GameSound",WarmText.Get("settings.sounds"),() => progressStore.Settings.soundEnabled,() =>
             {
                 progressStore.Settings.soundEnabled = !progressStore.Settings.soundEnabled;
                 if (!progressStore.Settings.soundEnabled) StopSounds();
                 else if (board.IsFilling) weavingAudio.Begin(true);
                 progressStore.SaveSettings();
             }),
-            new WarmSettingsPage.Option("GameHaptics","Completion haptics",()=>!progressStore.Settings.hapticsDisabled,()=>
+            new WarmSettingsPage.Option("GameHaptics",WarmText.Get("settings.haptics"),()=>!progressStore.Settings.hapticsDisabled,()=>
             {
                 progressStore.Settings.hapticsDisabled=!progressStore.Settings.hapticsDisabled;
                 progressStore.SaveSettings();
             }),
-            new WarmSettingsPage.Option("GameReduceMotion","Reduce completion motion",()=>progressStore.Settings.reduceMotion,()=>
+            new WarmSettingsPage.Option("GameReduceMotion",WarmText.Get("settings.reduceMotion"),()=>progressStore.Settings.reduceMotion,()=>
             {
                 progressStore.Settings.reduceMotion=!progressStore.Settings.reduceMotion;
                 progressStore.SaveSettings();
             }),
-            new WarmSettingsPage.Option("GameAutoSwitch","Auto-select next color",() => progressStore.Settings.autoSwitchColor,() =>
+            new WarmSettingsPage.Option("GameAutoSwitch",WarmText.Get("settings.autoColor"),() => progressStore.Settings.autoSwitchColor,() =>
             {
                 progressStore.Settings.autoSwitchColor = !progressStore.Settings.autoSwitchColor;
                 progressStore.SaveSettings();
             })
         };
-        WarmSettingsPage.Build(page,logicalViewport.rect.size,CloseGameOverlay,"GameSettingsBack",options,progressStore.LastError,"Weaving",()=>progressStore.LastError);
+        WarmSettingsPage.Build(page,logicalViewport.rect.size,CloseGameOverlay,"GameSettingsBack",options,progressStore.LastError,WarmText.Get("weave.settings"),()=>progressStore.LastError);
     }
 
     private void ShowLevelPicker()
@@ -349,9 +351,9 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
         float width = overlay.rect.width;
         float inset = WarmUI.Padding(logicalViewport.rect.width);
         var top = WarmUI.Mast(overlay,logicalViewport.rect.width,logicalViewport.rect.height,null,CloseGameOverlay,
-            "CloseLevelPicker","Weaving");
+            "CloseLevelPicker",WarmText.Get("weave.settings"));
         top += 4;
-        top += WarmUI.Title(overlay,"Choose a piece",logicalViewport.rect.width,inset,top,width-2*inset)+12;
+        top += WarmUI.Title(overlay,WarmText.Get("page.weavePicker"),logicalViewport.rect.width,inset,top,width-2*inset)+12;
         var clip = WarmUI.Box(overlay,"LevelPickerViewport",inset,top,width-2*inset,Mathf.Max(1,overlay.rect.height-top-12));
         clip.gameObject.AddComponent<Image>().color = Color.white;
         clip.gameObject.AddComponent<RectMask2D>();
@@ -370,6 +372,8 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
             var label=YarnScapesApp.FriendlyTitle(id,entry.displayName);
             WarmUI.Button(content,"Level_"+id,label,0,i*50,clip.rect.width,() => SaveAndLeave(() => standaloneTransitions.Navigate(()=>RequestLevel(id))));
         }
+        // Scoped to the picker: it covers the weave chrome until it is dismissed.
+        WarmFocus.Begin(overlay);
     }
 
     private void Update()
@@ -432,11 +436,11 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
             HideWeaveFeedback();
             return;
         }
-        if (board.IsReserved(index)) ShowWeaveFeedback("This region is already weaving");
-        else if (board.ActiveRouteCount >= strands.Length) ShowWeaveFeedback("All threads are weaving");
+        if (board.IsReserved(index)) ShowWeaveFeedback(WarmText.Get("weave.alreadyWeaving"));
+        else if (board.ActiveRouteCount >= strands.Length) ShowWeaveFeedback(WarmText.Get("weave.allThreads"));
         else
         {
-            ShowWeaveFeedback("Choose the matching color");
+            ShowWeaveFeedback(WarmText.Get("weave.matchColor"));
             Play("cluster");
         }
     }
@@ -649,7 +653,7 @@ public sealed partial class YarnScapesRuntime : MonoBehaviour
     {
         if (progressText == null || board == null || board.FilledCount == displayedStitches) return;
         displayedStitches = board.FilledCount;
-        progressText.text = displayedStitches + " / " + board.TotalCount + " stitches";
+        progressText.text = WarmText.Format("weave.stitches", displayedStitches, board.TotalCount);
         float width = ((RectTransform)progressFill.rectTransform.parent).rect.width;
         float workedWidth = width * displayedStitches / Mathf.Max(1,board.TotalCount);
         progressFill.enabled = displayedStitches > 0;

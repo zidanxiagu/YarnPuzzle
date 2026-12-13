@@ -48,25 +48,21 @@ namespace YarnScapes.Presentation
             body=WarmUI.Box(transform,"DialogBody",0,0,w,h);
             body.anchorMin=body.anchorMax=body.pivot=new Vector2(.5f,.5f);
             body.anchoredPosition=(safe.center-screen*.5f)/scale;
-            WarmUI.Surface(body,WarmUI.Line,12);
-            WarmUI.Surface(WarmUI.Box(body,"Paper",1,1,w-2,h-2),Color.white,11);
+            WarmUI.Surface(body,WarmUI.Line,WarmLibraryFonts.RadiusPill);
+            WarmUI.Surface(WarmUI.Box(body,"Paper",1,1,w-2,h-2),Color.white,WarmLibraryFonts.RadiusPill-1);
             WarmUI.Label(body,"DialogTitle",title,20,20,inner,titleHeight,WarmLibraryFonts.FeatureSize,WarmUI.Ink,weight:500);
             WarmUI.Label(body,"DialogMessage",message,20,messageTop,inner,messageHeight,WarmLibraryFonts.BodySize,WarmUI.Muted);
-            float bw=confirm==null || stacked ? inner : (inner-8)/2;
+            float bw=confirm==null || stacked ? inner : (inner-12)/2;
             var dismiss=WarmUI.Button(body,cancelId,cancelText,20,y,bw,cancel,confirm==null);
             dismiss.GetComponentInChildren<Text>().alignment=TextAnchor.MiddleCenter;
             if (confirm!=null)
             {
-                var act=WarmUI.Button(body,confirmId,confirmText,stacked?20:28+bw,stacked?y+54:y,bw,confirm,!destructive);
-                var label=act.GetComponentInChildren<Text>();
-                label.alignment=TextAnchor.MiddleCenter;
-                if (destructive)
-                {
-                    var red=new Color32(151,55,43,255);
-                    act.targetGraphic.color=red;
-                    label.color=red;
-                }
+                var act=WarmUI.Button(body,confirmId,confirmText,stacked?20:32+bw,stacked?y+54:y,bw,confirm,!destructive,
+                    false,destructive?(Color?)WarmUI.Destructive:null);
+                act.GetComponentInChildren<Text>().alignment=TextAnchor.MiddleCenter;
             }
+            // Scoped to the dialog: while it is up, the page behind it must not take the ring back.
+            WarmFocus.BeginExactly(body);
         }
     }
 }

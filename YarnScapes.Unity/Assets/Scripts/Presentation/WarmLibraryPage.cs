@@ -82,7 +82,7 @@ namespace YarnScapes.Presentation
             float mastHeight = WarmUI.Mast(body,viewport.x,viewport.y,data.OpenSettings);
 
             float y = mastHeight+4;
-            y += WarmUI.Title(body,"Library",viewport.x,padding,y,innerWidth,"LibraryTitle") + (compact ? 5 : 12);
+            y += WarmUI.Title(body,WarmText.Get("page.library"),viewport.x,padding,y,innerWidth,"LibraryTitle") + (compact ? 5 : 12);
             var categories = data.Categories ?? Array.Empty<string>();
             bool all = true;
             if (categories.Length > 0)
@@ -90,36 +90,42 @@ namespace YarnScapes.Presentation
                 string selected = categories[Mathf.Clamp(data.SelectedCategory,0,categories.Length-1)];
                 all = selected == "All";
                 WarmLibraryControls.Categories(body,new Rect(padding,y,innerWidth,46),categories,selected,
-                    id => data.SelectCategory?.Invoke(Array.IndexOf(categories,id)));
+                    id => data.SelectCategory?.Invoke(Array.IndexOf(categories,id)),
+                    id => WarmText.Category(id));
                 y += 46+15;
             }
 
             if (all && data.Resume != null) y += Featured(data.Resume,y);
             y += compact ? 14 : 17;
             int count = data.Pieces?.Count ?? 0;
-            string countText = count + (count == 1 ? " piece" : " pieces");
+            string countText = WarmText.Count("library.pieces.one","library.pieces.other",count);
             float countWidth = Mathf.Max(54, TextWidth(countText,WarmLibraryFonts.CaptionSize)+2);
             float headingWidth = innerWidth - countWidth - 6;
-            float sectionHeight = TitleHeight("Browse pieces",WarmLibraryFonts.SubtitleSize,headingWidth);
-            Label(body,"gallery-heading","Browse pieces",padding,y,headingWidth,sectionHeight,WarmLibraryFonts.SubtitleSize,Heading,medium:true,wrap:true);
+            string browseText = WarmText.Get("library.browsePieces");
+            float sectionHeight = TitleHeight(browseText,WarmLibraryFonts.FeatureSize,headingWidth);
+            Label(body,"gallery-heading",browseText,padding,y,headingWidth,sectionHeight,WarmLibraryFonts.FeatureSize,Heading,medium:true,wrap:true);
             Label(body,"PieceCount",countText,padding+innerWidth-countWidth,y,countWidth,sectionHeight,WarmLibraryFonts.CaptionSize,Muted,align:TextAnchor.MiddleRight);
             y += sectionHeight + (compact ? 8 : 10);
             if (count > 0) y = Grid(y);
             else
             {
-                Label(body,"EmptyCategory","No artwork matches these filters",padding,y,innerWidth,36,WarmLibraryFonts.BodySize,Muted,wrap:true);
+                Label(body,"EmptyCategory",WarmText.Get("library.noMatch"),padding,y,innerWidth,36,WarmLibraryFonts.BodySize,Muted,wrap:true);
                 y += 44;
                 if (data.ClearFilters != null)
                 {
                     var clear = Box(body,"ClearLibraryFilters",padding,y,Mathf.Min(innerWidth,190),44);
                     var face = Paint(clear,"Surface",Primitive.Primary,0,0,clear.rect.width,46);
                     Click(clear,data.ClearFilters,face.GetComponentInChildren<Image>());
-                    Label(clear,"Caption","Show all artwork",12,0,clear.rect.width-24,44,16,Color.white,medium:true);
+                    Label(clear,"Caption",WarmText.Get("library.showAll"),12,0,clear.rect.width-24,44,16,Color.white,medium:true);
+                    WarmUI.TouchPad(clear);
                     y += 46;
                 }
             }
             body.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical,y+16);
             WarmUI.ScrollIndicator(scroll,"LibraryScrollIndicator");
+            // Registered last: the traversal reads final rects, and the cards and category tabs
+            // must exist before the ring order can be worked out.
+            WarmFocus.Begin(body);
         }
 
         private float Featured(Piece piece, float y)
@@ -132,17 +138,17 @@ namespace YarnScapes.Presentation
             float stack = 18+3+titleHeight+7+18+10+44;
             float height = Mathf.Max(wide ? 170 : 166, 18 + 2*(wide ? 10 : 7) + stack);
             var hero = Box(body,"FeaturedArtwork",padding,y,innerWidth,height);
-            WarmLibraryPrimitives.Paint(hero,Primitive.Hero);
+            PanelSoftShadow.Elevate(WarmLibraryPrimitives.Paint(hero,Primitive.Hero),.06f,3f);
             float tx = 9+textPad, ty = Unit((height-stack)/2);
             bool started = piece.Progress > 0;
-            Label(hero,"resume-heading",started ? "In progress" : "Featured piece",tx,ty,textW,18,WarmLibraryFonts.CaptionSize,Muted);
+            Label(hero,"resume-heading",WarmText.Get(started ? "library.inProgress" : "library.featured"),tx,ty,textW,18,WarmLibraryFonts.CaptionSize,Muted);
             ty += 21;
             Label(hero,"resume-title",piece.Title,tx,ty,textW,titleHeight,titleSize,Heading,medium:true,wrap:true);
             ty += titleHeight+7;
             string percent = Percent(piece) + "%";
             float percentWidth = Mathf.Ceil(TextWidth(percent,WarmLibraryFonts.CaptionSize));
             float trackWidth = Mathf.Max(0,textW-percentWidth-9);
-            Paint(hero,"ResumeProgress",Primitive.Track,tx,ty+7,trackWidth,4);
+            ProgressTrack(hero,"ResumeProgress",tx,ty+7,trackWidth,4);
             float fraction = Mathf.Clamp01(piece.Progress);
             if (fraction > 0)
                 Paint(hero,"ResumeProgressFill",Primitive.Fill,tx,ty+7,trackWidth*fraction,4);
@@ -151,7 +157,8 @@ namespace YarnScapes.Presentation
             var primary = Box(hero,started ? "ContinueLast" : "StartFeatured",tx,ty,textW,44);
             var face = Paint(primary,"Surface",Primitive.Primary,0,0,textW,46);
             Click(primary,data.Continue,face.GetComponentInChildren<Image>());
-            Label(primary,"Caption",started ? "Continue" : "Start",14,0,textW-54,44,16,Color.white,medium:true);
+            Label(primary,"Caption",WarmText.Get(started ? "library.continue" : "library.start"),14,0,textW-54,44,16,Color.white,medium:true);
+            WarmUI.TouchPad(primary);
             Paint(primary,"ContinueArrow",Primitive.Arrow,textW-31,13.5f,17,17);
             float artX = 9+copyWidth+8, artW = innerWidth-9-artX;
             var mat = Paint(hero,"FeaturedMat",Primitive.HeroMat,artX,9,artW,height-18);
@@ -177,6 +184,7 @@ namespace YarnScapes.Presentation
                     var piece = data.Pieces[i+col];
                     var card = Box(body,"LevelCard_"+piece.Id,padding+col*(cardW+10),y,cardW,rowHeight);
                     var cardSurface = WarmLibraryPrimitives.Paint(card,Primitive.Card);
+                    PanelSoftShadow.Elevate(cardSurface,.055f,2.5f);
                     Click(card,() => data.OpenPiece?.Invoke(piece.Id),cardSurface);
                     var mat = Paint(card,"ArtworkMat",Primitive.CardMat,5,5,cardW-10,matH);
                     Artwork(mat,piece,5);
@@ -184,8 +192,10 @@ namespace YarnScapes.Presentation
                     float titleH = col==0 ? leftTitle : rightTitle;
                     Label(card,"PieceTitle",piece.Title,5+textPad,labelY,textW,titleH,size,Heading,medium:true,wrap:true);
                     float statusY = labelY+titleH+4;
-                    string status = !piece.Available ? "Unavailable" : piece.Completed ? "Completed"
-                        : piece.Progress > 0 ? Percent(piece)+"% woven" : "Not started";
+                    string status = !piece.Available ? WarmText.Get("library.unavailable")
+                        : piece.Completed ? WarmText.Get("library.completed")
+                        : piece.Progress > 0 ? WarmText.Format("library.percentWoven",Percent(piece))
+                        : WarmText.Get("library.notStarted");
                     bool colored = piece.Available && (piece.Completed || piece.Progress > 0);
                     var symbol = piece.Completed ? Primitive.Complete : colored ? Primitive.Progress : Primitive.Fresh;
                     Paint(card,"StatusIcon",symbol,5+textPad,statusY+2.5f,13,13);
@@ -249,19 +259,26 @@ namespace YarnScapes.Presentation
             return rect;
         }
 
+        // The baked track is 1.31:1 against white: the unfilled part of the bar was effectively
+        // invisible. A darker rail behind the trough defines the bar without changing its size.
+        internal static RectTransform ProgressTrack(RectTransform parent, string name, float x, float y, float w, float h)
+        {
+            var rail = Box(parent,name+"Rail",x-1,y-1,w+2,h+2);
+            WarmLibraryPrimitives.Paint(rail,Primitive.Track).color = WarmLibraryPrimitives.TrackRail;
+            var rect = Box(parent,name,x,y,w,h);
+            WarmLibraryPrimitives.Paint(rect,Primitive.Track);
+            return rect;
+        }
+
         private static void Click(RectTransform rect, Action callback, Graphic feedback)
         {
             var target = rect.GetComponent<Image>();
             if (!target) { target = rect.gameObject.AddComponent<Image>(); target.color = Color.clear; }
             target.raycastTarget = true;
-            var button = rect.gameObject.AddComponent<Button>();
-            WarmButtonMotion.Attach(button);
-            button.targetGraphic = feedback ? feedback : target;
-            var colors = button.colors;
-            colors.normalColor = colors.highlightedColor = colors.selectedColor = Color.white;
-            colors.pressedColor = new Color(.86f,.9f,.87f,1);
-            colors.fadeDuration = .06f;
-            button.colors = colors;
+            // Shares the one press palette. This used to hand-roll .86/.9/.87 and .9/.92/.9, so a
+            // library card disabled to a different grey than the same button on another page.
+            var button = WarmUI.Prepare(rect.gameObject.AddComponent<Button>(), feedback ? feedback : target);
+            WarmUI.TouchPad(rect);
             if (callback!=null) button.onClick.AddListener(()=>callback());
         }
 

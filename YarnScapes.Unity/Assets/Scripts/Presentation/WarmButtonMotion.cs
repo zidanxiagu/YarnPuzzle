@@ -43,6 +43,9 @@ namespace YarnScapes.Presentation
             foreach (var graphic in graphics)
             {
                 if (graphic.GetComponentInParent<Button>(true) != button) continue;
+                // The focus ring is navigation chrome, not button ink: scaling it with the press
+                // would make the outline breathe every time a key is held.
+                if (graphic.GetComponentInParent<WarmFocusRing>(true)) continue;
                 if (!graphic.TryGetComponent<WarmButtonInk>(out var ink)) ink = graphic.gameObject.AddComponent<WarmButtonInk>();
                 ink.Bind(rect);
                 inks.Add(ink);
@@ -94,6 +97,9 @@ namespace YarnScapes.Presentation
             StopAnimation();
             CollectInk();
             SetAmount(Mathf.Max(amount, .38f));
+            // The visual press and the haptic arrive together; the tick is rate-limited inside
+            // WarmHaptics so a scroll drag cannot retrigger it.
+            WarmHaptics.Tick();
             animation = StartCoroutine(Animate(true, false));
         }
 

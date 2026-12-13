@@ -12,7 +12,10 @@ namespace YarnScapes.Presentation
         // Display order for the four pieces in the approved Library opening spread.
         // Every other catalog entry follows in repository order and remains accessible.
         private static readonly string[] OpeningPieces = { "level_90000001", "level_90000003", "level_90000002", "level_90000008" };
-        private static readonly string[] OpeningCategories = { "All", "Animal", "Nature", "Objects", "Mandala" };
+        // "New" sits second so a narrow phone can still reach it. At 360 the last tabs overflow
+        // and the strip shows a fade plus a sliver of the next tab; the deprecated layout pushed
+        // New onto a silent second page, where no measurement ever found it reachable.
+        private static readonly string[] OpeningCategories = { "All", "New", "Animal", "Nature", "Objects", "Mandala" };
         private Canvas pageCanvas;
         private RectTransform pageViewport;
         private ScrollRect pageScroll;

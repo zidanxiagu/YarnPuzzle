@@ -108,9 +108,9 @@ public sealed partial class YarnScapesRuntime
         var target = hit.gameObject.AddComponent<Image>();
         target.color = Color.clear;
         var button = hit.gameObject.AddComponent<Button>();
-        WarmButtonMotion.Attach(button);
-        button.targetGraphic=target;
-        button.transition=Selectable.Transition.None;
+        // The spool dial is the face, and a colour has no caption: without an explicit spoken
+        // name a screen reader announces "Color_4".
+        WarmUI.Prepare(button,target,"#"+(index+1)+" "+WarmText.Get("weave.yarnColors"),motion:true,transition:null);
         button.onClick.AddListener(()=>SelectColor(index));
         paletteButtons[index]=button;
 
@@ -205,7 +205,7 @@ public sealed partial class YarnScapesRuntime
         float edge=wide?25:16, textInset=edge+4, trayInset=wide?28:13;
         const float numberHeight=20, numberGap=2;
         float buttonHeight=(compact?46:54)+numberGap+numberHeight;
-        float headHeight=Unit(WarmLibraryFonts.SubtitleSize*1.2f);
+        float headHeight=Unit(WarmLibraryFonts.FeatureSize*1.2f);
         float trayTopInset=compact?7:10, stripGap=compact?4:5;
         float trayHeight=1+trayTopInset+headHeight+stripGap+buttonHeight+Mathf.Max(0,8-bottomInset);
         float trayTop=height-trayHeight;
@@ -217,7 +217,8 @@ public sealed partial class YarnScapesRuntime
         float mastDelta=textInset-WarmUI.Padding(logical.x);
         var mast=WarmUI.Box(chromeLayer,"WeaveMast",mastDelta,0,width-2*mastDelta,compact?58:76);
         var origin=GetComponentInParent<YarnScapesApp>();
-        string returnLabel=origin && origin.Tab==HomeTab.My?"Collection":origin && origin.Tab==HomeTab.Daily?"Daily":"Library";
+        string returnLabel=origin && origin.Tab==HomeTab.My?WarmText.Get("weave.backCollection")
+            :origin && origin.Tab==HomeTab.Daily?WarmText.Get("weave.backDaily"):WarmText.Get("weave.backLibrary");
         float mastHeight=WarmUI.Mast(mast,logical.x,logical.y,settlement ? (System.Action)null : ShowGameSettings,
             ()=>{if(HomeRequested!=null) LeaveLevel();else ShowLevelPicker();},
             HomeRequested!=null?"BackHome":"LevelPicker",returnLabel,"GameSettings");
@@ -229,6 +230,9 @@ public sealed partial class YarnScapesRuntime
         progressText=WarmUI.Label(chromeLayer,"StitchProgress","",textInset,textTop,titleWidth,17,14,WarmUI.Muted);
         progressText.font=Resources.Load<Font>("Fonts/WarmProgressFiguresRegular");
         var track=WarmUI.Box(chromeLayer,"GameProgress",textInset,textTop+25,titleWidth,4);
+        // Rail then trough, matching the featured card. The baked 1.31:1 track was invisible.
+        var trackRail=WarmUI.Box(chromeLayer,"GameProgressRail",textInset-1,textTop+24,titleWidth+2,6);
+        WarmLibraryPrimitives.Paint(trackRail,WarmLibraryPrimitives.Kind.Track).color=WarmLibraryPrimitives.TrackRail;
         var trackInk=WarmLibraryPrimitives.Paint(track,WarmLibraryPrimitives.Kind.Track).rectTransform;
         var fillSlot=WarmUI.Box(trackInk,"Fill",0,0,trackInk.rect.width,4);
         progressFill=WarmLibraryPrimitives.Paint(fillSlot,WarmLibraryPrimitives.Kind.Fill);
@@ -252,8 +256,8 @@ public sealed partial class YarnScapesRuntime
         border.color=WarmUI.Line;
         border.raycastTarget=false;
         float headTop=1+trayTopInset, headX=trayInset+5, headWidth=width-2*headX;
-        WarmUI.Label(paletteHeader,"YarnColors","Yarn colors",headX,headTop,headWidth,headHeight,
-            WarmLibraryFonts.SubtitleSize,WarmUI.Ink,false,500);
+        WarmUI.Label(paletteHeader,"YarnColors",WarmText.Get("weave.yarnColors"),headX,headTop,headWidth,headHeight,
+            WarmLibraryFonts.FeatureSize,WarmUI.Ink,false,500);
         float stripW=width-2*trayInset;
         int columns=Mathf.Max(1,Mathf.Min(6,Mathf.FloorToInt((stripW+4)/48)));
         bool paged=paletteButtons.Length>columns;
@@ -296,6 +300,9 @@ public sealed partial class YarnScapesRuntime
         RefreshPalette();
         EnsureSelectedSpoolVisible();
         UpdatePalettePager(paletteScroll.normalizedPosition);
+        // The weaving chrome has its own keyboard order: board settings, picker, palette pager,
+        // spools. Registered after layout so every pager and spool rect is final.
+        WarmFocus.Begin(weaveFrame.Content);
         if (levelPickerOverlay)
         {
             string overlay=levelPickerOverlay.name;

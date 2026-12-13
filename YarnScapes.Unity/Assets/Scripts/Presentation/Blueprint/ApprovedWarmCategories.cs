@@ -72,9 +72,10 @@ namespace YarnScapes.Presentation.Blueprint
                 var hit = tab.gameObject.AddComponent<Image>();
                 hit.color = Color.clear;
                 var button = tab.gameObject.AddComponent<Button>();
-                WarmButtonMotion.Attach(button);
-                button.targetGraphic = hit;
-                button.transition = Selectable.Transition.None;
+                // The strip paints its own selected ink, so it keeps Transition.None; the shared
+                // preparer still supplies the ring, the label and the press motion every other
+                // control in the app has. The caption is the spoken name, not the GameObject name.
+                WarmUI.Prepare(button,hit,metric.caption,motion:true,transition:null);
                 int index = i;
                 button.onClick.AddListener(() => Select(index));
 
@@ -139,6 +140,8 @@ namespace YarnScapes.Presentation.Blueprint
             labels[index].text = caption ?? string.Empty;
             labels[index].transform.parent.name = controlIds[index] ?? labels[index].text;
             RefreshLabel(index, Selected == index);
+            // The ring cached the old caption as its spoken name; a translation must replace it.
+            WarmFocusRing.Attach(labels[index].GetComponentInParent<Button>(), labels[index].text);
         }
 
         private void RefreshLabel(int index, bool active)

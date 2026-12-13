@@ -72,9 +72,14 @@ namespace YarnScapes.Presentation
             if(primary)surface.material=UIArtV2.CoralMaterial;
             if(selected)surface.Radius=55;
             var feedback=panel.gameObject.AddComponent<ThemeButtonFeedback>();feedback.Surface=surface;
+            // ThemeButtonFeedback owns the press pose here, so the shared preparer supplies only
+            // the focus ring and the spoken name. Without it this legacy path was the one family
+            // of buttons a keyboard could reach but never see.
+            WarmUI.Prepare(button,panel,null,motion:false,transition:null);
             if(!string.IsNullOrEmpty(caption))
             {
                 Label(panel.transform,caption,primary?43:38,.04f,.07f,.92f,.86f,Ink,TextAnchor.MiddleCenter,true);
+                WarmFocusRing.Attach(button,caption);
             }
             if(action!=null)button.onClick.AddListener(()=>action());return button;
         }
